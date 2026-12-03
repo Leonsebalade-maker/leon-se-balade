@@ -4,34 +4,32 @@
     <loc>https://leonsebalade.com/</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/france.html</loc>
+    <loc>https://leonsebalade.com/france</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/voyage-allemagne-2026.html</loc>
+    <loc>https://leonsebalade.com/voyage-allemagne-2026</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/carnet-allemagne-2026.html</loc>
+    <loc>https://leonsebalade.com/carnet-allemagne-2026</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/carnets.html</loc>
+    <loc>https://leonsebalade.com/carnets</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/ou-dormir.html</loc>
+    <loc>https://leonsebalade.com/ou-dormir</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/a-bord.html</loc>
+    <loc>https://leonsebalade.com/a-bord</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/voyager-avec-leon.html</loc>
+    <loc>https://leonsebalade.com/voyager-avec-leon</loc>
   </url>
   <url>
-    <loc>https://leonsebalade.com/conseils-astuces.html</loc>
+    <loc>https://leonsebalade.com/conseils-astuces</loc>
   </url>
-  
-<url>
-  <loc>https://leonsebalade.com/livres-coloriage.html</loc>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-</url>
-
+  <url>
+    <loc>https://leonsebalade.com/livres-coloriage</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
