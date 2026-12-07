@@ -6,7 +6,7 @@
 @media(max-width:900px){.menu-toggle{display:block}.nav{position:fixed;inset:76px 0 auto 0;background:#f7f3e9;padding:25px;display:none;flex-direction:column;align-items:flex-start;border-bottom:1px solid #d8d2c5}.nav.open{display:flex}.cards,.features{grid-template-columns:1fr}.split,.about{grid-template-columns:1fr}.section-heading{display:block}.section{padding-top:65px;padding-bottom:65px}.leon-illustration{max-width:230px}.tips{grid-template-columns:1fr}}
 @media(max-width:520px){.site-header{height:68px}.nav{inset:68px 0 auto}.hero{min-height:75vh}.hero h1{font-size:45px}.actions{flex-direction:column}.btn{text-align:center;width:100%}.section{padding-left:20px;padding-right:20px}.tips article{padding:24px}footer{display:block;text-align:center}.footer-brand{justify-content:center}footer>p{margin-top:18px}}
 .hero {
-  background-image: url("Pyrenees.png");
+  background-image: url("images/web/Pyrenees.jpg");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -36,7 +36,7 @@
 .card-germany .card-photo {
   background-image:
     linear-gradient(rgba(45, 55, 40, 0.35), rgba(45, 55, 40, 0.35)),
-    url("Allemagne.jpg");
+    url("images/web/Allemagne.jpg");
   background-size: cover;
   background-position: center 40%;
   background-repeat: no-repeat;
@@ -44,7 +44,7 @@
 .card-france .card-photo {
   background-image:
     linear-gradient(rgba(45, 55, 40, 0.35), rgba(45, 55, 40, 0.35)),
-    url("RegionFrance.png");
+    url("images/web/RegionFrance.jpg");
   background-size: cover;
   background-position: center 72%;
   background-repeat: no-repeat;
@@ -52,7 +52,7 @@
 .card-scotland .card-photo {
   background-image:
     linear-gradient(rgba(45, 55, 40, 0.35), rgba(45, 55, 40, 0.35)),
-    url("Ecosse.jpg");
+    url("images/web/Ecosse.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -60,7 +60,7 @@
 .card-netherlands .card-photo {
   background-image:
     linear-gradient(rgba(45, 55, 40, 0.35), rgba(45, 55, 40, 0.35)),
-    url("Hollande.JPG");
+    url("images/web/Hollande.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -628,11 +628,11 @@ font-weight: 400;
   display: none;
 }
 /* Ajustement photo Marais poitevin */
-.france-destination img[src="MaraisPoitevin.png"] {
+.france-destination img[src="images/web/MaraisPoitevin.jpg"] {
   object-position: 25% center;
 }
 /* Ajustement photo Massif central */
-.france-destination img[src="MassifCentral.png"] {
+.france-destination img[src="images/web/MassifCentral.jpg"] {
   object-position: center 30%;
 }
 /* =========================
