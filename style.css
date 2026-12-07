@@ -1839,6 +1839,18 @@ footer .copyright {
   color: #778267;
 }
 
+/* ===== Liens voyages → livres de coloriage (ajout du 07/12/2026) =====
+   Reprend les couleurs du bandeau « Léon prend aussi des couleurs ! » de l'accueil. */
+.card-livre-link{display:block;width:fit-content;margin-top:12px;color:#566348;font-weight:600;font-size:.95em;text-decoration:none}
+.card-livre-link:hover,.card-livre-link:focus{text-decoration:underline}
+.livre-voyage{max-width:760px;margin:40px auto;background:#f3e8d2;border-radius:24px;padding:28px 24px;text-align:center;box-shadow:0 6px 22px #0000000d}
+.livre-voyage p{margin:0 0 10px;line-height:1.6}
+.livre-voyage-eyebrow{color:#566348;font-size:13px;letter-spacing:2px;font-weight:600;text-transform:uppercase}
+.livre-voyage-title{font:700 clamp(22px,2.6vw,30px)/1.2 "Playfair Display",serif}
+.livre-voyage-button{display:inline-block;margin-top:6px;background:#566348;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:600}
+.livre-voyage-button:hover,.livre-voyage-button:focus{opacity:.9;text-decoration:underline}
+.book-card{scroll-margin-top:110px}
+
 @media (max-width: 700px) {
 .kassel-gallery {
   width: 100%;
@@ -1886,3 +1898,4 @@ footer .copyright {
     height: auto !important;
   }
 }
+
