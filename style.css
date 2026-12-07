@@ -1845,6 +1845,9 @@ footer .copyright {
 .card-livre-link:hover,.card-livre-link:focus{text-decoration:underline}
 .card-body a.card-livre-link{margin-top:10px}
 #voyages .card-body > a{align-self:center;text-align:center}
+#voyages .voyage-card-actions{flex-wrap:nowrap;justify-content:center;flex-direction:row;gap:10px;margin-top:auto}
+#voyages .voyage-card-actions .voyage-button{width:auto;white-space:nowrap;padding:11px 16px}
+@media (max-width: 420px){#voyages .voyage-card-actions .voyage-button{padding:10px 12px;font-size:13px}}
 .livre-voyage{max-width:760px;margin:40px auto;background:#f3e8d2;border-radius:24px;padding:28px 24px;text-align:center;box-shadow:0 6px 22px #0000000d}
 .livre-voyage p{margin:0 0 10px;line-height:1.6}
 .livre-voyage-eyebrow{color:#566348;font-size:13px;letter-spacing:2px;font-weight:600;text-transform:uppercase}
