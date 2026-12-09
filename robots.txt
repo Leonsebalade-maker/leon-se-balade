@@ -1,0 +1,6 @@
+# Léon se balade : tous les robots sont les bienvenus
+# (moteurs de recherche et assistants IA comme ChatGPT, Gemini ou Perplexity)
+User-agent: *
+Allow: /
+
+Sitemap: https://leonsebalade.com/sitemap.xml
