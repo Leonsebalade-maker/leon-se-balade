@@ -116,3 +116,8 @@ details.troncon summary{cursor:pointer;font-weight:600;color:var(--olive)}
 .gg-list li{padding:.35rem 0;border-bottom:1px dashed var(--cream-2)}
 .gg-toggle{display:flex;gap:.5rem;align-items:center;margin:.6rem 0 .4rem;font-size:.95rem}
 .gg-toggle input{width:1.2rem;height:1.2rem;accent-color:var(--terra)}
+
+.report{text-align:center;margin:.2rem 0 1rem;font-size:.9rem}
+.report a{color:var(--olive)}
+dialog .like-btn{display:block;text-align:center;margin:.4rem 0;text-decoration:none}
+dialog .ghost.like-btn{background:none;color:var(--olive);border:1px solid var(--olive)}

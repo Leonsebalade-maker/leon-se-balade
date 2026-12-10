@@ -175,6 +175,7 @@
       <section class="card history"><h3>Un peu d'histoire</h3>${hist || secHist}
         ${hist ? `<details class="troncon"><summary>Le tronçon : ${esc(sec.name)}</summary>${secHist}</details>` : ""}
         <p class="src">Sources : Wikipédia (CC BY-SA), OpenStreetMap, open data des Côtes-d'Armor. <a href="#/histoire">Toute l'histoire du canal ›</a></p></section>
+      <p class="report"><a href="https://ig.me/m/leon_se_balade" target="_blank" rel="noopener" id="report">✉️ Une erreur ou une info sur cette écluse ? Écris-nous</a></p>
       <section class="card gg-card"><h3>🍻 Pause guinguette</h3>
         ${(l.gg || []).length ? `<ul class="gg-list">${l.gg.map(g => `<li><strong>${esc(g.name)}</strong> <span class="meta">${esc(g.kind)}${g.dist > 30 ? " · à ~" + g.dist + " m" : " · au bord de l'écluse"}</span></li>`).join("")}</ul>
         <p class="src">Repéré sur OpenStreetMap. Souvent saisonnier : vérifie les horaires avant de venir !</p>` : `<p class="meta">Aucune guinguette connue ici… pour l'instant.</p>`}
@@ -209,6 +210,7 @@
       showPhotos(id);
     });
     document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => { location.hash = "#/e/" + encodeURIComponent(b.dataset.go); }));
+    $("#report").addEventListener("click", () => { try { navigator.clipboard.writeText(`Écluse n° ${l.n} (${l.name}) : `); } catch (e) {} });
     const see = $("#seeOnMap"); if (see) see.addEventListener("click", () => { pendingFocus = id; });
     showPhotos(id);
     window.scrollTo(0, 0);
