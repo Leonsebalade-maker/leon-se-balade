@@ -244,8 +244,11 @@
   /* ---------- Navigation ---------- */
   let pendingFocus = null;
   function renderStory() {
-    const STORY_PICS = [{ after: "Il y en a trois", f: "img/bief-partage-glomel.jpg", leg: "Le bief de partage de Glomel, à 184 m : le point le plus haut du canal" }];
-    const pic = p => { const x = STORY_PICS.find(i => p.startsWith(i.after)); return x ? `<figure class="story-pic"><img src="${x.f}" alt="${esc(x.leg)}" loading="lazy"><figcaption>${esc(x.leg)} · 📸 Léon se balade</figcaption></figure>` : ""; };
+    const STORY_PICS = [
+      { after: "Il y en a trois", f: "img/bosmeleac-2.jpg", leg: "Le lac de Bosméléac, réservoir qui alimente la rigole d'Hilvern" },
+      { after: "Il y en a trois", f: "img/bosmeleac-1.jpg", leg: "Le barrage de Bosméléac et sa cascade" },
+      { after: "Il y en a trois", f: "img/bief-partage-glomel.jpg", leg: "Le bief de partage de Glomel, à 184 m : le point le plus haut du canal" }];
+    const pic = p => STORY_PICS.filter(i => p.startsWith(i.after)).map(x => `<figure class="story-pic"><img src="${x.f}" alt="${esc(x.leg)}" loading="lazy"><figcaption>${esc(x.leg)} · 📸 Léon se balade</figcaption></figure>`).join("");
     const chapters = DATA.story.map(c => `<section class="card"><h2>${esc(c.title)}</h2>${c.paras.map(p => `<p>${esc(p)}</p>${pic(p)}`).join("")}</section>`).join("");
     const secs = SECTIONS.map(s => {
       const ls = LOCKS.filter(l => l.sec === s.id); const done = ls.filter(l => isDone(l.id)).length;
