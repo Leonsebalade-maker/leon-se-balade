@@ -166,6 +166,7 @@
         <h2>${esc(l.name)}</h2>
         ${l.commune ? `<p class="where">📍 ${esc(l.commune)}${l.dept ? " (" + esc(l.dept) + ")" : ""}</p>` : ""}
         ${facts ? `<p class="where small">${esc(facts)}</p>` : ""}
+        ${hasGG(l) ? `<a href="#" class="gg-flag" id="ggFlag">🍻 ${l.gg && l.gg.length ? esc(l.gg[0].name) : "Guinguette / café repéré ici"} ›</a>` : ""}
         <span class="badge">${esc(sec.name)}</span>${l.sunk ? '<span class="badge sunk">Engloutie sous le lac de Guerlédan</span>' : ""}
         <label class="visit${st.visited ? " on" : ""}" id="visitLbl">
           <input type="checkbox" id="visit" ${st.visited ? "checked" : ""}>
@@ -198,6 +199,7 @@
       </nav>`;
     $("#title").textContent = `Écluse n° ${l.n}`; $("#subtitle").textContent = l.name;
 
+    const ggf = $("#ggFlag"); if (ggf) ggf.addEventListener("click", e => { e.preventDefault(); document.querySelector(".gg-card").scrollIntoView({ behavior: "smooth", block: "center" }); });
     $("#ggMine").addEventListener("change", async e => { state[id] = Object.assign({}, state[id], { gg: e.target.checked }); await saveState(id); refreshMarker(id); });
     $("#visit").addEventListener("change", async e => { await setVisited(id, e.target.checked); renderDetail(id); });
     let timer; $("#notes").addEventListener("input", e => {
