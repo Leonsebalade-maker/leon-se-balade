@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Canal de Nantes à Brest – Léon se balade</title>
-<meta name="description" content="Carnet de route des 238 écluses du canal de Nantes à Brest : carte, histoire, photos et notes.">
+<meta name="description" content="Carnet de route des 239 écluses du canal de Nantes à Brest : carte, histoire, photos et notes.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#59634c">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -14,12 +14,32 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="lib/leaflet.css">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
+<div class="stick">
+<header class="site-header">
+  <a class="brand" href="/#accueil" aria-label="Retour à l'accueil du site Léon se balade">
+    <img src="/Logo.PNG" alt="Léon se balade" class="site-logo">
+  </a>
+  <button class="menu-toggle" id="siteMenuBtn" aria-expanded="false" aria-controls="siteMenu">Menu</button>
+  <nav id="siteMenu" class="site-nav" aria-label="Navigation principale">
+    <a href="/#accueil">Accueil</a>
+    <a href="/#voyages">Nos voyages</a>
+    <a href="/canal/" aria-current="page">L'appli du canal</a>
+    <a href="/livres-coloriage">Les livres de Léon</a>
+    <a href="/#carnets">Carnets de route</a>
+    <a href="/#camping-car">Vie en camping-car</a>
+    <a href="/#conseils">Conseils & astuces</a>
+    <a href="/#apropos">Nous & Léon</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</header>
 <header class="topbar">
-  <a class="back" id="siteLink" href="/" aria-label="Retour à l'accueil du site Léon se balade"><span class="arr">‹</span><span class="lbl">Accueil</span></a>
   <button class="back" id="back" hidden aria-label="Retour">‹</button>
   <div class="title">
     <h1 id="title">Canal de Nantes à Brest</h1>
@@ -27,9 +47,16 @@
   </div>
   <button class="icon-btn" id="menuBtn" aria-label="Sauvegarde">⋯</button>
 </header>
+</div>
 
 <main id="home" class="view">
-  <img class="banner" src="img/illustration-canal.jpg" alt="Une écluse du canal de Nantes à Brest et sa maison éclusière" width="1200" height="1200">
+  <div class="intro-duo">
+    <img class="banner" src="img/illustration-canal.jpg" alt="Une écluse du canal de Nantes à Brest et sa maison éclusière" width="1200" height="1200">
+    <figure class="qr">
+      <img src="img/qr-canal.png" alt="QR code vers leonsebalade.com/canal" width="72" height="72">
+      <figcaption>Scanne-moi pour ouvrir l'appli sur ton téléphone</figcaption>
+    </figure>
+  </div>
   <a class="welcome" href="#/histoire">
     <strong>📜 L'histoire du canal</strong>
     <span>Forçats, chalands, ardoises, écluses englouties… Avant de partir à pied ou à vélo sur le halage, lis l'épopée !</span>

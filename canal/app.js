@@ -260,12 +260,12 @@
     const isStory = location.hash === "#/histoire";
     $("#story").hidden = !isStory;
     if (isStory) {
-      $("#home").hidden = true; $("#detail").hidden = true; $("#back").hidden = false; $("#siteLink").hidden = true; renderStory();
+      $("#home").hidden = true; $("#detail").hidden = true; $("#back").hidden = false; renderStory();
     } else if (m) {
-      $("#home").hidden = true; $("#detail").hidden = false; $("#back").hidden = false; $("#siteLink").hidden = true;
+      $("#home").hidden = true; $("#detail").hidden = false; $("#back").hidden = false;
       renderDetail(decodeURIComponent(m[1]));
     } else {
-      $("#detail").hidden = true; $("#home").hidden = false; $("#back").hidden = true; $("#siteLink").hidden = false;
+      $("#detail").hidden = true; $("#home").hidden = false; $("#back").hidden = true;
       $("#title").textContent = "Canal de Nantes à Brest"; $("#subtitle").textContent = "Léon se balade · " + LOCKS.length + " écluses";
       if (map) {
         setTimeout(() => {
@@ -280,6 +280,9 @@
       if (!$("#listWrap").hidden) renderList();
     }
   }
+  // Menu du site (comme sur leonsebalade.com)
+  const smBtn = $("#siteMenuBtn"), sm = $("#siteMenu");
+  smBtn.addEventListener("click", () => { const o = sm.classList.toggle("open"); smBtn.setAttribute("aria-expanded", o); smBtn.textContent = o ? "Fermer" : "Menu"; });
   $("#back").addEventListener("click", () => { if (history.length > 1) history.back(); else location.hash = "#/"; });
   window.addEventListener("hashchange", route);
 
