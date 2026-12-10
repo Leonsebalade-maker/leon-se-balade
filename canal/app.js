@@ -260,12 +260,12 @@
     const isStory = location.hash === "#/histoire";
     $("#story").hidden = !isStory;
     if (isStory) {
-      $("#home").hidden = true; $("#detail").hidden = true; $("#back").hidden = false; renderStory();
+      $("#home").hidden = true; $("#detail").hidden = true; $("#back").hidden = false; $("#siteLink").hidden = true; renderStory();
     } else if (m) {
-      $("#home").hidden = true; $("#detail").hidden = false; $("#back").hidden = false;
+      $("#home").hidden = true; $("#detail").hidden = false; $("#back").hidden = false; $("#siteLink").hidden = true;
       renderDetail(decodeURIComponent(m[1]));
     } else {
-      $("#detail").hidden = true; $("#home").hidden = false; $("#back").hidden = true;
+      $("#detail").hidden = true; $("#home").hidden = false; $("#back").hidden = true; $("#siteLink").hidden = false;
       $("#title").textContent = "Canal de Nantes à Brest"; $("#subtitle").textContent = "Léon se balade · " + LOCKS.length + " écluses";
       if (map) {
         setTimeout(() => {
