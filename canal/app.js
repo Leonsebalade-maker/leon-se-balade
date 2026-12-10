@@ -62,6 +62,8 @@
 
   /* ---------- Accueil ---------- */
   const isDone = id => !!(state[id] && state[id].visited);
+  const OFFICIAL = window.PHOTOS || {};
+  const offOf = id => OFFICIAL[id] || [];
   const hasGG = l => !!((l.gg && l.gg.length) || (state[l.id] && state[l.id].gg));
   function updateProgress() {
     const n = LOCKS.filter(l => isDone(l.id)).length;
@@ -124,7 +126,7 @@
       html += `<div class="row${d ? " done" : ""}${l.sunk && !d ? " sunk" : ""}">
         <span class="num">${esc(l.n)}</span>
         <a href="#/e/${encodeURIComponent(l.id)}"><span class="name">${esc(l.name)}</span>
-        <span class="meta">${esc(l.commune || "")}${l.sunk ? " · engloutie" : ""}${hasGG(l) ? " · 🍻" : ""}</span>${pc ? ` <span class="cam">· 📷 ${pc}</span>` : ""}</a>
+        <span class="meta">${esc(l.commune || "")}${l.sunk ? " · engloutie" : ""}${hasGG(l) ? " · 🍻" : ""}${offOf(l.id).length ? " · 📸" : ""}</span>${pc ? ` <span class="cam">· 📷 ${pc}</span>` : ""}</a>
         <input type="checkbox" class="check" data-id="${esc(l.id)}" ${d ? "checked" : ""} aria-label="Écluse ${esc(l.n)} faite">
       </div>`;
     });
@@ -158,6 +160,7 @@
     const secHist = (sec.hist || []).map(p => `<p>${esc(p)}</p>`).join("");
     const facts = [l.km != null ? `${l.km} km depuis Nantes` : "", l.alt != null ? `altitude ${l.alt} m` : ""].filter(Boolean).join(" · ");
     $("#detail").innerHTML = `
+      ${offOf(id).length ? `<section class="official">${offOf(id).map((p, i) => `<figure><img src="photos/${encodeURI(p.f)}" alt="${esc(p.legende || "Écluse n° " + l.n)}" loading="${i ? "lazy" : "eager"}" data-off="${i}"><figcaption>${p.legende ? esc(p.legende) + " · " : ""}📸 ${esc(p.credit || "Léon se balade")}</figcaption></figure>`).join("")}</section>` : ""}
       <section class="hero">
         <div class="big">n° ${esc(l.n)}</div>
         <h2>${esc(l.name)}</h2>
@@ -182,7 +185,8 @@
         <p class="src">Repéré sur OpenStreetMap. Souvent saisonnier : vérifie les horaires avant de venir !</p>` : `<p class="meta">Aucune guinguette connue ici… pour l'instant.</p>`}
         <label class="gg-toggle"><input type="checkbox" id="ggMine" ${st.gg ? "checked" : ""}> J'ai trouvé une guinguette / un café ici</label>
         <a href="#/histoire" class="small">L'esprit guinguette sur le canal ›</a></section>
-      <section class="card"><h3>Mes photos</h3>
+      <section class="card"><h3>Mes photos perso</h3>
+        <p class="small">Elles restent uniquement sur ton téléphone : personne d'autre ne les voit.</p>
         <label class="primary like-btn">📷 Ajouter des photos<input type="file" id="addPhotos" accept="image/*" multiple hidden></label>
         <div class="photos" id="photos"></div></section>
       <section class="card"><h3>Mes notes</h3>
@@ -213,6 +217,7 @@
     document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => { location.hash = "#/e/" + encodeURIComponent(b.dataset.go); }));
     $("#report").addEventListener("click", () => { try { navigator.clipboard.writeText(`Écluse n° ${l.n} (${l.name}) : `); } catch (e) {} });
     const see = $("#seeOnMap"); if (see) see.addEventListener("click", () => { pendingFocus = id; });
+    document.querySelectorAll("[data-off]").forEach(img => img.addEventListener("click", () => openViewer(img.src, null, null)));
     showPhotos(id);
     window.scrollTo(0, 0);
   }
@@ -227,7 +232,7 @@
     });
   }
   let viewerPid = null, viewerLock = null;
-  function openViewer(u, pid, lock) { $("#viewerImg").src = u; viewerPid = pid; viewerLock = lock; $("#viewer").hidden = false; }
+  function openViewer(u, pid, lock) { $("#viewerImg").src = u; viewerPid = pid; viewerLock = lock; $("#viewerDelete").hidden = pid == null; $("#viewer").hidden = false; }
   $("#viewerClose").addEventListener("click", () => { $("#viewer").hidden = true; });
   $("#viewerDelete").addEventListener("click", async () => {
     if (!confirm("Supprimer cette photo ?")) return;
