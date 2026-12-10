@@ -122,3 +122,10 @@ details.troncon summary{cursor:pointer;font-weight:600;color:var(--olive)}
 .report a{color:var(--olive)}
 dialog .like-btn{display:block;text-align:center;margin:.4rem 0;text-decoration:none}
 dialog .ghost.like-btn{background:none;color:var(--olive);border:1px solid var(--olive)}
+
+/* Photos officielles */
+.official{display:flex;gap:.5rem;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -1rem .8rem;padding:0 1rem}
+.official figure{flex:0 0 100%;margin:0;scroll-snap-align:center}
+.official:has(figure+figure) figure{flex-basis:88%}
+.official img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block;cursor:zoom-in;background:var(--cream-2)}
+.official figcaption{font-size:.78rem;opacity:.75;margin-top:.3rem}
