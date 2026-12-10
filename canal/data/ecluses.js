@@ -349,6 +349,14 @@ window.ECLUSES = {
    "sec": "A",
    "hist": [
     "Au lieu-dit Bout-de-Bois, au bord de l'Isac, le comte Hoël fit élever au XIIᵉ siècle le prieuré Sainte-Honorine. La tradition héricoise raconte qu'une demoiselle prénommée Odeline s'y réfugia après un chagrin d'amour. Aujourd'hui, une halte nautique accueille les bateaux à Bout-de-Bois."
+   ],
+   "gg": [
+    {
+     "name": "La Guinguette des Jeannettes",
+     "kind": "guinguette",
+     "dist": 10,
+     "desc": "Un container transformé en bar, avec planches apéro, et une grande estrade pour danser, jouer à des jeux de société… Animations régulières. Ouverte en général d'avril à octobre."
+    }
    ]
   },
   {

@@ -182,8 +182,8 @@
         <p class="src">Sources : Wikipédia (CC BY-SA), OpenStreetMap, open data des Côtes-d'Armor. <a href="#/histoire">Toute l'histoire du canal ›</a></p></section>
       <p class="report"><a href="https://ig.me/m/leon_se_balade" target="_blank" rel="noopener" id="report">✉️ Une erreur ou une info sur cette écluse ? Écris-nous</a></p>
       <section class="card gg-card"><h3>🍻 Pause guinguette</h3>
-        ${(l.gg || []).length ? `<ul class="gg-list">${l.gg.map(g => `<li><strong>${esc(g.name)}</strong> <span class="meta">${esc(g.kind)}${g.dist > 30 ? " · à ~" + g.dist + " m" : " · au bord de l'écluse"}</span></li>`).join("")}</ul>
-        <p class="src">Repéré sur OpenStreetMap. Souvent saisonnier : vérifie les horaires avant de venir !</p>` : `<p class="meta">Aucune guinguette connue ici… pour l'instant.</p>`}
+        ${(l.gg || []).length ? `<ul class="gg-list">${l.gg.map(g => `<li><strong>${esc(g.name)}</strong> <span class="meta">${esc(g.kind)}${g.dist > 30 ? " · à ~" + g.dist + " m" : " · au bord de l'écluse"}</span>${g.desc ? `<p class="gg-desc">${esc(g.desc)}</p>` : ""}</li>`).join("")}</ul>
+        <p class="src">Repérée par Léon ou sur OpenStreetMap. Souvent saisonnier : vérifie les horaires avant de venir !</p>` : `<p class="meta">Aucune guinguette connue ici… pour l'instant.</p>`}
         <label class="gg-toggle"><input type="checkbox" id="ggMine" ${st.gg ? "checked" : ""}> J'ai trouvé une guinguette / un café ici</label>
         <a href="#/histoire" class="small">L'esprit guinguette sur le canal ›</a></section>
       <section class="card"><h3>Mes photos perso</h3>
