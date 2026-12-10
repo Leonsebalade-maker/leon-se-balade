@@ -244,7 +244,9 @@
   /* ---------- Navigation ---------- */
   let pendingFocus = null;
   function renderStory() {
-    const chapters = DATA.story.map(c => `<section class="card"><h2>${esc(c.title)}</h2>${c.paras.map(p => `<p>${esc(p)}</p>`).join("")}</section>`).join("");
+    const STORY_PICS = [{ after: "Il y en a trois", f: "img/bief-partage-glomel.jpg", leg: "Le bief de partage de Glomel, à 184 m : le point le plus haut du canal" }];
+    const pic = p => { const x = STORY_PICS.find(i => p.startsWith(i.after)); return x ? `<figure class="story-pic"><img src="${x.f}" alt="${esc(x.leg)}" loading="lazy"><figcaption>${esc(x.leg)} · 📸 Léon se balade</figcaption></figure>` : ""; };
+    const chapters = DATA.story.map(c => `<section class="card"><h2>${esc(c.title)}</h2>${c.paras.map(p => `<p>${esc(p)}</p>${pic(p)}`).join("")}</section>`).join("");
     const secs = SECTIONS.map(s => {
       const ls = LOCKS.filter(l => l.sec === s.id); const done = ls.filter(l => isDone(l.id)).length;
       return `<a href="#/e/${encodeURIComponent(ls[0].id)}">${esc(s.name)} <span>n° ${esc(ls[0].n)}–${esc(ls[ls.length - 1].n)} · ${done}/${ls.length} ✓</span></a>`;
