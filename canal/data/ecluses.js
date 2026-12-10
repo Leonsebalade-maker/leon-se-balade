@@ -921,7 +921,7 @@ window.ECLUSES = {
   {
    "id": "47",
    "n": "47",
-   "name": "Trévérend",
+   "name": "Trévérand",
    "commune": "Bréhan",
    "dept": "Morbihan",
    "lat": 48.02203,
@@ -947,7 +947,7 @@ window.ECLUSES = {
   {
    "id": "49",
    "n": "49",
-   "name": "Île",
+   "name": "Lille",
    "commune": "Bréhan",
    "dept": "Morbihan",
    "lat": 48.03549,
@@ -960,7 +960,7 @@ window.ECLUSES = {
   {
    "id": "50",
    "n": "50",
-   "name": "Timadeuc",
+   "name": "Thymadeuc",
    "commune": "Bréhan",
    "dept": "Morbihan",
    "lat": 48.04847,
@@ -1013,7 +1013,7 @@ window.ECLUSES = {
   {
    "id": "54",
    "n": "54",
-   "name": "Guer",
+   "name": "Le Guer",
    "commune": "Rohan",
    "dept": "Morbihan",
    "lat": 48.08702,
@@ -1026,7 +1026,7 @@ window.ECLUSES = {
   {
    "id": "55",
    "n": "55",
-   "name": "Coët Prat",
+   "name": "Coëtprat",
    "commune": "Gueltas",
    "dept": "Morbihan",
    "lat": 48.09498,
@@ -1105,7 +1105,7 @@ window.ECLUSES = {
   {
    "id": "61",
    "n": "61",
-   "name": "Goiffre",
+   "name": "Le Goiffre",
    "commune": "Gueltas",
    "dept": "Morbihan",
    "lat": 48.10501,
@@ -1248,7 +1248,7 @@ window.ECLUSES = {
   {
    "id": "72",
    "n": "72",
-   "name": "Pont",
+   "name": "Le Pont Saint-Gonnery",
    "commune": "Saint-Gonnery",
    "dept": "Morbihan",
    "lat": 48.11168,
@@ -1274,7 +1274,7 @@ window.ECLUSES = {
   {
    "id": "74",
    "n": "74",
-   "name": "Douaren",
+   "name": "Le Douaren",
    "commune": "Saint-Gonnery",
    "dept": "Morbihan",
    "lat": 48.11238,
@@ -1412,7 +1412,7 @@ window.ECLUSES = {
   {
    "id": "84",
    "n": "84",
-   "name": "Parc-Lann-Buhan",
+   "name": "Parc Lann Bihan",
    "commune": "Saint-Gérand-Croixanvec",
    "dept": "Morbihan",
    "lat": 48.11418,
@@ -1425,7 +1425,7 @@ window.ECLUSES = {
   {
    "id": "85",
    "n": "85",
-   "name": "La nn Vras",
+   "name": "Lann Vras",
    "commune": "Saint-Gérand-Croixanvec",
    "dept": "Morbihan",
    "lat": 48.11448,

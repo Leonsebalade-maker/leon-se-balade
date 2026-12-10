@@ -355,10 +355,288 @@ window.PHOTOS = {
    "credit": "Léon se balade"
   }
  ],
+ "48": [
+  {
+   "f": "48-1.jpg",
+   "legende": "La plaque de l'écluse de Penhouët, « Penc'hoed » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "49": [
+  {
+   "f": "49-1.jpg",
+   "legende": "La maison éclusière de Lille, crépi clair et volets rouges",
+   "credit": "Léon se balade"
+  }
+ ],
+ "50": [
+  {
+   "f": "50-1.jpg",
+   "legende": "La maison éclusière de Thymadeuc, pierre et lucarnes d'ardoise",
+   "credit": "Léon se balade"
+  }
+ ],
+ "51": [
+  {
+   "f": "51-1.jpg",
+   "legende": "La maison éclusière du Quengo, « Ar C'hengoù » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "52": [
+  {
+   "f": "52-1.jpg",
+   "legende": "La maison éclusière de Rohan et ses volets bleus",
+   "credit": "Léon se balade"
+  }
+ ],
+ "53": [
+  {
+   "f": "53-1.jpg",
+   "legende": "La maison éclusière de Saint-Samson, volets verts",
+   "credit": "Léon se balade"
+  }
+ ],
+ "54": [
+  {
+   "f": "54-1.jpg",
+   "legende": "La maison éclusière du Guer, « Ar Wern », volets bleus",
+   "credit": "Léon se balade"
+  }
+ ],
+ "55": [
+  {
+   "f": "55-1.jpg",
+   "legende": "La maison éclusière de Coëtprat au milieu de son jardin fleuri",
+   "credit": "Léon se balade"
+  }
+ ],
+ "56": [
+  {
+   "f": "56-1.jpg",
+   "legende": "Le sas de Kermelin et sa vieille maison éclusière murée",
+   "credit": "Léon se balade"
+  }
+ ],
+ "57": [
+  {
+   "f": "57-1.jpg",
+   "legende": "La plaque de La Sablière, « Ar Sableg » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "58": [
+  {
+   "f": "58-1.jpg",
+   "legende": "La plaque de Kériffé, « Kerife » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "59": [
+  {
+   "f": "59-1.jpg",
+   "legende": "La maison éclusière de Boju, volets bleus et halte vélo",
+   "credit": "Léon se balade"
+  }
+ ],
+ "60": [
+  {
+   "f": "60-1.jpg",
+   "legende": "La plaque de Parc Coh, « Park Kozh » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "61": [
+  {
+   "f": "61-1.jpg",
+   "legende": "La plaque du Goiffre, « Ar Wafrez » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "62": [
+  {
+   "f": "62-1.jpg",
+   "legende": "La maison éclusière de Goirball, joliment restaurée",
+   "credit": "Léon se balade"
+  }
+ ],
+ "63": [
+  {
+   "f": "63-1.jpg",
+   "legende": "La plaque de Guernogas, « Gwernogal » en breton, en pleine forêt",
+   "credit": "Léon se balade"
+  }
+ ],
+ "64": [
+  {
+   "f": "64-1.jpg",
+   "legende": "La maison éclusière de Branguily, son vieux linteau « Écluse n°64 »",
+   "credit": "Léon se balade"
+  }
+ ],
+ "65": [
+  {
+   "f": "65-1.jpg",
+   "legende": "La plaque de La Neau Blanche, « Ar Wazh Wenn » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "66": [
+  {
+   "f": "66-1.jpg",
+   "legende": "La plaque de Pont Terre, « Pontouar » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "67": [
+  {
+   "f": "67-1.jpg",
+   "legende": "La maison éclusière de La Forêt, volets vert tendre",
+   "credit": "Léon se balade"
+  }
+ ],
+ "68": [
+  {
+   "f": "68-1.jpg",
+   "legende": "La plaque de Menn Merle, « Maen Merl » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "69": [
+  {
+   "f": "69-1.jpg",
+   "legende": "Le sas de Toulhouët sous les grands arbres",
+   "credit": "Léon se balade"
+  }
+ ],
+ "70": [
+  {
+   "f": "70-1.jpg",
+   "legende": "La maison éclusière de La Ville Perrot, fraîchement blanchie",
+   "credit": "Léon se balade"
+  }
+ ],
+ "71": [
+  {
+   "f": "71-1.jpg",
+   "legende": "Le bief de Gouvly, miroir d'eau et lentilles vertes",
+   "credit": "Léon se balade"
+  }
+ ],
+ "72": [
+  {
+   "f": "72-1.jpg",
+   "legende": "La plaque du Pont Saint-Gonnery, « Pont Sant-Goneri » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "73": [
+  {
+   "f": "73-1.jpg",
+   "legende": "La maison éclusière de Kervézo, volets rouge vif",
+   "credit": "Léon se balade"
+  }
+ ],
+ "74": [
+  {
+   "f": "74-1.jpg",
+   "legende": "La plaque du Douaren, « An Douarenn » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "75": [
+  {
+   "f": "75-1.jpg",
+   "legende": "La plaque du Grand Pré, « Prad Bras » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "76": [
+  {
+   "f": "76-1.jpg",
+   "legende": "La grande maison éclusière d'Hilvern",
+   "credit": "Léon se balade"
+  }
+ ],
+ "77": [
+  {
+   "f": "77-1.jpg",
+   "legende": "La plaque de La Pépinière, « Ar Vagerezh » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "78": [
+  {
+   "f": "78-1.jpg",
+   "legende": "La maison éclusière de Bel Air, volets turquoise",
+   "credit": "Léon se balade"
+  }
+ ],
+ "79": [
+  {
+   "f": "79-1.jpg",
+   "legende": "Keroret : le sas, le jardin fleuri et son rhododendron",
+   "credit": "Léon se balade"
+  }
+ ],
+ "80": [
+  {
+   "f": "80-1.jpg",
+   "legende": "Le sas de Ker Houët au cœur des bois",
+   "credit": "Léon se balade"
+  }
+ ],
+ "81": [
+  {
+   "f": "81-1.jpg",
+   "legende": "La plaque de Kerivy, « Kerivi » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "82": [
+  {
+   "f": "82-1.jpg",
+   "legende": "La passerelle des portes de Parc Er Lann",
+   "credit": "Léon se balade"
+  }
+ ],
+ "83": [
+  {
+   "f": "83-1.jpg",
+   "legende": "La maison éclusière de Kerihouée, volets bleu ciel",
+   "credit": "Léon se balade"
+  }
+ ],
+ "84": [
+  {
+   "f": "84-1.jpg",
+   "legende": "La plaque de Parc Lann Bihan, « Park Lann Buhan » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "85": [
+  {
+   "f": "85-1.jpg",
+   "legende": "La plaque de Lann Vras, cachée dans les herbes",
+   "credit": "Léon se balade"
+  }
+ ],
+ "86": [
+  {
+   "f": "86-1.jpg",
+   "legende": "La plaque de Parc Buisson, « Park Buisson » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
  "87": [
   {
    "f": "87-1.jpg",
    "legende": "Le panneau bilingue du canal au pont du Couédic",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "87-2.jpg",
+   "legende": "La maison éclusière du Couëdic, « Ar C'hoedig », volets bordeaux",
    "credit": "Léon se balade"
   }
  ],
@@ -387,6 +665,13 @@ window.PHOTOS = {
   {
    "f": "107-1.jpg",
    "legende": "Le Blavet et son vieux lavoir, près de l'écluse du Ponteau",
+   "credit": "Léon se balade"
+  }
+ ],
+ "108": [
+  {
+   "f": "108-1.jpg",
+   "legende": "La Cascade : la passerelle et la vieille maison couverte de graffitis",
    "credit": "Léon se balade"
   }
  ],
