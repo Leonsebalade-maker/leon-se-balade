@@ -163,3 +163,6 @@ dialog#menu .small{font-size:.72rem;margin:.3rem 0}
 dialog#menu .row2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
 dialog#menu .row2 .primary,dialog#menu .row2 .like-btn{margin:0;padding:.65rem .4rem;font-size:.9rem}
 dialog#menu #menuClose{margin-top:.5rem;padding:.6rem}
+.app-footer{max-width:760px;margin:0 auto;padding:.4rem 1rem calc(env(safe-area-inset-bottom) + 1.2rem);text-align:center;font-size:.72rem;line-height:1.45;color:var(--olive);opacity:.8}
+.app-footer p{margin:0}
+.app-footer a{color:inherit}
