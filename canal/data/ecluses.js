@@ -561,7 +561,7 @@ window.ECLUSES = {
   {
    "id": "21",
    "n": "21",
-   "name": "Guélin",
+   "name": "Le Guéslin",
    "commune": "Saint-Gravé",
    "dept": "Morbihan",
    "lat": 47.73928,
@@ -653,7 +653,7 @@ window.ECLUSES = {
   {
    "id": "27",
    "n": "27",
-   "name": "Garla Née",
+   "name": "La Née (écluse de garde)",
    "commune": "Saint-Marcel",
    "dept": "Morbihan",
    "lat": 47.82963,
@@ -666,7 +666,7 @@ window.ECLUSES = {
   {
    "id": "28",
    "n": "28",
-   "name": "La Ville aux Figlins",
+   "name": "La Ville aux Fruglins",
    "commune": "Val d'Oust",
    "dept": "Morbihan",
    "lat": 47.85364,
@@ -1715,7 +1715,7 @@ window.ECLUSES = {
   {
    "id": "107",
    "n": "107",
-   "name": "Ponteau",
+   "name": "Le Ponteau",
    "commune": "Pontivy",
    "dept": "Morbihan",
    "lat": 48.07454,
@@ -1771,7 +1771,7 @@ window.ECLUSES = {
   {
    "id": "111",
    "n": "111",
-   "name": "Tresclé",
+   "name": "Trescleff",
    "commune": "Neulliac",
    "dept": "Morbihan",
    "lat": 48.12131,
