@@ -21,6 +21,7 @@ const translations = {
   en: {
     "Accueil": "Home",
     "Nos voyages": "Our travels",
+    "L'appli du canal": "Canal app",
     "Carnets de route": "Travel journals",
     "Vie en camping-car": "Motorhome life",
     "Conseils & astuces": "Tips & advice",
