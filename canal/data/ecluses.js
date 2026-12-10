@@ -134,28 +134,62 @@ window.ECLUSES = {
   {
    "title": "Bienvenue au fil de l'eau",
    "paras": [
-    "Plus de 360 km, 238 écluses, deux siècles d'histoire : le canal de Nantes à Brest traverse toute la Bretagne, de la Loire à la rade de Brest, par l'Erdre, l'Isac, l'Oust, le Blavet, l'Hyères et l'Aulne.",
+    "Plus de 360 km, 239 écluses, deux siècles d'histoire : le canal de Nantes à Brest traverse toute la Bretagne, de la Loire à la rade de Brest, par l'Erdre, l'Isac, l'Oust, le Blavet, l'Hyères et l'Aulne.",
     "Avec Léon, nous y avons passé beaucoup de temps… et pris énormément de plaisir. Le chemin de halage, plat et ombragé, se parcourt à pied ou à vélo : il fait partie de la Vélodyssée et du GR 37. On y croise des éclusiers, des pêcheurs, des kayakistes, des habitants qui tondent devant leur maison éclusière et qui ont toujours une histoire à raconter.",
-    "Chaque écluse a son numéro, son nom, sa maison et ses secrets : forçats et prisonniers de guerre qui l'ont creusée, chalands chargés d'ardoises, maquis de la Résistance, écluses englouties sous le lac de Guerlédan… Cette appli te les raconte une par une. Coche celles que tu as faites, ajoute tes photos et tes souvenirs, et vise les 238 !"
+    "Chaque écluse a son numéro, son nom, sa maison et ses secrets : forçats et prisonniers de guerre qui l'ont creusée, chalands chargés d'ardoises, maquis de la Résistance, écluses englouties sous le lac de Guerlédan… Cette appli te les raconte une par une. Coche celles que tu as faites, ajoute tes photos et tes souvenirs, et vise les 239 !"
    ]
   },
   {
    "title": "Pourquoi un canal à travers la Bretagne ?",
    "paras": [
-    "L'idée est ancienne : dès 1538, les États de Bretagne font canaliser la Vilaine, et en 1627 ils approuvent un projet de canal entre Brest et Carhaix… abandonné faute d'argent. En 1745, le comte de Kersauson imagine déjà une liaison Nantes-Brest, sans plus de succès.",
-    "Le centre de la Bretagne est alors surnommé « la Sibérie de la Bretagne » : presque pas de routes carrossables. Le canal doit mettre chaque village à moins de 15 km d'une voie d'eau.",
-    "Le vrai déclencheur est militaire. La flotte anglaise bloque Brest : Napoléon veut ravitailler les arsenaux de Brest et Lorient par l'intérieur des terres, loin des canons ennemis. Il signe en 1811 le décret de construction des canaux de Bretagne et fait de Pontivy, au cœur du réseau, une ville nouvelle : « Napoléonville »."
+    "Avant le canal, le centre de la Bretagne vit presque coupé du monde. Les chemins sont rares, étroits, souvent boueux, à peine carrossables : on surnomme alors cette région de landes et de collines « la Sibérie de la Bretagne ». Pour vendre son grain, son bois ou ses ardoises, il faut des jours de charrette.",
+    "Le rêve d'une voie d'eau intérieure ne date pas d'hier. Dès 1538, juste après l'union du duché de Bretagne à la France, les États de Bretagne font canaliser la Vilaine : en 1585, Rennes est reliée par bateau à Redon et à la mer.",
+    "En 1627, les mêmes États approuvent un projet de canal entre Brest et Carhaix… qui avorte faute d'argent. En 1730, l'ingénieur Abeille propose de relier la Manche à l'Atlantique par la Vilaine, l'Ille et la Rance. En 1745, le comte François-Joseph de Kersauson imagine déjà une liaison de Nantes à Brest : abandonnée, elle aussi, faute de financement.",
+    "Pourquoi tant d'insistance ? Parce que depuis 1688, sous Louis XIV, les guerres contre l'Angleterre s'accompagnent de blocus maritimes. Les navires anglais croisent au large des côtes bretonnes et interceptent les bateaux qui ravitaillent les ports. Passer par l'intérieur des terres, c'est échapper à leurs canons.",
+    "En janvier 1783, les États de Bretagne nomment une commission de navigation intérieure chargée d'étudier tous les projets. Elle s'entoure de savants de l'Académie royale des sciences, comme l'abbé Rochon et Condorcet, et présente le 31 octobre 1784 au roi Louis XVI une grande carte des canaux à creuser. La Révolution arrive… et le projet retourne dans les cartons.",
+    "L'objectif économique est clair : désenclaver le Centre-Bretagne, pour qu'aucun point de la région ne soit à plus de 15 km d'une voie d'eau, qu'il s'agisse de la mer, d'une rivière ou d'un canal."
+   ]
+  },
+  {
+   "title": "Napoléon, Brest et la flotte anglaise",
+   "paras": [
+    "C'est la guerre qui va tout décider. Au début du XIXᵉ siècle, la Royal Navy bloque Brest, le grand port de guerre français. Les convois qui longent la côte sont pris ou coulés. Or les arsenaux de Brest et de Lorient ont besoin de vivres, de bois, de munitions.",
+    "Napoléon Bonaparte, alors Premier Consul, comprend l'intérêt stratégique d'un passage par l'arrière-pays : ravitailler Brest et Lorient depuis Nantes et Saint-Malo, à l'abri des canons ennemis, par un réseau de canaux bretons.",
+    "Le 17 septembre 1802, deux arrêtés du Premier Consul lancent le programme : canaliser le Blavet entre Pontivy et Hennebont (travaux de 1804 à 1826), creuser un canal de Nantes à Brest, et faire de Pontivy, au cœur de la Bretagne, une ville nouvelle avec tribunal, sous-préfecture, prison et caserne.",
+    "Pontivy prend alors le nom de « Napoléonville » (1804-1815). La ville est rebaptisée Pontivy à la chute de l'Empire, reprend son nom impérial pendant les Cent-Jours, puis à nouveau de 1852 à la fin du Second Empire. Napoléon avait prévu de venir la visiter en 1808 : il n'en eut jamais le temps. C'est là que le canal de Nantes à Brest croise le Blavet canalisé, à l'île des Récollets.",
+    "Le 7 juin 1811, Napoléon signe le décret impérial de construction des canaux de Bretagne. Les travaux démarrent aux deux extrémités, en Loire-Inférieure et dans le Finistère. Le 7 septembre 1811, on pose la première pierre de la première écluse, à Guily-Glaz, entre Port-Launay et Châteaulin."
+   ]
+  },
+  {
+   "title": "Qui a construit le canal ?",
+   "paras": [
+    "Les ingénieurs des Ponts et Chaussées. En 1803, l'ingénieur en chef Guy Bouessel est chargé d'étudier le tracé ; dès 1804, il parcourt le terrain, des marais de l'Erdre aux montagnes Noires.",
+    "Le comte Jean-Marie de Silguy, polytechnicien né à Quimerc'h, dans le Finistère, dirige ensuite les travaux jusqu'en 1830, d'abord dans le Finistère puis en Loire-Inférieure. Ce grand amateur d'art léguera plus tard sa collection à la ville de Quimper : elle est à l'origine du musée des Beaux-Arts.",
+    "Avec la chute de l'Empire, l'argent manque et le chantier s'enlise. En 1822, la Compagnie des Canaux de Bretagne lance des emprunts et relance les travaux. Des entrepreneurs privés remportent les chantiers par adjudication, comme le jeune Charles Beslay à Glomel.",
+    "Et sur le terrain ? Des paysans recrutés par des recruteurs qui battent la campagne, quelques mendiants (le préfet des Côtes-du-Nord, le comte de Bagneux, prend même un arrêté anti-mendicité à cet effet), et surtout des prisonniers de guerre et des condamnés. Payés 30 centimes, puis un franc par jour, ils voient une bonne part de leur salaire retenue pour la nourriture, les vêtements, le logement et les soins. Révoltes et désertions poussent les entrepreneurs à payer au volume de terre déblayée.",
+    "Au total, ouvriers et ingénieurs aménagent près de 600 km de voies d'eau et 325 écluses dans les cinq départements bretons."
+   ]
+  },
+  {
+   "title": "Un défi d'ingénieurs : faire passer des bateaux par-dessus les collines",
+   "paras": [
+    "Le canal n'est pas un long fossé creusé d'un seul trait. C'est un assemblage de rivières : l'Erdre, presque naturelle ; l'Isac, l'Oust, le Blavet, l'Hyères et l'Aulne, canalisées par des barrages et des écluses, avec des dérivations pour éviter les zones trop inondables ou traverser Redon.",
+    "Le plus difficile, c'est de passer d'une vallée à l'autre. Il faut franchir la ligne de partage des eaux grâce à un « bief de partage », le tronçon le plus haut du canal, qu'il faut alimenter en eau sans arrêt, car chaque éclusée en consomme.",
+    "Il y en a trois : Bout-de-Bois, entre l'Erdre et l'Isac (20 m d'altitude), alimenté par le grand réservoir de Vioreau ; Hilvern, entre l'Oust et le Blavet (129 m), alimenté par la longue rigole d'Hilvern achevée en 1838 ; et Glomel, entre le Blavet et l'Hyères (184 m), point culminant du canal, alimenté par l'étang du Coronc.",
+    "À Glomel, pour limiter la montée, on creuse la Grande Tranchée (1823-1832) : 3,2 km de long et jusqu'à 23 m de profondeur, dans un sous-sol dur, sous un climat rude, presque entièrement à la pioche et à la brouette.",
+    "Plus à l'est, la pente est si forte qu'il faut construire à Coat Natous, à Mellionnec, une écluse double : deux sas qui se suivent avec une porte commune."
    ]
   },
   {
    "title": "Les grandes dates",
    "paras": [
-    "1803 : l'ingénieur en chef Guy Bouessel étudie le tracé. 1806 : timide début du chantier entre Nantes et Redon.",
-    "7 septembre 1811 : pose de la première pierre de la première écluse, à Guily-Glaz (Port-Launay / Châteaulin).",
-    "1812-1814 : des prisonniers de guerre espagnols creusent le bief de Bout-de-Bois, près de Héric. 6 mars 1813 : début des travaux à Nantes, sur l'Erdre.",
-    "1822 : la Compagnie des Canaux de Bretagne relance le chantier, sous la direction du comte Jean-Marie de Silguy. 1823-1832 : creusement de la Grande Tranchée de Glomel.",
+    "1802 : arrêtés du Premier Consul. 1803 : Guy Bouessel étudie le tracé. 1806 : timide début du chantier entre Nantes et Redon.",
+    "1811 : décret impérial du 7 juin, puis première pierre à Guily-Glaz le 7 septembre.",
+    "1812-1814 : des prisonniers de guerre espagnols creusent le bief de Bout-de-Bois, près de Héric. 6 mars 1813 : début des travaux à Nantes, sur l'Erdre, depuis le pont Morand vers la Loire, au prix de la démolition de maisons.",
+    "1822 : la Compagnie des Canaux de Bretagne relance le chantier, sous la direction du comte Jean-Marie de Silguy. 1823-1832 : creusement de la Grande Tranchée de Glomel. Mai 1826 : ouverture des quatre premiers kilomètres dans le Finistère.",
     "1829 : 28 écluses ouvertes entre Port-Launay et Pont-Triffen. 1836 : ouverture de Nantes-Redon et de Brest-Carhaix. 1838 : la rigole d'Hilvern est achevée.",
-    "1er janvier 1842 : le canal est navigable de bout en bout. 1858 : Napoléon III et l'impératrice Eugénie l'inaugurent à l'écluse de Guily-Glaz."
+    "1842 : le canal est navigable de bout en bout, sur plus de 360 km. 1855 : mise en eau du bassin de Redon. 1858 : Napoléon III et l'impératrice Eugénie l'inaugurent à l'écluse de Guily-Glaz.",
+    "Le trafic grimpe de 10 000 tonnes en 1859 à 174 000 tonnes en 1911, avant de décliner face au chemin de fer et à la route."
    ]
   },
   {
