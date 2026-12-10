@@ -2294,7 +2294,7 @@ window.ECLUSES = {
   {
    "id": "143",
    "n": "143",
-   "name": "Gwendol",
+   "name": "Guendol",
    "commune": "Plouguernével",
    "dept": "Côtes-d'Armor",
    "lat": 48.20203,

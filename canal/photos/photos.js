@@ -640,6 +640,20 @@ window.PHOTOS = {
    "credit": "Léon se balade"
   }
  ],
+ "88": [
+  {
+   "f": "88-1.jpg",
+   "legende": "L'écluse de Joli Cœur, « Sant-Karadeg » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "89": [
+  {
+   "f": "89-1.jpg",
+   "legende": "Le panneau de l'écluse de Parc Lann Hir",
+   "credit": "Léon se balade"
+  }
+ ],
  "90": [
   {
    "f": "90-1.jpg",
@@ -647,10 +661,108 @@ window.PHOTOS = {
    "credit": "Léon se balade"
   }
  ],
+ "91": [
+  {
+   "f": "91-1.jpg",
+   "legende": "L'écluse de Parc-Bihan et sa petite chute d'eau",
+   "credit": "Léon se balade"
+  }
+ ],
+ "92": [
+  {
+   "f": "92-1.jpg",
+   "legende": "La maison éclusière de Kerponner et ses volets bleus",
+   "credit": "Léon se balade"
+  }
+ ],
+ "93": [
+  {
+   "f": "93-1.jpg",
+   "legende": "L'écluse de Restériard au milieu des arbres",
+   "credit": "Léon se balade"
+  }
+ ],
+ "94": [
+  {
+   "f": "94-1.jpg",
+   "legende": "Le sas de l'écluse de Tri Parc Lann Favilette",
+   "credit": "Léon se balade"
+  }
+ ],
+ "95": [
+  {
+   "f": "95-1.jpg",
+   "legende": "L'écluse de Parc-Bras et son ponton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "96": [
+  {
+   "f": "96-1.jpg",
+   "legende": "L'écluse de Roz dans la verdure",
+   "credit": "Léon se balade"
+  }
+ ],
+ "97": [
+  {
+   "f": "97-1.jpg",
+   "legende": "Le chemin de halage à l'écluse de Guerlaunay",
+   "credit": "Léon se balade"
+  }
+ ],
+ "98": [
+  {
+   "f": "98-1.jpg",
+   "legende": "L'écluse de Bohumet, entre iris et grands arbres",
+   "credit": "Léon se balade"
+  }
+ ],
+ "99": [
+  {
+   "f": "99-1.jpg",
+   "legende": "La maison éclusière de Kervégant au bord du bief",
+   "credit": "Léon se balade"
+  }
+ ],
+ "100": [
+  {
+   "f": "100-1.jpg",
+   "legende": "L'écluse de Tren Deur Roz sous les grands arbres",
+   "credit": "Léon se balade"
+  }
+ ],
+ "101": [
+  {
+   "f": "101-1.jpg",
+   "legende": "Le mécanisme des portes de l'écluse de Kerveno",
+   "credit": "Léon se balade"
+  }
+ ],
+ "102": [
+  {
+   "f": "102-1.jpg",
+   "legende": "Le sas de l'écluse de Parc-Lann-Hoarem",
+   "credit": "Léon se balade"
+  }
+ ],
  "103": [
   {
    "f": "103-1.jpg",
    "legende": "La plaque de l'écluse de La Haie, « An Hae » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "104": [
+  {
+   "f": "104-1.jpg",
+   "legende": "Le sas de l'écluse de La Villeneuve et sa passerelle",
+   "credit": "Léon se balade"
+  }
+ ],
+ "105": [
+  {
+   "f": "105-1.jpg",
+   "legende": "La maison éclusière de Kerdudaval",
    "credit": "Léon se balade"
   }
  ],
@@ -675,6 +787,13 @@ window.PHOTOS = {
    "credit": "Léon se balade"
   }
  ],
+ "109": [
+  {
+   "f": "109-1.jpg",
+   "legende": "Le déversoir et le vieux moulin à l'écluse de Guernal",
+   "credit": "Léon se balade"
+  }
+ ],
  "110": [
   {
    "f": "110-1.jpg",
@@ -686,6 +805,27 @@ window.PHOTOS = {
   {
    "f": "111-1.jpg",
    "legende": "Lumière dorée du soir sur le canal, près de Trescleff",
+   "credit": "Léon se balade"
+  }
+ ],
+ "112": [
+  {
+   "f": "112-1.jpg",
+   "legende": "Les portes de l'écluse d'Auquinian",
+   "credit": "Léon se balade"
+  }
+ ],
+ "113": [
+  {
+   "f": "113-1.jpg",
+   "legende": "La maison éclusière du Stumo se reflétant dans le bief",
+   "credit": "Léon se balade"
+  }
+ ],
+ "114": [
+  {
+   "f": "114-1.jpg",
+   "legende": "La plaque de l'écluse de Boloré",
    "credit": "Léon se balade"
   }
  ],
@@ -741,6 +881,100 @@ window.PHOTOS = {
   {
    "f": "119-1.jpg",
    "legende": "La plaque de l'écluse de Guerlédan, « Gwerledan » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "120": [
+  {
+   "f": "120-1.jpg",
+   "legende": "Le barrage de Guerlédan et son usine de 1930 : l'écluse dort sous le lac",
+   "credit": "Léon se balade"
+  }
+ ],
+ "121": [
+  {
+   "f": "121-1.jpg",
+   "legende": "Le panneau « Histoire d'un géant » sur le barrage de Guerlédan",
+   "credit": "Léon se balade"
+  }
+ ],
+ "137": [
+  {
+   "f": "137-1.jpg",
+   "legende": "L'écluse des Forges et sa passerelle verte",
+   "credit": "Léon se balade"
+  }
+ ],
+ "138": [
+  {
+   "f": "138-1.jpg",
+   "legende": "Le bief de Bon Repos au cœur de la vallée",
+   "credit": "Léon se balade"
+  }
+ ],
+ "139": [
+  {
+   "f": "139-1.jpg",
+   "legende": "Le déversoir de l'écluse de Saint-Hervé",
+   "credit": "Léon se balade"
+  }
+ ],
+ "140": [
+  {
+   "f": "140-1.jpg",
+   "legende": "L'écluse de Gouarec et son cerisier en fleurs",
+   "credit": "Léon se balade"
+  }
+ ],
+ "141": [
+  {
+   "f": "141-1.jpg",
+   "legende": "La maison éclusière de Kerlouët, toute en pierre",
+   "credit": "Léon se balade"
+  }
+ ],
+ "142": [
+  {
+   "f": "142-1.jpg",
+   "legende": "Le Blavet à l'écluse de Plélauff",
+   "credit": "Léon se balade"
+  }
+ ],
+ "143": [
+  {
+   "f": "143-1.jpg",
+   "legende": "La maison éclusière de Guendol",
+   "credit": "Léon se balade"
+  }
+ ],
+ "144": [
+  {
+   "f": "144-1.jpg",
+   "legende": "Le panneau de l'écluse de Pont Even",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "144-2.jpg",
+   "legende": "L'aire de pique-nique abritée près de l'écluse de Pont Even",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "144-3.jpg",
+   "legende": "Une photo ancienne de l'écluse de Pont Even, exposée sous l'abri",
+   "credit": "Léon se balade"
+  }
+ ],
+ "145": [
+  {
+   "f": "145-1.jpg",
+   "legende": "Le déversoir de l'écluse de Kerlan",
+   "credit": "Léon se balade"
+  }
+ ],
+ "146": [
+  {
+   "f": "146-1.jpg",
+   "legende": "Le sas de l'écluse double de Coat Natous",
    "credit": "Léon se balade"
   }
  ],
