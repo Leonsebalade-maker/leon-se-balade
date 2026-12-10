@@ -61,6 +61,7 @@
 
   /* ---------- Accueil ---------- */
   const isDone = id => !!(state[id] && state[id].visited);
+  const hasGG = l => !!((l.gg && l.gg.length) || (state[l.id] && state[l.id].gg));
   function updateProgress() {
     const n = LOCKS.filter(l => isDone(l.id)).length;
     $("#doneCount").textContent = n; $("#totalCount").textContent = LOCKS.length;
@@ -69,7 +70,7 @@
 
   let map, markers = {};
   function markerIcon(l) {
-    const cls = "lock-marker" + (isDone(l.id) ? " done" : l.sunk ? " sunk" : "") + (l.approx ? " nogps" : "");
+    const cls = "lock-marker" + (isDone(l.id) ? " done" : l.sunk ? " sunk" : "") + (l.approx ? " nogps" : "") + (hasGG(l) ? " gg" : "");
     const z = map ? map.getZoom() : 8;
     if (z < 11) { const s = z < 9 ? 9 : 12; return L.divIcon({ className: "", html: `<div class="${cls}" style="width:${s}px;height:${s}px;border-width:2px"></div>`, iconSize: [s, s], iconAnchor: [s / 2, s / 2] }); }
     const size = (l.n.length > 3 ? 34 : 28) - (z < 13 ? 4 : 0);
@@ -116,12 +117,13 @@
       const hay = (l.n + " " + l.name + " " + (l.commune || "")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
       if (q && !hay.includes(q)) return;
       if (only && isDone(l.id)) return;
+      if ($("#onlyGG").checked && !hasGG(l)) return;
       if (l.sec !== cur) { cur = l.sec; html += `<h2 class="section-h">${esc(secById[cur].name)}</h2>`; }
       const d = isDone(l.id); const pc = photoCount[l.id];
       html += `<div class="row${d ? " done" : ""}${l.sunk && !d ? " sunk" : ""}">
         <span class="num">${esc(l.n)}</span>
         <a href="#/e/${encodeURIComponent(l.id)}"><span class="name">${esc(l.name)}</span>
-        <span class="meta">${esc(l.commune || "")}${l.sunk ? " · engloutie" : ""}</span>${pc ? ` <span class="cam">· 📷 ${pc}</span>` : ""}</a>
+        <span class="meta">${esc(l.commune || "")}${l.sunk ? " · engloutie" : ""}${hasGG(l) ? " · 🍻" : ""}</span>${pc ? ` <span class="cam">· 📷 ${pc}</span>` : ""}</a>
         <input type="checkbox" class="check" data-id="${esc(l.id)}" ${d ? "checked" : ""} aria-label="Écluse ${esc(l.n)} faite">
       </div>`;
     });
@@ -136,6 +138,7 @@
   });
   $("#search").addEventListener("input", renderList);
   $("#onlyTodo").addEventListener("change", renderList);
+  $("#onlyGG").addEventListener("change", renderList);
   document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
     document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === b));
     const t = b.dataset.tab; $("#mapWrap").hidden = t !== "map"; $("#listWrap").hidden = t !== "list";
@@ -172,6 +175,11 @@
       <section class="card history"><h3>Un peu d'histoire</h3>${hist || secHist}
         ${hist ? `<details class="troncon"><summary>Le tronçon : ${esc(sec.name)}</summary>${secHist}</details>` : ""}
         <p class="src">Sources : Wikipédia (CC BY-SA), OpenStreetMap, open data des Côtes-d'Armor. <a href="#/histoire">Toute l'histoire du canal ›</a></p></section>
+      <section class="card gg-card"><h3>🍻 Pause guinguette</h3>
+        ${(l.gg || []).length ? `<ul class="gg-list">${l.gg.map(g => `<li><strong>${esc(g.name)}</strong> <span class="meta">${esc(g.kind)}${g.dist > 30 ? " · à ~" + g.dist + " m" : " · au bord de l'écluse"}</span></li>`).join("")}</ul>
+        <p class="src">Repéré sur OpenStreetMap. Souvent saisonnier : vérifie les horaires avant de venir !</p>` : `<p class="meta">Aucune guinguette connue ici… pour l'instant.</p>`}
+        <label class="gg-toggle"><input type="checkbox" id="ggMine" ${st.gg ? "checked" : ""}> J'ai trouvé une guinguette / un café ici</label>
+        <a href="#/histoire" class="small">L'esprit guinguette sur le canal ›</a></section>
       <section class="card"><h3>Mes photos</h3>
         <label class="primary like-btn">📷 Ajouter des photos<input type="file" id="addPhotos" accept="image/*" multiple hidden></label>
         <div class="photos" id="photos"></div></section>
@@ -184,6 +192,7 @@
       </nav>`;
     $("#title").textContent = `Écluse n° ${l.n}`; $("#subtitle").textContent = l.name;
 
+    $("#ggMine").addEventListener("change", async e => { state[id] = Object.assign({}, state[id], { gg: e.target.checked }); await saveState(id); refreshMarker(id); });
     $("#visit").addEventListener("change", async e => { await setVisited(id, e.target.checked); renderDetail(id); });
     let timer; $("#notes").addEventListener("input", e => {
       clearTimeout(timer); $("#saved").textContent = "…";
