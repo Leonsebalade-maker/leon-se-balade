@@ -153,3 +153,13 @@ dialog .ghost.like-btn{background:none;color:var(--olive);border:1px solid var(-
 @media(max-width:768px){.site-logo{width:100px;margin-top:12px}}
 @media(max-width:520px){.site-header{height:68px}}
 .welcome .cta{display:inline-block;margin-top:.6rem;font-style:normal;font-weight:700;font-size:.92rem;background:var(--terra);color:#fff;padding:.45rem .9rem;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+
+/* Menu ⋯ compact : tout tient à l'écran */
+dialog#menu{padding:1rem 1rem .9rem;max-height:calc(100dvh - 1.5rem);overflow-y:auto;font-size:.9rem;line-height:1.4}
+dialog#menu h2{font-size:1.15rem;margin:.2rem 0 .3rem}
+dialog#menu h2:not(:first-child){margin-top:.9rem}
+dialog#menu p{margin:.2rem 0 .5rem}
+dialog#menu .small{font-size:.72rem;margin:.3rem 0}
+dialog#menu .row2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+dialog#menu .row2 .primary,dialog#menu .row2 .like-btn{margin:0;padding:.65rem .4rem;font-size:.9rem}
+dialog#menu #menuClose{margin-top:.5rem;padding:.6rem}

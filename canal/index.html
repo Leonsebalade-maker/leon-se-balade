@@ -100,17 +100,19 @@
 
 <dialog id="menu">
   <h2>Sauvegarde</h2>
-  <p>Tes photos et notes restent dans ce téléphone. Pense à faire une sauvegarde de temps en temps (dans Fichiers ou iCloud Drive).</p>
-  <button id="exportBtn" class="primary">💾 Sauvegarder mes données</button>
-  <label class="primary like-btn">📂 Restaurer une sauvegarde<input type="file" id="importInput" accept=".json,application/json" hidden></label>
+  <p>Tes photos et notes restent dans ce téléphone : sauvegarde-les de temps en temps (Fichiers ou iCloud Drive).</p>
+  <div class="row2">
+    <button id="exportBtn" class="primary">💾 Sauvegarder</button>
+    <label class="primary like-btn">📂 Restaurer<input type="file" id="importInput" accept=".json,application/json" hidden></label>
+  </div>
   <p class="small" id="storageInfo"></p>
-  <a class="ghost like-btn" href="/">🏠 Retour au site leonsebalade.com</a>
   <h2>Une erreur, une info ?</h2>
-  <p>Un nom erroné, une guinguette fermée, une anecdote à partager ? Écris-nous en message privé, nous corrigerons l'appli.</p>
-  <a class="primary like-btn" href="https://ig.me/m/leon_se_balade" target="_blank" rel="noopener">✉️ Message sur Instagram</a>
-  <a class="ghost like-btn" href="https://www.facebook.com/share/186YTNaUfZ/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
-  <p class="small">Données des écluses : OpenStreetMap (ODbL), Département des Côtes-d'Armor (open data), Wikipédia (CC BY-SA).</p>
-  <p class="small">Cette appli est gratuite et faite pour toi : profite-en, partage-la ! © 2026 Léon se balade – leonsebalade.com. L'application, sa conception, sa mise en page, ses icônes et ses textes originaux restent notre propriété : leur copie, republication ou revente, même partielle, est interdite sans autorisation.</p>
+  <p>Écris-nous en message privé, nous corrigerons l'appli.</p>
+  <div class="row2">
+    <a class="primary like-btn" href="https://ig.me/m/leon_se_balade" target="_blank" rel="noopener">✉️ Instagram</a>
+    <a class="ghost like-btn" href="https://www.facebook.com/share/186YTNaUfZ/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <p class="small">Données : OpenStreetMap (ODbL), Côtes-d'Armor (open data), Wikipédia (CC BY-SA).<br>Appli gratuite, partage-la ! © 2026 Léon se balade. Copie, republication ou revente interdites sans autorisation.</p>
   <button id="menuClose">Fermer</button>
 </dialog>
 
