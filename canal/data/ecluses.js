@@ -2397,6 +2397,13 @@ window.ECLUSES = {
     "En 1836, Rostrenen compte 600 indigents et 100 mendiants pour 1 200 habitants ; le chantier du canal apporte une prospérité toute relative. L'ancien château servit d'hôpital militaire pour les forçats de la Grande Tranchée.",
     "Glomel concentre 27 écluses et le point culminant du canal (184 m), dans la Grande Tranchée creusée par des forçats de 1823 à 1832.",
     "La mise en eau de l'étang de Créharer a noyé les sources qui alimentaient l'aqueduc romain de Vorgium (Carhaix). Aujourd'hui, l'étang abrite libellules, oiseaux d'eau et une base nautique."
+   ],
+   "gg": [
+    {
+     "name": "La guinguette de l'écluse de Bonen",
+     "kind": "guinguette",
+     "dist": 10
+    }
    ]
   },
   {
