@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Canal de Nantes à Brest – Léon se balade</title>
+<meta name="description" content="Carnet de route des 238 écluses du canal de Nantes à Brest : carte, histoire, photos et notes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#59634c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Écluses">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="back" id="back" hidden aria-label="Retour">‹</button>
+  <div class="title">
+    <h1 id="title">Canal de Nantes à Brest</h1>
+    <p class="sub" id="subtitle">Léon se balade</p>
+  </div>
+  <button class="icon-btn" id="menuBtn" aria-label="Sauvegarde">⋯</button>
+</header>
+
+<main id="home" class="view">
+  <a class="welcome" href="#/histoire">
+    <strong>📜 L'histoire du canal</strong>
+    <span>Forçats, chalands, ardoises, écluses englouties… Avant de partir à pied ou à vélo sur le halage, lis l'épopée !</span>
+  </a>
+  <section class="progress-card">
+    <div class="progress-text"><strong id="doneCount">0</strong> / <span id="totalCount">0</span> écluses faites</div>
+    <div class="bar"><div id="bar"></div></div>
+  </section>
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab active" data-tab="map">🗺️ Carte</button>
+    <button role="tab" class="tab" data-tab="list">📋 Liste</button>
+  </nav>
+  <div id="mapWrap" class="tabpane">
+    <div id="map"></div>
+    <div class="legend">
+      <span><i class="dot"></i> à faire</span>
+      <span><i class="dot done"></i> faite</span>
+      <span><i class="dot sunk"></i> engloutie</span>
+      <span><i class="dot gg"></i> guinguette 🍻</span>
+    </div>
+  </div>
+  <div id="listWrap" class="tabpane" hidden>
+    <input id="search" type="search" placeholder="Chercher un nom, un numéro, une commune…" autocomplete="off">
+    <label class="filter"><input type="checkbox" id="onlyTodo"> Seulement les écluses à faire</label>
+    <label class="filter"><input type="checkbox" id="onlyGG"> 🍻 Seulement celles avec guinguette / café</label>
+    <div id="list"></div>
+  </div>
+</main>
+
+<main id="detail" class="view" hidden></main>
+<main id="story" class="view" hidden></main>
+
+<div id="viewer" class="viewer" hidden>
+  <img id="viewerImg" alt="">
+  <div class="viewer-bar">
+    <button id="viewerClose">Fermer</button>
+    <button id="viewerDelete" class="danger">Supprimer</button>
+  </div>
+</div>
+
+<dialog id="menu">
+  <h2>Sauvegarde</h2>
+  <p>Tes photos et notes restent dans ce téléphone. Pense à faire une sauvegarde de temps en temps (dans Fichiers ou iCloud Drive).</p>
+  <button id="exportBtn" class="primary">💾 Sauvegarder mes données</button>
+  <label class="primary like-btn">📂 Restaurer une sauvegarde<input type="file" id="importInput" accept=".json,application/json" hidden></label>
+  <p class="small" id="storageInfo"></p>
+  <h2>Une erreur, une info ?</h2>
+  <p>Un nom erroné, une guinguette fermée, une anecdote à partager ? Écris-nous en message privé, nous corrigerons l'appli.</p>
+  <a class="primary like-btn" href="https://ig.me/m/leon_se_balade" target="_blank" rel="noopener">✉️ Message sur Instagram</a>
+  <a class="ghost like-btn" href="https://www.facebook.com/share/186YTNaUfZ/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+  <p class="small">Données des écluses : OpenStreetMap (ODbL), Département des Côtes-d'Armor (open data), Wikipédia (CC BY-SA).</p>
+  <p class="small">Cette appli est gratuite et faite pour toi : profite-en, partage-la ! © 2026 Léon se balade – leonsebalade.com. L'application, sa conception, sa mise en page, ses icônes et ses textes originaux restent notre propriété : leur copie, republication ou revente, même partielle, est interdite sans autorisation.</p>
+  <button id="menuClose">Fermer</button>
+</dialog>
+
+<script src="lib/leaflet.js"></script>
+<script src="data/ecluses.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
