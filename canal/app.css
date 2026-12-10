@@ -170,3 +170,4 @@ dialog#menu #menuClose{margin-top:.5rem;padding:.6rem}
 .lock-marker{position:relative}
 .lock-marker.gg::after{content:"🍻";position:absolute;top:-11px;right:-12px;font-size:13px;line-height:1;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
 .gg-flag{display:block;margin:.2rem 0 .6rem;padding:.55rem .8rem;border-radius:12px;background:#fdf3d7;border:1px solid #e9b949;color:#6b4a00;font-weight:600;text-decoration:none}
+.gg-desc{margin:.3rem 0 0;font-size:.95rem}
