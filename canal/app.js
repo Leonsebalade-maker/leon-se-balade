@@ -303,7 +303,7 @@
     for (const p of photos) out.photos.push({ lock: p.lock, created: p.created, data: await blobToData(p.blob) });
     const name = `ecluses-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
     const file = new File([JSON.stringify(out)], name, { type: "application/json" });
-    btn.textContent = "💾 Sauvegarder mes données";
+    btn.textContent = "💾 Sauvegarder";
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
       try { await navigator.share({ files: [file], title: "Sauvegarde écluses" }); return; } catch (e) { if (e.name === "AbortError") return; }
     }
