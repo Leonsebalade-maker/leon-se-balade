@@ -29,7 +29,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tab{flex:1;border:0;background:var(--cream-2);padding:.65rem;border-radius:10px;font-weight:600}
 .tab.active{background:var(--olive);color:var(--cream)}
 
-#map{height:calc(100vh - 400px);height:calc(100dvh - 400px);min-height:340px;border-radius:14px;overflow:hidden;background:#dfe6e8}
+#map{height:calc(100vh - 250px);height:calc(100dvh - 250px);min-height:340px;border-radius:14px;overflow:hidden;background:#dfe6e8}
 .legend{display:flex;gap:1rem;justify-content:center;font-size:.8rem;margin-top:.4rem}
 .dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--olive);vertical-align:-1px}
 .dot.done{background:var(--terra);border-color:var(--terra)}
@@ -129,6 +129,8 @@ dialog .ghost.like-btn{background:none;color:var(--olive);border:1px solid var(-
 .official:has(figure+figure) figure{flex-basis:88%}
 .official img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block;cursor:zoom-in;background:var(--cream-2)}
 .official figcaption{font-size:.78rem;opacity:.75;margin-top:.3rem}
-.banner{display:block;width:100%;height:150px;object-fit:cover;object-position:50% 62%;border-radius:14px;margin-bottom:.8rem}
+.banner{display:block;width:30%;max-width:120px;aspect-ratio:1;height:auto;object-fit:cover;object-position:50% 60%;border-radius:22px;margin:0 auto .8rem;box-shadow:0 4px 14px rgba(0,0,0,.15)}
 a.back{text-decoration:none;display:flex;align-items:center;justify-content:center}
 .back[hidden]{display:none!important}
+#siteLink{gap:.15rem;font-size:.95rem;font-weight:600;padding:0 .5rem 0 .1rem;border:1px solid rgba(247,243,233,.5);border-radius:999px;min-height:34px;color:var(--cream)}
+#siteLink .arr{font-size:1.5rem;line-height:1;margin-top:-3px}
