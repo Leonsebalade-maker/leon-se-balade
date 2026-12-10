@@ -94,3 +94,16 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 dialog h2{font-family:var(--serif);margin-top:0}
 dialog #menuClose{width:100%;padding:.7rem;border-radius:10px;border:1px solid var(--olive);background:none}
 .leaflet-popup-content a{color:var(--terra);font-weight:600}
+
+/* Accueil & histoire */
+.welcome{display:block;text-decoration:none;color:var(--cream);background:linear-gradient(135deg,var(--olive),var(--olive-d));
+  border-radius:14px;padding:.9rem 1rem;margin-bottom:.8rem;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.welcome strong{display:block;font-family:var(--serif);font-size:1.15rem;margin-bottom:.2rem}
+.welcome span{font-size:.88rem;opacity:.92}
+.story h2{font-family:var(--serif);color:var(--olive);font-size:1.25rem;margin:0 0 .5rem}
+.story .card:first-child{background:linear-gradient(180deg,#fff, var(--cream))}
+.sec-list a{display:flex;justify-content:space-between;gap:.5rem;padding:.6rem 0;border-bottom:1px solid var(--cream-2);color:inherit;text-decoration:none}
+.sec-list a span{opacity:.7;font-size:.85rem;white-space:nowrap}
+details.troncon{margin-top:.8rem}
+details.troncon summary{cursor:pointer;font-weight:600;color:var(--olive)}
+.section-h a{color:inherit;text-decoration:none}

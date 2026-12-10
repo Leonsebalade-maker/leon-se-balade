@@ -1,5 +1,5 @@
 // Garde l'appli disponible hors connexion (au bord du canal, le réseau est parfois timide).
-const VERSION = "canal-v1";
+const VERSION = "canal-v2";
 const SHELL = ["./", "index.html", "app.css", "app.js", "data/ecluses.js", "lib/leaflet.js", "lib/leaflet.css",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
@@ -9,7 +9,7 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET") return;
-  if (url.hostname === "tile.openstreetmap.org") {
+  if (url.hostname === "tile.openstreetmap.org" || url.hostname === "data.geopf.fr") {
     // Fonds de carte : on garde ceux déjà vus pour un usage hors connexion
     e.respondWith(caches.open("tiles").then(async c => {
       const hit = await c.match(e.request);

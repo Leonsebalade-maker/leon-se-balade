@@ -70,14 +70,28 @@
   let map, markers = {};
   function markerIcon(l) {
     const cls = "lock-marker" + (isDone(l.id) ? " done" : l.sunk ? " sunk" : "") + (l.approx ? " nogps" : "");
-    const size = l.n.length > 3 ? 34 : 28;
+    const z = map ? map.getZoom() : 8;
+    if (z < 11) { const s = z < 9 ? 9 : 12; return L.divIcon({ className: "", html: `<div class="${cls}" style="width:${s}px;height:${s}px;border-width:2px"></div>`, iconSize: [s, s], iconAnchor: [s / 2, s / 2] }); }
+    const size = (l.n.length > 3 ? 34 : 28) - (z < 13 ? 4 : 0);
     return L.divIcon({ className: "", html: `<div class="${cls}" style="width:${size}px;height:${size}px">${esc(l.n)}</div>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2] });
   }
   function initMap() {
     map = L.map("map", { zoomControl: true, attributionControl: true, tap: true });
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-    }).addTo(map);
+    const ign = (layer, fmt, label, maxNat) => L.tileLayer(
+      `https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${layer}&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=${fmt}`,
+      { maxZoom: 18, maxNativeZoom: maxNat, attribution: "© IGN" + (label ? " – " + label : "") });
+    const layers = {
+      "Plan (OpenStreetMap)": L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }),
+      "Plan IGN": ign("GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2", "image/png", "", 18),
+      "Photos aériennes": ign("ORTHOIMAGERY.ORTHOPHOTOS", "image/jpeg", "", 18),
+      "Carte d'état-major (1820-1866)": ign("GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40", "image/jpeg", "carte d'état-major", 15),
+      "Carte de Cassini (XVIIIᵉ s.)": ign("BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI", "image/png", "BnF, carte de Cassini", 14)
+    };
+    const saved = localStorage.getItem("fond");
+    (layers[saved] || layers["Plan (OpenStreetMap)"]).addTo(map);
+    L.control.layers(layers, null, { collapsed: true, position: "topright" }).addTo(map);
+    map.on("baselayerchange", e => localStorage.setItem("fond", e.name));
     const pts = LOCKS.filter(l => l.lat != null);
     L.polyline(pts.filter(l => !l.offline).map(l => [l.lat, l.lon]), { color: "#4f7c8a", weight: 3, opacity: .55, dashArray: "6 6" }).addTo(map);
     // On dessine du dernier au premier pour que les petits numéros restent au-dessus
@@ -87,6 +101,10 @@
       markers[l.id] = m;
     });
     map.fitBounds(L.latLngBounds(pts.map(l => [l.lat, l.lon])), { padding: [20, 20] });
+    let lastBand = null;
+    map.on("zoomend", () => { const z = map.getZoom(); const band = z < 9 ? 0 : z < 11 ? 1 : z < 13 ? 2 : 3;
+      if (band !== lastBand) { lastBand = band; LOCKS.forEach(l => refreshMarker(l.id)); } });
+    map.fire("zoomend");
   }
   function refreshMarker(id) { const l = byId[id]; if (markers[id]) markers[id].setIcon(markerIcon(l)); }
 
@@ -151,8 +169,9 @@
           <a href="#/" id="seeOnMap">🗺️ Voir sur la carte</a>` : ""}
         </div>
       </section>
-      <section class="card history"><h3>Un peu d'histoire</h3>${hist}${secHist}
-        <p class="src">Sources : Wikipédia (CC BY-SA), OpenStreetMap, open data des Côtes-d'Armor.</p></section>
+      <section class="card history"><h3>Un peu d'histoire</h3>${hist || secHist}
+        ${hist ? `<details class="troncon"><summary>Le tronçon : ${esc(sec.name)}</summary>${secHist}</details>` : ""}
+        <p class="src">Sources : Wikipédia (CC BY-SA), OpenStreetMap, open data des Côtes-d'Armor. <a href="#/histoire">Toute l'histoire du canal ›</a></p></section>
       <section class="card"><h3>Mes photos</h3>
         <label class="primary like-btn">📷 Ajouter des photos<input type="file" id="addPhotos" accept="image/*" multiple hidden></label>
         <div class="photos" id="photos"></div></section>
@@ -207,9 +226,25 @@
 
   /* ---------- Navigation ---------- */
   let pendingFocus = null;
+  function renderStory() {
+    const chapters = DATA.story.map(c => `<section class="card"><h2>${esc(c.title)}</h2>${c.paras.map(p => `<p>${esc(p)}</p>`).join("")}</section>`).join("");
+    const secs = SECTIONS.map(s => {
+      const ls = LOCKS.filter(l => l.sec === s.id); const done = ls.filter(l => isDone(l.id)).length;
+      return `<a href="#/e/${encodeURIComponent(ls[0].id)}">${esc(s.name)} <span>n° ${esc(ls[0].n)}–${esc(ls[ls.length - 1].n)} · ${done}/${ls.length} ✓</span></a>`;
+    }).join("");
+    $("#story").innerHTML = `<div class="story">${chapters}
+      <section class="card"><h2>Le canal tronçon par tronçon</h2><div class="sec-list">${secs}</div></section>
+      <p class="src">Textes rédigés d'après Wikipédia (articles du canal, des communes riveraines, de Glomel, de la rigole d'Hilvern, du lac de Guerlédan, du bagne de Brest…), sous licence CC BY-SA.</p></div>`;
+    $("#title").textContent = "L'histoire du canal"; $("#subtitle").textContent = "De Napoléon à la Vélodyssée";
+    window.scrollTo(0, 0);
+  }
   function route() {
     const m = location.hash.match(/^#\/e\/(.+)$/);
-    if (m) {
+    const isStory = location.hash === "#/histoire";
+    $("#story").hidden = !isStory;
+    if (isStory) {
+      $("#home").hidden = true; $("#detail").hidden = true; $("#back").hidden = false; renderStory();
+    } else if (m) {
       $("#home").hidden = true; $("#detail").hidden = false; $("#back").hidden = false;
       renderDetail(decodeURIComponent(m[1]));
     } else {
