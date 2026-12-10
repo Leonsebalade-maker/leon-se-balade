@@ -1,5 +1,5 @@
 // Garde l'appli disponible hors connexion (au bord du canal, le réseau est parfois timide).
-const VERSION = "canal-v26";
+const VERSION = "canal-v27";
 const SHELL = ["./", "index.html", "app.css", "app.js", "data/ecluses.js", "photos/photos.js", "img/illustration-canal.jpg", "lib/leaflet.js", "lib/leaflet.css",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });

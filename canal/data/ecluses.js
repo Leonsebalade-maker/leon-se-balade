@@ -700,7 +700,7 @@ window.ECLUSES = {
   {
    "id": "30",
    "n": "30",
-   "name": "Blond",
+   "name": "Blon",
    "commune": "Val d'Oust",
    "dept": "Morbihan",
    "lat": 47.88728,
@@ -713,7 +713,7 @@ window.ECLUSES = {
   {
    "id": "31",
    "n": "31",
-   "name": "Barel",
+   "name": "Guillac",
    "commune": "Guillac",
    "dept": "Morbihan",
    "lat": 47.90447,
@@ -856,7 +856,7 @@ window.ECLUSES = {
    "id": "42",
    "n": "42",
    "approx": true,
-   "name": "Nom à compléter",
+   "name": "La Tertraie (écluse de garde)",
    "commune": "Pleugriffet / Forges-de-Lanouée",
    "dept": "Morbihan",
    "lat": 47.98775,
