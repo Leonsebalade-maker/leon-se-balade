@@ -266,7 +266,7 @@
       renderDetail(decodeURIComponent(m[1]));
     } else {
       $("#detail").hidden = true; $("#home").hidden = false; $("#back").hidden = true;
-      $("#title").textContent = "Canal de Nantes à Brest"; $("#subtitle").textContent = "Léon se balade · " + LOCKS.length + " écluses";
+      $("#title").textContent = "Canal de Nantes à Brest"; $("#subtitle").textContent = "Léon se balade · écluses n° 1 à 237";
       if (map) {
         setTimeout(() => {
           map.invalidateSize();

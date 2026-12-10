@@ -134,9 +134,9 @@ window.ECLUSES = {
   {
    "title": "Bienvenue au fil de l'eau",
    "paras": [
-    "Plus de 360 km, 239 écluses, deux siècles d'histoire : le canal de Nantes à Brest traverse toute la Bretagne, de la Loire à la rade de Brest, par l'Erdre, l'Isac, l'Oust, le Blavet, l'Hyères et l'Aulne.",
+    "Plus de 360 km, 237 écluses numérotées (plus deux écluses supplémentaires à Redon, la 18 bis et la 18 ter, soit 239 en tout), deux siècles d'histoire : le canal de Nantes à Brest traverse toute la Bretagne, de la Loire à la rade de Brest, par l'Erdre, l'Isac, l'Oust, le Blavet, l'Hyères et l'Aulne.",
     "Avec Léon, nous y avons passé beaucoup de temps… et pris énormément de plaisir. Le chemin de halage, plat et ombragé, se parcourt à pied ou à vélo : il fait partie de la Vélodyssée et du GR 37. On y croise des éclusiers, des pêcheurs, des kayakistes, des habitants qui tondent devant leur maison éclusière et qui ont toujours une histoire à raconter.",
-    "Chaque écluse a son numéro, son nom, sa maison et ses secrets : forçats et prisonniers de guerre qui l'ont creusée, chalands chargés d'ardoises, maquis de la Résistance, écluses englouties sous le lac de Guerlédan… Cette appli te les raconte une par une. Coche celles que tu as faites, ajoute tes photos et tes souvenirs, et vise les 239 !"
+    "Chaque écluse a son numéro, son nom, sa maison et ses secrets : forçats et prisonniers de guerre qui l'ont creusée, chalands chargés d'ardoises, maquis de la Résistance, écluses englouties sous le lac de Guerlédan… Cette appli te les raconte une par une. Coche celles que tu as faites, ajoute tes photos et tes souvenirs, et vise les 239, jusqu'à la n° 237 de Guily-Glaz !"
    ]
   },
   {
