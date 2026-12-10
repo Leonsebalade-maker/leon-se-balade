@@ -1,3 +1,4 @@
+/* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction interdite sans autorisation. */
 /* Canal de Nantes à Brest – carnet des écluses (Léon se balade)
    Tout est stocké dans le téléphone (IndexedDB). Aucun compte, aucun serveur. */
 (function () {
