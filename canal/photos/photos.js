@@ -272,6 +272,13 @@ window.PHOTOS = {
    "credit": "Léon se balade"
   }
  ],
+ "36": [
+  {
+   "f": "36-1.jpg",
+   "legende": "La maison éclusière de Beaufort et ses volets verts",
+   "credit": "Léon se balade"
+  }
+ ],
  "37": [
   {
    "f": "37-1.jpg",
@@ -345,6 +352,13 @@ window.PHOTOS = {
   {
    "f": "45-1.jpg",
    "legende": "La maison éclusière de Griffet",
+   "credit": "Léon se balade"
+  }
+ ],
+ "46": [
+  {
+   "f": "46-1.jpg",
+   "legende": "La plaque de l'écluse de La Grenouillère, « Poulraned » en breton",
    "credit": "Léon se balade"
   }
  ],
@@ -889,12 +903,212 @@ window.PHOTOS = {
    "f": "120-1.jpg",
    "legende": "Le barrage de Guerlédan et son usine de 1930 : l'écluse dort sous le lac",
    "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
   }
  ],
  "121": [
   {
    "f": "121-1.jpg",
    "legende": "Le panneau « Histoire d'un géant » sur le barrage de Guerlédan",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "122": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "123": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "124": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "125": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "126": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "127": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "128": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "129": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "130": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "131": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "132": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "133": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "134": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "135": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
+   "credit": "Léon se balade"
+  }
+ ],
+ "136": [
+  {
+   "f": "lac-guerledan-1.jpg",
+   "legende": "Les canoës au bord du lac de Guerlédan, qui a englouti l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "lac-guerledan-2.jpg",
+   "legende": "Le lac de Guerlédan : l'écluse dort sous ses eaux",
    "credit": "Léon se balade"
   }
  ],
