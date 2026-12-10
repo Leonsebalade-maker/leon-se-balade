@@ -1,6 +1,409 @@
 /* Photos officielles Léon se balade, affichées pour tous en haut des fiches.
    Format : "numéro de l'écluse": [ { "f": "fichier.jpg", "legende": "…", "credit": "…" } ] */
 window.PHOTOS = {
+ "2": [
+  {
+   "f": "2-1.jpg",
+   "legende": "L'écluse et son bief, vers l'Erdre",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "2-2.jpg",
+   "legende": "La maison éclusière",
+   "credit": "Léon se balade"
+  }
+ ],
+ "3": [
+  {
+   "f": "3-1.jpg",
+   "legende": "La maison éclusière, aujourd'hui gîte et terrasse gourmande",
+   "credit": "Léon se balade"
+  }
+ ],
+ "4": [
+  {
+   "f": "4-1.jpg",
+   "legende": "La maison éclusière aux volets bleus",
+   "credit": "Léon se balade"
+  }
+ ],
+ "5": [
+  {
+   "f": "5-1.jpg",
+   "legende": "La maison éclusière, en attente d'une seconde vie",
+   "credit": "Léon se balade"
+  }
+ ],
+ "6": [
+  {
+   "f": "6-1.jpg",
+   "legende": "La maison éclusière rose de Cramezeul",
+   "credit": "Léon se balade"
+  }
+ ],
+ "7": [
+  {
+   "f": "7-1.jpg",
+   "legende": "La maison éclusière du Pas d'Héric",
+   "credit": "Léon se balade"
+  }
+ ],
+ "12": [
+  {
+   "f": "12-1.jpg",
+   "legende": "La maison éclusière de La Paudais, pierre et volets bleus",
+   "credit": "Léon se balade"
+  }
+ ],
+ "13": [
+  {
+   "f": "13-1.jpg",
+   "legende": "Le déversoir et la maison éclusière de Bougard",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "13-2.jpg",
+   "legende": "La maison éclusière de Bougard aux volets verts",
+   "credit": "Léon se balade"
+  }
+ ],
+ "14": [
+  {
+   "f": "14-1.jpg",
+   "legende": "Le halage descend vers l'écluse de Barel",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "14-2.jpg",
+   "legende": "La maison éclusière rose de Barel, toute fleurie",
+   "credit": "Léon se balade"
+  }
+ ],
+ "15": [
+  {
+   "f": "15-1.jpg",
+   "legende": "Les portes de La Touche et le déversoir",
+   "credit": "Léon se balade"
+  }
+ ],
+ "16": [
+  {
+   "f": "16-1.jpg",
+   "legende": "Le panneau de l'écluse de Melneuf, entre Les Bellions et La Touche",
+   "credit": "Léon se balade"
+  }
+ ],
+ "19": [
+  {
+   "f": "19-1.jpg",
+   "legende": "Le canal file tout droit entre deux rangées d'arbres",
+   "credit": "Léon se balade"
+  }
+ ],
+ "20": [
+  {
+   "f": "20-1.jpg",
+   "legende": "Le panneau de l'écluse de Limur, entre La Maclais et Le Guéslin",
+   "credit": "Léon se balade"
+  }
+ ],
+ "21": [
+  {
+   "f": "21-1.jpg",
+   "legende": "La longue maison éclusière blanche aux volets rouges du Guélin",
+   "credit": "Léon se balade"
+  }
+ ],
+ "22": [
+  {
+   "f": "22-1.jpg",
+   "legende": "La plaque de la maison éclusière de Rieux, « Reoz » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "23": [
+  {
+   "f": "23-1.jpg",
+   "legende": "La maison éclusière de Beaumont, granit et volets bleu vif",
+   "credit": "Léon se balade"
+  }
+ ],
+ "24": [
+  {
+   "f": "24-1.jpg",
+   "legende": "La maison éclusière de Foveno, pierre et volets bleus fleuris",
+   "credit": "Léon se balade"
+  }
+ ],
+ "25": [
+  {
+   "f": "25-1.jpg",
+   "legende": "Les portes de Malestroit se reflètent dans l'eau calme",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "25-2.jpg",
+   "legende": "Le jardin fleuri et le gîte d'étape de l'écluse de Malestroit",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "25-3.jpg",
+   "legende": "Les maisons à pans de bois de la place du Bouffay, au cœur de Malestroit",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "25-4.jpg",
+   "legende": "Le déversoir de l'Oust et les vieux moulins de Malestroit",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "25-5.jpg",
+   "legende": "Une maison à pans de bois rouges toute fleurie, à Malestroit",
+   "credit": "Léon se balade"
+  }
+ ],
+ "26": [
+  {
+   "f": "26-1.jpg",
+   "legende": "La maison éclusière de La Née, volets blancs et jardinières fleuries",
+   "credit": "Léon se balade"
+  }
+ ],
+ "27": [
+  {
+   "f": "27-1.jpg",
+   "legende": "Le panneau de l'écluse de garde de La Née, « Ar Wazheg » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "28": [
+  {
+   "f": "28-1.jpg",
+   "legende": "Le déversoir de La Ville aux Fruglins et l'écluse côte à côte",
+   "credit": "Léon se balade"
+  }
+ ],
+ "29": [
+  {
+   "f": "29-1.jpg",
+   "legende": "Les portes de l'écluse et le déversoir",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "29-2.jpg",
+   "legende": "La maison éclusière aux volets bleus",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "29-3.jpg",
+   "legende": "Le chemin de halage, au fil de l'Oust",
+   "credit": "Léon se balade"
+  }
+ ],
+ "30": [
+  {
+   "f": "30-1.jpg",
+   "legende": "La maison éclusière de Blon",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "30-2.jpg",
+   "legende": "L'écluse, le déversoir et le vieux moulin",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "30-3.jpg",
+   "legende": "Les portes de l'écluse au bord de l'Oust",
+   "credit": "Léon se balade"
+  }
+ ],
+ "31": [
+  {
+   "f": "31-1.jpg",
+   "legende": "Vue sur l'Oust depuis la passerelle de l'écluse",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "31-2.jpg",
+   "legende": "Les portes, le déversoir et le moulin",
+   "credit": "Léon se balade"
+  }
+ ],
+ "32": [
+  {
+   "f": "32-1.jpg",
+   "legende": "La maison éclusière de Carmenais et ses iris",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "32-2.jpg",
+   "legende": "L'écluse, le déversoir et le moulin de Carmenais",
+   "credit": "Léon se balade"
+  }
+ ],
+ "33": [
+  {
+   "f": "33-1.jpg",
+   "legende": "La maison éclusière de Clan, volets rouges et rosiers",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "33-2.jpg",
+   "legende": "L'Oust paisible sous les saules, côté halage",
+   "credit": "Léon se balade"
+  }
+ ],
+ "34": [
+  {
+   "f": "34-1.jpg",
+   "legende": "La maison éclusière de Saint-Jouan aux volets bleus",
+   "credit": "Léon se balade"
+  }
+ ],
+ "35": [
+  {
+   "f": "35-1.jpg",
+   "legende": "La longue maison éclusière en pierre de Josselin",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "35-2.jpg",
+   "legende": "La porte de l'écluse face au grand moulin",
+   "credit": "Léon se balade"
+  }
+ ],
+ "37": [
+  {
+   "f": "37-1.jpg",
+   "legende": "La maison éclusière de Caradec, pierre et volets rouges",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "37-2.jpg",
+   "legende": "Le grand plan d'eau en amont de Caradec",
+   "credit": "Léon se balade"
+  }
+ ],
+ "38": [
+  {
+   "f": "38-1.jpg",
+   "legende": "La maison éclusière du Rouvray et sa table de pique-nique",
+   "credit": "Léon se balade"
+  }
+ ],
+ "39": [
+  {
+   "f": "39-1.jpg",
+   "legende": "La petite maison éclusière de Bocneuf",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "39-2.jpg",
+   "legende": "Le déversoir bouillonnant et le bajoyer en granit",
+   "credit": "Léon se balade"
+  }
+ ],
+ "40": [
+  {
+   "f": "40-1.jpg",
+   "legende": "La maison éclusière de Pommeleuc",
+   "credit": "Léon se balade"
+  }
+ ],
+ "41": [
+  {
+   "f": "41-1.jpg",
+   "legende": "La silhouette en acier corten veille sur l'écluse et les péniches",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "41-2.jpg",
+   "legende": "La maison éclusière de La Tertraie",
+   "credit": "Léon se balade"
+  }
+ ],
+ "43": [
+  {
+   "f": "43-1.jpg",
+   "legende": "La maison éclusière de Cadoret",
+   "credit": "Léon se balade"
+  },
+  {
+   "f": "43-2.jpg",
+   "legende": "Le sas de l'écluse et la maison de Cadoret",
+   "credit": "Léon se balade"
+  }
+ ],
+ "44": [
+  {
+   "f": "44-1.jpg",
+   "legende": "La maison éclusière du Lié, fleurie et habitée",
+   "credit": "Léon se balade"
+  }
+ ],
+ "45": [
+  {
+   "f": "45-1.jpg",
+   "legende": "La maison éclusière de Griffet",
+   "credit": "Léon se balade"
+  }
+ ],
+ "47": [
+  {
+   "f": "47-1.jpg",
+   "legende": "La maison éclusière de Trévérend",
+   "credit": "Léon se balade"
+  }
+ ],
+ "87": [
+  {
+   "f": "87-1.jpg",
+   "legende": "Le panneau bilingue du canal au pont du Couédic",
+   "credit": "Léon se balade"
+  }
+ ],
+ "90": [
+  {
+   "f": "90-1.jpg",
+   "legende": "Le bief calme en amont de l'écluse de Parc-Lann-Ergo",
+   "credit": "Léon se balade"
+  }
+ ],
+ "103": [
+  {
+   "f": "103-1.jpg",
+   "legende": "La plaque de l'écluse de La Haie, « An Hae » en breton",
+   "credit": "Léon se balade"
+  }
+ ],
+ "106": [
+  {
+   "f": "106-1.jpg",
+   "legende": "La maison éclusière blanche de Kervers et ses volets rouges",
+   "credit": "Léon se balade"
+  }
+ ],
+ "107": [
+  {
+   "f": "107-1.jpg",
+   "legende": "Le Blavet et son vieux lavoir, près de l'écluse du Ponteau",
+   "credit": "Léon se balade"
+  }
+ ],
+ "110": [
+  {
+   "f": "110-1.jpg",
+   "legende": "Le panneau de l'écluse de Porzo, entre Trescleff et Guernal",
+   "credit": "Léon se balade"
+  }
+ ],
+ "111": [
+  {
+   "f": "111-1.jpg",
+   "legende": "Lumière dorée du soir sur le canal, près de Trescleff",
+   "credit": "Léon se balade"
+  }
+ ],
  "115": [
   {
    "f": "115-1.jpg",
@@ -46,6 +449,13 @@ window.PHOTOS = {
   {
    "f": "118-2.jpg",
    "legende": "La maison éclusière",
+   "credit": "Léon se balade"
+  }
+ ],
+ "119": [
+  {
+   "f": "119-1.jpg",
+   "legende": "La plaque de l'écluse de Guerlédan, « Gwerledan » en breton",
    "credit": "Léon se balade"
   }
  ],
