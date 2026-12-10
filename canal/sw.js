@@ -1,8 +1,8 @@
 // Garde l'appli disponible hors connexion (au bord du canal, le réseau est parfois timide).
-const VERSION = "canal-v23";
+const VERSION = "canal-v24";
 const SHELL = ["./", "index.html", "app.css", "app.js", "data/ecluses.js", "photos/photos.js", "img/illustration-canal.jpg", "lib/leaflet.js", "lib/leaflet.css",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
+self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== VERSION && n !== "tiles").map(n => caches.delete(n)))).then(() => self.clients.claim()));
 });
@@ -20,7 +20,7 @@ self.addEventListener("fetch", e => {
   }
   if (url.origin === location.origin) {
     // Réseau d'abord (pour avoir les mises à jour), cache si pas de réseau
-    e.respondWith(fetch(e.request).then(r => { const cp = r.clone(); caches.open(VERSION).then(c => c.put(e.request, cp)); return r; })
+    e.respondWith(fetch(e.request.mode === "navigate" ? e.request : new Request(e.request, { cache: "no-cache" })).then(r => { const cp = r.clone(); caches.open(VERSION).then(c => c.put(e.request, cp)); return r; })
       .catch(() => caches.match(e.request, { ignoreSearch: true })));
   }
 });
