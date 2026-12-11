@@ -31,7 +31,7 @@ window.ROADBOOK = {
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, à côté de la tour Solidor, avec la mer tout autour. On rejoint l'intra-muros à pied. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
         { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", pos: [48.6799, -1.9630], verif: true },
-        { type: "Aire", nom: "Aire « pratique » de Saint-Malo", txt: "Elle dépanne, mais on la trouve souvent peu propre. À garder en plan B.", verif: true }
+        { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome dépanne, mais on la trouve souvent peu propre. Juste en face, le grand parking Paul Féval accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes à l'intra-muros. Fermé en général de mi-octobre à début novembre.", pos: [48.6437, -1.9931], verif: true }
       ],
       teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car, et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
       leon: "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
