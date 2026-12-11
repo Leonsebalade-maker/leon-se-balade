@@ -49,7 +49,7 @@ window.ROADBOOK = {
         { nom: "La promenade du Clair de Lune", txt: "À Dinard, le bord de mer entre villas Belle Époque et jardins, face à Saint-Malo. Puis la plage de l'Écluse et la pointe du Moulinet.", pos: [48.6330, -2.0570] }
       ],
       pepite: "Depuis Dinard, regarde Saint-Malo de l'autre côté de l'eau : c'est le point de vue qu'on n'a pas quand on y est. Et le retour en bateau, intra-muros droit devant, vaut à lui seul la traversée.",
-      route: "Le camping-car ne bouge pas aujourd'hui. Pour la navette, compte une petite demi-heure à pied du camping jusqu'à l'embarcadère, par le bord de mer. ⚠️ Repère l'heure du dernier bateau retour.",
+      route: "Le camping-car ne bouge pas aujourd'hui. Pour la navette, compte 20 à 25 minutes à pied du camping jusqu'à l'embarcadère, par le bord de mer. ⚠️ Repère l'heure du dernier bateau retour.",
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Deuxième nuit au même endroit : on ne s'en lasse pas.", pos: [48.6361, -2.0283], verif: true }
       ],
