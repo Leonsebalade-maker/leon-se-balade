@@ -55,13 +55,6 @@
     .book-card h2 {font-family: 'Playfair Display', serif; font-size: 1.45rem; margin: 0 0 12px;}
     .book-card p {line-height: 1.7; flex-grow: 1;}
 
-    /* Offre de Noël : affichage du 15 novembre au 10 décembre 2026 */
-    .noel-offer {display:none;max-width:780px;margin:22px auto 10px;padding:17px 22px;border:1px solid #c5cfb3;border-radius:18px;background:#e8ebd9;color:#3f5131;text-align:center;box-shadow:0 5px 16px rgba(54,72,40,.08)}
-    .noel-offer.is-visible {display:block}
-    .noel-offer strong {display:block;font-size:clamp(18px,3vw,24px);margin:4px 0}
-    .noel-offer small {display:block;color:#52643d}
-    .book-card.noel-discount {position:relative}
-    .book-card.noel-discount::before {content:"PROMO";position:absolute;top:10px;right:10px;z-index:2;width:92px;height:92px;display:flex;align-items:center;justify-content:center;box-sizing:border-box;background:#ffda38;color:#3f3100;clip-path:polygon(50% 0%,61% 15%,79% 5%,82% 25%,100% 29%,90% 48%,100% 66%,80% 73%,78% 94%,59% 85%,45% 100%,34% 82%,13% 90%,16% 68%,0% 57%,15% 42%,6% 22%,28% 23%);font-size:18px;font-weight:900;letter-spacing:.5px;line-height:1;text-align:center;filter:drop-shadow(0 3px 3px rgba(61,48,0,.25))}
     .amazon-button {display:inline-flex; align-items:center; justify-content:center; gap:5px; align-self:center; margin-top:12px; padding:9px 13px; border-radius:999px; background:#637d57; color:#fff; font-size:12px; font-weight:600; text-decoration:none; white-space:nowrap; transition:background .2s;}
     .amazon-button:hover, .amazon-button:focus-visible {background:#405838; color:#fff;}
     .book-tag {font-size: .85rem; font-weight: 700; color: #637d57; margin-bottom: 12px;}
@@ -270,11 +263,6 @@
         <li><strong>Où ?</strong> En version papier, sur Amazon.</li>
       </ul>
     </section>
-    <div id="noel-offer" class="noel-offer" role="note" aria-label="Offre spéciale Noël" hidden>
-      <span>🎄 NOËL APPROCHE CHEZ LÉON !</span>
-      <strong id="noel-offer-title">4 livres en promotion du 15 novembre au 10 décembre !</strong>
-      <small id="noel-offer-detail">Offre de Noël · Découvrez les 4 aventures concernées ci-dessous.</small>
-    </div>
     <section class="section section-tint" aria-label="Collection de livres de coloriage">
       <div class="books-grid">
         <article class="book-card" id="livre-france"><img class="book-cover" src="couvertures-livres/livre-france.jpg" alt="Couverture du livre Léon découvre la France, coloriages et jeux pour enfants de 5 à 7 ans" loading="lazy"><div class="book-tag">Coloriages et jeux • 5–7 ans</div><h2>Léon découvre la France</h2><p>De Paris à la Bretagne, Léon n’en fait qu’à sa tête ! Entre grimaces, châteaux et rencontres rigolotes, prépare tes crayons : ça va déménager !</p><a class="amazon-button" href="https://www.amazon.fr/dp/B0HNSWWT28" target="_blank" rel="noopener noreferrer" aria-label="Découvrir ce livre sur Amazon">Découvrir sur Amazon ↗</a></article>
@@ -452,28 +440,6 @@
     <div class="footer-text"><p>Les souvenirs ont parfois plusieurs vies.</p><p>© Léon se balade — Tous droits réservés.</p></div>
   </footer>
 
-  <script>
-    (function () {
-      // Date du jour en France, indépendamment du fuseau horaire du visiteur.
-      var today = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-      if (today > '2026-12-10') return;
-      var offer = document.getElementById('noel-offer');
-      if (offer) {offer.hidden = false; offer.classList.add('is-visible');}
-      if (today >= '2026-11-15') {
-        var title = document.getElementById('noel-offer-title');
-        var detail = document.getElementById('noel-offer-detail');
-        if (title) title.textContent = '4 livres à prix réduit sur Amazon !';
-        if (detail) detail.textContent = 'Offre du 15 novembre au 10 décembre uniquement · Découvrez les 4 aventures concernées ci-dessous.';
-      }
-      var discounted = ['B0HNT6MJHD','B0HPZ6Z613','B0HQ7CWG47','B0HQY2DK57'];
-      document.querySelectorAll('.book-card').forEach(function (card) {
-        var link = card.querySelector('a.amazon-button');
-        if (link && discounted.some(function(id){return link.href.indexOf(id) !== -1;})) {
-          card.classList.add('noel-discount');
-        }
-      });
-    }());
-  </script>
   <script src="script.js"></script>
 
 
