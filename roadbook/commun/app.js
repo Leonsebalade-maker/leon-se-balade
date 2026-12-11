@@ -11,7 +11,15 @@
   const ATTR = "© OpenStreetMap";
 
   // Jour en cours d'après la date de départ (1 à 7, sinon 0)
-  function todayIndex() {
+  function photosHtml(j) {
+  const ph = j.photos || (j.photo ? [j.photo] : []);
+  if (!ph.length) return "";
+  const fig = p => `<figure class="day-photo"><img src="${esc(p.src)}" alt="${esc(p.legende || j.ville)}" loading="lazy">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`;
+  if (ph.length === 1) return fig(ph[0]);
+  return `<div class="day-photos" aria-label="Photos de l'étape (fais glisser)">${ph.map(fig).join("")}</div><p class="day-photos-hint">${ph.length} photos · fais glisser ➜</p>`;
+}
+
+function todayIndex() {
     if (!store.start) return 0;
     const d0 = new Date(store.start + "T00:00:00");
     const now = new Date(); now.setHours(0, 0, 0, 0);
@@ -74,7 +82,7 @@
           <p class="meta">${j.km ? "≈ " + j.km + " km de route" : "Journée sur place"}</p>
         </div>
       </section>
-      ${j.photo ? `<figure class="day-photo"><img src="${esc(j.photo.src)}" alt="${esc(j.photo.legende || j.ville)}" loading="lazy">${j.photo.legende ? `<figcaption>${esc(j.photo.legende)}</figcaption>` : ""}</figure>` : ""}
+      ${photosHtml(j)}
 
       <h2 class="section-title">À voir</h2>
       <div class="spots">${j.voir.map((v, i) => `

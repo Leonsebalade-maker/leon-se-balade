@@ -104,6 +104,10 @@ a{color:inherit}
 /* Photo facultative d'une étape (champ "photo" dans data.js) */
 .day-photo{margin:1rem 1rem 0}
 .day-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 6px 24px rgba(45,53,39,.12)}
+.day-photos{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1rem;margin-top:1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.day-photos::-webkit-scrollbar{display:none}
+.day-photos .day-photo{flex:0 0 86%;margin:0;scroll-snap-align:center}
+.day-photos-hint{margin:.3rem 1rem 0;font-size:.75rem;color:var(--olive-l);text-align:right}
 .day-photo figcaption{margin-top:.35rem;font-size:.8rem;color:var(--olive-l);font-style:italic;text-align:center}
 
 /* Encart vécu « Testé par Léon » (champ "teste" dans data.js) */

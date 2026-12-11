@@ -1,5 +1,5 @@
 /* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction ou revente interdites. */
-/* Contenu du roadbook. Champs facultatifs par jour : photo { src, legende }, teste (vécu « Testé par Léon »), leon (clin d'œil).
+/* Contenu du roadbook. Champs facultatifs par jour : photos [{ src, legende }, …] (une ou plusieurs, ou aucune), teste (vécu « Testé par Léon »), leon (clin d'œil).
    Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb35",
@@ -14,7 +14,7 @@ window.ROADBOOK = {
       j: 1, ville: "Saint-Malo", theme: "L'intra-muros, à pied", km: 0,
       pos: [48.6490, -2.0245],
       trace: [[48.6361, -2.0283], [48.6490, -2.0245]],
-      photo: { src: "photos/33-porte-intra-muros-soir.jpg", legende: "Une porte de l'intra-muros, le soir" },
+      photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Une porte de l'intra-muros, le soir" }],
       voir: [
         { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de l'intra-muros, avec la mer d'un côté et les toits de granit de l'autre. Gratuit, et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
@@ -35,7 +35,12 @@ window.ROADBOOK = {
       j: 2, ville: "Cité d'Aleth & Dinard", theme: "La presqu'île, puis Dinard en bateau", km: 0,
       pos: [48.6340, -2.0300],
       trace: [[48.6361, -2.0283], [48.6465, -2.0255], [48.6330, -2.0570]],
-      photo: { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
+      photos: [
+        { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
+        { src: "photos/21-vue-aleth-intra-muros.jpg", legende: "L'intra-muros vu depuis la pointe d'Aleth" },
+        { src: "photos/30-arche-saint-servan.jpg", legende: "Saint-Servan à marée basse, sous une arche du bord de mer" },
+        { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" }
+      ],
       voir: [
         { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec l'intra-muros, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
         { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée.", pos: [48.6340, -2.0262] },
@@ -91,7 +96,11 @@ window.ROADBOOK = {
       j: 5, ville: "Le Mont-Saint-Michel", theme: "Arriver quand les autres repartent", km: 50,
       pos: [48.6361, -1.5115],
       trace: [[48.6735, -1.8530], [48.6050, -1.7050], [48.6146, -1.5100], [48.6361, -1.5115]],
-      photo: { src: "photos/05-grande-rue-soir.jpg", legende: "La Grande Rue, le soir, quand la foule est repartie" },
+      photos: [
+        { src: "photos/05-grande-rue-soir.jpg", legende: "La Grande Rue, le soir, quand la foule est repartie" },
+        { src: "photos/09-mont-heure-bleue.jpg", legende: "Le Mont à l'heure bleue" },
+        { src: "photos/18-omelette-mere-poulard.jpg", legende: "L'omelette de la Mère Poulard : à photographier avant de la manger" }
+      ],
       voir: [
         { nom: "La route de la baie", txt: "De Cancale au Mont par la côte : Saint-Benoît-des-Ondes, les moulins et les chars à voile de Cherrueix, avec le Mont qui grossit à l'horizon.", pos: [48.6050, -1.7050] },
         { nom: "Le Mont au calme du soir", txt: "Arrive en fin de journée, quand les cars repartent. La Grande Rue se vide, les remparts sont à toi, et le Mont s'illumine.", pos: [48.6361, -1.5115] },
@@ -110,7 +119,11 @@ window.ROADBOOK = {
       j: 6, ville: "L'abbaye, puis Dinan", theme: "Le Mont au petit matin, Dinan le soir", km: 85,
       pos: [48.4545, -2.0470],
       trace: [[48.6146, -1.5100], [48.5700, -1.7620], [48.5505, -1.7585], [48.4545, -2.0470]],
-      photo: { src: "photos/11-vue-terrasse-passerelle.jpg", legende: "Depuis la terrasse de l'abbaye, au petit matin" },
+      photos: [
+        { src: "photos/11-vue-terrasse-passerelle.jpg", legende: "Depuis la terrasse de l'abbaye, au petit matin" },
+        { src: "photos/15-cloitre.jpg", legende: "Le cloître, presque pour nous seuls" },
+        { src: "photos/16-refectoire.jpg", legende: "Le réfectoire des moines" }
+      ],
       voir: [
         { nom: "L'abbaye à l'ouverture", txt: "Avec ton créneau réservé la veille, tu entres parmi les premiers : l'abbatiale, le cloître suspendu entre ciel et mer, le réfectoire et ses salles voûtées, presque pour toi seul.", pos: [48.6361, -1.5115] },
         { nom: "La terrasse de l'Ouest", txt: "La vue sur la baie et la passerelle au soleil du matin : la photo du voyage." },

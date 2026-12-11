@@ -40,7 +40,7 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 ## Règles
 - Ne jamais appeler le camping-car du lecteur « Léon ».
 - Encart vécu : titre de travail « Testé par Léon » (pas de prénoms).
-- Photos : légères, pas systématiques.
+- Photos : autant que Pat en a (plusieurs par jour possibles, défilement au doigt) ; certains jours n'en auront aucune.
 - Mention obligatoire partout où il y a des photos perso : « Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages. »
 
 ## Itinéraire v2 (après retour de Pat)
