@@ -75,7 +75,7 @@ window.ROADBOOK = {
       pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade, et on y dort facilement.",
       route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
       nuits: [
-        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres, et les rochers sculptés à deux pas. Grande aire (plus de 170 places d'après OpenStreetMap) avec eau, vidange et électricité, autour de 15 € la nuit.", pos: [48.6799, -1.9630], verif: true },
+        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres, et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m, et la ligne de bus 3 rejoint l'intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true },
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Rester une nuit de plus dans le plus beau camping de Saint-Malo, c'est aussi une option.", pos: [48.6361, -2.0283], verif: true }
       ],
       teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, y dormir est facile, et la plage est à moins de 200 mètres. Les rochers sculptés sont juste à côté.",

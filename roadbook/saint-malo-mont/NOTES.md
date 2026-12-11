@@ -70,7 +70,7 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Aussi trouvés : camping municipal Le Pont de l'Étang et camping Armor Bretagne (Pléhérel-Plage) ; sur le trajet, aire Yves Bodin à Ploubalay (70 places, services, ~12,36 €).
 - À faire valider par Pat.
 - Mont, aire (capture P4N de Pat) : parking P8 réservé aux camping-cars, Beauvoir (48.6086, -1.5082), 110 places, toute l'année, 25 €/24 h, entrée côté opposé, navette gratuite à 400 m toutes les 12 min, chiens non admis dans la navette. La fiche P4N mentionne une borne Urbaflux, mais Pat confirme : aucun service.
-- Rothéneuf = Aire des Îlots, av. de la Guimorais (48.6799, -1.9630), ancien camping municipal des Îlots ; OSM : 173 places, ~15 €, eau, vidange, électricité. À confirmer par Pat que c'est bien celle-là.
+- Rothéneuf = Aire des Îlots (confirmé par Pat, capture P4N) : ouverte toute l'année, tarif tout compris (emplacement, électricité, eau, vidange, wifi), plage 200 m, commerces 300 m, bus 3 vers l'intra-muros toutes les 30 min. Prix ~15 € (OSM, à vérifier).
 - Dol : AirePark (48.5467, -1.7581), 20 places, ~13,42 €, services.
 - Cancale : camping municipal du Grouin, Port-Mer (48.7049, -1.8465).
 - Dinan (Pat + capture P4N) : parking camping-car sous le viaduc (48.4542, -2.0381), idéal pour visiter (20 min à pied, rue du Jerzual = la plus pentue), aucun service, « pas terrible pour dormir ». 12 places ; payant en journée sur la zone pavée (1,80 €/h, 8 €/4 h), gratuit sur l'espace vert derrière ; toilettes + vidange eaux usées à 1 min vers le port ; bus 4 gratuit en face.
