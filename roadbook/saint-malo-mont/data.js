@@ -1,5 +1,5 @@
 /* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction ou revente interdites. */
-/* Contenu du roadbook. Champs facultatifs par jour : photos [{ src, legende }, …] (une ou plusieurs, ou aucune), teste (vécu « Testé par Léon »), leon (clin d'œil).
+/* Contenu du roadbook. Champs facultatifs par jour : photos [{ src, legende }, …] (une ou plusieurs, ou aucune), adresses [{ type, nom, txt, pos }], teste (vécu « Testé par Léon »), leon (clin d'œil).
    Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb35",
@@ -23,6 +23,11 @@ window.ROADBOOK = {
       ],
       pepite: "Le coucher de soleil depuis les remparts, côté Grand Bé. Et pour rentrer, la balade du bord de mer par Saint-Servan jusqu'à la Cité d'Aleth.",
       route: "Oublie l'intra-muros en camping-car : rues étroites, stationnement quasi impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied.",
+      adresses: [
+        { type: "Crêperie", nom: "Breizh Café", txt: "Pour nous, les galettes y sont extra.", pos: [48.6481, -2.0251] },
+        { type: "Crêperie", nom: "Chez Chantal", txt: "Plus classique, une petite crêperie de l'intra-muros : pour nous, un incontournable.", pos: [48.6486, -2.0266] },
+        { type: "Bar", nom: "Le Shamrock", txt: "Notre bar préféré à Saint-Malo, pour finir la journée intra-muros avant de rentrer à pied au camping.", pos: [48.6487, -2.0249] }
+      ],
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, à côté de la tour Solidor, avec la mer tout autour. On rejoint l'intra-muros à pied. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
         { type: "Aire", nom: "Aire de Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", verif: true },

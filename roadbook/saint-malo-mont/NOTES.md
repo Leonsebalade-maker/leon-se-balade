@@ -50,3 +50,8 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Navette : Compagnie Corsaire (compagniecorsaire.com), cale de Dinan ↔ promenade du Clair de Lune. Horaires non fournis : on renvoie au site.
 - Photo 27 : vue depuis le haut de la Cité d'Aleth (au-dessus du camping / cour du fort).
 - À Saint-Malo, on dit « intra-muros », jamais « ville close ».
+
+## Bonnes adresses de Pat (Saint-Malo intra-muros, positions OSM)
+- Breizh Café (rue de l'Orme) : galettes extra.
+- Chez Chantal (passage de la Lancette) : crêperie plus classique, incontournable.
+- Le Shamrock (rue Boursaint) : notre bar préféré.

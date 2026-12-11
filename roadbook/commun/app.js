@@ -99,6 +99,16 @@ function todayIndex() {
       <h2 class="section-title">Côté route</h2>
       <div class="note route"><p>🚐 ${esc(j.route)}</p></div>
 
+      ${j.adresses ? `<h2 class="section-title">Nos bonnes adresses</h2>
+      <div class="spots">${j.adresses.map(ad => `
+        <article class="spot adresse">
+          <span class="type">${esc(ad.type)}</span>
+          <h3>${esc(ad.nom)}</h3>
+          <p>${esc(ad.txt)}</p>
+          ${ad.pos ? `<a class="go" href="${gmaps(ad.pos)}" target="_blank" rel="noopener">📍 Y aller</a>` : ""}
+        </article>`).join("")}
+      </div>` : ""}
+
       <h2 class="section-title">Où dormir ce soir</h2>
       <div class="spots">${j.nuits.map(nu => `
         <article class="spot nuit">

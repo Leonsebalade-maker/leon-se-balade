@@ -75,8 +75,8 @@ a{color:inherit}
 .note p{margin:0}
 .note.pepite{background:var(--sand);color:var(--olive-d)}
 .note.route{background:#fff;border-left:4px solid var(--terra)}
-.nuit{display:grid;grid-template-columns:auto 1fr;gap:.2rem .7rem;align-items:start}
-.nuit .type{grid-row:span 3;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;
+.nuit,.adresse{display:grid;grid-template-columns:auto 1fr;gap:.2rem .7rem;align-items:start}
+.nuit .type,.adresse .type{grid-row:span 3;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;
   background:var(--cream-2);color:var(--olive);padding:.3rem .5rem;border-radius:8px;margin-top:.15rem}
 .verif{display:inline-block;font-size:.7rem;font-weight:700;color:var(--terra);margin-top:.3rem}
 .leon{margin:1.4rem 1rem 0;padding:1rem 1.1rem;border-radius:14px;background:var(--olive);color:var(--cream);display:flex;gap:.8rem;align-items:flex-start}
