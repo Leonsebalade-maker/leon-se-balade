@@ -1,7 +1,7 @@
 /* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. */
 (() => {
   const R = window.ROADBOOK;
-  const KEY = "rb44";
+  const KEY = R.id;
   const store = JSON.parse(localStorage.getItem(KEY) || "{}");
   store.done = store.done || {};
   const save = () => localStorage.setItem(KEY, JSON.stringify(store));
@@ -101,7 +101,9 @@
         </article>`).join("")}
       </div>
 
-      <div class="leon"><span>🚐</span><p><strong>Le clin d'œil</strong>${esc(j.leon)}</p></div>
+      ${j.teste ? `<div class="teste"><p><strong>🚐 Testé par Léon</strong>${esc(j.teste)}</p></div>` : ""}
+
+      ${j.leon ? `<div class="leon"><span>😉</span><p><strong>Le clin d'œil</strong>${esc(j.leon)}</p></div>` : ""}
 
       <button class="done-btn ${store.done[n] ? "is-done" : ""}" id="doneBtn">${store.done[n] ? "✓ Étape faite (annuler)" : "J'ai fait cette étape !"}</button>
 
@@ -129,7 +131,7 @@
     $("home").hidden = isDay;
     $("day").hidden = !isDay;
     $("back").hidden = !isDay;
-    $("topTitle").textContent = isDay ? `Jour ${m[1]} · ${R.titre}` : "Roadbook · Loire-Atlantique";
+    $("topTitle").textContent = isDay ? `Jour ${m[1]} · ${R.titre}` : "Roadbook · " + R.court;
     if (isDay) renderDay(+m[1]); else renderHome();
     window.scrollTo(0, 0);
   }

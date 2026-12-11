@@ -1,12 +1,12 @@
 // Garde le roadbook disponible hors connexion (dans le marais, le réseau fait la sieste).
-const VERSION = "rb44-v3";
-const SHELL = ["./", "index.html", "app.css", "app.js", "data.js", "lib/leaflet.js", "lib/leaflet.css",
+const VERSION = "rb44-v4";
+const SHELL = ["./", "index.html", "data.js", "../commun/app.css", "../commun/app.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "/Logo.PNG"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("rb44-") && n !== VERSION).map(n => caches.delete(n)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("rb44-") && n !== VERSION && n !== "rb44-tiles").map(n => caches.delete(n)))).then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);

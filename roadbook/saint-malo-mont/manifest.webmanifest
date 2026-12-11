@@ -1,0 +1,15 @@
+{
+  "name": "Roadbook Saint-Malo & Mont-Saint-Michel – Léon se balade",
+  "short_name": "Roadbook 35",
+  "description": "Saint-Malo, la Côte d'Émeraude et le Mont-Saint-Michel en 7 jours en camping-car : carte, étapes, nuits et routes à éviter, même sans réseau.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3e9",
+  "theme_color": "#343d30",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
