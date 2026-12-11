@@ -69,3 +69,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Plévenon : Aire de la Roche aux Cygrons (48.6558, -2.3280), eau + vidange, ~3,50 €.
 - Aussi trouvés : camping municipal Le Pont de l'Étang et camping Armor Bretagne (Pléhérel-Plage) ; sur le trajet, aire Yves Bodin à Ploubalay (70 places, services, ~12,36 €).
 - À faire valider par Pat.
+- Mont, aire (capture P4N de Pat) : parking P8 réservé aux camping-cars, Beauvoir (48.6086, -1.5082), 110 places, toute l'année, 25 €/24 h, entrée côté opposé, navette gratuite à 400 m toutes les 12 min, chiens non admis dans la navette. La fiche P4N mentionne une borne Urbaflux, mais Pat confirme : aucun service.

@@ -104,7 +104,7 @@ window.ROADBOOK = {
     {
       j: 5, ville: "Le Mont-Saint-Michel", theme: "Arriver quand les autres repartent", km: 50,
       pos: [48.6361, -1.5115],
-      trace: [[48.6735, -1.8530], [48.6050, -1.7050], [48.6146, -1.5100], [48.6361, -1.5115]],
+      trace: [[48.6735, -1.8530], [48.6050, -1.7050], [48.6086, -1.5082], [48.6361, -1.5115]],
       photos: [
         { src: "photos/05-grande-rue-soir.jpg", legende: "La Grande Rue, le soir, quand la foule est repartie" },
         { src: "photos/09-mont-heure-bleue.jpg", legende: "Le Mont à l'heure bleue" },
@@ -116,9 +116,9 @@ window.ROADBOOK = {
         { nom: "Dîner sur le Mont", txt: "La Mère Poulard est mythique : omelette battue et cuite au feu de bois depuis 1888. Prix relevés sur place : de 39 à 46 € l'omelette, et 99 € à la truffe. Pour l'expérience, oui ; pour le budget, accroche-toi ! Les crêperies de la Grande Rue sont une alternative plus douce." }
       ],
       pepite: "Réserve dès ce soir, en ligne, le premier créneau de visite de l'abbaye pour demain matin. C'est LE secret pour la visiter sans la foule.",
-      route: "Les véhicules s'arrêtent au grand parking du continent. Ensuite, navette gratuite « Le Passeur » ou environ 45 minutes à pied. ⚠️ Vérifie l'heure de la dernière navette du soir. Et ne t'aventure jamais seul dans la baie : marées très rapides et sables mouvants, uniquement avec un guide.",
+      route: "Les véhicules s'arrêtent au grand parking du continent. Depuis l'aire camping-car, l'arrêt de la navette gratuite « Le Passeur » est à 400 m, avec un départ environ toutes les 12 minutes ; sinon, compte environ 45 minutes à pied. ⚠️ Les chiens ne sont pas admis dans la navette, et vérifie l'heure de la dernière du soir. Et ne t'aventure jamais seul dans la baie : marées très rapides et sables mouvants, uniquement avec un guide.",
       nuits: [
-        { type: "Aire", nom: "Aire camping-car du grand parking", txt: "Une partie du parking du Mont est réservée aux camping-cars. Aucun service : ni eau, ni électricité, ni vidange. Arrive avec les réservoirs pleins et les cassettes vides !", pos: [48.6146, -1.5100] },
+        { type: "Aire", nom: "Parking P8, réservé aux camping-cars", txt: "Sur le grand parking du continent, à Beauvoir : 110 places, ouvert toute l'année, 25 € les 24 h. L'entrée se fait par le côté opposé, ne te laisse pas surprendre. Aucun service : ni eau, ni électricité, ni vidange. Arrive avec les réservoirs pleins et les cassettes vides !", pos: [48.6086, -1.5082] },
         { type: "Camping", nom: "Campings de Beauvoir et des environs", txt: "Plusieurs campings à quelques kilomètres, reliés au Mont à vélo.", verif: true }
       ],
       teste: "On arrive toujours en fin de journée, au moment où tout le monde repart. On monte presque seuls, on dîne sur place, et la Grande Rue déserte à la tombée de la nuit, c'est magique.",
@@ -127,7 +127,7 @@ window.ROADBOOK = {
     {
       j: 6, ville: "L'abbaye, puis Dinan", theme: "Le Mont au petit matin, Dinan le soir", km: 85,
       pos: [48.4545, -2.0470],
-      trace: [[48.6146, -1.5100], [48.5700, -1.7620], [48.5505, -1.7585], [48.4545, -2.0470]],
+      trace: [[48.6086, -1.5082], [48.5700, -1.7620], [48.5505, -1.7585], [48.4545, -2.0470]],
       photos: [
         { src: "photos/11-vue-terrasse-passerelle.jpg", legende: "Depuis la terrasse de l'abbaye, au petit matin" },
         { src: "photos/15-cloitre.jpg", legende: "Le cloître, presque pour nous seuls" },
