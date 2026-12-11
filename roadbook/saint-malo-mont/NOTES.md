@@ -73,3 +73,5 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Rothéneuf = Aire des Îlots, av. de la Guimorais (48.6799, -1.9630), ancien camping municipal des Îlots ; OSM : 173 places, ~15 €, eau, vidange, électricité. À confirmer par Pat que c'est bien celle-là.
 - Dol : AirePark (48.5467, -1.7581), 20 places, ~13,42 €, services.
 - Cancale : camping municipal du Grouin, Port-Mer (48.7049, -1.8465).
+- Dinan (Pat + capture P4N) : parking camping-car sous le viaduc (48.4542, -2.0381), idéal pour visiter (20 min à pied, rue du Jerzual = la plus pentue), aucun service, « pas terrible pour dormir ». 12 places ; payant en journée sur la zone pavée (1,80 €/h, 8 €/4 h), gratuit sur l'espace vert derrière ; toilettes + vidange eaux usées à 1 min vers le port ; bus 4 gratuit en face.
+- Conséquence : nuit du J6 à Dol (AirePark, avec services, utile après le Mont) ; Dinan visité le matin du J7 depuis ce parking.

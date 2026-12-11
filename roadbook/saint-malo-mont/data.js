@@ -7,7 +7,7 @@ window.ROADBOOK = {
   titre: "Côte d'Émeraude & Mont-Saint-Michel en 7 jours",
   sousTitre: "De la cité corsaire au Mont, par la baie",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
-  totalKm: 210,
+  totalKm: 230,
   intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan, Dinard et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller, et des pépites de gens du coin.",
   jours: [
     {
@@ -125,9 +125,9 @@ window.ROADBOOK = {
       leon: "Une omelette à 46 €, il vaut mieux la photographier avant de la manger. Au moins, la photo, elle, est gratuite."
     },
     {
-      j: 6, ville: "L'abbaye, puis Dinan", theme: "Le Mont au petit matin, Dinan le soir", km: 85,
-      pos: [48.4545, -2.0470],
-      trace: [[48.6086, -1.5082], [48.5700, -1.7620], [48.5505, -1.7585], [48.4545, -2.0470]],
+      j: 6, ville: "L'abbaye, puis Dol-de-Bretagne", theme: "Le Mont au petit matin", km: 30,
+      pos: [48.5505, -1.7585],
+      trace: [[48.6086, -1.5082], [48.5700, -1.7620], [48.5505, -1.7585]],
       photos: [
         { src: "photos/11-vue-terrasse-passerelle.jpg", legende: "Depuis la terrasse de l'abbaye, au petit matin" },
         { src: "photos/15-cloitre.jpg", legende: "Le cloître, presque pour nous seuls" },
@@ -137,29 +137,31 @@ window.ROADBOOK = {
         { nom: "L'abbaye à l'ouverture", txt: "Avec ton créneau réservé la veille, tu entres parmi les premiers : l'abbatiale, le cloître suspendu entre ciel et mer, le réfectoire et ses salles voûtées, presque pour toi seul.", pos: [48.6361, -1.5115] },
         { nom: "La terrasse de l'Ouest", txt: "La vue sur la baie et la passerelle au soleil du matin : la photo du voyage." },
         { nom: "Le Mont-Dol", txt: "Une butte de granit isolée au milieu des marais : vue à 360° sur la baie et le Mont que tu viens de quitter.", pos: [48.5700, -1.7620] },
-        { nom: "Dol-de-Bretagne", txt: "En passant : la cathédrale Saint-Samson et la Grande Rue aux maisons à piliers.", pos: [48.5505, -1.7585] },
-        { nom: "La vieille ville de Dinan", txt: "Maisons à colombages, remparts et place des Merciers : une des cités médiévales les mieux conservées de Bretagne. En fin de journée, les ruelles se vident.", pos: [48.4545, -2.0470] }
+        { nom: "Dol-de-Bretagne", txt: "La cathédrale Saint-Samson et la Grande Rue aux maisons à piliers.", pos: [48.5505, -1.7585] }
       ],
       pepite: "Redescends du Mont par le chemin des remparts plutôt que par la Grande Rue : moins de monde, et des points de vue à chaque tour.",
-      route: "En repartant, évite la route de la baie en milieu de journée l'été : ça roule au pas. Les routes intérieures vers Dol puis Dinan sont plus fluides. À Dinan, ne descends pas vers le port par les ruelles : gare-toi en haut ou sur les parkings du port.",
+      route: "En repartant, évite la route de la baie en milieu de journée l'été : ça roule au pas. Les routes intérieures vers Dol sont plus fluides.",
       nuits: [
-        { type: "Aire", nom: "Aire du viaduc de Dinan", txt: "Au pied du viaduc, au-dessus du port : la vieille ville et la rue du Jerzual se font à pied. Pas de services (ni eau, ni vidange, ni électricité), payante. Le tarif indiqué sur OpenStreetMap (30 €) paraît élevé : à contrôler.", pos: [48.4542, -2.0384], verif: true },
-        { type: "Aire", nom: "AirePark de Dol-de-Bretagne", txt: "Si tu préfères une journée plus courte : 20 places, eau, vidange et électricité, autour de 13 € d'après OpenStreetMap.", pos: [48.5467, -1.7581], verif: true }
+        { type: "Aire", nom: "AirePark de Dol-de-Bretagne", txt: "20 places, avec eau, vidange et électricité, autour de 13 € d'après OpenStreetMap. Après la nuit sans services du Mont, c'est le moment de refaire les pleins.", pos: [48.5467, -1.7581], verif: true }
       ],
       teste: "On avait réservé la veille le premier créneau, vers 8 h 30 : on était les premiers dans l'abbaye. Le cloître sans personne, ça n'a pas de prix.",
       leon: "Au XIXᵉ siècle, quand l'abbaye était une prison, les détenus montaient les vivres en marchant dans une grande roue. Toi, tu as la navette : aucune excuse pour rater l'ouverture."
     },
     {
-      j: 7, ville: "Dinan, Cap Fréhel & Fort La Latte", theme: "Le Jerzual, puis les falaises pour finir en beauté", km: 50,
+      j: 7, ville: "Dinan, Cap Fréhel & Fort La Latte", theme: "Le Jerzual, puis les falaises pour finir en beauté", km: 80,
       pos: [48.6840, -2.3170],
-      trace: [[48.4545, -2.0470], [48.6705, -2.2860], [48.6840, -2.3170]],
+      trace: [[48.5467, -1.7581], [48.4542, -2.0381], [48.6705, -2.2860], [48.6840, -2.3170]],
       voir: [
-        { nom: "La rue du Jerzual", txt: "Le matin à Dinan : la rue pavée qui dégringole jusqu'au port, bordée d'ateliers d'artisans. Ça descend tout seul… c'est la remontée qui se mérite !", pos: [48.4560, -2.0450] },
+        { nom: "La vieille ville de Dinan", txt: "Maisons à colombages, remparts et place des Merciers : une des cités médiévales les mieux conservées de Bretagne. Viens tôt, avant la foule.", pos: [48.4545, -2.0470] },
+        { nom: "La rue du Jerzual", txt: "La rue la plus pentue de Dinan, pavée qui dégringole jusqu'au port, bordée d'ateliers d'artisans. Ça descend tout seul… c'est la remontée qui se mérite !", pos: [48.4560, -2.0450] },
         { nom: "Fort La Latte", txt: "Un vrai château fort médiéval perché sur la falaise, avec son pont-levis. Visite payante.", pos: [48.6705, -2.2860] },
         { nom: "Le cap Fréhel", txt: "Des falaises de grès rose, la lande violette en fin d'été, le phare et les oiseaux marins. Le sentier entre le cap et le fort est inoubliable.", pos: [48.6840, -2.3170] }
       ],
       pepite: "Fais le sentier du cap au fort à pied, environ 1 h 30 aller : le fort qui apparaît au détour de la falaise, c'est une image de film.",
-      route: "La route du cap est étroite par endroits. Les parkings du cap Fréhel sont payants en saison (à vérifier). Pour rentrer à Saint-Malo, compte environ 45 km par le barrage de la Rance, l'usine marémotrice de 1966. Si tu as un jour de plus, la pointe du Décollé à Saint-Lunaire et Saint-Briac sont sur le chemin.",
+      route: "À Dinan, ne t'aventure pas dans les ruelles en camping-car : pose-le au parking sous le viaduc et monte à pied. Ensuite, la route du cap est étroite par endroits. Les parkings du cap Fréhel sont payants en saison (à vérifier). Pour rentrer à Saint-Malo, compte environ 45 km par le barrage de la Rance, l'usine marémotrice de 1966. Si tu as un jour de plus, la pointe du Décollé à Saint-Lunaire et Saint-Briac sont sur le chemin.",
+      adresses: [
+        { type: "Parking", nom: "Parking camping-car sous le viaduc de Dinan", txt: "Le parking idéal pour visiter Dinan : environ 20 minutes de marche jusqu'à la vieille ville, par la rue du Jerzual. 12 places, sans services, et pas terrible pour dormir. Payant en journée sur la zone pavée (horodateur, environ 1,80 € l'heure), gratuit sur l'espace vert derrière. Toilettes et vidange des eaux usées à une minute, vers le port. La ligne de bus 4, gratuite, monte au centre depuis l'arrêt d'en face.", pos: [48.4542, -2.0381] }
+      ],
       nuits: [
         { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "À Plévenon, le plus proche du cap : pour une dernière nuit au bout du monde.", pos: [48.6636, -2.3399], verif: true },
         { type: "Aire", nom: "Aire de Fréhel, la Ville Oie", txt: "À Pléhérel-Plage, environ 45 places, avec vidange et électricité. Payante, autour de 15 € d'après OpenStreetMap.", pos: [48.6506, -2.3533], verif: true },
