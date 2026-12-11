@@ -18,6 +18,7 @@ window.ROADBOOK = {
         { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la ville close, avec la mer d'un côté et les toits de granit de l'autre. Gratuit, et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
         { nom: "Le Fort National", txt: "Le fort de Vauban posé sur un rocher, accessible lui aussi à marée basse seulement.", pos: [48.6525, -2.0210] },
+        { nom: "La tour Solidor et la Cité d'Aleth", txt: "Juste au pied du camping : le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, puis le tour de la presqu'île à pied, avec vue sur la ville close, Dinard et la Rance. Les anciennes fortifications de la Seconde Guerre mondiale y abritent un mémorial.", pos: [48.6340, -2.0262] },
         { nom: "La piscine de Bon-Secours", txt: "Un bassin d'eau de mer au pied des remparts, avec son plongeoir : la baignade la plus photogénique de la ville, remplie à chaque marée.", pos: [48.6497, -2.0290] }
       ],
       pepite: "Le coucher de soleil depuis les remparts, côté Grand Bé. Et pour rentrer, la balade du bord de mer par Saint-Servan jusqu'à la Cité d'Aleth.",
@@ -31,22 +32,22 @@ window.ROADBOOK = {
       leon: "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
     },
     {
-      j: 2, ville: "Saint-Servan & Rothéneuf", theme: "La tour Solidor et les rochers de l'abbé", km: 10,
+      j: 2, ville: "Rothéneuf", theme: "Par la côte, jusqu'aux rochers de l'abbé", km: 10,
       pos: [48.6830, -1.9700],
       trace: [[48.6365, -2.0335], [48.6560, -2.0060], [48.6830, -1.9700]],
       voir: [
-        { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping.", pos: [48.6340, -2.0262] },
-        { nom: "La Cité d'Aleth", txt: "Le tour de la presqu'île à pied : la vue sur la ville close, Dinard et la Rance. Les vestiges de fortifications de la Seconde Guerre mondiale y abritent un mémorial.", pos: [48.6372, -2.0330] },
         { nom: "La plage du Sillon", txt: "La grande plage de Saint-Malo et ses brise-lames en bois, ces milliers de troncs plantés dans le sable pour casser les vagues.", pos: [48.6560, -2.0060] },
-        { nom: "Les rochers sculptés de Rothéneuf", txt: "À la fin du XIXᵉ siècle, l'abbé Fouré a taillé dans la falaise environ 300 personnages : la légende d'une famille de corsaires, face à la mer. Une curiosité unique que beaucoup de visiteurs ratent.", pos: [48.6830, -1.9700] }
+        { nom: "La pointe de la Varde", txt: "En longeant la côte vers l'est, une pointe sauvage avec vue sur toute la baie de Saint-Malo.", pos: [48.6740, -1.9850] },
+        { nom: "Les rochers sculptés de Rothéneuf", txt: "À la fin du XIXᵉ siècle, l'abbé Fouré a taillé dans la falaise environ 300 personnages : la légende d'une famille de corsaires, face à la mer. Une curiosité unique que beaucoup de visiteurs ratent.", pos: [48.6830, -1.9700] },
+        { nom: "Le havre de Rothéneuf", txt: "Une petite baie presque fermée : à marée basse, balade pieds nus garantie.", pos: [48.6790, -1.9620] }
       ],
-      pepite: "Le havre de Rothéneuf à marée basse : une petite baie presque fermée, idéale pour une balade pieds nus.",
-      route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied et garde le camping-car à l'écart.",
+      pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade, et on y dort facilement.",
+      route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
       nuits: [
-        { type: "Aire", nom: "Aire de Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, et à deux pas des rochers sculptés.", verif: true },
+        { type: "Aire", nom: "Aire de Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, et à deux pas des rochers sculptés.", verif: true },
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Rester une nuit de plus dans le plus beau camping de Saint-Malo, c'est aussi une option.", pos: [48.6365, -2.0335], verif: true }
       ],
-      teste: "L'aire de Rothéneuf, c'est un ancien camping municipal, et on l'adore. Le soir, on file voir les rochers sculptés à deux pas.",
+      teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, et y dormir est facile. Les rochers sculptés sont juste à côté.",
       leon: "300 personnages sculptés par un seul homme dans la falaise… et toi, tu te plains de devoir vider la cassette ?"
     },
     {
