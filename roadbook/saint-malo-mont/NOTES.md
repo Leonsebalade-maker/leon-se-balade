@@ -21,7 +21,11 @@ Infos fournies par Pat (Saint-Malo, c'est chez nous). Rien n'est encore rédigé
   omelettes de 39 € (Maraîchère) à 46 € (Fromagère), 99 € à la truffe (saison). Plats 25–39 €.
   Ton à adopter : « Pour l'expérience, oui ; pour le budget, accrochez-vous. »
 
-## Photos (dossier photos/, photos de Pat)
+## Photos de Pat
+- `photos/` : versions roadbook, petit « © Léon se balade » discret.
+- `photos-reseaux/` : versions Instagram/Facebook, logo sans fond (crème ou brun selon la photo).
+- Règle : chaque nouvelle photo perso reçoit les deux versions.
+
 Pépites pour l'appli : 05/06 Grande Rue déserte le soir (illustre parfaitement la stratégie du soir),
 09 Mont à l'heure bleue, 11 vue sur la passerelle depuis la terrasse, 15 cloître, 16 réfectoire, 18 omelette.
 La photo de la carte du restaurant n'est pas conservée (document du restaurant, sert juste pour les prix).
