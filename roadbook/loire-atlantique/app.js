@@ -74,6 +74,7 @@
           <p class="meta">${j.km ? "≈ " + j.km + " km de route" : "Journée sur place"}</p>
         </div>
       </section>
+      ${j.photo ? `<figure class="day-photo"><img src="${esc(j.photo.src)}" alt="${esc(j.photo.legende || j.ville)}" loading="lazy">${j.photo.legende ? `<figcaption>${esc(j.photo.legende)}</figcaption>` : ""}</figure>` : ""}
 
       <h2 class="section-title">À voir</h2>
       <div class="spots">${j.voir.map((v, i) => `

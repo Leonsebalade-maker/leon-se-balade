@@ -1,5 +1,5 @@
 /* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction ou revente interdites. */
-/* Contenu du roadbook. Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
+/* Contenu du roadbook. Photo facultative par jour : photo: { src: "photos/j3.jpg", legende: "..." }. Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   titre: "La Loire-Atlantique en 7 jours",
   sousTitre: "De Nantes à la Brière, par l'océan",

@@ -1,5 +1,5 @@
 // Garde le roadbook disponible hors connexion (dans le marais, le réseau fait la sieste).
-const VERSION = "rb44-v2";
+const VERSION = "rb44-v3";
 const SHELL = ["./", "index.html", "app.css", "app.js", "data.js", "lib/leaflet.js", "lib/leaflet.css",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "/Logo.PNG"];
 self.addEventListener("install", e => {

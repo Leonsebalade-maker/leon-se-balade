@@ -100,3 +100,8 @@ a{color:inherit}
 
 .foot{text-align:center;font-size:.8rem;color:var(--olive-l);padding:1.5rem 1rem calc(env(safe-area-inset-bottom) + 1.5rem)}
 .foot .small{font-size:.72rem}
+
+/* Photo facultative d'une étape (champ "photo" dans data.js) */
+.day-photo{margin:1rem 1rem 0}
+.day-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 6px 24px rgba(45,53,39,.12)}
+.day-photo figcaption{margin-top:.35rem;font-size:.8rem;color:var(--olive-l);font-style:italic;text-align:center}
