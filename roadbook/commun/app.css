@@ -37,7 +37,9 @@ a{color:inherit}
 .card{background:#fff;margin:1rem;padding:1rem 1.1rem;border-radius:16px;box-shadow:0 6px 24px rgba(45,53,39,.07)}
 .card h2{margin:0 0 .5rem;font:700 1.3rem var(--serif)}
 .start label{display:block;font-weight:700;margin-bottom:.4rem}
-.start input{width:100%;font:inherit;padding:.65rem .8rem;border:1px solid #d6d0c0;border-radius:12px;background:var(--cream);color:var(--olive-d)}
+.start input{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;min-height:2.9rem;text-align:left;font:inherit;padding:.65rem .8rem;border:1px solid #d6d0c0;border-radius:12px;background:var(--cream);color:var(--olive-d)}
+.start input::-webkit-date-and-time-value{text-align:left}
+.start input::-webkit-datetime-edit{padding:0}
 .hint{font-size:.82rem;color:var(--olive-l);margin:.5rem 0 0}
 .intro{margin:0 1.2rem 1rem;font-size:1.02rem}
 
