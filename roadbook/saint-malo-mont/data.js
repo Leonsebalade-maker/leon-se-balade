@@ -8,7 +8,7 @@ window.ROADBOOK = {
   sousTitre: "De la cité corsaire au Mont, par la baie",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
   totalKm: 230,
-  intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan, Dinard et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller, et des pépites de gens du coin.",
+  intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller, et des pépites de gens du coin.",
   jours: [
     {
       j: 1, ville: "Saint-Malo", theme: "L'intra-muros, à pied", km: 0,
