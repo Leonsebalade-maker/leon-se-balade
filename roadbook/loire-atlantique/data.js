@@ -3,7 +3,7 @@
 window.ROADBOOK = {
   titre: "La Loire-Atlantique en 7 jours",
   sousTitre: "De Nantes à la Brière, par l'océan",
-  gabarit: "Pensé pour un camping-car de 7,50 m (comme Léon)",
+  gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
   totalKm: 300,
   intro: "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
   jours: [
@@ -18,13 +18,13 @@ window.ROADBOOK = {
         { nom: "Trentemoult en Navibus", txt: "Le petit bateau-bus traverse la Loire avec un simple ticket de tram. De l'autre côté, un ancien village de pêcheurs aux maisons multicolores et des terrasses au bord de l'eau.", pos: [47.1955, -1.5767] }
       ],
       pepite: "Le soir, file au bout de l'île de Nantes, sur le quai des Antilles : les anneaux de Buren s'illuminent au-dessus de la Loire. Coucher de soleil gratuit garanti.",
-      route: "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Pose Léon au camping et prends le tram (ligne 2, arrêt à deux pas).",
+      route: "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
       nuits: [
         { type: "Camping", nom: "Camping de Nantes (Petit Port)", txt: "Le plus malin pour visiter la ville : tram direct pour le centre en 15 minutes.", pos: [47.2433, -1.5565] },
         { type: "Aire", nom: "Aires des communes voisines", txt: "Plusieurs communes de la périphérie (bords de l'Erdre, de la Sèvre) proposent des aires : à repérer selon ta saison.", verif: true },
         { type: "Accueil", nom: "France Passion / vigneron", txt: "Si tu as le guide France Passion, un domaine du vignoble au sud de Nantes t'avance déjà sur l'étape de demain.", verif: true }
       ],
-      leon: "Un éléphant de 12 mètres qui marche dans la rue… Pour une fois, ce n'est pas moi le plus gros du quartier !"
+      leon: "Un éléphant de 12 mètres qui se promène dans la rue… Pour une fois, ton camping-car ne sera pas le plus gros du quartier !"
     },
     {
       j: 2, ville: "Clisson", theme: "Un air d'Italie au pays du Muscadet", km: 35,
@@ -34,7 +34,7 @@ window.ROADBOOK = {
         { nom: "La cité de Clisson", txt: "Après les guerres de Vendée, la ville a été reconstruite à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
         { nom: "Le château de Clisson", txt: "Une forteresse médiévale en ruines spectaculaires, perchée sur la rivière.", pos: [47.0876, -1.2795] },
         { nom: "Le domaine de la Garenne Lemot", txt: "Un parc romantique avec villa et temple antique, gratuit, idéal pour la balade de l'après-midi.", pos: [47.0835, -1.2760] },
-        { nom: "Une cave du Muscadet", txt: "Le vignoble commence aux portes de Clisson : dégustation chez un vigneron (le « Clisson », cru communal du Muscadet, vaut le détour). Avec modération, c'est Léon qui conduit !" }
+        { nom: "Une cave du Muscadet", txt: "Le vignoble commence aux portes de Clisson : dégustation chez un vigneron (le « Clisson », cru communal du Muscadet, vaut le détour). Avec modération : il faut un conducteur pour la suite !" }
       ],
       pepite: "Le pont de la Vallée et les halles en bois du XVᵉ siècle : passe-y tôt le matin, quand la lumière glisse sur la Sèvre.",
       route: "Le centre historique est pentu et très étroit : on n'y entre pas en camping-car. Gare-toi en périphérie et termine à pied.",
@@ -43,7 +43,7 @@ window.ROADBOOK = {
         { type: "Accueil", nom: "Chez un vigneron (France Passion)", txt: "Plusieurs domaines du Muscadet accueillent les camping-cars : la nuit au milieu des vignes, avec dégustation.", verif: true },
         { type: "Camping", nom: "Camping municipal", txt: "Option tranquille au bord de la rivière.", verif: true }
       ],
-      leon: "Je me suis garé à l'extérieur et ils sont partis à pied. Moi, j'ai gardé les bouteilles. Personne ne m'a rien proposé."
+      leon: "Une soute de camping-car, c'est parfait pour ramener quelques bouteilles. Enfin… quelques. Pense quand même à garder de la place pour les courses."
     },
     {
       j: 3, ville: "Pornic", theme: "La Côte de Jade", km: 75,
@@ -61,7 +61,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Pornic", txt: "Pornic dispose d'emplacements pour camping-cars : vérifie les tarifs de la saison.", verif: true },
         { type: "Camping", nom: "Camping en bord de mer", txt: "Nombreux campings entre Pornic et La Plaine-sur-Mer : réserve en été.", verif: true }
       ],
-      leon: "Une pêcherie, c'est une cabane avec un grand filet. Moi, c'est une cabane avec quatre roues. Chacun son truc."
+      leon: "Une pêcherie, c'est une cabane avec un grand filet. Un camping-car, c'est une cabane avec quatre roues. Chacun son truc."
     },
     {
       j: 4, ville: "Saint-Nazaire", theme: "Le serpent, le pont et les paquebots", km: 35,
@@ -80,7 +80,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Saint-Nazaire", txt: "Pratique pour visiter la base et le port à pied.", verif: true },
         { type: "Camping", nom: "Camping à Pornichet / La Baule", txt: "Pour profiter de la grande plage le soir. Réserve en été.", verif: true }
       ],
-      leon: "3,3 km de pont avec du vent de travers : Jean-Mi a chanté pour se rassurer. Moi, j'ai serré les boulons."
+      leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure, et personne ne t'entend."
     },
     {
       j: 5, ville: "Guérande", theme: "L'or blanc des marais salants", km: 30,
@@ -99,7 +99,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire du Croisic", txt: "Pour la côte sauvage au lever du jour.", verif: true },
         { type: "Accueil", nom: "Chez un paludier (France Passion)", txt: "Quelques producteurs de sel accueillent les camping-cars : une nuit au milieu des marais, inoubliable.", verif: true }
       ],
-      leon: "Paludier, c'est un métier qui se fait au râteau et au soleil. Moi aussi, je fais du sel… sur mes bas de caisse après le bord de mer."
+      leon: "Paludier, c'est un métier qui se fait au râteau et au soleil. Ton camping-car, lui, ramènera aussi du sel… sur ses bas de caisse. Un petit rinçage au retour !"
     },
     {
       j: 6, ville: "La Brière", theme: "Chaumières et marais secret", km: 30,
@@ -118,7 +118,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Saint-Joachim / La Chapelle-des-Marais", txt: "Autres options autour du marais.", verif: true },
         { type: "Camping", nom: "Camping dans le Parc de Brière", txt: "Plusieurs petits campings nature : idéal pour une nuit sous les étoiles.", verif: true }
       ],
-      leon: "En Brière, même les maisons ont une coupe de cheveux en paille. J'ai demandé la même pour mon toit : refusé."
+      leon: "En Brière, même les maisons ont une coupe de cheveux en paille. Pour le toit du camping-car, on garde les panneaux solaires."
     },
     {
       j: 7, ville: "Retour à Nantes", theme: "Par l'estuaire et ses œuvres d'art", km: 75,
@@ -134,7 +134,7 @@ window.ROADBOOK = {
       nuits: [
         { type: "Camping", nom: "Camping de Nantes (Petit Port)", txt: "Pour une dernière soirée en ville avant le retour.", pos: [47.2433, -1.5565] }
       ],
-      leon: "Fin de la boucle. 300 km, sept jours et pas une seule rayure. Enfin… pas une seule que j'avouerai."
+      leon: "Fin de la boucle : 300 km, sept jours et des souvenirs plein la soute. La suite du voyage ? C'est toi qui l'écris."
     }
   ],
   avantDepart: [

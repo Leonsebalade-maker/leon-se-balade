@@ -84,7 +84,7 @@
         </article>`).join("")}
       </div>
 
-      <h2 class="section-title">La pépite de Léon</h2>
+      <h2 class="section-title">La pépite</h2>
       <div class="note pepite"><p>💎 ${esc(j.pepite)}</p></div>
 
       <h2 class="section-title">Côté route</h2>
@@ -100,7 +100,7 @@
         </article>`).join("")}
       </div>
 
-      <div class="leon"><span>🚐</span><p><strong>Le mot de Léon</strong>${esc(j.leon)}</p></div>
+      <div class="leon"><span>🚐</span><p><strong>Le clin d'œil</strong>${esc(j.leon)}</p></div>
 
       <button class="done-btn ${store.done[n] ? "is-done" : ""}" id="doneBtn">${store.done[n] ? "✓ Étape faite (annuler)" : "J'ai fait cette étape !"}</button>
 
