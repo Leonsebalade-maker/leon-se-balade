@@ -56,3 +56,7 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Chez Chantal (passage de la Lancette) : crêperie plus classique, incontournable.
 - Le Shamrock (rue Boursaint) : notre bar préféré.
 - Cancale (Pat) : les huîtres se mangent sur la cale.
+- Cancale, nuit (Pat) : l'aire officielle « rouge » de P4N, à l'entrée de Cancale, à 10 min à pied des quais et du centre, pratique.
+  Identifiée sur OSM : Aire de la Ville Ballet, rue des Français Libres (48.6695, -1.8657) ; eau gratuite, vidange, électricité payante, ~12 €, 50 places (tarif à vérifier).
+- Pointe du Grouin (Pat) : aire de stationnement à l'entrée de la route de la pointe.
+- Pas d'ostréiculteur préféré à Cancale.

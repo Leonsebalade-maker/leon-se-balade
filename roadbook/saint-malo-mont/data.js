@@ -91,9 +91,9 @@ window.ROADBOOK = {
         { nom: "Le sentier des douaniers (GR 34)", txt: "Entre Cancale et le Grouin, un des plus beaux tronçons du GR 34, avec des criques à chaque virage." }
       ],
       pepite: "Les parcs à huîtres à marée basse, vus d'en haut depuis le sentier : un damier qui s'étend jusqu'au Mont.",
-      route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : gare-toi dans la ville haute et descends à pied.",
+      route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : laisse le camping-car à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, une aire de stationnement attend à l'entrée de la route de la pointe : gare-toi là et finis à pied.",
       nuits: [
-        { type: "Aire", nom: "Aire de Cancale", txt: "Pratique pour profiter du port le soir.", verif: true },
+        { type: "Aire", nom: "Aire de la Ville Ballet", txt: "L'aire officielle, à l'entrée de Cancale en arrivant de Saint-Malo : pratique, à 10 minutes à pied des quais et du centre. Eau, vidange et électricité. Payante (environ 12 € la nuit d'après OpenStreetMap). C'est l'endroit idéal pour faire le plein et vider les cassettes avant le Mont, où il n'y a aucun service.", pos: [48.6695, -1.8657], verif: true },
         { type: "Camping", nom: "Camping près de la pointe du Grouin", txt: "Pour se réveiller face au large.", verif: true }
       ],
       leon: "La douzaine d'huîtres sur la cale, c'est le seul endroit où l'on a le droit de jeter ses déchets par terre. Profites-en, ça ne durera pas."
