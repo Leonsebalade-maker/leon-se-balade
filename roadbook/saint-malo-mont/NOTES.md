@@ -60,3 +60,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
   Identifiée sur OSM : Aire de la Ville Ballet, rue des Français Libres (48.6695, -1.8657) ; eau gratuite, vidange, électricité payante, ~12 €, 50 places (tarif à vérifier).
 - Pointe du Grouin (Pat, capture P4N) : 23 av. de la Côte d'Émeraude, Port-Mer (48.7047, -1.8497). Stationnement de jour face au camping, sans limite de hauteur, interdit 22 h–7 h ; vidange possible, eau payante au camping.
 - Pas d'ostréiculteur préféré à Cancale.
+- Toujours dire « la pointe du Grouin », jamais « le Grouin ».

@@ -88,12 +88,12 @@ window.ROADBOOK = {
       voir: [
         { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie, et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
         { nom: "La pointe du Grouin", txt: "Le bout de la Côte d'Émeraude : falaises, île des Landes juste en face, et par temps clair, le Mont-Saint-Michel au loin.", pos: [48.7095, -1.8425] },
-        { nom: "Le sentier des douaniers (GR 34)", txt: "Entre Cancale et le Grouin, un des plus beaux tronçons du GR 34, avec des criques à chaque virage." }
+        { nom: "Le sentier des douaniers (GR 34)", txt: "Entre Cancale et la pointe du Grouin, un des plus beaux tronçons du GR 34, avec des criques à chaque virage." }
       ],
       pepite: "Les parcs à huîtres à marée basse, vus d'en haut depuis le sentier : un damier qui s'étend jusqu'au Mont.",
       route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : laisse le camping-car à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, gare-toi au parking de Port-Mer, à l'entrée de la route de la pointe, et finis à pied.",
       adresses: [
-        { type: "Parking", nom: "Parking de Port-Mer, route du Grouin", txt: "Face au camping, à l'entrée de la route de la pointe : stationnement en journée, sans limite de hauteur. ⚠️ Interdit la nuit, de 22 h à 7 h. On peut y vider ses eaux usées et ses cassettes, mais le plein d'eau se paie au camping.", pos: [48.7047, -1.8497] }
+        { type: "Parking", nom: "Parking de Port-Mer, route de la pointe du Grouin", txt: "Face au camping, à l'entrée de la route de la pointe : stationnement en journée, sans limite de hauteur. ⚠️ Interdit la nuit, de 22 h à 7 h. On peut y vider ses eaux usées et ses cassettes, mais le plein d'eau se paie au camping.", pos: [48.7047, -1.8497] }
       ],
       nuits: [
         { type: "Aire", nom: "Aire de la Ville Ballet", txt: "L'aire officielle, à l'entrée de Cancale en arrivant de Saint-Malo : pratique, à 10 minutes à pied des quais et du centre. Eau, vidange et électricité. Payante (environ 12 € la nuit d'après OpenStreetMap). C'est l'endroit idéal pour faire le plein et vider les cassettes avant le Mont, où il n'y a aucun service.", pos: [48.6695, -1.8657], verif: true },
