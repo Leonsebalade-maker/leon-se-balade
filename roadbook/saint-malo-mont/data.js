@@ -153,7 +153,7 @@ window.ROADBOOK = {
       trace: [[48.5467, -1.7581], [48.4542, -2.0381], [48.6705, -2.2860], [48.6840, -2.3170]],
       voir: [
         { nom: "La vieille ville de Dinan", txt: "Maisons à colombages, remparts et place des Merciers : une des cités médiévales les mieux conservées de Bretagne. Viens tôt, avant la foule.", pos: [48.4545, -2.0470] },
-        { nom: "La rue du Jerzual", txt: "La rue la plus pentue de Dinan, pavée qui dégringole jusqu'au port, bordée d'ateliers d'artisans. Ça descend tout seul… c'est la remontée qui se mérite !", pos: [48.4560, -2.0450] },
+        { nom: "La rue du Jerzual", txt: "La rue la plus pentue de Dinan : tout en pavés, elle dégringole jusqu'au port entre les ateliers d'artisans. Ça descend tout seul… c'est la remontée qui se mérite !", pos: [48.4560, -2.0450] },
         { nom: "Fort La Latte", txt: "Un vrai château fort médiéval perché sur la falaise, avec son pont-levis. Visite payante.", pos: [48.6705, -2.2860] },
         { nom: "Le cap Fréhel", txt: "Des falaises de grès rose, la lande violette en fin d'été, le phare et les oiseaux marins. Le sentier entre le cap et le fort est inoubliable.", pos: [48.6840, -2.3170] }
       ],
