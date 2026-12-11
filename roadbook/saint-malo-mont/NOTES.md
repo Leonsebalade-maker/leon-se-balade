@@ -30,9 +30,9 @@ Pépites pour l'appli : 05/06 Grande Rue déserte le soir (illustre parfaitement
 09 Mont à l'heure bleue, 11 vue sur la passerelle depuis la terrasse, 15 cloître, 16 réfectoire, 18 omelette.
 La photo de la carte du restaurant n'est pas conservée (document du restaurant, sert juste pour les prix).
 
-Saint-Malo & Cité d'Aleth (20 à 34) : vues sur la ville close depuis la pointe d'Aleth (départ Route du Rhum),
+Saint-Malo & Cité d'Aleth (20 à 34) : vues sur l'intra-muros depuis la pointe d'Aleth (départ Route du Rhum),
 port de nuit, tour Solidor de nuit (24, choisie pour le jour 2) et de jour (31), ruines d'Aleth, Saint-Servan à marée basse,
-arche sur Saint-Servan (30), porte du fort / mémorial (32), porte de la ville close le soir (33, choisie pour le jour 1), village Route du Rhum (25, 34).
+arche sur Saint-Servan (30), porte du fort / mémorial (32), porte de l'intra-muros le soir (33, choisie pour le jour 1), village Route du Rhum (25, 34).
 La 22 montre un doigt au bord du cadre : à recadrer avant publication.
 Vidéo (départ Route du Rhum depuis Aleth) : version réseaux avec logo fournie à Pat, non stockée dans le dépôt (trop lourde).
 Script des deux filigranes : `roadbook/outils/filigrane.py`.
@@ -44,7 +44,8 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Mention obligatoire partout où il y a des photos perso : « Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages. »
 
 ## Itinéraire v2 (après retour de Pat)
-- 2 jours à Saint-Malo, indispensables selon Pat : J1 ville close, J2 Cité d'Aleth + Dinard par la navette maritime (aller-retour depuis Saint-Malo), 2 nuits à Aleth.
+- 2 jours à Saint-Malo, indispensables selon Pat : J1 intra-muros, J2 Cité d'Aleth + Dinard par la navette maritime (aller-retour depuis Saint-Malo), 2 nuits à Aleth.
 - Dinan passe au soir du J6 (après l'abbaye) et au matin du J7, avant Fort La Latte et Fréhel.
 - Saint-Lunaire / Saint-Briac deviennent une option « jour de plus ».
 - À vérifier : saison, horaires, tarifs et dernier retour de la navette Saint-Malo – Dinard.
+- À Saint-Malo, on dit « intra-muros », jamais « ville close ».

@@ -11,18 +11,18 @@ window.ROADBOOK = {
   intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan, Dinard et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller, et des pépites de gens du coin.",
   jours: [
     {
-      j: 1, ville: "Saint-Malo", theme: "La ville close, à pied", km: 0,
+      j: 1, ville: "Saint-Malo", theme: "L'intra-muros, à pied", km: 0,
       pos: [48.6490, -2.0245],
       trace: [[48.6361, -2.0283], [48.6490, -2.0245]],
-      photo: { src: "photos/33-porte-ville-close-soir.jpg", legende: "Une porte de la ville close, le soir" },
+      photo: { src: "photos/33-porte-intra-muros-soir.jpg", legende: "Une porte de l'intra-muros, le soir" },
       voir: [
-        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la ville close, avec la mer d'un côté et les toits de granit de l'autre. Gratuit, et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
+        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de l'intra-muros, avec la mer d'un côté et les toits de granit de l'autre. Gratuit, et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
         { nom: "Le Fort National", txt: "Le fort de Vauban posé sur un rocher, accessible lui aussi à marée basse seulement.", pos: [48.6525, -2.0210] },
         { nom: "La piscine de Bon-Secours", txt: "Un bassin d'eau de mer au pied des remparts, avec son plongeoir : la baignade la plus photogénique de la ville, remplie à chaque marée.", pos: [48.6497, -2.0290] }
       ],
       pepite: "Le coucher de soleil depuis les remparts, côté Grand Bé. Et pour rentrer, la balade du bord de mer par Saint-Servan jusqu'à la Cité d'Aleth.",
-      route: "Oublie la ville close en camping-car : rues étroites, stationnement quasi impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied.",
+      route: "Oublie l'intra-muros en camping-car : rues étroites, stationnement quasi impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied.",
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, à côté de la tour Solidor, avec la mer tout autour. On rejoint l'intra-muros à pied. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
         { type: "Aire", nom: "Aire de Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", verif: true },
@@ -37,18 +37,18 @@ window.ROADBOOK = {
       trace: [[48.6361, -2.0283], [48.6465, -2.0255], [48.6330, -2.0570]],
       photo: { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
       voir: [
-        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec la ville close, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
+        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec l'intra-muros, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
         { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée.", pos: [48.6340, -2.0262] },
         { nom: "Saint-Servan", txt: "L'anse Solidor et le port Saint-Père à marée basse, avec l'église Sainte-Croix en toile de fond : le Saint-Malo des habitants, loin de la foule.", pos: [48.6365, -2.0230] },
         { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu traverses comme un piéton : ni bouchons, ni stationnement. Service saisonnier, horaires et tarifs à vérifier avant de partir.", pos: [48.6465, -2.0255] },
         { nom: "La promenade du Clair de Lune", txt: "À Dinard, le bord de mer entre villas Belle Époque et jardins, face à Saint-Malo. Puis la plage de l'Écluse et la pointe du Moulinet.", pos: [48.6330, -2.0570] }
       ],
-      pepite: "Depuis Dinard, regarde Saint-Malo de l'autre côté de l'eau : c'est le point de vue qu'on n'a pas quand on y est. Et le retour en bateau, ville close droit devant, vaut à lui seul la traversée.",
+      pepite: "Depuis Dinard, regarde Saint-Malo de l'autre côté de l'eau : c'est le point de vue qu'on n'a pas quand on y est. Et le retour en bateau, intra-muros droit devant, vaut à lui seul la traversée.",
       route: "Le camping-car ne bouge pas aujourd'hui. Pour la navette, compte une petite demi-heure à pied du camping jusqu'à l'embarcadère, par le bord de mer. ⚠️ Repère l'heure du dernier bateau retour.",
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Deuxième nuit au même endroit : on ne s'en lasse pas.", pos: [48.6361, -2.0283], verif: true }
       ],
-      teste: "Pour nous, deux jours à Saint-Malo sont indispensables : un pour la ville close, un pour la Cité d'Aleth et Dinard avec la navette, qui fait l'aller-retour depuis Saint-Malo.",
+      teste: "Pour nous, deux jours à Saint-Malo sont indispensables : un pour l'intra-muros, un pour la Cité d'Aleth et Dinard avec la navette, qui fait l'aller-retour depuis Saint-Malo.",
       leon: "Dinard en dix minutes de bateau, sans chercher de place pour se garer : le seul trajet de la semaine où le camping-car fait la grasse matinée."
     },
     {
