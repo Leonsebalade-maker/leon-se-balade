@@ -6,7 +6,7 @@ Infos fournies par Pat (Saint-Malo, c'est chez nous). Rien n'est encore rédigé
 - **Nuit n°1 (coup de cœur absolu)** : camping de la Cité d'Aleth, tout en haut de la presqu'île, à côté de la tour Solidor.
   Ville et intra-muros à pied, sans reprendre le camping-car. Notre camp de base à chaque départ de la Route du Rhum
   (réserver très tôt cette semaine-là).
-- **Nuit n°2** : aire de Rothéneuf, ancien camping municipal, très agréable.
+- **Nuit n°2** : aire de Rothéneuf, ancien camping municipal, très agréable, facile pour dormir. Mer et plage à moins de 200 m. Pointe de la Varde validée par Pat.
   Juste à côté : les rochers sculptés de Rothéneuf (abbé Adolphe-Julien Fouré, fin XIXᵉ, ~300 personnages dans le granit).
 - **Dépannage** : l'aire « pratique » de Saint-Malo, souvent peu propre (à présenter honnêtement).
 

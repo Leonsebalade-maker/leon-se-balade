@@ -44,10 +44,10 @@ window.ROADBOOK = {
       pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade, et on y dort facilement.",
       route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
       nuits: [
-        { type: "Aire", nom: "Aire de Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, et à deux pas des rochers sculptés.", verif: true },
+        { type: "Aire", nom: "Aire de Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres, et les rochers sculptés à deux pas.", verif: true },
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Rester une nuit de plus dans le plus beau camping de Saint-Malo, c'est aussi une option.", pos: [48.6365, -2.0335], verif: true }
       ],
-      teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, et y dormir est facile. Les rochers sculptés sont juste à côté.",
+      teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, y dormir est facile, et la plage est à moins de 200 mètres. Les rochers sculptés sont juste à côté.",
       leon: "300 personnages sculptés par un seul homme dans la falaise… et toi, tu te plains de devoir vider la cassette ?"
     },
     {
