@@ -34,3 +34,4 @@ La photo de la carte du restaurant n'est pas conservée (document du restaurant,
 - Ne jamais appeler le camping-car du lecteur « Léon ».
 - Encart vécu : titre de travail « Testé par Léon » (pas de prénoms).
 - Photos : légères, pas systématiques.
+- Mention obligatoire partout où il y a des photos perso : « Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages. »
