@@ -91,7 +91,10 @@ window.ROADBOOK = {
         { nom: "Le sentier des douaniers (GR 34)", txt: "Entre Cancale et le Grouin, un des plus beaux tronçons du GR 34, avec des criques à chaque virage." }
       ],
       pepite: "Les parcs à huîtres à marée basse, vus d'en haut depuis le sentier : un damier qui s'étend jusqu'au Mont.",
-      route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : laisse le camping-car à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, une aire de stationnement attend à l'entrée de la route de la pointe : gare-toi là et finis à pied.",
+      route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : laisse le camping-car à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, gare-toi au parking de Port-Mer, à l'entrée de la route de la pointe, et finis à pied.",
+      adresses: [
+        { type: "Parking", nom: "Parking de Port-Mer, route du Grouin", txt: "Face au camping, à l'entrée de la route de la pointe : stationnement en journée, sans limite de hauteur. ⚠️ Interdit la nuit, de 22 h à 7 h. On peut y vider ses eaux usées et ses cassettes, mais le plein d'eau se paie au camping.", pos: [48.7047, -1.8497] }
+      ],
       nuits: [
         { type: "Aire", nom: "Aire de la Ville Ballet", txt: "L'aire officielle, à l'entrée de Cancale en arrivant de Saint-Malo : pratique, à 10 minutes à pied des quais et du centre. Eau, vidange et électricité. Payante (environ 12 € la nuit d'après OpenStreetMap). C'est l'endroit idéal pour faire le plein et vider les cassettes avant le Mont, où il n'y a aucun service.", pos: [48.6695, -1.8657], verif: true },
         { type: "Camping", nom: "Camping près de la pointe du Grouin", txt: "Pour se réveiller face au large.", verif: true }
