@@ -143,7 +143,7 @@ window.ROADBOOK = {
       pepite: "Redescends du Mont par le chemin des remparts plutôt que par la Grande Rue : moins de monde, et des points de vue à chaque tour.",
       route: "En repartant, évite la route de la baie en milieu de journée l'été : ça roule au pas. Les routes intérieures vers Dol puis Dinan sont plus fluides. À Dinan, ne descends pas vers le port par les ruelles : gare-toi en haut ou sur les parkings du port.",
       nuits: [
-        { type: "Aire", nom: "Aire de Dinan", txt: "Pour profiter de la vieille ville le soir et tôt le matin.", verif: true },
+        { type: "Aire", nom: "Aire du viaduc de Dinan", txt: "Au pied du viaduc, au-dessus du port : la vieille ville et la rue du Jerzual se font à pied. Pas de services (ni eau, ni vidange, ni électricité), payante. Le tarif indiqué sur OpenStreetMap (30 €) paraît élevé : à contrôler.", pos: [48.4542, -2.0384], verif: true },
         { type: "Aire", nom: "Aire de Dol-de-Bretagne", txt: "Si tu préfères une journée plus courte.", verif: true }
       ],
       teste: "On avait réservé la veille le premier créneau, vers 8 h 30 : on était les premiers dans l'abbaye. Le cloître sans personne, ça n'a pas de prix.",
@@ -161,7 +161,9 @@ window.ROADBOOK = {
       pepite: "Fais le sentier du cap au fort à pied, environ 1 h 30 aller : le fort qui apparaît au détour de la falaise, c'est une image de film.",
       route: "La route du cap est étroite par endroits. Les parkings du cap Fréhel sont payants en saison (à vérifier). Pour rentrer à Saint-Malo, compte environ 45 km par le barrage de la Rance, l'usine marémotrice de 1966. Si tu as un jour de plus, la pointe du Décollé à Saint-Lunaire et Saint-Briac sont sur le chemin.",
       nuits: [
-        { type: "Camping", nom: "Campings de Fréhel et Plévenon", txt: "Pour une dernière nuit au bout du monde.", verif: true },
+        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "À Plévenon, le plus proche du cap : pour une dernière nuit au bout du monde.", pos: [48.6636, -2.3399], verif: true },
+        { type: "Aire", nom: "Aire de Fréhel, la Ville Oie", txt: "À Pléhérel-Plage, environ 45 places, avec vidange et électricité. Payante, autour de 15 € d'après OpenStreetMap.", pos: [48.6506, -2.3533], verif: true },
+        { type: "Aire", nom: "Aire de la Roche aux Cygrons", txt: "À Plévenon, sur la route du cap : eau et vidange, environ 3,50 € d'après OpenStreetMap. Pratique pour refaire le plein.", pos: [48.6558, -2.3280], verif: true },
         { type: "Camping", nom: "Retour à la Cité d'Aleth", txt: "Pour boucler la boucle là où tout a commencé.", pos: [48.6361, -2.0283], verif: true }
       ],
       leon: "Sept jours, des marées, un bateau, une omelette hors de prix et des milliers de photos. Le plus dur, maintenant, c'est de choisir laquelle mettre en fond d'écran."

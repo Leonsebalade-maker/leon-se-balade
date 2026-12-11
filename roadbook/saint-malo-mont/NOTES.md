@@ -61,3 +61,11 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Pointe du Grouin (Pat, capture P4N) : 23 av. de la Côte d'Émeraude, Port-Mer (48.7047, -1.8497). Stationnement de jour face au camping, sans limite de hauteur, interdit 22 h–7 h ; vidange possible, eau payante au camping.
 - Pas d'ostréiculteur préféré à Cancale.
 - Toujours dire « la pointe du Grouin », jamais « le Grouin ».
+
+## Nuits Dinan / Fréhel (OpenStreetMap via Nominatim, 11/12/2026 ; Overpass injoignable)
+- Dinan : Aire du viaduc (48.4542, -2.0384), 30 places, aucun service, payante, OSM dit 30 € (suspect, à vérifier).
+- Fréhel : Camping municipal du Cap Fréhel, Plévenon (48.6636, -2.3399).
+- Fréhel : Aire de la Ville Oie, Pléhérel-Plage (48.6506, -2.3533), 45 places, vidange + électricité, ~15,60 €.
+- Plévenon : Aire de la Roche aux Cygrons (48.6558, -2.3280), eau + vidange, ~3,50 €.
+- Aussi trouvés : camping municipal Le Pont de l'Étang et camping Armor Bretagne (Pléhérel-Plage) ; sur le trajet, aire Yves Bodin à Ploubalay (70 places, services, ~12,36 €).
+- À faire valider par Pat.
