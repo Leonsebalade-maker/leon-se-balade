@@ -11,7 +11,7 @@ Infos fournies par Pat (Saint-Malo, c'est chez nous). Rien n'est encore rédigé
 - **Dépannage** : l'aire « pratique » de Saint-Malo, souvent peu propre (à présenter honnêtement).
 
 ## Mont-Saint-Michel
-- **Nuit** : partie du grand parking transformée en aire camping-car. Électricité : oui (sûr). Eau : à vérifier.
+- **Nuit** : partie du grand parking transformée en aire camping-car. **Sans aucun service** : ni eau, ni électricité, ni vidange (rectifié par Pat).
 - **Stratégie** : arriver en fin de journée, monter au Mont quand la foule repart, resto sur place le soir.
 - **Abbaye** (pas « cathédrale ») : réserver en ligne **la veille** le premier créneau (vers 8 h 30 chez nous, on était les premiers).
   Horaires à vérifier.

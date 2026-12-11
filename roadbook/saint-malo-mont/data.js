@@ -79,7 +79,7 @@ window.ROADBOOK = {
       pepite: "Réserve dès ce soir, en ligne, le premier créneau de visite de l'abbaye pour demain matin. C'est LE secret pour la visiter sans la foule.",
       route: "Les véhicules s'arrêtent au grand parking du continent. Ensuite, navette gratuite « Le Passeur » ou environ 45 minutes à pied. ⚠️ Vérifie l'heure de la dernière navette du soir. Et ne t'aventure jamais seul dans la baie : marées très rapides et sables mouvants, uniquement avec un guide.",
       nuits: [
-        { type: "Aire", nom: "Aire camping-car du grand parking", txt: "Une partie du parking du Mont est réservée aux camping-cars, avec électricité. Pour l'eau, vérifie sur place.", pos: [48.6146, -1.5100], verif: true },
+        { type: "Aire", nom: "Aire camping-car du grand parking", txt: "Une partie du parking du Mont est réservée aux camping-cars. Aucun service : ni eau, ni électricité, ni vidange. Arrive avec les réservoirs pleins et les cassettes vides !", pos: [48.6146, -1.5100] },
         { type: "Camping", nom: "Campings de Beauvoir et des environs", txt: "Plusieurs campings à quelques kilomètres, reliés au Mont à vélo.", verif: true }
       ],
       teste: "On arrive toujours en fin de journée, au moment où tout le monde repart. On monte presque seuls, on dîne sur place, et la Grande Rue déserte à la tombée de la nuit, c'est magique.",
@@ -145,7 +145,7 @@ window.ROADBOOK = {
   avantDepart: [
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
     "Réserve le camping de la Cité d'Aleth tôt en été. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
-    "Mont-Saint-Michel : réserve l'abbaye la veille, en ligne, pour le premier créneau, et vérifie les horaires des navettes.",
+    "Mont-Saint-Michel : l'aire du parking est sans aucun service, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye la veille, en ligne, pour le premier créneau, et vérifie les horaires des navettes.",
     "Les nuits marquées « à vérifier » : contrôle tarifs et ouvertures sur Park4Night ou CamperContact avant de partir."
   ]
 };
