@@ -14,6 +14,7 @@ window.ROADBOOK = {
       j: 1, ville: "Saint-Malo", theme: "La cité corsaire, à pied", km: 0,
       pos: [48.6490, -2.0245],
       trace: [[48.6365, -2.0335], [48.6490, -2.0245]],
+      photo: { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
       voir: [
         { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la ville close, avec la mer d'un côté et les toits de granit de l'autre. Gratuit, et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },

@@ -30,6 +30,13 @@ Pépites pour l'appli : 05/06 Grande Rue déserte le soir (illustre parfaitement
 09 Mont à l'heure bleue, 11 vue sur la passerelle depuis la terrasse, 15 cloître, 16 réfectoire, 18 omelette.
 La photo de la carte du restaurant n'est pas conservée (document du restaurant, sert juste pour les prix).
 
+Saint-Malo & Cité d'Aleth (20 à 34) : vues sur la ville close depuis la pointe d'Aleth (départ Route du Rhum),
+port de nuit, tour Solidor de nuit (24, choisie pour le jour 1) et de jour (31), ruines d'Aleth, Saint-Servan à marée basse,
+arche sur Saint-Servan (30), porte du fort / mémorial (32), porte de la ville close le soir (33), village Route du Rhum (25, 34).
+La 22 montre un doigt au bord du cadre : à recadrer avant publication.
+Vidéo (départ Route du Rhum depuis Aleth) : version réseaux avec logo fournie à Pat, non stockée dans le dépôt (trop lourde).
+Script des deux filigranes : `roadbook/outils/filigrane.py`.
+
 ## Règles
 - Ne jamais appeler le camping-car du lecteur « Léon ».
 - Encart vécu : titre de travail « Testé par Léon » (pas de prénoms).
