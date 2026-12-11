@@ -77,3 +77,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Conséquence : nuit du J6 à Dol (AirePark, avec services, utile après le Mont) ; Dinan visité le matin du J7 depuis ce parking.
 - Plan B Saint-Malo (Pat + capture P4N) : aire de l'hippodrome (souvent peu propre) et, en face, parking Paul Féval, rue Paul Féval (48.6437, -1.9931) : jour et nuit, ~100 places, 7,50 €/24 h camping-car, toilettes, bus gratuit à 100 m vers l'intra-muros (5 pers. avec le ticket), fermé du 18 octobre au 1er novembre.
 - Cap Fréhel (Pat + capture P4N) : parking de jour uniquement (8 h–22 h), payant jusqu'à 20 h (5 €/3 h), toilettes, pas de services. Pat n'a pas eu le droit d'y dormir.
+- Camping du Cap Fréhel (capture P4N) : ouvert en saison jusqu'au 15 septembre, sans réservation ; réception juin/sept. 9 h–12 h et 16 h–19 h, juillet-août 8 h–20 h 30 ; vidange, électricité, wifi, pain, douches, chiens.

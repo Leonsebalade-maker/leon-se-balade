@@ -164,7 +164,7 @@ window.ROADBOOK = {
         { type: "Parking", nom: "Parking camping-car sous le viaduc de Dinan", txt: "Le parking idéal pour visiter Dinan : environ 20 minutes de marche jusqu'à la vieille ville, par la rue du Jerzual. 12 places, sans services, et pas terrible pour dormir. Payant en journée sur la zone pavée (horodateur, environ 1,80 € l'heure), gratuit sur l'espace vert derrière. Toilettes et vidange des eaux usées à une minute, vers le port. La ligne de bus 4, gratuite, monte au centre depuis l'arrêt d'en face.", pos: [48.4542, -2.0381] }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "À Plévenon, le plus proche du cap : pour une dernière nuit au bout du monde.", pos: [48.6636, -2.3399], verif: true },
+        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "À Plévenon, le plus proche du cap : pour une dernière nuit au bout du monde. Ouvert en saison, jusqu'au 15 septembre. Pas de réservation : arrive tôt, la réception ferme vers 19 h en juin et septembre, vers 20 h 30 en juillet-août. Vidange, électricité, douches, wifi et pain le matin.", pos: [48.6636, -2.3399], verif: true },
         { type: "Aire", nom: "Aire de Fréhel, la Ville Oie", txt: "À Pléhérel-Plage, environ 45 places, avec vidange et électricité. Payante, autour de 15 € d'après OpenStreetMap.", pos: [48.6506, -2.3533], verif: true },
         { type: "Aire", nom: "Aire de la Roche aux Cygrons", txt: "À Plévenon, sur la route du cap : eau et vidange, environ 3,50 € d'après OpenStreetMap. Pratique pour refaire le plein.", pos: [48.6558, -2.3280], verif: true },
         { type: "Camping", nom: "Retour à la Cité d'Aleth", txt: "Pour boucler la boucle là où tout a commencé.", pos: [48.6361, -2.0283], verif: true }
