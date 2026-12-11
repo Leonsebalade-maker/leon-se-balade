@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roadbook Loire-Atlantique en 7 jours – Léon se balade</title>
+<meta name="description" content="Roadbook camping-car : la Loire-Atlantique en 7 jours, de Nantes à la Brière. Carte, étapes, nuits et routes à éviter, même sans réseau.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#343d30">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Roadbook 44">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+
+<header class="top">
+  <a class="back" id="back" href="#/" hidden aria-label="Retour au sommaire">‹</a>
+  <a class="logo" href="/" aria-label="Léon se balade"><img src="/Logo.PNG" alt="Léon se balade"></a>
+  <span class="top-title" id="topTitle">Roadbook</span>
+  <span class="net" id="net" title="État de la connexion"></span>
+</header>
+
+<main id="home" class="view">
+  <section class="hero">
+    <div id="map" class="map" aria-label="Carte de l'itinéraire"></div>
+    <div class="hero-text">
+      <p class="eyebrow">Roadbook Léon se balade · 7 jours</p>
+      <h1 id="titre"></h1>
+      <p class="sub" id="soustitre"></p>
+      <p class="meta" id="meta"></p>
+      <div class="segments" id="segments" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="card start">
+    <label for="startDate">📅 Date de départ</label>
+    <input type="date" id="startDate">
+    <p class="hint" id="startHint">Indique ta date de départ : le roadbook t'ouvrira directement le bon jour.</p>
+  </section>
+
+  <p class="intro" id="intro"></p>
+
+  <ol class="days" id="days"></ol>
+
+  <section class="card tips">
+    <h2>Avant de partir</h2>
+    <ul id="avant"></ul>
+  </section>
+
+  <section class="card offline">
+    <h2>📶 Sans réseau ? Pas de souci.</h2>
+    <p>Ce roadbook s'enregistre dans ton téléphone. Pour l'avoir sous la main comme une appli :</p>
+    <p><strong>iPhone :</strong> bouton Partager ⬆️ puis « Sur l'écran d'accueil ».<br>
+       <strong>Android :</strong> menu ⋮ puis « Installer l'application ».</p>
+    <p class="hint">Astuce : ouvre chaque jour une fois avant de partir, pour garder aussi les cartes en mémoire.</p>
+  </section>
+</main>
+
+<main id="day" class="view" hidden></main>
+
+<footer class="foot">
+  <p>© 2026 <a href="/">Léon se balade</a> · Roadbook réservé à son acheteur.<br>Copie, partage ou revente interdits sans autorisation.<br>
+  <span class="small">Cartes © contributeurs OpenStreetMap. Infos pratiques à vérifier avant le départ.</span></p>
+</footer>
+
+<script src="lib/leaflet.js"></script>
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
