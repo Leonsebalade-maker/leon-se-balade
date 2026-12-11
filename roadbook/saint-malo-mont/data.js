@@ -38,6 +38,7 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
         { src: "photos/21-vue-aleth-intra-muros.jpg", legende: "L'intra-muros vu depuis la pointe d'Aleth" },
+        { src: "photos/27-vue-haut-cite-aleth.jpg", legende: "La vue depuis le haut de la Cité d'Aleth, au-dessus du camping" },
         { src: "photos/30-arche-saint-servan.jpg", legende: "Saint-Servan à marée basse, sous une arche du bord de mer" },
         { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" }
       ],
@@ -45,7 +46,7 @@ window.ROADBOOK = {
         { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec l'intra-muros, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
         { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée.", pos: [48.6340, -2.0262] },
         { nom: "Saint-Servan", txt: "L'anse Solidor et le port Saint-Père à marée basse, avec l'église Sainte-Croix en toile de fond : le Saint-Malo des habitants, loin de la foule.", pos: [48.6365, -2.0230] },
-        { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu traverses comme un piéton : ni bouchons, ni stationnement. Service saisonnier, horaires et tarifs à vérifier avant de partir.", pos: [48.6465, -2.0255] },
+        { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu traverses comme un piéton : ni bouchons, ni stationnement. Service saisonnier : horaires et tarifs sur le site de la Compagnie Corsaire (compagniecorsaire.com). Embarcadère de Saint-Malo à la cale de Dinan, face à la porte de Dinan ; à Dinard, sur la promenade du Clair de Lune.", pos: [48.6465, -2.0255] },
         { nom: "La promenade du Clair de Lune", txt: "À Dinard, le bord de mer entre villas Belle Époque et jardins, face à Saint-Malo. Puis la plage de l'Écluse et la pointe du Moulinet.", pos: [48.6330, -2.0570] }
       ],
       pepite: "Depuis Dinard, regarde Saint-Malo de l'autre côté de l'eau : c'est le point de vue qu'on n'a pas quand on y est. Et le retour en bateau, intra-muros droit devant, vaut à lui seul la traversée.",
@@ -161,7 +162,7 @@ window.ROADBOOK = {
   avantDepart: [
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
     "Réserve le camping de la Cité d'Aleth tôt en été. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
-    "Navette maritime Saint-Malo – Dinard : vérifie la saison, les horaires et le dernier retour.",
+    "Navette maritime Saint-Malo – Dinard (Compagnie Corsaire) : vérifie la saison, les horaires et le dernier retour sur compagniecorsaire.com.",
     "Mont-Saint-Michel : l'aire du parking est sans aucun service, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye la veille, en ligne, pour le premier créneau, et vérifie les horaires des navettes.",
     "Les nuits marquées « à vérifier » : contrôle tarifs et ouvertures sur Park4Night ou CamperContact avant de partir."
   ]

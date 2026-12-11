@@ -47,5 +47,6 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - 2 jours à Saint-Malo, indispensables selon Pat : J1 intra-muros, J2 Cité d'Aleth + Dinard par la navette maritime (aller-retour depuis Saint-Malo), 2 nuits à Aleth.
 - Dinan passe au soir du J6 (après l'abbaye) et au matin du J7, avant Fort La Latte et Fréhel.
 - Saint-Lunaire / Saint-Briac deviennent une option « jour de plus ».
-- À vérifier : saison, horaires, tarifs et dernier retour de la navette Saint-Malo – Dinard.
+- Navette : Compagnie Corsaire (compagniecorsaire.com), cale de Dinan ↔ promenade du Clair de Lune. Horaires non fournis : on renvoie au site.
+- Photo 27 : vue depuis le haut de la Cité d'Aleth (au-dessus du camping / cour du fort).
 - À Saint-Malo, on dit « intra-muros », jamais « ville close ».
