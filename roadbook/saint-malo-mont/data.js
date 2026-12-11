@@ -3,7 +3,7 @@
    Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb35",
-  court: "Saint-Malo & le Mont",
+  court: "Saint-Malo & Mont-Saint-Michel",
   titre: "Côte d'Émeraude & Mont-Saint-Michel en 7 jours",
   sousTitre: "De la cité corsaire au Mont, par la baie",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
@@ -148,7 +148,7 @@ window.ROADBOOK = {
       leon: "Au XIXᵉ siècle, quand l'abbaye était une prison, les détenus montaient les vivres en marchant dans une grande roue. Toi, tu as la navette : aucune excuse pour rater l'ouverture."
     },
     {
-      j: 7, ville: "Dinan, Cap Fréhel & Fort La Latte", theme: "Le Jerzual, puis les falaises pour finir en beauté", km: 80,
+      j: 7, ville: "Dinan & le cap Fréhel", theme: "Le Jerzual, Fort La Latte et les falaises pour finir en beauté", km: 80,
       pos: [48.6840, -2.3170],
       trace: [[48.5467, -1.7581], [48.4542, -2.0381], [48.6705, -2.2860], [48.6840, -2.3170]],
       voir: [

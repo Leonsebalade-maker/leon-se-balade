@@ -149,7 +149,8 @@ function todayIndex() {
     $("home").hidden = isDay;
     $("day").hidden = !isDay;
     $("back").hidden = !isDay;
-    $("topTitle").textContent = isDay ? `Jour ${m[1]} · ${R.titre}` : "Roadbook · " + R.court;
+    const jr = isDay && R.jours.find(x => x.j === +m[1]);
+    $("topTitle").textContent = isDay ? `Jour ${m[1]} · ${jr ? jr.ville : R.court}` : R.court;
     if (isDay) renderDay(+m[1]); else renderHome();
     window.scrollTo(0, 0);
   }

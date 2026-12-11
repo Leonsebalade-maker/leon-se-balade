@@ -14,7 +14,7 @@ a{color:inherit}
   padding:calc(env(safe-area-inset-top) + .5rem) 1rem .5rem;background:rgba(247,243,233,.96);
   border-bottom:1px solid rgba(61,73,52,.14);backdrop-filter:blur(8px)}
 .logo img{height:38px;display:block}
-.top-title{flex:1;min-width:0;font-weight:600;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--olive)}
+.top-title{flex:1;min-width:0;font-weight:600;font-size:.88rem;line-height:1.2;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;color:var(--olive)}
 .back{font-size:2rem;line-height:1;text-decoration:none;color:var(--olive);padding:0 .3rem;min-width:36px}
 .net{width:10px;height:10px;border-radius:50%;background:#7aa05a;flex:none}
 .net.off{background:var(--terra)}
