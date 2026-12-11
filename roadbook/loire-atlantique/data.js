@@ -1,5 +1,5 @@
 /* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction ou revente interdites. */
-/* Contenu du roadbook. Photo facultative par jour : photo: { src: "photos/j3.jpg", legende: "..." }. Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
+/* Contenu du roadbook. Photo facultative par jour : photo: { src: "photos/j3.jpg", legende: "..." }. Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb44",
   court: "Loire-Atlantique",
@@ -7,42 +7,42 @@ window.ROADBOOK = {
   sousTitre: "De Nantes à la Brière, par l'océan",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
   totalKm: 300,
-  intro: "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
+  intro: "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
   jours: [
     {
       j: 1, ville: "Nantes", theme: "Éléphant, château et guinguettes", km: 0,
       pos: [47.2160, -1.5497],
       trace: [[47.2433, -1.5565], [47.2160, -1.5497], [47.2066, -1.5641]],
       voir: [
-        { nom: "Les Machines de l'île", txt: "Le Grand Éléphant, la Galerie et le Carrousel des Mondes Marins. Réserve tes billets en ligne en saison : la balade à dos d'éléphant part vite.", pos: [47.2066, -1.5641] },
-        { nom: "Château des ducs de Bretagne", txt: "La cour et les remparts sont en accès libre : un tour de chemin de ronde suffit déjà à ton bonheur. Le musée d'histoire est payant.", pos: [47.2160, -1.5497] },
-        { nom: "Passage Pommeraye", txt: "Une galerie marchande du XIXᵉ siècle sur trois niveaux, tout en escaliers sculptés. 10 minutes, mais quel décor !", pos: [47.2128, -1.5594] },
+        { nom: "Les Machines de l'île", txt: "Le Grand Éléphant, la Galerie et le Carrousel des Mondes Marins. Réserve tes billets en ligne en saison : la balade à dos d'éléphant part vite.", pos: [47.2066, -1.5641] },
+        { nom: "Château des ducs de Bretagne", txt: "La cour et les remparts sont en accès libre : un tour de chemin de ronde suffit déjà à ton bonheur. Le musée d'histoire est payant.", pos: [47.2160, -1.5497] },
+        { nom: "Passage Pommeraye", txt: "Une galerie marchande du XIXᵉ siècle sur trois niveaux, tout en escaliers sculptés. 10 minutes, mais quel décor !", pos: [47.2128, -1.5594] },
         { nom: "Trentemoult en Navibus", txt: "Le petit bateau-bus traverse la Loire avec un simple ticket de tram. De l'autre côté, un ancien village de pêcheurs aux maisons multicolores et des terrasses au bord de l'eau.", pos: [47.1955, -1.5767] }
       ],
-      pepite: "Le soir, file au bout de l'île de Nantes, sur le quai des Antilles : les anneaux de Buren s'illuminent au-dessus de la Loire. Coucher de soleil gratuit garanti.",
-      route: "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
+      pepite: "Le soir, file au bout de l'île de Nantes, sur le quai des Antilles : les anneaux de Buren s'illuminent au-dessus de la Loire. Coucher de soleil gratuit garanti.",
+      route: "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
       nuits: [
-        { type: "Camping", nom: "Camping de Nantes (Petit Port)", txt: "Le plus malin pour visiter la ville : tram direct pour le centre en 15 minutes.", pos: [47.2433, -1.5565] },
-        { type: "Aire", nom: "Aires des communes voisines", txt: "Plusieurs communes de la périphérie (bords de l'Erdre, de la Sèvre) proposent des aires : à repérer selon ta saison.", verif: true },
+        { type: "Camping", nom: "Camping de Nantes (Petit Port)", txt: "Le plus malin pour visiter la ville : tram direct pour le centre en 15 minutes.", pos: [47.2433, -1.5565] },
+        { type: "Aire", nom: "Aires des communes voisines", txt: "Plusieurs communes de la périphérie (bords de l'Erdre, de la Sèvre) proposent des aires : à repérer selon ta saison.", verif: true },
         { type: "Accueil", nom: "France Passion / vigneron", txt: "Si tu as le guide France Passion, un domaine du vignoble au sud de Nantes t'avance déjà sur l'étape de demain.", verif: true }
       ],
-      leon: "Un éléphant de 12 mètres qui se promène dans la rue… Pour une fois, ton camping-car ne sera pas le plus gros du quartier !"
+      leon: "Un éléphant de 12 mètres qui se promène dans la rue… Pour une fois, ton camping-car ne sera pas le plus gros du quartier !"
     },
     {
       j: 2, ville: "Clisson", theme: "Un air d'Italie au pays du Muscadet", km: 35,
       pos: [47.0868, -1.2817],
       trace: [[47.2433, -1.5565], [47.17, -1.40], [47.0868, -1.2817]],
       voir: [
-        { nom: "La cité de Clisson", txt: "Après les guerres de Vendée, la ville a été reconstruite à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
+        { nom: "La cité de Clisson", txt: "Après les guerres de Vendée, la ville a été reconstruite à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
         { nom: "Le château de Clisson", txt: "Une forteresse médiévale en ruines spectaculaires, perchée sur la rivière.", pos: [47.0876, -1.2795] },
         { nom: "Le domaine de la Garenne Lemot", txt: "Un parc romantique avec villa et temple antique, gratuit, idéal pour la balade de l'après-midi.", pos: [47.0835, -1.2760] },
-        { nom: "Une cave du Muscadet", txt: "Le vignoble commence aux portes de Clisson : dégustation chez un vigneron (le « Clisson », cru communal du Muscadet, vaut le détour). Avec modération : il faut un conducteur pour la suite !" }
+        { nom: "Une cave du Muscadet", txt: "Le vignoble commence aux portes de Clisson : dégustation chez un vigneron (le « Clisson », cru communal du Muscadet, vaut le détour). Avec modération : il faut un conducteur pour la suite !" }
       ],
-      pepite: "Le pont de la Vallée et les halles en bois du XVᵉ siècle : passe-y tôt le matin, quand la lumière glisse sur la Sèvre.",
-      route: "Le centre historique est pentu et très étroit : on n'y entre pas en camping-car. Gare-toi en périphérie et termine à pied.",
+      pepite: "Le pont de la Vallée et les halles en bois du XVᵉ siècle : passe-y tôt le matin, quand la lumière glisse sur la Sèvre.",
+      route: "Le centre historique est pentu et très étroit : on n'y entre pas en camping-car. Gare-toi en périphérie et termine à pied.",
       nuits: [
-        { type: "Aire", nom: "Aire de Clisson", txt: "Une aire municipale existe à proximité du centre : vérifie l'emplacement et les services avant de partir.", pos: [47.0905, -1.2840], verif: true },
-        { type: "Accueil", nom: "Chez un vigneron (France Passion)", txt: "Plusieurs domaines du Muscadet accueillent les camping-cars : la nuit au milieu des vignes, avec dégustation.", verif: true },
+        { type: "Aire", nom: "Aire de Clisson", txt: "Une aire municipale existe à proximité du centre : vérifie l'emplacement et les services avant de partir.", pos: [47.0905, -1.2840], verif: true },
+        { type: "Accueil", nom: "Chez un vigneron (France Passion)", txt: "Plusieurs domaines du Muscadet accueillent les camping-cars : la nuit au milieu des vignes, avec dégustation.", verif: true },
         { type: "Camping", nom: "Camping municipal", txt: "Option tranquille au bord de la rivière.", verif: true }
       ],
       leon: "Une soute de camping-car, c'est parfait pour ramener quelques bouteilles. Enfin… quelques. Pense quand même à garder de la place pour les courses."
@@ -52,16 +52,16 @@ window.ROADBOOK = {
       pos: [47.1155, -2.1030],
       trace: [[47.0868, -1.2817], [47.10, -1.65], [47.1155, -2.1030], [47.1330, -2.2440]],
       voir: [
-        { nom: "Le vieux port de Pornic", txt: "Le château, les maisons de pêcheurs, et le Curé nantais à goûter : un fromage à croûte lavée né à Pornic.", pos: [47.1155, -2.1030] },
-        { nom: "Le sentier des douaniers", txt: "Le GR 8 longe les criques entre Pornic et Préfailles : quelques kilomètres de falaises et de petites plages cachées.", pos: [47.1210, -2.1450] },
-        { nom: "La pointe Saint-Gildas", txt: "Le bout du monde de la Loire-Atlantique : vue sur l'estuaire, Noirmoutier par temps clair et le passage des cargos.", pos: [47.1330, -2.2440] }
+        { nom: "Le vieux port de Pornic", txt: "Le château, les maisons de pêcheurs, et le Curé nantais à goûter : un fromage à croûte lavée né à Pornic.", pos: [47.1155, -2.1030] },
+        { nom: "Le sentier des douaniers", txt: "Le GR 8 longe les criques entre Pornic et Préfailles : quelques kilomètres de falaises et de petites plages cachées.", pos: [47.1210, -2.1450] },
+        { nom: "La pointe Saint-Gildas", txt: "Le bout du monde de la Loire-Atlantique : vue sur l'estuaire, Noirmoutier par temps clair et le passage des cargos.", pos: [47.1330, -2.2440] }
       ],
-      pepite: "Les pêcheries sur pilotis : ces cabanes perchées au-dessus de l'eau, avec leur grand carrelet, sont le symbole de la côte. Au coucher du soleil, c'est carte postale assurée.",
-      route: "En juillet-août, le centre de Pornic et le port sont saturés : arrive avant 10 h ou après 17 h. Évite la corniche de la Noëveillard avec un grand gabarit.",
+      pepite: "Les pêcheries sur pilotis : ces cabanes perchées au-dessus de l'eau, avec leur grand carrelet, sont le symbole de la côte. Au coucher du soleil, c'est carte postale assurée.",
+      route: "En juillet-août, le centre de Pornic et le port sont saturés : arrive avant 10 h ou après 17 h. Évite la corniche de la Noëveillard avec un grand gabarit.",
       nuits: [
         { type: "Aire", nom: "Aire de Préfailles", txt: "Pratique pour la pointe Saint-Gildas et le sentier côtier.", pos: [47.1305, -2.2190], verif: true },
-        { type: "Aire", nom: "Aire de Pornic", txt: "Pornic dispose d'emplacements pour camping-cars : vérifie les tarifs de la saison.", verif: true },
-        { type: "Camping", nom: "Camping en bord de mer", txt: "Nombreux campings entre Pornic et La Plaine-sur-Mer : réserve en été.", verif: true }
+        { type: "Aire", nom: "Aire de Pornic", txt: "Pornic dispose d'emplacements pour camping-cars : vérifie les tarifs de la saison.", verif: true },
+        { type: "Camping", nom: "Camping en bord de mer", txt: "Nombreux campings entre Pornic et La Plaine-sur-Mer : réserve en été.", verif: true }
       ],
       leon: "Une pêcherie, c'est une cabane avec un grand filet. Un camping-car, c'est une cabane avec quatre roues. Chacun son truc."
     },
@@ -71,18 +71,18 @@ window.ROADBOOK = {
       trace: [[47.1330, -2.2440], [47.2336, -2.1683], [47.2850, -2.1700], [47.2783, -2.2018], [47.2836, -2.3920]],
       voir: [
         { nom: "Le Serpent d'océan", txt: "À Saint-Brevin, un squelette de serpent géant de 130 m qui sort de la mer (œuvre de Huang Yong Ping). À marée basse, on peut marcher le long de ses vertèbres.", pos: [47.2336, -2.1683] },
-        { nom: "Le pont de Saint-Nazaire", txt: "3,3 km au-dessus de l'estuaire, gratuit : la traversée la plus spectaculaire du voyage.", pos: [47.2850, -2.1700] },
-        { nom: "La base sous-marine", txt: "Le toit-terrasse est en accès libre : vue sur le port et les chantiers. À l'intérieur, Escal'Atlantic raconte les grands paquebots (payant).", pos: [47.2783, -2.2018] },
-        { nom: "Les chantiers navals", txt: "On voit souvent un paquebot géant en construction depuis la ville. Des visites guidées des chantiers existent : réserve à l'avance." }
+        { nom: "Le pont de Saint-Nazaire", txt: "3,3 km au-dessus de l'estuaire, gratuit : la traversée la plus spectaculaire du voyage.", pos: [47.2850, -2.1700] },
+        { nom: "La base sous-marine", txt: "Le toit-terrasse est en accès libre : vue sur le port et les chantiers. À l'intérieur, Escal'Atlantic raconte les grands paquebots (payant).", pos: [47.2783, -2.2018] },
+        { nom: "Les chantiers navals", txt: "On voit souvent un paquebot géant en construction depuis la ville. Des visites guidées des chantiers existent : réserve à l'avance." }
       ],
-      pepite: "Le Petit Maroc : le vieux quartier des pêcheurs, au pied de la base, avec son phare et ses cafés. Le soir, file sur le front de mer de La Baule pour sa baie de 9 km, « la plus belle d'Europe » selon les Baulois (ils sont un peu chauvins).",
-      route: "⚠️ Par grand vent, le pont de Saint-Nazaire peut être difficile, voire restreint, pour les véhicules hauts : consulte la météo et l'info trafic avant de traverser. Les deux mains sur le volant !",
+      pepite: "Le Petit Maroc : le vieux quartier des pêcheurs, au pied de la base, avec son phare et ses cafés. Le soir, file sur le front de mer de La Baule pour sa baie de 9 km, « la plus belle d'Europe » selon les Baulois (ils sont un peu chauvins).",
+      route: "⚠️ Par grand vent, le pont de Saint-Nazaire peut être difficile, voire restreint, pour les véhicules hauts : consulte la météo et l'info trafic avant de traverser. Les deux mains sur le volant !",
       nuits: [
         { type: "Aire", nom: "Aire de Saint-Brevin", txt: "Pour dormir côté sud, avant le pont, et le traverser au matin.", verif: true },
         { type: "Aire", nom: "Aire de Saint-Nazaire", txt: "Pratique pour visiter la base et le port à pied.", verif: true },
         { type: "Camping", nom: "Camping à Pornichet / La Baule", txt: "Pour profiter de la grande plage le soir. Réserve en été.", verif: true }
       ],
-      leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure, et personne ne t'entend."
+      leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure, et personne ne t'entend."
     },
     {
       j: 5, ville: "Guérande", theme: "L'or blanc des marais salants", km: 30,
@@ -90,18 +90,18 @@ window.ROADBOOK = {
       trace: [[47.2836, -2.3920], [47.3283, -2.4294], [47.3050, -2.4730], [47.2780, -2.4800], [47.2930, -2.5110]],
       voir: [
         { nom: "La cité médiévale de Guérande", txt: "1,4 km de remparts complets, quatre portes fortifiées et la collégiale Saint-Aubin. On en fait le tour à pied par les douves.", pos: [47.3283, -2.4294] },
-        { nom: "Les marais salants", txt: "Visite avec un paludier ou à Terre de Sel : tu comprendras pourquoi la fleur de sel se récolte à la main, l'été, en fin de journée.", pos: [47.3050, -2.4730] },
+        { nom: "Les marais salants", txt: "Visite avec un paludier ou à Terre de Sel : tu comprendras pourquoi la fleur de sel se récolte à la main, l'été, en fin de journée.", pos: [47.3050, -2.4730] },
         { nom: "La côte sauvage de Batz-sur-Mer", txt: "Des rochers, des criques et le sentier côtier jusqu'au Croisic. Monte au clocher de Batz pour la vue (payant).", pos: [47.2780, -2.4800] },
         { nom: "Le Croisic", txt: "Le port, ses maisons d'armateurs et les mont-Esprit et mont-Lénigo, deux buttes faites du lest des navires.", pos: [47.2930, -2.5110] }
       ],
-      pepite: "Achète ton sel directement au bord du marais, dans les petites cabanes des paludiers : c'est moins cher qu'en boutique et c'est le producteur qui te le vend.",
-      route: "On n'entre pas dans la cité intra-muros en camping-car : gare-toi sur les parkings à l'extérieur des remparts. Les petites routes entre les œillets sont étroites et sans accotement : prudence aux croisements.",
+      pepite: "Achète ton sel directement au bord du marais, dans les petites cabanes des paludiers : c'est moins cher qu'en boutique et c'est le producteur qui te le vend.",
+      route: "On n'entre pas dans la cité intra-muros en camping-car : gare-toi sur les parkings à l'extérieur des remparts. Les petites routes entre les œillets sont étroites et sans accotement : prudence aux croisements.",
       nuits: [
-        { type: "Aire", nom: "Aire de Guérande", txt: "Plusieurs emplacements autour de la cité : vérifie celui ouvert aux camping-cars.", verif: true },
+        { type: "Aire", nom: "Aire de Guérande", txt: "Plusieurs emplacements autour de la cité : vérifie celui ouvert aux camping-cars.", verif: true },
         { type: "Aire", nom: "Aire du Croisic", txt: "Pour la côte sauvage au lever du jour.", verif: true },
-        { type: "Accueil", nom: "Chez un paludier (France Passion)", txt: "Quelques producteurs de sel accueillent les camping-cars : une nuit au milieu des marais, inoubliable.", verif: true }
+        { type: "Accueil", nom: "Chez un paludier (France Passion)", txt: "Quelques producteurs de sel accueillent les camping-cars : une nuit au milieu des marais, inoubliable.", verif: true }
       ],
-      leon: "Paludier, c'est un métier qui se fait au râteau et au soleil. Ton camping-car, lui, ramènera aussi du sel… sur ses bas de caisse. Un petit rinçage au retour !"
+      leon: "Paludier, c'est un métier qui se fait au râteau et au soleil. Ton camping-car, lui, ramènera aussi du sel… sur ses bas de caisse. Un petit rinçage au retour !"
     },
     {
       j: 6, ville: "La Brière", theme: "Chaumières et marais secret", km: 30,
@@ -110,15 +110,15 @@ window.ROADBOOK = {
       voir: [
         { nom: "Le village de Kerhinet", txt: "Un hameau de chaumières restauré, au cœur du Parc naturel régional de Brière. On s'y promène librement.", pos: [47.3700, -2.3280] },
         { nom: "Une balade en chaland", txt: "Le chaland, c'est la barque traditionnelle des Briérons. Un batelier vous emmène sur les canaux, au milieu des roseaux et des oiseaux. Le moment le plus doux du voyage.", pos: [47.3850, -2.3000] },
-        { nom: "Le clocher de Saint-Lyphard", txt: "Le belvédère au sommet du clocher offre une vue sur tout le marais : on comprend enfin à quoi ressemble la Brière.", pos: [47.3980, -2.3080] },
+        { nom: "Le clocher de Saint-Lyphard", txt: "Le belvédère au sommet du clocher offre une vue sur tout le marais : on comprend enfin à quoi ressemble la Brière.", pos: [47.3980, -2.3080] },
         { nom: "L'île de Fédrun", txt: "Une île au milieu du marais, ceinturée par une seule route, avec ses chaumières et ses canaux.", pos: [47.3540, -2.2250] }
       ],
-      pepite: "Prévois des jumelles et sors au lever du soleil : hérons, aigrettes et, avec de la chance, la cigogne. La Brière se mérite tôt le matin.",
-      route: "Routes de marais étroites, chaussées parfois déformées et bas-côtés mous : n'y roule pas au bord et ne te gare jamais sur l'herbe après la pluie.",
+      pepite: "Prévois des jumelles et sors au lever du soleil : hérons, aigrettes et, avec de la chance, la cigogne. La Brière se mérite tôt le matin.",
+      route: "Routes de marais étroites, chaussées parfois déformées et bas-côtés mous : n'y roule pas au bord et ne te gare jamais sur l'herbe après la pluie.",
       nuits: [
         { type: "Aire", nom: "Aire de Saint-Lyphard", txt: "Au calme, au bord du marais.", pos: [47.3980, -2.3080], verif: true },
         { type: "Aire", nom: "Aire de Saint-Joachim / La Chapelle-des-Marais", txt: "Autres options autour du marais.", verif: true },
-        { type: "Camping", nom: "Camping dans le Parc de Brière", txt: "Plusieurs petits campings nature : idéal pour une nuit sous les étoiles.", verif: true }
+        { type: "Camping", nom: "Camping dans le Parc de Brière", txt: "Plusieurs petits campings nature : idéal pour une nuit sous les étoiles.", verif: true }
       ],
       leon: "En Brière, même les maisons ont une coupe de cheveux en paille. Pour le toit du camping-car, on garde les panneaux solaires."
     },
@@ -127,22 +127,22 @@ window.ROADBOOK = {
       pos: [47.3080, -1.9650],
       trace: [[47.3980, -2.3080], [47.36, -2.10], [47.3080, -1.9650], [47.27, -1.75], [47.2433, -1.5565]],
       voir: [
-        { nom: "Lavau-sur-Loire", txt: "Un village posé au bord du marais de l'estuaire, avec son Observatoire : une passerelle en bois qui serpente vers la Loire.", pos: [47.3080, -1.9650] },
-        { nom: "Le parcours Estuaire", txt: "Une trentaine d'œuvres d'art en plein air jalonnent la Loire entre Nantes et Saint-Nazaire. Tu en as déjà croisé deux (le serpent, les anneaux) : cherche les autres sur le chemin !" },
+        { nom: "Lavau-sur-Loire", txt: "Un village posé au bord du marais de l'estuaire, avec son Observatoire : une passerelle en bois qui serpente vers la Loire.", pos: [47.3080, -1.9650] },
+        { nom: "Le parcours Estuaire", txt: "Une trentaine d'œuvres d'art en plein air jalonnent la Loire entre Nantes et Saint-Nazaire. Tu en as déjà croisé deux (le serpent, les anneaux) : cherche les autres sur le chemin !" },
         { nom: "Les bacs de Loire", txt: "Pour changer de rive, les bacs gratuits sont une jolie expérience. Vérifie avant si ton gabarit est accepté." }
       ],
-      pepite: "Fais une pause à Couëron pour sa grande tour à plomb, haute de 70 mètres : un vestige industriel unique, au bord du fleuve.",
-      route: "Retour par la rive nord. Évite le périphérique nantais entre 7 h 30 et 9 h et entre 17 h et 19 h : les bouchons y sont sévères.",
+      pepite: "Fais une pause à Couëron pour sa grande tour à plomb, haute de 70 mètres : un vestige industriel unique, au bord du fleuve.",
+      route: "Retour par la rive nord. Évite le périphérique nantais entre 7 h 30 et 9 h et entre 17 h et 19 h : les bouchons y sont sévères.",
       nuits: [
         { type: "Camping", nom: "Camping de Nantes (Petit Port)", txt: "Pour une dernière soirée en ville avant le retour.", pos: [47.2433, -1.5565] }
       ],
-      leon: "Fin de la boucle : 300 km, sept jours et des souvenirs plein la soute. La suite du voyage ? C'est toi qui l'écris."
+      leon: "Fin de la boucle : 300 km, sept jours et des souvenirs plein la soute. La suite du voyage ? C'est toi qui l'écris."
     }
   ],
   avantDepart: [
-    "Les nuits marquées « à vérifier » : contrôle les tarifs et les ouvertures sur Park4Night ou CamperContact, ça change souvent.",
-    "Juillet-août : la côte (Pornic, La Baule, Le Croisic) est très fréquentée. Juin et septembre sont parfaits.",
-    "Marées : consulte l'horaire pour le Serpent d'océan (marée basse) et pour les pêcheries (marée haute, plus jolie).",
-    "Pense aux jumelles pour la Brière et à une glacière pour le sel, le Muscadet et le Curé nantais !"
+    "Les nuits marquées « à vérifier » : contrôle les tarifs et les ouvertures sur Park4Night ou CamperContact, ça change souvent.",
+    "Juillet-août : la côte (Pornic, La Baule, Le Croisic) est très fréquentée. Juin et septembre sont parfaits.",
+    "Marées : consulte l'horaire pour le Serpent d'océan (marée basse) et pour les pêcheries (marée haute, plus jolie).",
+    "Pense aux jumelles pour la Brière et à une glacière pour le sel, le Muscadet et le Curé nantais !"
   ]
 };
