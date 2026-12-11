@@ -55,3 +55,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Breizh Café (rue de l'Orme) : galettes extra.
 - Chez Chantal (passage de la Lancette) : crêperie plus classique, incontournable.
 - Le Shamrock (rue Boursaint) : notre bar préféré.
+- Cancale (Pat) : les huîtres se mangent sur la cale.

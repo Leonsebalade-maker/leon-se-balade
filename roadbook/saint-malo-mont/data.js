@@ -86,7 +86,7 @@ window.ROADBOOK = {
       pos: [48.6735, -1.8530],
       trace: [[48.6830, -1.9700], [48.7095, -1.8425], [48.6735, -1.8530]],
       voir: [
-        { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur les marches face à la baie, et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
+        { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie, et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
         { nom: "La pointe du Grouin", txt: "Le bout de la Côte d'Émeraude : falaises, île des Landes juste en face, et par temps clair, le Mont-Saint-Michel au loin.", pos: [48.7095, -1.8425] },
         { nom: "Le sentier des douaniers (GR 34)", txt: "Entre Cancale et le Grouin, un des plus beaux tronçons du GR 34, avec des criques à chaque virage." }
       ],
@@ -96,7 +96,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Cancale", txt: "Pratique pour profiter du port le soir.", verif: true },
         { type: "Camping", nom: "Camping près de la pointe du Grouin", txt: "Pour se réveiller face au large.", verif: true }
       ],
-      leon: "La douzaine d'huîtres sur les marches, c'est le seul endroit où l'on a le droit de jeter ses déchets par terre. Profites-en, ça ne durera pas."
+      leon: "La douzaine d'huîtres sur la cale, c'est le seul endroit où l'on a le droit de jeter ses déchets par terre. Profites-en, ça ne durera pas."
     },
     {
       j: 5, ville: "Le Mont-Saint-Michel", theme: "Arriver quand les autres repartent", km: 50,
