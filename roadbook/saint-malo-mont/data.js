@@ -30,7 +30,7 @@ window.ROADBOOK = {
       ],
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, à côté de la tour Solidor, avec la mer tout autour. On rejoint l'intra-muros à pied. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
-        { type: "Aire", nom: "Aire de Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", verif: true },
+        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", pos: [48.6799, -1.9630], verif: true },
         { type: "Aire", nom: "Aire « pratique » de Saint-Malo", txt: "Elle dépanne, mais on la trouve souvent peu propre. À garder en plan B.", verif: true }
       ],
       teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car, et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
@@ -75,7 +75,7 @@ window.ROADBOOK = {
       pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade, et on y dort facilement.",
       route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
       nuits: [
-        { type: "Aire", nom: "Aire de Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres, et les rochers sculptés à deux pas.", verif: true },
+        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres, et les rochers sculptés à deux pas. Grande aire (plus de 170 places d'après OpenStreetMap) avec eau, vidange et électricité, autour de 15 € la nuit.", pos: [48.6799, -1.9630], verif: true },
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Rester une nuit de plus dans le plus beau camping de Saint-Malo, c'est aussi une option.", pos: [48.6361, -2.0283], verif: true }
       ],
       teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, y dormir est facile, et la plage est à moins de 200 mètres. Les rochers sculptés sont juste à côté.",
@@ -97,7 +97,7 @@ window.ROADBOOK = {
       ],
       nuits: [
         { type: "Aire", nom: "Aire de la Ville Ballet", txt: "L'aire officielle, à l'entrée de Cancale en arrivant de Saint-Malo : pratique, à 10 minutes à pied des quais et du centre. Eau, vidange et électricité. Payante (environ 12 € la nuit d'après OpenStreetMap). C'est l'endroit idéal pour faire le plein et vider les cassettes avant le Mont, où il n'y a aucun service.", pos: [48.6695, -1.8657], verif: true },
-        { type: "Camping", nom: "Camping près de la pointe du Grouin", txt: "Pour se réveiller face au large.", verif: true }
+        { type: "Camping", nom: "Camping municipal du Grouin", txt: "À Port-Mer, face au parking de la pointe : pour se réveiller face au large. On peut y payer le plein d'eau.", pos: [48.7049, -1.8465], verif: true }
       ],
       leon: "La douzaine d'huîtres sur la cale, c'est le seul endroit où l'on a le droit de jeter ses déchets par terre. Profites-en, ça ne durera pas."
     },
@@ -144,7 +144,7 @@ window.ROADBOOK = {
       route: "En repartant, évite la route de la baie en milieu de journée l'été : ça roule au pas. Les routes intérieures vers Dol puis Dinan sont plus fluides. À Dinan, ne descends pas vers le port par les ruelles : gare-toi en haut ou sur les parkings du port.",
       nuits: [
         { type: "Aire", nom: "Aire du viaduc de Dinan", txt: "Au pied du viaduc, au-dessus du port : la vieille ville et la rue du Jerzual se font à pied. Pas de services (ni eau, ni vidange, ni électricité), payante. Le tarif indiqué sur OpenStreetMap (30 €) paraît élevé : à contrôler.", pos: [48.4542, -2.0384], verif: true },
-        { type: "Aire", nom: "Aire de Dol-de-Bretagne", txt: "Si tu préfères une journée plus courte.", verif: true }
+        { type: "Aire", nom: "AirePark de Dol-de-Bretagne", txt: "Si tu préfères une journée plus courte : 20 places, eau, vidange et électricité, autour de 13 € d'après OpenStreetMap.", pos: [48.5467, -1.7581], verif: true }
       ],
       teste: "On avait réservé la veille le premier créneau, vers 8 h 30 : on était les premiers dans l'abbaye. Le cloître sans personne, ça n'a pas de prix.",
       leon: "Au XIXᵉ siècle, quand l'abbaye était une prison, les détenus montaient les vivres en marchant dans une grande roue. Toi, tu as la navette : aucune excuse pour rater l'ouverture."
