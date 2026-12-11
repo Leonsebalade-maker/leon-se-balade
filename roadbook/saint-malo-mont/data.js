@@ -157,7 +157,7 @@ window.ROADBOOK = {
         { nom: "Fort La Latte", txt: "Un vrai château fort médiéval perché sur la falaise, avec son pont-levis. Visite payante.", pos: [48.6705, -2.2860] },
         { nom: "Le cap Fréhel", txt: "Des falaises de grès rose, la lande violette en fin d'été, le phare et les oiseaux marins. Le sentier entre le cap et le fort est inoubliable.", pos: [48.6840, -2.3170] }
       ],
-      pepite: "Fais le sentier du cap au fort à pied, environ 1 h 30 aller : le fort qui apparaît au détour de la falaise, c'est une image de film.",
+      pepite: "Fais le sentier du cap au fort à pied, environ 1 h 30 aller : le fort qui apparaît au détour de la falaise, c'est une image de film. Ce sentier fait partie du GR 34, le sentier des douaniers qui longe toute la côte : il est formidable, et chaque étape de ce roadbook en offre un morceau.",
       route: "À Dinan, ne t'aventure pas dans les ruelles en camping-car : pose-le au parking sous le viaduc et monte à pied. Ensuite, la route du cap est étroite par endroits. Au cap, le parking camping-car est payant en journée et interdit la nuit : prévois ta nuit ailleurs. Pour rentrer à Saint-Malo, compte environ 45 km par le barrage de la Rance, l'usine marémotrice de 1966. Si tu as un jour de plus, la pointe du Décollé à Saint-Lunaire et Saint-Briac sont sur le chemin.",
       adresses: [
         { type: "Parking", nom: "Parking du cap Fréhel", txt: "En pleine lande, à deux pas du phare. Autorisé de 8 h à 22 h seulement : on n'a pas eu le droit d'y dormir. Payant jusqu'à 20 h (environ 5 € les 3 h), toilettes, mais aucun service pour le camping-car.", pos: [48.6816, -2.3174] },
@@ -173,6 +173,7 @@ window.ROADBOOK = {
     }
   ],
   avantDepart: [
+    "Prévois de bonnes chaussures : le GR 34, le sentier des douaniers, longe toute la côte et se parcourt par petits tronçons à chaque étape.",
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
     "Réserve le camping de la Cité d'Aleth tôt en été. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
     "Navette maritime Saint-Malo – Dinard (Compagnie Corsaire) : vérifie la saison, les horaires et le dernier retour sur compagniecorsaire.com.",
