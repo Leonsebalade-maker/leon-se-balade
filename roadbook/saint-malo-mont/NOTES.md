@@ -88,3 +88,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 
 - Photo 33 : PAS la porte de Dinan (Pat). C'est la première porte à gauche de la porte Saint-Vincent, à l'autre bout de la « rue de la Soif » : la Grand'Porte (orthographe OSM), qui ouvre sur la Grand'Rue.
 - Port traversé entre Aleth et intra-muros : port des Bas-Sablons (Saint-Servan).
+- Statue devant la tour Solidor : la Vierge de Bizeux, sur le rocher de Bizeux (cartes postales anciennes, archives d'Ille-et-Vilaine). Bras levé pour bénir les bateaux (Pat).

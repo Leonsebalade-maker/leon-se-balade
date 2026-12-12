@@ -47,10 +47,10 @@ window.ROADBOOK = {
         { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" }
       ],
       voir: [
-        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec intra-muros, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
-        { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée.", pos: [48.6340, -2.0262] },
+        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale. On fait le tour de la presqu'île à pied depuis le camping, avec intra-muros, l'entrée du port et Dinard en face. Puis on descend à pied vers intra-muros en passant par les Bas-Sablons.", pos: [48.6385, -2.0300] },
+        { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée. Juste devant, sur le rocher de Bizeux, la statue de la Vierge de Bizeux lève le bras pour bénir les bateaux.", pos: [48.6340, -2.0262] },
         { nom: "Saint-Servan", txt: "L'anse Solidor et le port Saint-Père à marée basse, avec l'église Sainte-Croix en toile de fond : le Saint-Malo des habitants, loin de la foule.", pos: [48.6365, -2.0230] },
-        { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu traverses comme un piéton : ni bouchons ni stationnement. Service saisonnier : horaires et tarifs sur le site de la Compagnie Corsaire (compagniecorsaire.com). Embarcadère de Saint-Malo à la cale de Dinan, face à la porte de Dinan ; à Dinard, sur la promenade du Clair de Lune.", pos: [48.6465, -2.0255] },
+        { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu vas à la porte de Dinan prendre la navette, qui te dépose à Dinard : ni bouchons ni stationnement. Service saisonnier : horaires et tarifs sur le site de la Compagnie Corsaire (compagniecorsaire.com). À Dinard, elle accoste sur la promenade du Clair de Lune.", pos: [48.6465, -2.0255] },
         { nom: "La promenade du Clair de Lune", txt: "À Dinard, le bord de mer entre villas Belle Époque et jardins, face à Saint-Malo. Puis la plage de l'Écluse et la pointe du Moulinet.", pos: [48.6330, -2.0570] }
       ],
       pepite: "Depuis Dinard, regarde Saint-Malo de l'autre côté de l'eau : c'est le point de vue qu'on n'a pas quand on y est. Et le retour en bateau, intra-muros droit devant, vaut à lui seul la traversée.",
@@ -58,7 +58,7 @@ window.ROADBOOK = {
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Deuxième nuit au même endroit : on ne s'en lasse pas.", pos: [48.6361, -2.0283], verif: true }
       ],
-      teste: "Pour nous, deux jours à Saint-Malo sont indispensables : un pour intra-muros, un pour la Cité d'Aleth et Dinard avec la navette, qui fait l'aller-retour depuis Saint-Malo.",
+      teste: "Pour nous, deux jours à Saint-Malo sont indispensables : un pour intra-muros, un pour la Cité d'Aleth et Dinard.",
       leon: "Dinard en dix minutes de bateau, sans chercher de place pour se garer : le seul trajet de la semaine où le camping-car fait la grasse matinée."
     },
     {
