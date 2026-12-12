@@ -90,3 +90,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Port traversé entre Aleth et intra-muros : port des Bas-Sablons (Saint-Servan).
 - Statue devant la tour Solidor : la Vierge de Bizeux, sur le rocher de Bizeux (cartes postales anciennes, archives d'Ille-et-Vilaine). Bras levé pour bénir les bateaux (Pat).
 - Cancale (Pat) : restaurant de poisson Le Querrien (quai Duguay-Trouin, OSM 48.6700, -1.8569, le-querrien.com), très bon. Descente vers la Houle faisable en camping-car, places en épi à l'entrée (parkings plus bas avec barrières de hauteur). Dauphins vus à gauche de la pointe du Grouin. Camping du Grouin : vélos nécessaires pour Cancale.
+- Mont, P8 (Pat) : une borne bleue de mémoire (signalée aussi sur P4N), mais difficile d'avoir la place à côté. Texte : borne signalée, ne pas compter dessus.

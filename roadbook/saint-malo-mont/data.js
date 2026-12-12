@@ -112,16 +112,16 @@ window.ROADBOOK = {
       ],
       voir: [
         { nom: "La route de la baie", txt: "De Cancale au Mont par la côte : Saint-Benoît-des-Ondes, les moulins et les chars à voile de Cherrueix, avec le Mont qui grossit à l'horizon.", pos: [48.6050, -1.7050] },
-        { nom: "Le Mont au calme du soir", txt: "Arrive en fin de journée, quand les cars repartent. La Grande Rue se vide, les remparts sont à toi et le Mont s'illumine.", pos: [48.6361, -1.5115] },
+        { nom: "Le Mont au calme du soir", txt: "Arrive en fin de journée, quand les cars repartent. La Grande Rue se vide, les remparts sont à toi et le Mont s'illumine. ⚠️ Vérifie bien que les navettes tournent encore pour redescendre, sinon le retour se fait à pied.", pos: [48.6361, -1.5115] },
         { nom: "Dîner sur le Mont", txt: "La Mère Poulard est mythique : omelette battue et cuite au feu de bois depuis 1888. Prix relevés sur place : de 39 à 46 € l'omelette et 99 € à la truffe. Pour l'expérience, oui ; pour le budget, accroche-toi ! Les crêperies de la Grande Rue sont une alternative plus douce." }
       ],
       pepite: "Réserve dès ce soir, en ligne, le premier créneau de visite de l'abbaye pour demain matin. C'est LE secret pour la visiter sans la foule.",
       route: "Les véhicules s'arrêtent au grand parking du continent. Depuis l'aire camping-car, l'arrêt de la navette gratuite « Le Passeur » est à 400 m, avec un départ environ toutes les 12 minutes ; sinon, compte environ 45 minutes à pied. ⚠️ Les chiens ne sont pas admis dans la navette et vérifie l'heure de la dernière du soir. Et ne t'aventure jamais seul dans la baie : marées très rapides et sables mouvants, uniquement avec un guide.",
       nuits: [
-        { type: "Aire", nom: "Parking P8, réservé aux camping-cars", txt: "Sur le grand parking du continent, à Beauvoir : 110 places, ouvert toute l'année, 25 € les 24 h. L'entrée se fait par le côté opposé, ne te laisse pas surprendre. Aucun service : ni eau, ni électricité, ni vidange. Arrive avec les réservoirs pleins et les cassettes vides !", pos: [48.6086, -1.5082] },
+        { type: "Aire", nom: "Parking P8, réservé aux camping-cars", txt: "Sur le grand parking du continent, à Beauvoir : 110 places, ouvert toute l'année, 25 € les 24 h. L'entrée se fait par le côté opposé, ne te laisse pas surprendre. Une borne de services est signalée (une borne bleue, de mémoire), mais il faut réussir à se garer juste à côté : ne compte pas dessus et arrive avec les réservoirs pleins et les cassettes vides !", pos: [48.6086, -1.5082], verif: true },
         { type: "Camping", nom: "Campings de Beauvoir et des environs", txt: "Plusieurs campings à quelques kilomètres, reliés au Mont à vélo.", verif: true }
       ],
-      teste: "On arrive toujours en fin de journée, au moment où tout le monde repart. On monte presque seuls, on dîne sur place et la Grande Rue déserte à la tombée de la nuit, c'est magique.",
+      teste: "Le mieux est d'arriver en fin de journée, au moment où tout le monde repart. On monte presque seuls, on dîne sur place et la Grande Rue déserte, à la tombée de la nuit, c'est magique.",
       leon: "Une omelette à 46 €, il vaut mieux la photographier avant de la manger. Au moins, la photo, elle, est gratuite."
     },
     {
@@ -177,7 +177,7 @@ window.ROADBOOK = {
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
     "Réserve le camping de la Cité d'Aleth tôt en été. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
     "Navette maritime Saint-Malo – Dinard (Compagnie Corsaire) : vérifie la saison, les horaires et le dernier retour sur compagniecorsaire.com.",
-    "Mont-Saint-Michel : l'aire du parking est sans aucun service, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye en ligne la veille pour le premier créneau et vérifie les horaires des navettes.",
+    "Mont-Saint-Michel : la borne de services du parking est difficile d'accès, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye en ligne la veille pour le premier créneau et vérifie les horaires des navettes.",
     "Les nuits marquées « à vérifier » : contrôle tarifs et ouvertures sur Park4Night ou CamperContact avant de partir."
   ]
 };
