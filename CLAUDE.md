@@ -5,7 +5,8 @@ Ces règles s'appliquent à tous les textes écrits pour Léon se balade : site,
 ## Écriture en français
 - Pas de virgule devant une conjonction de coordination « et », « ou », « ni ».
   Exception tolérée : « ni… ni… ni… » à trois termes ou plus.
-  Quand une précision se termine juste avant « et », reformuler la phrase plutôt que d'écrire « …, et ».
+  Mais quand une précision (incise) se termine juste avant « et », on garde la virgule qui la ferme :
+  « La ville est dominée par son château, inscrit aux monuments historiques, et bordée par la forêt. »
 - La virgule reste devant « mais », « car », « donc ».
 - Espace insécable avant « : », « ; », « ! » et « ? ».
 - À Saint-Malo, on dit « intra-muros », jamais « ville close ». On dit « la pointe du Grouin », pas « le Grouin ».

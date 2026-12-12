@@ -83,4 +83,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 
 ## Règles d'écriture (Pat)
 - Pas de virgule devant une conjonction de coordination « et », « ou », « ni » (sauf « ni… ni… ni… » à trois termes ou plus).
-  Pour une incise, reformuler plutôt que d'écrire « …, et ». La virgule reste devant « mais », « car », « donc ».
+  Une précision (incise) qui se termine juste avant « et » garde sa virgule. La virgule reste devant « mais », « car », « donc ».
