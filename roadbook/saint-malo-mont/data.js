@@ -1,5 +1,5 @@
 /* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction ou revente interdites. */
-/* Contenu du roadbook. Champs facultatifs par jour : photos [{ src, legende }, …] (une ou plusieurs, ou aucune), adresses [{ type, nom, txt, pos }], teste (vécu « Testé par Léon »), leon (clin d'œil).
+/* Contenu du roadbook. Champs facultatifs par jour : photos [{ src, legende }, …] (une, plusieurs ou aucune), adresses [{ type, nom, txt, pos }], teste (vécu « Testé par Léon »), leon (clin d'œil).
    Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb35",
@@ -8,7 +8,7 @@ window.ROADBOOK = {
   sousTitre: "De la cité corsaire au Mont, par la baie",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
   totalKm: 230,
-  intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller, et des pépites de gens du coin.",
+  intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller et des pépites de gens du coin.",
   jours: [
     {
       j: 1, ville: "Saint-Malo", theme: "L'intra-muros, à pied", km: 0,
@@ -16,7 +16,7 @@ window.ROADBOOK = {
       trace: [[48.6361, -2.0283], [48.6490, -2.0245]],
       photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Une porte de l'intra-muros, le soir" }],
       voir: [
-        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de l'intra-muros, avec la mer d'un côté et les toits de granit de l'autre. Gratuit, et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
+        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de l'intra-muros, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
         { nom: "Le Fort National", txt: "Le fort de Vauban posé sur un rocher, accessible lui aussi à marée basse seulement.", pos: [48.6525, -2.0210] },
         { nom: "La piscine de Bon-Secours", txt: "Un bassin d'eau de mer au pied des remparts, avec son plongeoir : la baignade la plus photogénique de la ville, remplie à chaque marée.", pos: [48.6497, -2.0290] }
@@ -33,7 +33,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", pos: [48.6799, -1.9630], verif: true },
         { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome dépanne, mais on la trouve souvent peu propre. Juste en face, le grand parking Paul Féval accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes à l'intra-muros. Fermé en général de mi-octobre à début novembre.", pos: [48.6437, -1.9931], verif: true }
       ],
-      teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car, et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
+      teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
       leon: "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
     },
     {
@@ -51,7 +51,7 @@ window.ROADBOOK = {
         { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec l'intra-muros, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
         { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée.", pos: [48.6340, -2.0262] },
         { nom: "Saint-Servan", txt: "L'anse Solidor et le port Saint-Père à marée basse, avec l'église Sainte-Croix en toile de fond : le Saint-Malo des habitants, loin de la foule.", pos: [48.6365, -2.0230] },
-        { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu traverses comme un piéton : ni bouchons, ni stationnement. Service saisonnier : horaires et tarifs sur le site de la Compagnie Corsaire (compagniecorsaire.com). Embarcadère de Saint-Malo à la cale de Dinan, face à la porte de Dinan ; à Dinard, sur la promenade du Clair de Lune.", pos: [48.6465, -2.0255] },
+        { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu traverses comme un piéton : ni bouchons ni stationnement. Service saisonnier : horaires et tarifs sur le site de la Compagnie Corsaire (compagniecorsaire.com). Embarcadère de Saint-Malo à la cale de Dinan, face à la porte de Dinan ; à Dinard, sur la promenade du Clair de Lune.", pos: [48.6465, -2.0255] },
         { nom: "La promenade du Clair de Lune", txt: "À Dinard, le bord de mer entre villas Belle Époque et jardins, face à Saint-Malo. Puis la plage de l'Écluse et la pointe du Moulinet.", pos: [48.6330, -2.0570] }
       ],
       pepite: "Depuis Dinard, regarde Saint-Malo de l'autre côté de l'eau : c'est le point de vue qu'on n'a pas quand on y est. Et le retour en bateau, intra-muros droit devant, vaut à lui seul la traversée.",
@@ -72,13 +72,13 @@ window.ROADBOOK = {
         { nom: "Les rochers sculptés de Rothéneuf", txt: "À la fin du XIXᵉ siècle, l'abbé Fouré a taillé dans la falaise environ 300 personnages : la légende d'une famille de corsaires, face à la mer. Une curiosité unique que beaucoup de visiteurs ratent.", pos: [48.6830, -1.9700] },
         { nom: "Le havre de Rothéneuf", txt: "Une petite baie presque fermée : à marée basse, balade pieds nus garantie.", pos: [48.6790, -1.9620] }
       ],
-      pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade, et on y dort facilement.",
+      pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade et on y dort facilement.",
       route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
       nuits: [
-        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres, et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m, et la ligne de bus 3 rejoint l'intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true },
+        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m et la ligne de bus 3 rejoint l'intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true },
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Rester une nuit de plus dans le plus beau camping de Saint-Malo, c'est aussi une option.", pos: [48.6361, -2.0283], verif: true }
       ],
-      teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, y dormir est facile, et la plage est à moins de 200 mètres. Les rochers sculptés sont juste à côté.",
+      teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, y dormir est facile et la plage est à moins de 200 mètres. Les rochers sculptés sont juste à côté.",
       leon: "300 personnages sculptés par un seul homme dans la falaise… et toi, tu te plains de devoir vider la cassette ?"
     },
     {
@@ -86,12 +86,12 @@ window.ROADBOOK = {
       pos: [48.6735, -1.8530],
       trace: [[48.6830, -1.9700], [48.7095, -1.8425], [48.6735, -1.8530]],
       voir: [
-        { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie, et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
-        { nom: "La pointe du Grouin", txt: "Le bout de la Côte d'Émeraude : falaises, île des Landes juste en face, et par temps clair, le Mont-Saint-Michel au loin.", pos: [48.7095, -1.8425] },
+        { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
+        { nom: "La pointe du Grouin", txt: "Le bout de la Côte d'Émeraude : falaises, île des Landes juste en face et, par temps clair, le Mont-Saint-Michel au loin.", pos: [48.7095, -1.8425] },
         { nom: "Le sentier des douaniers (GR 34)", txt: "Entre Cancale et la pointe du Grouin, un des plus beaux tronçons du GR 34, avec des criques à chaque virage." }
       ],
       pepite: "Les parcs à huîtres à marée basse, vus d'en haut depuis le sentier : un damier qui s'étend jusqu'au Mont.",
-      route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : laisse le camping-car à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, gare-toi au parking de Port-Mer, à l'entrée de la route de la pointe, et finis à pied.",
+      route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : laisse le camping-car à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, gare-toi au parking de Port-Mer à l'entrée de la route de la pointe et finis à pied.",
       adresses: [
         { type: "Parking", nom: "Parking de Port-Mer, route de la pointe du Grouin", txt: "Face au camping, à l'entrée de la route de la pointe : stationnement en journée, sans limite de hauteur. ⚠️ Interdit la nuit, de 22 h à 7 h. On peut y vider ses eaux usées et ses cassettes, mais le plein d'eau se paie au camping.", pos: [48.7047, -1.8497] }
       ],
@@ -112,16 +112,16 @@ window.ROADBOOK = {
       ],
       voir: [
         { nom: "La route de la baie", txt: "De Cancale au Mont par la côte : Saint-Benoît-des-Ondes, les moulins et les chars à voile de Cherrueix, avec le Mont qui grossit à l'horizon.", pos: [48.6050, -1.7050] },
-        { nom: "Le Mont au calme du soir", txt: "Arrive en fin de journée, quand les cars repartent. La Grande Rue se vide, les remparts sont à toi, et le Mont s'illumine.", pos: [48.6361, -1.5115] },
-        { nom: "Dîner sur le Mont", txt: "La Mère Poulard est mythique : omelette battue et cuite au feu de bois depuis 1888. Prix relevés sur place : de 39 à 46 € l'omelette, et 99 € à la truffe. Pour l'expérience, oui ; pour le budget, accroche-toi ! Les crêperies de la Grande Rue sont une alternative plus douce." }
+        { nom: "Le Mont au calme du soir", txt: "Arrive en fin de journée, quand les cars repartent. La Grande Rue se vide, les remparts sont à toi et le Mont s'illumine.", pos: [48.6361, -1.5115] },
+        { nom: "Dîner sur le Mont", txt: "La Mère Poulard est mythique : omelette battue et cuite au feu de bois depuis 1888. Prix relevés sur place : de 39 à 46 € l'omelette et 99 € à la truffe. Pour l'expérience, oui ; pour le budget, accroche-toi ! Les crêperies de la Grande Rue sont une alternative plus douce." }
       ],
       pepite: "Réserve dès ce soir, en ligne, le premier créneau de visite de l'abbaye pour demain matin. C'est LE secret pour la visiter sans la foule.",
-      route: "Les véhicules s'arrêtent au grand parking du continent. Depuis l'aire camping-car, l'arrêt de la navette gratuite « Le Passeur » est à 400 m, avec un départ environ toutes les 12 minutes ; sinon, compte environ 45 minutes à pied. ⚠️ Les chiens ne sont pas admis dans la navette, et vérifie l'heure de la dernière du soir. Et ne t'aventure jamais seul dans la baie : marées très rapides et sables mouvants, uniquement avec un guide.",
+      route: "Les véhicules s'arrêtent au grand parking du continent. Depuis l'aire camping-car, l'arrêt de la navette gratuite « Le Passeur » est à 400 m, avec un départ environ toutes les 12 minutes ; sinon, compte environ 45 minutes à pied. ⚠️ Les chiens ne sont pas admis dans la navette et vérifie l'heure de la dernière du soir. Et ne t'aventure jamais seul dans la baie : marées très rapides et sables mouvants, uniquement avec un guide.",
       nuits: [
         { type: "Aire", nom: "Parking P8, réservé aux camping-cars", txt: "Sur le grand parking du continent, à Beauvoir : 110 places, ouvert toute l'année, 25 € les 24 h. L'entrée se fait par le côté opposé, ne te laisse pas surprendre. Aucun service : ni eau, ni électricité, ni vidange. Arrive avec les réservoirs pleins et les cassettes vides !", pos: [48.6086, -1.5082] },
         { type: "Camping", nom: "Campings de Beauvoir et des environs", txt: "Plusieurs campings à quelques kilomètres, reliés au Mont à vélo.", verif: true }
       ],
-      teste: "On arrive toujours en fin de journée, au moment où tout le monde repart. On monte presque seuls, on dîne sur place, et la Grande Rue déserte à la tombée de la nuit, c'est magique.",
+      teste: "On arrive toujours en fin de journée, au moment où tout le monde repart. On monte presque seuls, on dîne sur place et la Grande Rue déserte à la tombée de la nuit, c'est magique.",
       leon: "Une omelette à 46 €, il vaut mieux la photographier avant de la manger. Au moins, la photo, elle, est gratuite."
     },
     {
@@ -139,7 +139,7 @@ window.ROADBOOK = {
         { nom: "Le Mont-Dol", txt: "Une butte de granit isolée au milieu des marais : vue à 360° sur la baie et le Mont que tu viens de quitter.", pos: [48.5700, -1.7620] },
         { nom: "Dol-de-Bretagne", txt: "La cathédrale Saint-Samson et la Grande Rue aux maisons à piliers.", pos: [48.5505, -1.7585] }
       ],
-      pepite: "Redescends du Mont par le chemin des remparts plutôt que par la Grande Rue : moins de monde, et des points de vue à chaque tour.",
+      pepite: "Redescends du Mont par le chemin des remparts plutôt que par la Grande Rue : moins de monde et des points de vue à chaque tour.",
       route: "En repartant, évite la route de la baie en milieu de journée l'été : ça roule au pas. Les routes intérieures vers Dol sont plus fluides.",
       nuits: [
         { type: "Aire", nom: "AirePark de Dol-de-Bretagne", txt: "20 places, avec eau, vidange et électricité, autour de 13 € d'après OpenStreetMap. Après la nuit sans services du Mont, c'est le moment de refaire les pleins.", pos: [48.5467, -1.7581], verif: true }
@@ -157,10 +157,10 @@ window.ROADBOOK = {
         { nom: "Fort La Latte", txt: "Un vrai château fort médiéval perché sur la falaise, avec son pont-levis. Visite payante.", pos: [48.6705, -2.2860] },
         { nom: "Le cap Fréhel", txt: "Des falaises de grès rose, la lande violette en fin d'été, le phare et les oiseaux marins. Le sentier entre le cap et le fort est inoubliable.", pos: [48.6840, -2.3170] }
       ],
-      pepite: "Fais le sentier du cap au fort à pied, environ 1 h 30 aller : le fort qui apparaît au détour de la falaise, c'est une image de film. Ce sentier fait partie du GR 34, le sentier des douaniers qui longe toute la côte : il est formidable, et chaque étape de ce roadbook en offre un morceau.",
+      pepite: "Fais le sentier du cap au fort à pied, environ 1 h 30 aller : le fort qui apparaît au détour de la falaise, c'est une image de film. Ce sentier fait partie du GR 34, le sentier des douaniers qui longe toute la côte : il est formidable et chaque étape de ce roadbook en offre un morceau.",
       route: "À Dinan, ne t'aventure pas dans les ruelles en camping-car : pose-le au parking sous le viaduc et monte à pied. Ensuite, la route du cap est étroite par endroits. Au cap, le parking camping-car est payant en journée et interdit la nuit : prévois ta nuit ailleurs. Pour rentrer à Saint-Malo, compte environ 45 km par le barrage de la Rance, l'usine marémotrice de 1966. Si tu as un jour de plus, la pointe du Décollé à Saint-Lunaire et Saint-Briac sont sur le chemin.",
       adresses: [
-        { type: "Parking", nom: "Parking camping-car sous le viaduc de Dinan", txt: "Le parking idéal pour visiter Dinan : environ 20 minutes de marche jusqu'à la vieille ville, par la rue du Jerzual. 12 places, sans services, et pas terrible pour dormir. Payant en journée sur la zone pavée (horodateur, environ 1,80 € l'heure), gratuit sur l'espace vert derrière. Toilettes et vidange des eaux usées à une minute, vers le port. La ligne de bus 4, gratuite, monte au centre depuis l'arrêt d'en face.", pos: [48.4542, -2.0381] },
+        { type: "Parking", nom: "Parking camping-car sous le viaduc de Dinan", txt: "Le parking idéal pour visiter Dinan : environ 20 minutes de marche jusqu'à la vieille ville, par la rue du Jerzual. 12 places, sans services et pas terrible pour dormir. Payant en journée sur la zone pavée (horodateur, environ 1,80 € l'heure), gratuit sur l'espace vert derrière. Toilettes et vidange des eaux usées à une minute, vers le port. La ligne de bus 4, gratuite, monte au centre depuis l'arrêt d'en face.", pos: [48.4542, -2.0381] },
         { type: "Parking", nom: "Parking du cap Fréhel", txt: "En pleine lande, à deux pas du phare. Autorisé de 8 h à 22 h seulement : on n'a pas eu le droit d'y dormir. Payant jusqu'à 20 h (environ 5 € les 3 h), toilettes, mais aucun service pour le camping-car.", pos: [48.6816, -2.3174] }
       ],
       nuits: [
@@ -177,7 +177,7 @@ window.ROADBOOK = {
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
     "Réserve le camping de la Cité d'Aleth tôt en été. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
     "Navette maritime Saint-Malo – Dinard (Compagnie Corsaire) : vérifie la saison, les horaires et le dernier retour sur compagniecorsaire.com.",
-    "Mont-Saint-Michel : l'aire du parking est sans aucun service, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye la veille, en ligne, pour le premier créneau, et vérifie les horaires des navettes.",
+    "Mont-Saint-Michel : l'aire du parking est sans aucun service, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye en ligne la veille pour le premier créneau et vérifie les horaires des navettes.",
     "Les nuits marquées « à vérifier » : contrôle tarifs et ouvertures sur Park4Night ou CamperContact avant de partir."
   ]
 };

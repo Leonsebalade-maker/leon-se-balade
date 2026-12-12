@@ -52,7 +52,7 @@ window.ROADBOOK = {
       pos: [47.1155, -2.1030],
       trace: [[47.0868, -1.2817], [47.10, -1.65], [47.1155, -2.1030], [47.1330, -2.2440]],
       voir: [
-        { nom: "Le vieux port de Pornic", txt: "Le château, les maisons de pêcheurs, et le Curé nantais à goûter : un fromage à croûte lavée né à Pornic.", pos: [47.1155, -2.1030] },
+        { nom: "Le vieux port de Pornic", txt: "Le château, les maisons de pêcheurs et le Curé nantais à goûter : un fromage à croûte lavée né à Pornic.", pos: [47.1155, -2.1030] },
         { nom: "Le sentier des douaniers", txt: "Le GR 8 longe les criques entre Pornic et Préfailles : quelques kilomètres de falaises et de petites plages cachées.", pos: [47.1210, -2.1450] },
         { nom: "La pointe Saint-Gildas", txt: "Le bout du monde de la Loire-Atlantique : vue sur l'estuaire, Noirmoutier par temps clair et le passage des cargos.", pos: [47.1330, -2.2440] }
       ],
@@ -78,11 +78,11 @@ window.ROADBOOK = {
       pepite: "Le Petit Maroc : le vieux quartier des pêcheurs, au pied de la base, avec son phare et ses cafés. Le soir, file sur le front de mer de La Baule pour sa baie de 9 km, « la plus belle d'Europe » selon les Baulois (ils sont un peu chauvins).",
       route: "⚠️ Par grand vent, le pont de Saint-Nazaire peut être difficile, voire restreint, pour les véhicules hauts : consulte la météo et l'info trafic avant de traverser. Les deux mains sur le volant !",
       nuits: [
-        { type: "Aire", nom: "Aire de Saint-Brevin", txt: "Pour dormir côté sud, avant le pont, et le traverser au matin.", verif: true },
+        { type: "Aire", nom: "Aire de Saint-Brevin", txt: "Pour dormir côté sud avant le pont et le traverser au matin.", verif: true },
         { type: "Aire", nom: "Aire de Saint-Nazaire", txt: "Pratique pour visiter la base et le port à pied.", verif: true },
         { type: "Camping", nom: "Camping à Pornichet / La Baule", txt: "Pour profiter de la grande plage le soir. Réserve en été.", verif: true }
       ],
-      leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure, et personne ne t'entend."
+      leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure et personne ne t'entend."
     },
     {
       j: 5, ville: "Guérande", theme: "L'or blanc des marais salants", km: 30,

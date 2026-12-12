@@ -80,3 +80,7 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Camping du Cap Fréhel (capture P4N) : ouvert en saison jusqu'au 15 septembre, sans réservation ; réception juin/sept. 9 h–12 h et 16 h–19 h, juillet-août 8 h–20 h 30 ; vidange, électricité, wifi, pain, douches, chiens.
 - GR 34 (Pat) : « longe toute la côte, formidable » → mis dans la pépite du J7 et dans « Avant de partir ».
 - Titre court (bandeau du haut) : « Saint-Malo & Mont-Saint-Michel » en entier, jamais « le Mont » (demande de Pat). Le bandeau des jours affiche « Jour N · ville du jour », sur deux lignes si besoin.
+
+## Règles d'écriture (Pat)
+- Pas de virgule devant une conjonction de coordination « et », « ou », « ni » (sauf « ni… ni… ni… » à trois termes ou plus).
+  Pour une incise, reformuler plutôt que d'écrire « …, et ». La virgule reste devant « mais », « car », « donc ».
