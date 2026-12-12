@@ -96,7 +96,7 @@ window.ROADBOOK = {
         { type: "Parking", nom: "Parking de Port-Mer, route de la pointe du Grouin", txt: "Face au camping, à l'entrée de la route de la pointe : stationnement en journée, sans limite de hauteur. ⚠️ Interdit la nuit, de 22 h à 7 h. On peut y vider ses eaux usées et ses cassettes, mais le plein d'eau se paie au camping.", pos: [48.7047, -1.8497] }
       ],
       nuits: [
-        { type: "Aire", nom: "Aire de la Ville Ballet", txt: "L'aire officielle, à l'entrée de Cancale en arrivant de Saint-Malo : pratique, à 10 minutes à pied des quais et du centre. Eau, vidange et électricité. Payante (environ 12 € la nuit d'après OpenStreetMap). C'est l'endroit idéal pour faire le plein et vider les cassettes avant le Mont, où il n'y a aucun service.", pos: [48.6695, -1.8657], verif: true },
+        { type: "Aire", nom: "Aire de la Ville Ballet", txt: "L'aire officielle, à l'entrée de Cancale en arrivant de Saint-Malo : pratique, à 10 minutes à pied des quais et du centre. Eau, vidange et électricité. Payante (environ 12 € la nuit d'après OpenStreetMap). C'est l'endroit idéal pour faire le plein et vider les cassettes avant le Mont, où la borne de services est difficile d'accès.", pos: [48.6695, -1.8657], verif: true },
         { type: "Camping", nom: "Camping municipal du Grouin", txt: "À Port-Mer, face au parking de la pointe : pour se réveiller face au large. On peut y payer le plein d'eau. Par contre, il te faudra des vélos pour rejoindre Cancale.", pos: [48.7049, -1.8465], verif: true }
       ],
       leon: "La douzaine d'huîtres sur la cale, c'est le seul endroit où l'on a le droit de jeter ses déchets par terre. Profites-en, ça ne durera pas."
