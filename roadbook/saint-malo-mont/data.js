@@ -63,7 +63,7 @@ window.ROADBOOK = {
       leon: "Dinard en dix minutes de bateau, sans chercher de place pour se garer : le seul trajet de la semaine où le camping-car fait la grasse matinée."
     },
     {
-      j: 3, ville: "Rothéneuf", theme: "Par la côte, jusqu'aux rochers de l'abbé", km: 10,
+      j: 3, ville: "Rothéneuf", theme: "Par la côte, jusqu'aux rochers sculptés de l'abbé Fouré", km: 10,
       pos: [48.6830, -1.9700],
       trace: [[48.6361, -2.0283], [48.6560, -2.0060], [48.6830, -1.9700]],
       voir: [
