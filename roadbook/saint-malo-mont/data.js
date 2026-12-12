@@ -58,7 +58,7 @@ window.ROADBOOK = {
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Deuxième nuit au même endroit : on ne s'en lasse pas.", pos: [48.6361, -2.0283], verif: true }
       ],
-      teste: "Pour nous, deux jours à Saint-Malo sont indispensables : un pour intra-muros, un pour la Cité d'Aleth et Dinard.",
+      teste: "Pour nous, deux jours à Saint-Malo, c'est un vrai minimum pour découvrir la ville et tout ce qu'il y a autour : un pour intra-muros, un pour la Cité d'Aleth et Dinard.",
       leon: "Dinard en dix minutes de bateau, sans chercher de place pour se garer : le seul trajet de la semaine où le camping-car fait la grasse matinée."
     },
     {
