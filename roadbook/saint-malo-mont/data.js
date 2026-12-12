@@ -14,7 +14,12 @@ window.ROADBOOK = {
       j: 1, ville: "Saint-Malo", theme: "Intra-muros, à pied", km: 0,
       pos: [48.6490, -2.0245],
       trace: [[48.6361, -2.0283], [48.6490, -2.0245]],
-      photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, la Grand'Porte" }],
+      photos: [
+        { src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, la Grand'Porte" },
+        { src: "photos/41-chateau-saint-malo.jpg", legende: "Le château de Saint-Malo, à l'entrée d'intra-muros" },
+        { src: "photos/42-hotel-de-ville-chateau.jpg", legende: "L'hôtel de ville, installé dans le château" },
+        { src: "photos/40-fort-national-brise-lames.jpg", legende: "Le Fort National à marée basse, derrière les brise-lames" }
+      ],
       voir: [
         { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la cité, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. Une légende tenace raconte qu'il y serait enterré debout… Les historiens disent que non, mais les Malouins aiment encore la raconter. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
@@ -158,7 +163,10 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/37-fort-la-latte-fougeres.jpg", legende: "Fort La Latte, perché au-dessus de la mer" },
         { src: "photos/38-fort-la-latte-chemin.jpg", legende: "Le chemin d'accès au fort" },
-        { src: "photos/39-cap-frehel-phare.jpg", legende: "Le cap Fréhel et son phare, vus depuis le sentier" }
+        { src: "photos/43-gr34-vers-fort-la-latte.jpg", legende: "Sur le GR 34, Fort La Latte au loin" },
+        { src: "photos/44-gr34-anse-frehel.jpg", legende: "Une anse turquoise au bord du sentier, le fort en vue" },
+        { src: "photos/39-cap-frehel-phare.jpg", legende: "Le cap Fréhel et son phare, vus depuis le sentier" },
+        { src: "photos/45-phare-cap-frehel.jpg", legende: "Le phare du cap Fréhel et, à gauche, la vieille tour de Vauban" }
       ],
       voir: [
         { nom: "La vieille ville de Dinan", txt: "Maisons à colombages, remparts et place des Merciers : une des cités médiévales les mieux conservées de Bretagne. Près de 3 km de remparts, commencés à la fin du XIIIᵉ siècle, entourent encore la ville et le château, avec son donjon du XIVᵉ siècle, veille sur la porte Saint-Louis. Viens tôt, avant la foule, et prends le temps d'admirer ces maisons à pans de bois photographiées par le monde entier.", pos: [48.4537, -2.0441] },

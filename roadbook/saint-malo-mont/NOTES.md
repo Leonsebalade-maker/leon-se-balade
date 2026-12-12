@@ -98,3 +98,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Prix (Pat, 12/12) : OK de principe pour 12,90 € par module, à rediscuter. Idées : pack Bretagne ~29 €, lancement 9,90 € pour les abonnés. À régler avant la vente : protéger l'accès (code ou lien perso, sans abonnement).
 - Langues (Pat, 12/12) : roadbooks voulus en français, anglais, espagnol, allemand. Pas encore fait (tout est en français). À faire une fois le texte français validé : sélecteur de langue + data par langue. Néerlandais validé par Pat aussi (5 langues : FR, EN, ES, DE, NL).
 - Photos 35-39 (Drive « Roadbook 35 », 12/12) : 35-36 Cancale (J4), 37-38 Fort La Latte, 39 cap Fréhel vu du sentier (fichier « Fort Lalatte3 ») (J7). Restent sans photo : J3 Rothéneuf, Dinan.
+- Photos 40-45 (Drive, 12/12) : 40 Fort National + brise-lames, 41 château vu de l'esplanade, 42 hôtel de ville dans le château (J1) ; 43-44 GR 34 vers Fort La Latte, 45 phare du cap Fréhel + tour Vauban (J7).
