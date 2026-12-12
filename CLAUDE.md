@@ -9,7 +9,7 @@ Ces règles s'appliquent à tous les textes écrits pour Léon se balade : site,
   « La ville est dominée par son château, inscrit aux monuments historiques, et bordée par la forêt. »
 - La virgule reste devant « mais », « car », « donc ».
 - Espace insécable avant « : », « ; », « ! » et « ? ».
-- À Saint-Malo, on dit « intra-muros », jamais « ville close ». On dit « la pointe du Grouin », pas « le Grouin ».
+- À Saint-Malo, on dit « intra-muros », jamais « ville close », et sans article : « je suis dans intra-muros », « on va à intra-muros », jamais « l'intra-muros ». On dit « la pointe du Grouin », pas « le Grouin ».
 
 ## Ton et contenu
 - Ne jamais appeler le camping-car du lecteur « Léon » : Léon, c'est notre camping-car.

@@ -11,27 +11,27 @@ window.ROADBOOK = {
   intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller et des pépites de gens du coin.",
   jours: [
     {
-      j: 1, ville: "Saint-Malo", theme: "L'intra-muros, à pied", km: 0,
+      j: 1, ville: "Saint-Malo", theme: "Intra-muros, à pied", km: 0,
       pos: [48.6490, -2.0245],
       trace: [[48.6361, -2.0283], [48.6490, -2.0245]],
-      photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Une porte de l'intra-muros, le soir" }],
+      photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, une porte d'intra-muros" }],
       voir: [
-        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de l'intra-muros, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
+        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour d'intra-muros, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
         { nom: "Le Fort National", txt: "Le fort de Vauban posé sur un rocher, accessible lui aussi à marée basse seulement.", pos: [48.6525, -2.0210] },
         { nom: "La piscine de Bon-Secours", txt: "Un bassin d'eau de mer au pied des remparts, avec son plongeoir : la baignade la plus photogénique de la ville, remplie à chaque marée.", pos: [48.6497, -2.0290] }
       ],
       pepite: "Le coucher de soleil depuis les remparts, côté Grand Bé. Et pour rentrer, la balade du bord de mer par Saint-Servan jusqu'à la Cité d'Aleth.",
-      route: "Oublie l'intra-muros en camping-car : rues étroites, stationnement quasi impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied.",
+      route: "En camping-car, oublie intra-muros : rues étroites, stationnement quasi impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied.",
       adresses: [
         { type: "Crêperie", nom: "Breizh Café", txt: "Pour nous, les galettes y sont extra.", pos: [48.6481, -2.0251] },
-        { type: "Crêperie", nom: "Chez Chantal", txt: "Plus classique, une petite crêperie de l'intra-muros : pour nous, un incontournable.", pos: [48.6486, -2.0266] },
+        { type: "Crêperie", nom: "Chez Chantal", txt: "Plus classique, une petite crêperie dans intra-muros : pour nous, un incontournable.", pos: [48.6486, -2.0266] },
         { type: "Bar", nom: "Le Shamrock", txt: "Notre bar préféré à Saint-Malo, pour finir la journée intra-muros avant de rentrer à pied au camping.", pos: [48.6487, -2.0249] }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, à côté de la tour Solidor, avec la mer tout autour. On rejoint l'intra-muros à pied. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, à côté de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
         { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", pos: [48.6799, -1.9630], verif: true },
-        { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome dépanne, mais on la trouve souvent peu propre. Juste en face, le grand parking Paul Féval accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes à l'intra-muros. Fermé en général de mi-octobre à début novembre.", pos: [48.6437, -1.9931], verif: true }
+        { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome dépanne, mais on la trouve souvent peu propre. Juste en face, le grand parking Paul Féval accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes dans intra-muros. Fermé en général de mi-octobre à début novembre.", pos: [48.6437, -1.9931], verif: true }
       ],
       teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
       leon: "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
@@ -42,13 +42,13 @@ window.ROADBOOK = {
       trace: [[48.6361, -2.0283], [48.6465, -2.0255], [48.6330, -2.0570]],
       photos: [
         { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
-        { src: "photos/21-vue-aleth-intra-muros.jpg", legende: "L'intra-muros vu depuis la pointe d'Aleth" },
+        { src: "photos/21-vue-aleth-intra-muros.jpg", legende: "Intra-muros vu depuis la pointe d'Aleth" },
         { src: "photos/27-vue-haut-cite-aleth.jpg", legende: "La vue depuis le haut de la Cité d'Aleth, au-dessus du camping" },
         { src: "photos/30-arche-saint-servan.jpg", legende: "Saint-Servan à marée basse, sous une arche du bord de mer" },
         { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" }
       ],
       voir: [
-        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec l'intra-muros, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
+        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : on fait le tour de la presqu'île à pied depuis le camping, avec intra-muros, l'entrée du port et Dinard en face. Les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale.", pos: [48.6385, -2.0300] },
         { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée.", pos: [48.6340, -2.0262] },
         { nom: "Saint-Servan", txt: "L'anse Solidor et le port Saint-Père à marée basse, avec l'église Sainte-Croix en toile de fond : le Saint-Malo des habitants, loin de la foule.", pos: [48.6365, -2.0230] },
         { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu traverses comme un piéton : ni bouchons ni stationnement. Service saisonnier : horaires et tarifs sur le site de la Compagnie Corsaire (compagniecorsaire.com). Embarcadère de Saint-Malo à la cale de Dinan, face à la porte de Dinan ; à Dinard, sur la promenade du Clair de Lune.", pos: [48.6465, -2.0255] },
@@ -59,7 +59,7 @@ window.ROADBOOK = {
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Deuxième nuit au même endroit : on ne s'en lasse pas.", pos: [48.6361, -2.0283], verif: true }
       ],
-      teste: "Pour nous, deux jours à Saint-Malo sont indispensables : un pour l'intra-muros, un pour la Cité d'Aleth et Dinard avec la navette, qui fait l'aller-retour depuis Saint-Malo.",
+      teste: "Pour nous, deux jours à Saint-Malo sont indispensables : un pour intra-muros, un pour la Cité d'Aleth et Dinard avec la navette, qui fait l'aller-retour depuis Saint-Malo.",
       leon: "Dinard en dix minutes de bateau, sans chercher de place pour se garer : le seul trajet de la semaine où le camping-car fait la grasse matinée."
     },
     {
@@ -75,7 +75,7 @@ window.ROADBOOK = {
       pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade et on y dort facilement.",
       route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
       nuits: [
-        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m et la ligne de bus 3 rejoint l'intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true },
+        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m et la ligne de bus 3 rejoint intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true },
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Rester une nuit de plus dans le plus beau camping de Saint-Malo, c'est aussi une option.", pos: [48.6361, -2.0283], verif: true }
       ],
       teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, y dormir est facile et la plage est à moins de 200 mètres. Les rochers sculptés sont juste à côté.",

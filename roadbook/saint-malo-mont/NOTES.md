@@ -84,3 +84,4 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 ## Règles d'écriture (Pat)
 - Pas de virgule devant une conjonction de coordination « et », « ou », « ni » (sauf « ni… ni… ni… » à trois termes ou plus).
   Une précision (incise) qui se termine juste avant « et » garde sa virgule. La virgule reste devant « mais », « car », « donc ».
+- « intra-muros » sans article (Pat) : « dans intra-muros », jamais « l'intra-muros ».
