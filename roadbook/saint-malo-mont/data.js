@@ -134,10 +134,10 @@ window.ROADBOOK = {
         { src: "photos/16-refectoire.jpg", legende: "Le réfectoire des moines" }
       ],
       voir: [
-        { nom: "L'abbaye à l'ouverture", txt: "Avec ton créneau réservé la veille, tu entres parmi les premiers : l'abbatiale, le cloître suspendu entre ciel et mer, le réfectoire et ses salles voûtées, presque pour toi seul.", pos: [48.6361, -1.5115] },
+        { nom: "L'abbaye à l'ouverture", txt: "Avec ton créneau réservé la veille, tu entres parmi les premiers : l'abbatiale, le cloître suspendu entre ciel et mer, le réfectoire et ses salles voûtées, presque pour toi seul. Un endroit vraiment majestueux, c'est assez incroyable.", pos: [48.6361, -1.5115] },
         { nom: "La terrasse de l'Ouest", txt: "La vue sur la baie et la passerelle au soleil du matin : la photo du voyage." },
-        { nom: "Le Mont-Dol", txt: "Une butte de granit isolée au milieu des marais : vue à 360° sur la baie et le Mont que tu viens de quitter.", pos: [48.5700, -1.7620] },
-        { nom: "Dol-de-Bretagne", txt: "La cathédrale Saint-Samson et la Grande Rue aux maisons à piliers.", pos: [48.5505, -1.7585] }
+        { nom: "Le Mont-Dol", txt: "Si tu as le temps, arrête-toi : une butte de granit isolée au milieu des marais. Gare le camping-car en bas et monte à pied, ça grimpe dur ! En haut, la chapelle Notre-Dame-de-l'Espérance a remplacé l'ancienne chapelle Saint-Michel : la légende dit que l'archange y a combattu le diable, qui a laissé la trace de ses griffes dans la roche. Et tu domines tous les environs, avec une vue à 360° sur la baie et le Mont que tu viens de quitter.", pos: [48.5700, -1.7620] },
+        { nom: "Dol-de-Bretagne", txt: "La cathédrale Saint-Samson et la Grande Rue des Stuarts aux maisons à piliers. Le samedi matin, elle accueille le marché : superbe, c'est notre préféré depuis toujours (environ 100 exposants, de 8 h 30 à 13 h).", pos: [48.5505, -1.7585] }
       ],
       pepite: "Redescends du Mont par le chemin des remparts plutôt que par la Grande Rue : moins de monde et des points de vue à chaque tour.",
       route: "En repartant, évite la route de la baie en milieu de journée l'été : ça roule au pas. Les routes intérieures vers Dol sont plus fluides.",
