@@ -1,0 +1,49 @@
+{
+  "_lisezmoi": "Registre officiel et permanent des roadbooks Léon se balade : la seule source pour les références, les icônes, le catalogue public et le répertoire des correspondances. Règles : roadbook/REFERENCES.md. Ne jamais supprimer une entrée (passer le statut à « archivé ») ; ne jamais réutiliser une référence.",
+  "roadbooks": [
+    {
+      "ref": "44A",
+      "code": "44",
+      "lettre": "A",
+      "serie": "44",
+      "categorie": "departement",
+      "titre": "La Loire-Atlantique en 7 jours, de Nantes à la Brière",
+      "departements": ["44"],
+      "regions": ["PDL"],
+      "pays": ["FR"],
+      "description": "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire, les marais salants de Guérande et le silence de la Brière.",
+      "duree": "7 jours",
+      "km": 300,
+      "cree": "2026-12-11",
+      "modifie": "2026-12-12",
+      "dossier": "roadbook/loire-atlantique",
+      "url": "https://leonsebalade.com/roadbook/loire-atlantique/",
+      "icone": "roadbook/loire-atlantique/icons/icone.svg",
+      "image": null,
+      "statut": "publié",
+      "note": "Premier roadbook de Loire-Atlantique."
+    },
+    {
+      "ref": "35A",
+      "code": "35",
+      "lettre": "A",
+      "serie": "35",
+      "categorie": "departement",
+      "titre": "Saint-Malo & la Côte d'Émeraude, du cap Fréhel au Mont-Saint-Michel",
+      "departements": ["35", "22", "50"],
+      "regions": ["BZH", "NOR"],
+      "pays": ["FR"],
+      "description": "Saint-Malo à pied, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir, puis Dinan et les falaises du cap Fréhel.",
+      "duree": "7 jours",
+      "km": 230,
+      "cree": "2026-12-11",
+      "modifie": "2026-12-12",
+      "dossier": "roadbook/saint-malo-mont",
+      "url": "https://leonsebalade.com/roadbook/saint-malo-mont/",
+      "icone": "roadbook/saint-malo-mont/icons/icone.svg",
+      "image": "roadbook/saint-malo-mont/photos/21-vue-aleth-intra-muros.jpg",
+      "statut": "publié",
+      "note": "Référence 35A conservée par choix, bien que le circuit passe aussi par les Côtes-d'Armor (22) et la Manche (50)."
+    }
+  ]
+}

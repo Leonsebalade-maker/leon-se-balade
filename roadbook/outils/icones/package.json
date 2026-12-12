@@ -1,0 +1,6 @@
+{
+  "name": "leonsebalade-icones-roadbooks",
+  "private": true,
+  "description": "Générateur des icônes officielles des roadbooks Léon se balade",
+  "dependencies": { "opentype.js": "^1.3.4" }
+}

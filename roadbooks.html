@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Le catalogue des roadbooks Léon se balade : nos circuits en camping-car, prêts à l'emploi sur votre téléphone, même sans réseau. Retrouvez chaque roadbook grâce à sa référence.">
+
+  <title>Catalogue des roadbooks | Léon se balade</title>
+  <link rel="canonical" href="https://leonsebalade.com/roadbooks">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Léon se balade">
+  <meta property="og:title" content="Catalogue des roadbooks | Léon se balade">
+  <meta property="og:description" content="Nos circuits en camping-car, prêts à l'emploi sur votre téléphone, même sans réseau.">
+  <meta property="og:url" content="https://leonsebalade.com/roadbooks">
+  <meta property="og:image" content="https://leonsebalade.com/images/web/St-Malo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://leonsebalade.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Catalogue des roadbooks", "item": "https://leonsebalade.com/roadbooks" }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="roadbooks.css?v=1">
+
+  <!-- Suivi des visites Metricool -->
+  <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"5932058eeef750c6b005a0ea1be40c74"})});</script>
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <a class="brand" href="index.html#accueil" aria-label="Retour à l'accueil">
+      <img src="Logo.PNG" alt="Léon se balade" class="site-logo">
+    </a>
+
+    <button class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="menu">
+      Menu
+    </button>
+
+    <nav id="menu" class="nav" aria-label="Navigation principale">
+      <a href="index.html#accueil">Accueil</a>
+      <a href="index.html#voyages">Nos voyages</a>
+      <a href="roadbooks.html" aria-current="page">Nos roadbooks</a>
+      <a href="canal/">L'appli du canal</a>
+      <a href="carnets.html">Carnets de route</a>
+      <a href="index.html#camping-car">Vie en camping-car</a>
+      <a href="index.html#conseils">Conseils & astuces</a>
+      <a href="index.html#apropos">Nous & Léon</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+  </header>
+
+  <main class="rbc">
+
+    <section class="rbc-hero">
+      <div class="rbc-wrap">
+        <p class="eyebrow">Circuits en camping-car · sur votre téléphone, même sans réseau</p>
+        <h1>Catalogue des roadbooks</h1>
+        <p class="rbc-accroche">Choisissez votre prochaine escapade&nbsp;!</p>
+      </div>
+    </section>
+
+    <section class="rbc-wrap" aria-labelledby="titre-dispo">
+
+      <!-- Recherche et filtres : alimentés automatiquement par le registre -->
+      <form class="rbc-filtres" id="filtres" role="search" hidden>
+        <label class="rbc-recherche">
+          <span class="rbc-sr">Rechercher un roadbook</span>
+          <input type="search" id="f-texte" placeholder="Rechercher un roadbook, une ville, une référence…" autocomplete="off">
+        </label>
+        <label><span>Pays</span><select id="f-pays"><option value="">Tous</option></select></label>
+        <label><span>Région</span><select id="f-region"><option value="">Toutes</option></select></label>
+        <label><span>Département</span><select id="f-dep"><option value="">Tous</option></select></label>
+        <label><span>Référence</span><select id="f-ref"><option value="">Toutes</option></select></label>
+        <button type="reset" class="rbc-reset">↺ Réinitialiser</button>
+      </form>
+
+      <h2 class="rbc-titre" id="titre-dispo">Nos roadbooks disponibles <small id="compte"></small></h2>
+      <div id="catalogue" class="rbc-liste" aria-live="polite">
+        <noscript><p>Activez JavaScript pour afficher le catalogue.</p></noscript>
+      </div>
+
+      <div class="rbc-bas">
+
+        <details class="rbc-encart" id="lexique" open>
+          <summary><span class="rbc-i">i</span><h2>Comprendre les références de nos roadbooks</h2></summary>
+          <p>Chaque roadbook possède une référence unique, inscrite sur son icône. Elle indique le territoire parcouru, puis l'ordre de création grâce à une petite lettre.</p>
+          <table class="rbc-lex">
+            <tbody>
+              <tr><th><span class="rbc-pastille">35A</span></th><td><strong>Un département</strong>&nbsp;: son numéro officiel (ici 35, l'Ille-et-Vilaine).</td></tr>
+              <tr><th><span class="rbc-pastille">44 • 35 A</span></th><td><strong>Deux départements</strong>, séparés par un point médian (•). Dans un sens ou dans l'autre, c'est la même série.</td></tr>
+              <tr><th><span class="rbc-pastille">BZH A</span></th><td><strong>Une région</strong>, par son abréviation (BZH = Bretagne).</td></tr>
+              <tr><th><span class="rbc-pastille">FR A</span></th><td><strong>Un pays</strong>, par son code international à deux lettres (FR = France, IE = Irlande…).</td></tr>
+              <tr><th><span class="rbc-pastille">EU A</span></th><td><strong>Plusieurs pays européens</strong>, membres ou non de l'Union européenne.</td></tr>
+            </tbody>
+          </table>
+          <div class="rbc-retenir">
+            <p class="rbc-retenir-titre">À retenir</p>
+            <ul>
+              <li>Le numéro ou le code = le territoire (département, région, pays…).</li>
+              <li>Le point médian • = deux départements.</li>
+              <li>La lettre (A, B, C…) = l'ordre de création des circuits sur un même territoire&nbsp;: un deuxième circuit sur le même territoire reçoit la lettre B, un troisième la lettre C, et ainsi de suite. Après Z viennent AA, AB…</li>
+              <li>Pour trois départements ou plus, une abréviation géographique remplace la liste des numéros.</li>
+            </ul>
+          </div>
+          <details class="rbc-codes">
+            <summary>Voir toutes les abréviations des régions et des pays</summary>
+            <div class="rbc-codes-grille">
+              <div><p class="rbc-codes-titre">Régions</p><dl id="lex-regions"></dl></div>
+              <div><p class="rbc-codes-titre">Pays</p><dl id="lex-pays"></dl></div>
+            </div>
+          </details>
+        </details>
+
+        <details class="rbc-encart" id="repertoire" open>
+          <summary><span class="rbc-i">📖</span><h2>Répertoire des correspondances</h2></summary>
+          <p>Une icône sur votre téléphone&nbsp;? Retrouvez ici le roadbook qui correspond à sa référence.</p>
+          <table class="rbc-rep">
+            <thead><tr><th>Icône</th><th>Référence</th><th>Titre du roadbook</th><th>Territoire</th><th><span class="rbc-sr">Lien</span></th></tr></thead>
+            <tbody id="rep-corps"></tbody>
+          </table>
+        </details>
+
+      </div>
+    </section>
+
+  </main>
+
+<footer>
+  <a class="brand footer-brand" href="index.html#accueil">
+    <span class="brand-mark">L</span>
+    <span>
+      <strong>Léon</strong>
+      <small>se balade</small>
+    </span>
+  </a>
+
+  <div class="footer-text">
+    <p>Les souvenirs ont parfois plusieurs vies.</p>
+    <p class="copyright">
+      © 2026 Léon se balade — Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages. Textes et photos : tous droits réservés.
+    </p>
+  </div>
+</footer>
+
+<script src="roadbooks.js?v=1"></script>
+<script src="script.js"></script>
+</body>
+</html>

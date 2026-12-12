@@ -1,0 +1,114 @@
+# Roadbooks Léon se balade : références, icônes, registre et catalogue
+
+Ce document est la référence officielle. Il complète `CLAUDE.md` (règles d'écriture) sans le remplacer.
+
+## 1. Charte graphique des icônes
+
+Modèle validé : `roadbook/charte/collection-icones.jpg` (exemples graphiques, pas des projets).
+Le modèle graphique maître est le générateur `roadbook/outils/icones/generer.js` : toutes les icônes en sortent, sans IA générative.
+
+- Fond plein vert olive `#59634c` (léger dégradé de lumière), carré, **sans coins arrondis** : le téléphone les arrondit lui-même.
+- Référence (chiffres ou abréviation) en crème `#f7f3e9`, Playfair Display Bold, chiffres alignés.
+- **Lettre encerclée en exposant** : petite capitale (même police) dans un cercle fin crème, en haut à droite de la référence.
+  Diamètre du cercle ≈ la moitié de la hauteur des chiffres. Au-delà de Z (AA, AB…), le cercle s'allonge en pastille arrondie.
+- Pas d'entrelacement, pas d'arabesque, pas de vague.
+- Petit trait horizontal terracotta `#b26f45` sous la référence.
+- Mention `ROADBOOK` en capitales crème (DM Sans Bold) sous le trait.
+- Léger relief : ombre portée douce sous les éléments crème et terracotta.
+- Deux départements : point médian épais `•` entre les numéros (jamais de tiret ni de barre oblique) ; la taille s'adapte toute seule.
+- Favicons (16 à 48 px) : version simplifiée, la référence et sa lettre encerclée seules, en grand.
+- Polices : `roadbook/outils/icones/polices/` (licence SIL OFL, fichiers OFL joints).
+
+## 2. Nomenclature des références
+
+La lettre encerclée est un élément graphique. Dans le registre, la référence reste en texte : `35A`, `44 • 35 A`, `BZH A`.
+
+| Catégorie | Code | Exemple de forme |
+|---|---|---|
+| Un département | numéro officiel | 35A |
+| Deux départements | deux numéros + point médian | 44 • 35 A |
+| Trois départements ou plus | abréviation géographique **à faire valider par Pat** | — |
+| Une région | abréviation (BZH, PDL, NOR, OCC, ARA, NAQ, HDF, IDF, GES, BFC, CVL, PACA, COR) | BZH A |
+| Plusieurs régions | deux abréviations si lisible, sinon proposition à Pat | — |
+| Un pays | code ISO à 2 lettres (FR, DE, IE, ES, IT, AT, NL, GB, PT, BE, CH, NO…) | IE A |
+| Plusieurs pays européens (UE ou non) | EU | EU A |
+| Plusieurs pays hors d'Europe | **à proposer à Pat avant toute icône** | — |
+
+- Bretagne = **BZH**, jamais BRE.
+- Chaque territoire a sa propre série de lettres, qui commence à A, dans l'ordre de création.
+  44 • 35 et 35 • 44 forment la même série.
+- Après Z : AA, AB, AC…
+- Une référence n'est **jamais réutilisée**, même si le roadbook est archivé ou supprimé.
+- Mettre à jour un roadbook ne change jamais sa référence.
+- Exceptions validées : `35A` = Saint-Malo & la Côte d'Émeraude (passe aussi par le 22 et le 50) ; `44A` = premier roadbook de Loire-Atlantique.
+- Les exemples de ce document et du lexique public ne sont **pas** des projets : ne rien créer, réserver ni annoncer à partir d'eux.
+
+## 3. Registre (source unique)
+
+- `roadbook/registre.json` : un roadbook par entrée.
+  - Champs : `ref`, `code`, `lettre`, `serie`, `categorie`, `titre`, `departements`, `regions`, `pays`, `description`, `duree`, `km`, `cree`, `modifie`, `dossier`, `url`, `icone`, `image`, `statut`, `note`.
+  - `statut` vaut `en préparation`, `publié` ou `archivé`. On n'efface jamais une entrée : on l'archive.
+- `roadbook/territoires.json` : noms des départements, régions et pays. Données de référence seulement, aucun roadbook.
+- `roadbook/registre.js` : l'outil qui travaille sur le registre.
+  - `node roadbook/registre.js verifier` :
+    - contrôle les doublons, les séries, les fichiers et les statuts ;
+    - met à jour seul la durée et les km (lus dans `data.js`) et la date de modification (lue dans git).
+  - `node roadbook/registre.js prochaine <catégorie> <codes…>` : donne la prochaine référence libre, sans rien écrire.
+  - `node roadbook/registre.js ajouter fiche.json` : inscrit un nouveau roadbook avec la prochaine lettre libre.
+
+## 4. Créer un nouveau roadbook (seulement sur demande explicite de Pat)
+
+1. Identifier le territoire et la catégorie.
+   Demander à Pat seulement si le classement est ambigu, ou s'il faut une nouvelle catégorie ou une nouvelle abréviation.
+2. Créer le dossier `roadbook/<nom>/` sur le modèle des roadbooks existants (moteur commun `roadbook/commun/`).
+3. Écrire `fiche.json`, puis lancer `node roadbook/registre.js ajouter fiche.json`.
+   La lettre est attribuée automatiquement, sans la demander à Pat.
+4. Générer les icônes :
+   - `npm --prefix roadbook/outils/icones install`, une fois par machine ;
+   - puis `node roadbook/outils/icones/generer.js <REF>`.
+5. Brancher les icônes dans le roadbook (voir section 6).
+6. `node roadbook/registre.js verifier`.
+7. Le jour de la publication, passer le `statut` à `publié`.
+   Le catalogue et le répertoire se mettent à jour tout seuls.
+
+## 5. Catalogue public et lexique
+
+- Page : `roadbooks.html`, avec `roadbooks.css` et `roadbooks.js`. Lien « Nos roadbooks » dans le menu de toutes les pages.
+  Maquette validée : `roadbook/charte/maquette-catalogue.jpg`.
+- Tout est lu dans `registre.json`, sans double saisie. Seuls les roadbooks au statut `publié` s'affichent.
+- Recherche et filtres (pays, région, département, référence) : seules les valeurs réellement présentes sont proposées.
+- Au-delà de 4 roadbooks affichés, ils sont regroupés par zone (pays · région).
+- Les encarts « Comprendre les références de nos roadbooks » et « Répertoire des correspondances » :
+  - le répertoire se remplit seul, à partir du registre ;
+  - sur téléphone, les deux encarts se replient.
+
+## 6. Installation technique des icônes (dans `roadbook/<nom>/icons/`)
+
+| Fichier | Usage |
+|---|---|
+| `icone.svg` | icône vectorielle (catalogue, manifeste) |
+| `icon-1024.png`, `icon-512.png`, `icon-192.png` | images principales, manifeste |
+| `icon-maskable-512.png` | Android (dessin dans la zone sûre centrale) |
+| `apple-touch-icon.png` (180 × 180) | écran d'accueil de l'iPhone |
+| `favicon.ico` (16, 32 et 48 px), `favicon.svg`, `favicon-32.png` | onglets des navigateurs |
+
+Dans `index.html` :
+
+```html
+<link rel="icon" href="icons/favicon.ico?v=REF-N" sizes="any">
+<link rel="icon" href="icons/favicon.svg?v=REF-N" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=REF-N">
+<meta name="apple-mobile-web-app-title" content="Roadbook REF">
+```
+
+- Dans le manifeste : `short_name` « Roadbook REF », plus les icônes 192, 512, 1024, maskable et SVG.
+- À chaque nouvelle icône :
+  - augmenter le `?v=` dans `index.html` et dans le manifeste ;
+  - augmenter `VERSION` dans `sw.js` ;
+  - ajouter les favicons à la liste `SHELL` de `sw.js`.
+- Une icône déjà posée sur l'écran d'accueil d'un iPhone ne change pas toute seule : il faut la supprimer, puis rajouter le roadbook depuis Safari.
+
+## 7. Publication
+
+- Travail sur la branche de développement, aperçu Cloudflare Pages, validation de Pat.
+- Puis pull request groupée vers `main`, seulement quand Pat la demande.

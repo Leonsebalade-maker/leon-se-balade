@@ -21,3 +21,10 @@ Ces règles s'appliquent à tous les textes écrits pour Léon se balade : site,
 - Chaque photo perso reçoit deux versions : `photos/` (petit « © Léon se balade ») et `photos-reseaux/` (logo sans fond).
   Script : `roadbook/outils/filigrane.py`.
 - Mention obligatoire partout où il y a des photos perso : « Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages. »
+
+## Roadbooks : références, icônes, registre et catalogue
+- Tout est décrit dans `roadbook/REFERENCES.md` : la charte des icônes, la nomenclature (35A, 44 • 35 A, BZH A, IE A, EU A…), le registre, la création, la publication et la technique.
+- Source unique : `roadbook/registre.json`. Le catalogue public (`roadbooks.html`) et le répertoire des correspondances s'y alimentent tout seuls.
+- Icônes : seulement avec le générateur `roadbook/outils/icones/generer.js`, jamais à la main ni avec une IA.
+- Ne jamais créer, réserver ni annoncer un roadbook sans demande explicite de Pat. Les exemples de nomenclature ne sont pas des projets.
+- Ne jamais réutiliser une référence. Mettre à jour un roadbook ne change pas sa référence.
