@@ -14,24 +14,23 @@ window.ROADBOOK = {
       j: 1, ville: "Saint-Malo", theme: "Intra-muros, à pied", km: 0,
       pos: [48.6490, -2.0245],
       trace: [[48.6361, -2.0283], [48.6490, -2.0245]],
-      photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, une porte d'intra-muros" }],
+      photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, la porte de Dinan" }],
       voir: [
-        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour d'intra-muros, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
+        { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la cité, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
         { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
         { nom: "Le Fort National", txt: "Le fort de Vauban posé sur un rocher, accessible lui aussi à marée basse seulement.", pos: [48.6525, -2.0210] },
         { nom: "La piscine de Bon-Secours", txt: "Un bassin d'eau de mer au pied des remparts, avec son plongeoir : la baignade la plus photogénique de la ville, remplie à chaque marée.", pos: [48.6497, -2.0290] }
       ],
       pepite: "Le coucher de soleil depuis les remparts, côté Grand Bé. Et pour rentrer, la balade du bord de mer par Saint-Servan jusqu'à la Cité d'Aleth.",
-      route: "En camping-car, oublie intra-muros : rues étroites, stationnement quasi impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied.",
+      route: "En camping-car, oublie intra-muros : rues étroites, stationnement impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied : c'est l'idéal.",
       adresses: [
         { type: "Crêperie", nom: "Breizh Café", txt: "Pour nous, les galettes y sont extra.", pos: [48.6481, -2.0251] },
         { type: "Crêperie", nom: "Chez Chantal", txt: "Plus classique, une petite crêperie dans intra-muros : pour nous, un incontournable.", pos: [48.6486, -2.0266] },
-        { type: "Bar", nom: "Le Shamrock", txt: "Notre bar préféré à Saint-Malo, pour finir la journée intra-muros avant de rentrer à pied au camping.", pos: [48.6487, -2.0249] }
+        { type: "Bar", nom: "Le Shamrock", txt: "Notre petit bar préféré à Saint-Malo, pour finir la journée intra-muros avant de rentrer à pied au camping.", pos: [48.6487, -2.0249] }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, à côté de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
-        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Ancien camping municipal, à l'est de la ville : très agréable. On y dort au jour 3.", pos: [48.6799, -1.9630], verif: true },
-        { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome dépanne, mais on la trouve souvent peu propre. Juste en face, le grand parking Paul Féval accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes dans intra-muros. Fermé en général de mi-octobre à début novembre.", pos: [48.6437, -1.9931], verif: true }
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, un peu au-dessus de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied en passant par le port des Bas-Sablons. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
+        { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome sert seulement pour l'eau et la vidange : on n'y stationne pas et on la trouve souvent peu propre. Pour dormir, c'est juste en face : le grand parking Paul Féval accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes dans intra-muros. Il ne ferme que pendant la Route du Rhum.", pos: [48.6437, -1.9931], verif: true }
       ],
       teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
       leon: "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."

@@ -75,7 +75,7 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Cancale : camping municipal du Grouin, Port-Mer (48.7049, -1.8465).
 - Dinan (Pat + capture P4N) : parking camping-car sous le viaduc (48.4542, -2.0381), idéal pour visiter (20 min à pied, rue du Jerzual = la plus pentue), aucun service, « pas terrible pour dormir ». 12 places ; payant en journée sur la zone pavée (1,80 €/h, 8 €/4 h), gratuit sur l'espace vert derrière ; toilettes + vidange eaux usées à 1 min vers le port ; bus 4 gratuit en face.
 - Conséquence : nuit du J6 à Dol (AirePark, avec services, utile après le Mont) ; Dinan visité le matin du J7 depuis ce parking.
-- Plan B Saint-Malo (Pat + capture P4N) : aire de l'hippodrome (souvent peu propre) et, en face, parking Paul Féval, rue Paul Féval (48.6437, -1.9931) : jour et nuit, ~100 places, 7,50 €/24 h camping-car, toilettes, bus gratuit à 100 m vers intra-muros (5 pers. avec le ticket), fermé du 18 octobre au 1er novembre.
+- Plan B Saint-Malo (Pat + capture P4N) : aire de l'hippodrome (souvent peu propre) et, en face, parking Paul Féval, rue Paul Féval (48.6437, -1.9931) : jour et nuit, ~100 places, 7,50 €/24 h camping-car, toilettes, bus gratuit à 100 m vers intra-muros (5 pers. avec le ticket), fermé seulement pendant la Route du Rhum (Pat). L'aire de l'hippodrome = eau et vidange uniquement, pas de stationnement.
 - Cap Fréhel (Pat + capture P4N) : parking de jour uniquement (8 h–22 h), payant jusqu'à 20 h (5 €/3 h), toilettes, pas de services. Pat n'a pas eu le droit d'y dormir.
 - Camping du Cap Fréhel (capture P4N) : ouvert en saison jusqu'au 15 septembre, sans réservation ; réception juin/sept. 9 h–12 h et 16 h–19 h, juillet-août 8 h–20 h 30 ; vidange, électricité, wifi, pain, douches, chiens.
 - GR 34 (Pat) : « longe toute la côte, formidable » → mis dans la pépite du J7 et dans « Avant de partir ».
@@ -85,3 +85,6 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Pas de virgule devant une conjonction de coordination « et », « ou », « ni » (sauf « ni… ni… ni… » à trois termes ou plus).
   Une précision (incise) qui se termine juste avant « et » garde sa virgule. La virgule reste devant « mais », « car », « donc ».
 - « intra-muros » sans article (Pat) : « dans intra-muros », jamais « l'intra-muros ».
+
+- Photo 33 : porte de Dinan (brasserie Monsieur Madame, 1 rue Saint-Philippe, visible juste derrière, d'après OSM), à confirmer par Pat.
+- Port traversé entre Aleth et intra-muros : port des Bas-Sablons (Saint-Servan).
