@@ -3,9 +3,9 @@
    Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb35",
-  court: "Saint-Malo & Mont-Saint-Michel",
-  titre: "Côte d'Émeraude & Mont-Saint-Michel en 7 jours",
-  sousTitre: "De la cité corsaire au Mont, par la baie",
+  court: "Du Mont-Saint-Michel à Fort La Latte",
+  titre: "Du Mont-Saint-Michel à Fort La Latte",
+  sousTitre: "La Côte d'Émeraude en 7 jours, par Saint‑Malo",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
   totalKm: 230,
   intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller et des pépites de gens du coin.",

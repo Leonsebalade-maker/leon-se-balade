@@ -1,4 +1,4 @@
-# Roadbook Côte d'Émeraude & Mont-Saint-Michel – notes de préparation
+# Roadbook Du Mont-Saint-Michel à Fort La Latte – notes de préparation
 
 Infos fournies par Pat (Saint-Malo, c'est chez nous). Rien n'est encore rédigé pour l'appli.
 
@@ -79,7 +79,7 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
 - Cap Fréhel (Pat + capture P4N) : parking de jour uniquement (8 h–22 h), payant jusqu'à 20 h (5 €/3 h), toilettes, pas de services. Pat n'a pas eu le droit d'y dormir.
 - Camping du Cap Fréhel (capture P4N) : ouvert en saison jusqu'au 15 septembre, sans réservation ; réception juin/sept. 9 h–12 h et 16 h–19 h, juillet-août 8 h–20 h 30 ; vidange, électricité, wifi, pain, douches, chiens.
 - GR 34 (Pat) : « longe toute la côte, formidable » → mis dans la pépite du J7 et dans « Avant de partir ».
-- Titre court (bandeau du haut) : « Saint-Malo & Mont-Saint-Michel » en entier, jamais « le Mont » (demande de Pat). Le bandeau des jours affiche « Jour N · ville du jour », sur deux lignes si besoin.
+- Titre validé par Pat : « Du Mont-Saint-Michel à Fort La Latte », sous-titre « La Côte d’Émeraude en 7 jours, par Saint-Malo ». Jamais « le Mont » seul dans un titre. Le bandeau des jours affiche « Jour N · ville du jour », sur deux lignes si besoin.
 
 ## Règles d'écriture (Pat)
 - Pas de virgule devant une conjonction de coordination « et », « ou », « ni » (sauf « ni… ni… ni… » à trois termes ou plus).
