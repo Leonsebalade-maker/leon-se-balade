@@ -1,0 +1,195 @@
+/* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction ou revente interdites. */
+/* Traducción al español de data.js: mismos campos, mismo orden. Las posiciones y las fotos vienen de data.js. */
+window.ROADBOOK_I18N = window.ROADBOOK_I18N || {};
+window.ROADBOOK_I18N.es = {
+  court: "Saint-Malo y la Costa Esmeralda",
+  titre: "Saint‑Malo y la Costa Esmeralda",
+  sousTitre: "Del cabo Fréhel al Mont‑Saint‑Michel",
+  gabarit: "Pensado para autocaravanas de hasta 7,50 m",
+  intro: "Dos días en Saint-Malo a pie desde el camping más bonito de la ciudad, Dinard en barco, las ostras de Cancale, el Mont-Saint-Michel en la calma de la tarde y a primera hora de la mañana, y después Dinan y los acantilados del cabo Fréhel. Etapas cortas, mareas que vigilar y joyas escondidas de gente que conoce la zona.",
+  jours: [
+    {
+      ville: "Saint-Malo", theme: "Intra-muros, a pie",
+      photos: [
+        { legende: "La Grand'Porte al atardecer" },
+        { legende: "El castillo de Saint-Malo, a la entrada de intra-muros" },
+        { legende: "El ayuntamiento, instalado en el castillo" },
+        { legende: "El Fort National con la marea baja, detrás de los rompeolas" }
+      ],
+      voir: [
+        { nom: "La vuelta a las murallas", txt: "Casi 2 km de camino de ronda alrededor de la ciudad, con el mar a un lado y los tejados de granito al otro. Gratis y la forma más bonita de descubrir Saint-Malo." },
+        { nom: "El Grand Bé", txt: "El islote donde descansa Chateaubriand, frente a mar abierto. Una leyenda muy arraigada cuenta que lo enterraron de pie… Los historiadores dicen que no, pero a los malouinos les sigue encantando contarla. ⚠️ Solo se va con la marea baja: comprueba el horario, el mar sube rápido y corta el paso." },
+        { nom: "El Fort National", txt: "El fuerte de Vauban sobre una roca, accesible también solo con la marea baja." },
+        { nom: "La piscina de Bon-Secours", txt: "Una piscina de agua de mar al pie de las murallas, con su trampolín: el baño más fotogénico de la ciudad, que se llena con cada marea." }
+      ],
+      pepite: "La puesta de sol desde las murallas, del lado del Grand Bé. Y para volver, el paseo por la orilla del mar por Saint-Servan hasta la Cité d'Aleth.",
+      route: "En autocaravana, olvídate de intra-muros: calles estrechas, imposible aparcar. Déjala en el camping de la Cité d'Aleth y hazlo todo a pie: es lo ideal.",
+      adresses: [
+        { type: "Crepería", nom: "Breizh Café", txt: "Para nosotros, las galettes (crepes saladas de trigo sarraceno) son extraordinarias." },
+        { type: "Crepería", nom: "Chez Chantal", txt: "Más clásica, una pequeña crepería en intra-muros: para nosotros, imprescindible." },
+        { type: "Bar", nom: "Le Shamrock", txt: "Nuestro barecito preferido de Saint-Malo, para terminar el día en intra-muros antes de volver a pie al camping." }
+      ],
+      nuits: [
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "En lo más alto de la península de Aleth, un poco por encima de la torre Solidor, con el mar alrededor. Se llega a intra-muros a pie pasando por el puerto de los Bas-Sablons. Nuestro flechazo absoluto. Reserva pronto en verano." },
+        { type: "Área", nom: "Área del hipódromo y aparcamiento Paul Féval", txt: "El plan B práctico, en la zona de Marville. El área del hipódromo sirve solo para el agua y el vaciado: no se puede estacionar y a menudo la encontramos poco limpia. Para dormir, ve al gran aparcamiento Paul Féval, justo enfrente. Acoge autocaravanas día y noche: unas 100 plazas, 7,50 € las 24 h, aseos. Con el tique de aparcamiento, un autobús gratuito a 100 m lleva hasta 5 personas a intra-muros. Solo cierra durante la Route du Rhum, la regata transatlántica." }
+      ],
+      teste: "Nuestro sitio preferido, sin dudarlo: el camping de la Cité d'Aleth. Volvemos en cada salida de la Route du Rhum. Dejamos la autocaravana y Saint-Malo se recorre entero a pie. Es un poco mágico.",
+      leon: "En Saint-Malo, la marea lo decide todo, hasta la hora de tu paseo. Aquí nadie mira el reloj: se mira la tabla de mareas."
+    },
+    {
+      ville: "Cité d'Aleth y Dinard", theme: "La península y después Dinard en barco",
+      photos: [
+        { legende: "La torre Solidor de noche, a dos pasos del camping de la Cité d'Aleth" },
+        { legende: "Intra-muros visto desde la punta de Aleth" },
+        { legende: "La vista desde lo alto de la Cité d'Aleth, por encima del camping" },
+        { legende: "Saint-Servan con la marea baja, bajo un arco del paseo marítimo" },
+        { legende: "Las ruinas de la antigua catedral de Aleth" }
+      ],
+      voir: [
+        { nom: "La vuelta a la Cité d'Aleth", txt: "La cuna de Saint-Malo: la península está fortificada desde el siglo IV, en época galorromana. Se ven las ruinas de la antigua catedral de Aleth, un raro testimonio de la arquitectura paleocristiana en Bretaña, y, dentro del fuerte, un memorial de la Segunda Guerra Mundial. Por todas partes, búnkeres muy dañados recuerdan aún los combates de 1944. Se da la vuelta a la península a pie desde el camping, con intra-muros, la entrada del puerto y Dinard enfrente. Después se baja a pie hacia intra-muros pasando por los Bas-Sablons." },
+        { nom: "La torre Solidor", txt: "El torreón del siglo XIV que vigila la desembocadura del Rance, justo al pie del camping. Preciosa de día, mágica cuando se ilumina. Justo delante, sobre la roca de Bizeux, la estatua de la Virgen de Bizeux levanta el brazo para bendecir a los barcos." },
+        { nom: "Saint-Servan", txt: "La ensenada de Solidor y el puerto Saint-Père con la marea baja, con la iglesia de Sainte-Croix al fondo: el Saint-Malo de sus habitantes, lejos del gentío." },
+        { nom: "Dinard en barco", txt: "La lanzadera marítima une Saint-Malo (rampa cerca de la puerta de Dinan) y Dinard en unos diez minutos. Dejas la autocaravana en el camping, vas a la puerta de Dinan a coger la lanzadera y te deja en Dinard: ni atascos ni aparcamiento. Servicio de temporada: horarios y tarifas en la web de la Compagnie Corsaire (compagniecorsaire.com). En Dinard, atraca en el paseo del Clair de Lune." },
+        { nom: "El paseo del Clair de Lune", txt: "En Dinard, la orilla del mar entre villas Belle Époque y jardines, frente a Saint-Malo. Después, la playa de l'Écluse y la punta del Moulinet." }
+      ],
+      pepite: "Desde Dinard, mira Saint-Malo al otro lado del agua: es la vista que no tienes cuando estás allí. Y la vuelta en barco, con intra-muros de frente, ya justifica la travesía.",
+      route: "Hoy la autocaravana no se mueve. Para la lanzadera, cuenta de 20 a 25 minutos a pie del camping al embarcadero, por la orilla del mar. ⚠️ Fíjate en la hora del último barco de vuelta.",
+      nuits: [
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Segunda noche en el mismo sitio: no nos cansamos." }
+      ],
+      teste: "Para nosotros, dos días en Saint-Malo son un verdadero mínimo para descubrir la ciudad y todo lo que la rodea: uno para intra-muros y otro para la Cité d'Aleth y Dinard.",
+      leon: "Dinard en diez minutos de barco, sin buscar aparcamiento: el único trayecto de la semana en el que la autocaravana se queda en la cama."
+    },
+    {
+      ville: "Rothéneuf", theme: "Por la costa, hasta las rocas esculpidas del abate Fouré",
+      voir: [
+        { nom: "La playa del Sillon", txt: "La gran playa de Saint-Malo y sus rompeolas de madera, miles de troncos clavados en la arena para romper las olas. Tienen casi dos siglos: en 2021, unas grandes obras retiraron un millar. La mitad se volvió a plantar y la otra se sustituyó por troncos de roble idénticos de 7 m, hundidos profundamente en la arena." },
+        { nom: "La punta de la Varde", txt: "Siguiendo la costa hacia el este, una punta salvaje con vistas a toda la bahía de Saint-Malo." },
+        { nom: "Las rocas esculpidas de Rothéneuf", txt: "A finales del siglo XIX, el abate Fouré talló en el acantilado unos 300 personajes: la leyenda de una familia de corsarios, frente al mar. Una curiosidad única que muchos visitantes se pierden." },
+        { nom: "El havre de Rothéneuf", txt: "Una pequeña bahía casi cerrada: con la marea baja, paseo descalzo garantizado." }
+      ],
+      pepite: "Rothéneuf es la etapa en la que aparcas la autocaravana sin darle vueltas: te paras, paseas y duermes allí sin problema.",
+      route: "El paseo marítimo del Sillon se satura enseguida en verano: mejor recórrelo a pie. Para llegar a Rothéneuf, toma la carretera de la costa con calma: es bonita, pero no es para ir con prisas.",
+      nuits: [
+        { type: "Área", nom: "Área des Îlots, en Rothéneuf", txt: "Un antiguo camping municipal convertido en área: muy agradable, fácil para dormir, con el mar y la playa a menos de 200 metros y las rocas esculpidas al lado. Abierta todo el año, con una tarifa todo incluido: parcela, electricidad, agua, vaciado y wifi (unos 15 € la noche según OpenStreetMap, por comprobar). Las tiendas están a 300 m y la línea de autobús 3 va a intra-muros cada 30 minutos aproximadamente." },
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Quedarse una noche más en el camping más bonito de Saint-Malo también es una opción." }
+      ],
+      teste: "Rothéneuf es un sitio donde nos gusta parar: el área es un antiguo camping municipal, muy agradable, se duerme fácilmente y la playa está a menos de 200 metros. Las rocas esculpidas están justo al lado.",
+      leon: "300 personajes esculpidos en el acantilado por un solo hombre… ¿y tú te quejas de tener que vaciar el WC químico?"
+    },
+    {
+      ville: "Cancale y la punta del Grouin", theme: "Ostras y mar abierto",
+      photos: [
+        { legende: "Cancale y el puerto de la Houle con la marea baja" },
+        { legende: "El puerto de la Houle, el espigón y el faro" }
+      ],
+      voir: [
+        { nom: "Las ostras del puerto de la Houle", txt: "Al final del puerto, los puestos de los ostricultores: compras tu docena, te la comes sentado en la rampa frente a la bahía, con una copita de vino blanco, y tiras las conchas a la playa, como todo el mundo aquí." },
+        { nom: "La punta del Grouin", txt: "El rincón salvaje, al final de la Costa Esmeralda: acantilados, la isla des Landes justo enfrente y, con el cielo despejado, el Mont-Saint-Michel a lo lejos. Con un poco de suerte, verás delfines justo delante. Nosotros los vimos a la izquierda de la punta, mirando al mar." },
+        { nom: "El sendero de los aduaneros (GR 34)", txt: "Entre Cancale y la punta del Grouin, uno de los tramos más bonitos del GR 34, con calas en cada curva." }
+      ],
+      pepite: "Los criaderos de ostras con la marea baja, vistos desde arriba en el sendero: un tablero de damas que se extiende hasta el Mont.",
+      route: "La bajada hacia el puerto de la Houle es estrecha, pero se puede ir en autocaravana: nosotros lo hicimos con la nuestra. Más abajo, los aparcamientos tienen barreras de altura, así que aparca mejor a la entrada, en las plazas en batería donde cabe una autocaravana. Si no, déjala en el área de la Ville Ballet y baja a pie, son solo 10 minutos. Para la punta del Grouin, aparca en el aparcamiento de Port-Mer, al principio de la carretera de la punta, y termina a pie.",
+      adresses: [
+        { type: "Restaurante", nom: "Le Querrien", txt: "Un restaurante de pescado en el puerto de la Houle: para nosotros, está realmente muy bueno." },
+        { type: "Aparcamiento", nom: "Aparcamiento de Port-Mer, carretera de la punta del Grouin", txt: "Frente al camping, al principio de la carretera de la punta: estacionamiento de día, sin límite de altura. ⚠️ Prohibido por la noche, de 22 h a 7 h. Se pueden vaciar las aguas grises y el WC químico, pero el agua potable se paga en el camping." }
+      ],
+      nuits: [
+        { type: "Área", nom: "Área de la Ville Ballet", txt: "El área oficial, a la entrada de Cancale llegando desde Saint-Malo: práctica, a 10 minutos a pie de los muelles y del centro. Agua, vaciado y electricidad. De pago (unos 12 € la noche según OpenStreetMap). Es el sitio ideal para llenar el depósito y vaciar el WC químico antes del Mont, donde el punto de servicio es de difícil acceso." },
+        { type: "Camping", nom: "Camping municipal du Grouin", txt: "En Port-Mer, frente al aparcamiento de la punta: para despertarse mirando al mar abierto. Se puede pagar el llenado de agua. Eso sí, necesitarás bicis para ir a Cancale." }
+      ],
+      leon: "La docena de ostras en la rampa es el único lugar donde se pueden tirar los restos al suelo. Aprovecha, no durará."
+    },
+    {
+      ville: "El Mont-Saint-Michel", theme: "Llegar cuando los demás se van",
+      photos: [
+        { legende: "La Grande Rue al anochecer, cuando la multitud ya se ha ido" },
+        { legende: "El Mont a la hora azul" },
+        { legende: "La tortilla de la Mère Poulard: para fotografiar antes de comerla" }
+      ],
+      voir: [
+        { nom: "La carretera de la bahía", txt: "De Cancale al Mont por la costa: Saint-Benoît-des-Ondes, los molinos y los carros a vela de Cherrueix, con el Mont creciendo en el horizonte." },
+        { nom: "El Mont en la calma de la tarde", txt: "Llega al final del día, cuando se van los autocares. La Grande Rue se vacía, las murallas son para ti y el Mont se ilumina. ⚠️ Comprueba que las lanzaderas siguen funcionando para bajar; si no, la vuelta es a pie." },
+        { nom: "Cenar en el Mont", txt: "La Mère Poulard es mítica: tortilla batida y cocinada al fuego de leña desde 1888. Precios vistos allí: de 39 a 46 € la tortilla y 99 € con trufa. Por la experiencia, sí; para el bolsillo, ¡agárrate! Las creperías de la Grande Rue son una alternativa más suave." }
+      ],
+      pepite: "Reserva esta misma noche, por internet, la primera franja de visita de la abadía para mañana por la mañana. Es EL secreto para visitarla sin multitudes.",
+      route: "Los vehículos se quedan en el gran aparcamiento del continente. Desde el área de autocaravanas, la parada de la lanzadera gratuita «Le Passeur» está a 400 m, con una salida cada 12 minutos aproximadamente; si no, cuenta unos 45 minutos a pie. ⚠️ Los perros no pueden subir a la lanzadera y comprueba la hora de la última de la noche. Y nunca te aventures solo por la bahía: mareas muy rápidas y arenas movedizas, solo con guía.",
+      nuits: [
+        { type: "Área", nom: "Aparcamiento P8, reservado a autocaravanas", txt: "En el gran aparcamiento del continente, en Beauvoir: 110 plazas, abierto todo el año, 25 € las 24 h. La entrada está en el lado opuesto, que no te pille por sorpresa. Hay un punto de servicio señalizado (uno azul, si no recordamos mal), pero hay que conseguir aparcar justo al lado: no cuentes con él y llega con los depósitos llenos y el WC químico vacío." },
+        { type: "Camping", nom: "Campings de Beauvoir y alrededores", txt: "Varios campings a pocos kilómetros, unidos al Mont en bici." }
+      ],
+      teste: "Lo mejor es llegar al final del día, cuando todo el mundo se va. Subimos casi solos, cenamos allí, y la Grande Rue desierta al caer la noche es mágica.",
+      leon: "Una tortilla de 46 €, mejor fotografiarla antes de comerla. Por lo menos la foto es gratis."
+    },
+    {
+      ville: "La abadía y después Dol-de-Bretagne", theme: "El Mont a primera hora de la mañana",
+      photos: [
+        { legende: "Desde la terraza de la abadía, a primera hora" },
+        { legende: "El claustro, casi para nosotros solos" },
+        { legende: "El refectorio de los monjes" },
+        { legende: "Dol-de-Bretagne, la Grande Rue des Stuarts" },
+        { legende: "La Guillotière, casa de entramado de madera del siglo XV sobre pilares de granito" },
+        { legende: "Fachadas de colores y casas sobre pilares en la Grande Rue" },
+        { legende: "El pórtico de la Cour Chartier, una casa señorial del siglo XV" },
+        { legende: "El pórtico gótico de la catedral de Saint-Samson" },
+        { legende: "La nave de la catedral de Saint-Samson" },
+        { legende: "El coro y su gran vidriera" }
+      ],
+      voir: [
+        { nom: "La abadía a la hora de apertura", txt: "Con tu franja reservada la víspera, entras entre los primeros: la iglesia abacial, el claustro suspendido entre cielo y mar, el refectorio y sus salas abovedadas, casi para ti solo. Un lugar realmente majestuoso, es bastante increíble." },
+        { nom: "La terraza del Oeste", txt: "La vista de la bahía y la pasarela con el sol de la mañana: la foto del viaje." },
+        { nom: "El Mont-Dol", txt: "Si tienes tiempo, para: una colina de granito aislada en medio de las marismas. Deja la autocaravana abajo y sube a pie, ¡la cuesta es dura! Arriba, la capilla de Notre-Dame-de-l'Espérance sustituyó a la antigua capilla de Saint-Michel: la leyenda dice que el arcángel combatió aquí al diablo, que dejó la marca de sus garras en la roca. Y dominas todos los alrededores, con una vista de 360° de la bahía y del Mont que acabas de dejar." },
+        { nom: "Dol-de-Bretagne", txt: "La catedral de Saint-Samson y la Grande Rue des Stuarts con sus casas sobre pilares. Los sábados por la mañana acoge el mercado: precioso, es nuestro preferido desde siempre (unos 100 puestos, de 8:30 a 13:00). Su nombre no es casualidad: los Estuardo, futura dinastía real de Escocia, descienden de un senescal de Dol que partió con Guillermo el Conquistador en 1066. La calle lleva su nombre desde 1967." }
+      ],
+      pepite: "Baja del Mont por el camino de las murallas en lugar de por la Grande Rue: menos gente y miradores en cada torre.",
+      route: "Al salir, evita la carretera de la bahía a mediodía en verano: se circula a paso de tortuga. Las carreteras del interior hacia Dol son más fluidas.",
+      nuits: [
+        { type: "Área", nom: "AirePark de Dol-de-Bretagne", txt: "20 plazas, con agua, vaciado y electricidad, unos 13 € según OpenStreetMap. Después de la noche sin servicios del Mont, es el momento de llenar y vaciar." }
+      ],
+      teste: "Habíamos reservado la víspera la primera franja, hacia las 8:30: fuimos los primeros en la abadía. El claustro sin nadie no tiene precio.",
+      leon: "En el siglo XIX, cuando la abadía era una cárcel, los presos subían los víveres caminando dentro de una gran rueda. Tú tienes la lanzadera: no hay excusa para perderte la apertura."
+    },
+    {
+      ville: "Dinan y el cabo Fréhel", theme: "El Jerzual, Fort La Latte y los acantilados para terminar a lo grande",
+      photos: [
+        { legende: "Fort La Latte, encaramado sobre el mar" },
+        { legende: "El camino de acceso al fuerte" },
+        { legende: "En el GR 34, Fort La Latte a lo lejos" },
+        { legende: "Una cala turquesa junto al sendero, con el fuerte a la vista" },
+        { legende: "El cabo Fréhel y su faro, vistos desde el sendero" },
+        { legende: "El faro del cabo Fréhel y, a la izquierda, la vieja torre de Vauban" }
+      ],
+      voir: [
+        { nom: "El casco antiguo de Dinan", txt: "Casas de entramado de madera, murallas y la plaza des Merciers: una de las ciudades medievales mejor conservadas de Bretaña. Casi 3 km de murallas, iniciadas a finales del siglo XIII, rodean aún la ciudad, y el castillo, con su torreón del siglo XIV, vigila la puerta Saint-Louis. Ven temprano, antes de la multitud, y tómate tu tiempo para admirar estas casas de entramado fotografiadas por medio mundo." },
+        { nom: "La rue du Petit-Fort y el Jerzual", txt: "La subida más empinada de Dinan: desde el viaducto se sube por la rue du Petit-Fort, la vieja calle empedrada, ¡y la cuesta es durísima! Pasada la puerta del Jerzual, se convierte en la rue du Jerzual, entre talleres de artesanos, hasta el casco antiguo: arriba, es magnífico. En la mitad de arriba, a la derecha, la crepería du Gouverneur y su bonita terraza. Luego, la bajada es pura felicidad: abajo del todo, frente al Rance, la panadería Gât'&Vous hace unos kouign-amann deliciosos, justo antes de volver a la autocaravana." },
+        { nom: "Fort La Latte", txt: "Un auténtico castillo medieval encaramado en el acantilado, con su puente levadizo. Ha sido escenario de varias películas, entre ellas Los vikingos (1958), con Kirk Douglas y Tony Curtis: el combate final tiene lugar en el torreón. Visita de pago, 8,50 € por adulto en 2026." },
+        { nom: "El cabo Fréhel", txt: "Acantilados de arenisca rosa, el brezo violeta a finales del verano, el faro y las aves marinas. El sendero entre el cabo y el fuerte es inolvidable." }
+      ],
+      pepite: "Haz a pie el sendero del cabo al fuerte, aproximadamente 1 h 30 de ida: el fuerte que aparece en un recodo del acantilado es una imagen de película. Este sendero forma parte del GR 34, el sendero de los aduaneros que recorre toda la costa: es formidable y cada etapa de este roadbook ofrece un trocito.",
+      route: "En Dinan, no te metas en las callejuelas con la autocaravana: déjala en el aparcamiento bajo el viaducto y sube a pie. Después, la carretera del cabo Fréhel es estrecha en algunos tramos. En el cabo Fréhel, el aparcamiento de autocaravanas es de pago de día y está prohibido de noche: busca otro sitio para dormir. Para volver a Saint-Malo, cuenta unos 45 km por la presa del Rance, la central mareomotriz de 1966, que se puede visitar: se puede aparcar allí mismo. Si tienes un día más, la punta del Décollé en Saint-Lunaire y Saint-Briac están de camino.",
+      adresses: [
+        { type: "Crepería", nom: "Crêperie du Gouverneur", txt: "15 rue du Petit-Fort, en plena subida: agradable, con una bonita terraza." },
+        { type: "Panadería", nom: "Gât'&Vous", txt: "82 rue du Petit-Fort, abajo del todo, frente al Rance: kouign-amann deliciosos." },
+        { type: "Bar-restaurante", nom: "Quai N7", txt: "7 rue du Port, en el puerto de Dinan: una terraza estupenda sobre el agua, y mucho ambiente." },
+        { type: "Aparcamiento", nom: "Aparcamiento de autocaravanas bajo el viaducto de Dinan", txt: "El aparcamiento ideal para visitar Dinan: unos 20 minutos a pie hasta el casco antiguo, por la rue du Petit-Fort. 12 plazas, sin servicios y nada bueno para dormir. De pago de día en la zona adoquinada (parquímetro, unos 1,80 € la hora), gratis en la zona de césped de detrás. Aseos y vaciado de aguas grises a un minuto, hacia el puerto. La línea de autobús 4, gratuita, sube al centro desde la parada de enfrente." },
+        { type: "Aparcamiento", nom: "Aparcamiento del cabo Fréhel", txt: "En pleno brezal, a dos pasos del faro. Permitido solo de 8 h a 22 h: no nos dejaron dormir allí. De pago hasta las 20 h (unos 5 € las 3 h), aseos, pero ningún servicio para autocaravanas." },
+        { type: "Restaurante", nom: "Bistrot Quai du Barrage", txt: "De vuelta, al final del todo de la presa del Rance, del lado de Dinard, sobre las rocas encima del mar. No es un gran restaurante, pero la cocina es excelente y la vista increíble. De verdad, es lo mejor." }
+      ],
+      nuits: [
+        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "En Plévenon, el más cercano al cabo: para una última noche en el fin del mundo. Abierto en temporada, hasta el 15 de septiembre. Sin reserva: llega pronto, la recepción cierra hacia las 19 h en junio y septiembre, y hacia las 20:30 en julio y agosto. Vaciado, electricidad, duchas, wifi y pan por la mañana." },
+        { type: "Área", nom: "Área de Fréhel, la Ville Oie", txt: "En Pléhérel-Plage, unas 45 plazas, con vaciado y electricidad. De pago, unos 15 € según OpenStreetMap." },
+        { type: "Área", nom: "Área de la Roche aux Cygrons", txt: "En Plévenon, en la carretera del cabo: agua y vaciado, unos 3,50 € según OpenStreetMap. Práctica para llenar y vaciar." },
+        { type: "Camping", nom: "Vuelta a la Cité d'Aleth", txt: "Para cerrar el círculo donde empezó todo." }
+      ],
+      leon: "Siete días, mareas, un barco, una tortilla carísima y miles de fotos. Lo más difícil ahora es elegir cuál poner de fondo de pantalla."
+    }
+  ],
+  avantDepart: [
+    "Lleva buen calzado: el GR 34, el sendero de los aduaneros, recorre toda la costa y se camina a tramos cortos en cada etapa.",
+    "Descarga la tabla de mareas: el Grand Bé, el Fort National, el havre de Rothéneuf y la bahía dependen de ella.",
+    "Reserva pronto el camping de la Cité d'Aleth en verano. Y si tu viaje coincide con la Route du Rhum (cada cuatro años, en noviembre; próxima edición en 2030), reserva con meses de antelación.",
+    "Lanzadera marítima Saint-Malo – Dinard (Compagnie Corsaire): comprueba la temporada, los horarios y el último regreso en compagniecorsaire.com.",
+    "Mont-Saint-Michel: el punto de servicio del aparcamiento es de difícil acceso, así que llena el agua y vacía los depósitos la víspera. Reserva la abadía por internet la víspera para la primera franja y comprueba los horarios de las lanzaderas.",
+    "Las noches marcadas con «⚠️ Comprueba los datos antes de ir»: confirma tarifas y aperturas en Park4Night o CamperContact antes de salir."
+  ]
+};
