@@ -85,18 +85,19 @@ window.ROADBOOK = {
       pos: [48.6735, -1.8530],
       trace: [[48.6830, -1.9700], [48.7095, -1.8425], [48.6735, -1.8530]],
       voir: [
-        { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
-        { nom: "La pointe du Grouin", txt: "Le bout de la Côte d'Émeraude : falaises, île des Landes juste en face et, par temps clair, le Mont-Saint-Michel au loin.", pos: [48.7095, -1.8425] },
+        { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie, avec un petit verre de blanc, et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
+        { nom: "La pointe du Grouin", txt: "Le coin sauvage, au bout de la Côte d'Émeraude : falaises, île des Landes juste en face et, par temps clair, le Mont-Saint-Michel au loin. Avec un peu de chance, tu verras des dauphins juste devant toi. Nous, on les a vus sur la gauche de la pointe, face à la mer.", pos: [48.7095, -1.8425] },
         { nom: "Le sentier des douaniers (GR 34)", txt: "Entre Cancale et la pointe du Grouin, un des plus beaux tronçons du GR 34, avec des criques à chaque virage." }
       ],
       pepite: "Les parcs à huîtres à marée basse, vus d'en haut depuis le sentier : un damier qui s'étend jusqu'au Mont.",
-      route: "La descente vers le port de la Houle est étroite et le stationnement y est rare : laisse le camping-car à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, gare-toi au parking de Port-Mer, à l'entrée de la route de la pointe, et finis à pied.",
+      route: "La descente vers le port de la Houle est étroite, mais on peut y aller en camping-car : on l'a fait avec le nôtre. Plus bas, les parkings ont des barrières de hauteur, alors gare-toi plutôt à l'entrée, sur les places en épi où un camping-car rentre. Sinon, laisse-le à l'aire de la Ville Ballet et descends à pied, il n'y a que 10 minutes. Pour la pointe du Grouin, gare-toi au parking de Port-Mer, à l'entrée de la route de la pointe, et finis à pied.",
       adresses: [
+        { type: "Restaurant", nom: "Le Querrien", txt: "Un restaurant de poisson sur le port de la Houle : pour nous, il est vraiment très bon.", pos: [48.6700, -1.8569] },
         { type: "Parking", nom: "Parking de Port-Mer, route de la pointe du Grouin", txt: "Face au camping, à l'entrée de la route de la pointe : stationnement en journée, sans limite de hauteur. ⚠️ Interdit la nuit, de 22 h à 7 h. On peut y vider ses eaux usées et ses cassettes, mais le plein d'eau se paie au camping.", pos: [48.7047, -1.8497] }
       ],
       nuits: [
         { type: "Aire", nom: "Aire de la Ville Ballet", txt: "L'aire officielle, à l'entrée de Cancale en arrivant de Saint-Malo : pratique, à 10 minutes à pied des quais et du centre. Eau, vidange et électricité. Payante (environ 12 € la nuit d'après OpenStreetMap). C'est l'endroit idéal pour faire le plein et vider les cassettes avant le Mont, où il n'y a aucun service.", pos: [48.6695, -1.8657], verif: true },
-        { type: "Camping", nom: "Camping municipal du Grouin", txt: "À Port-Mer, face au parking de la pointe : pour se réveiller face au large. On peut y payer le plein d'eau.", pos: [48.7049, -1.8465], verif: true }
+        { type: "Camping", nom: "Camping municipal du Grouin", txt: "À Port-Mer, face au parking de la pointe : pour se réveiller face au large. On peut y payer le plein d'eau. Par contre, il te faudra des vélos pour rejoindre Cancale.", pos: [48.7049, -1.8465], verif: true }
       ],
       leon: "La douzaine d'huîtres sur la cale, c'est le seul endroit où l'on a le droit de jeter ses déchets par terre. Profites-en, ça ne durera pas."
     },
