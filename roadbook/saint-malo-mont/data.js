@@ -84,6 +84,10 @@ window.ROADBOOK = {
       j: 4, ville: "Cancale & la pointe du Grouin", theme: "Huîtres et grand large", km: 15,
       pos: [48.6735, -1.8530],
       trace: [[48.6830, -1.9700], [48.7095, -1.8425], [48.6735, -1.8530]],
+      photos: [
+        { src: "photos/35-cancale-houle-maree-basse.jpg", legende: "Cancale et le port de la Houle à marée basse" },
+        { src: "photos/36-cancale-port-houle.jpg", legende: "Le port de la Houle, la jetée et le phare" }
+      ],
       voir: [
         { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie, avec un petit verre de blanc, et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
         { nom: "La pointe du Grouin", txt: "Le coin sauvage, au bout de la Côte d'Émeraude : falaises, île des Landes juste en face et, par temps clair, le Mont-Saint-Michel au loin. Avec un peu de chance, tu verras des dauphins juste devant toi. Nous, on les a vus sur la gauche de la pointe, face à la mer.", pos: [48.7095, -1.8425] },
@@ -151,6 +155,11 @@ window.ROADBOOK = {
       j: 7, ville: "Dinan & le cap Fréhel", theme: "Le Jerzual, Fort La Latte et les falaises pour finir en beauté", km: 80,
       pos: [48.6840, -2.3170],
       trace: [[48.5467, -1.7581], [48.4542, -2.0381], [48.6705, -2.2860], [48.6840, -2.3170]],
+      photos: [
+        { src: "photos/37-fort-la-latte-fougeres.jpg", legende: "Fort La Latte, perché au-dessus de la mer" },
+        { src: "photos/38-fort-la-latte-chemin.jpg", legende: "Le chemin d'accès au fort" },
+        { src: "photos/39-cap-frehel-phare.jpg", legende: "Le cap Fréhel et son phare, vus depuis le sentier" }
+      ],
       voir: [
         { nom: "La vieille ville de Dinan", txt: "Maisons à colombages, remparts et place des Merciers : une des cités médiévales les mieux conservées de Bretagne. Près de 3 km de remparts, commencés à la fin du XIIIᵉ siècle, entourent encore la ville et le château, avec son donjon du XIVᵉ siècle, veille sur la porte Saint-Louis. Viens tôt, avant la foule, et prends le temps d'admirer ces maisons à pans de bois photographiées par le monde entier.", pos: [48.4537, -2.0441] },
         { nom: "La rue du Petit-Fort et le Jerzual", txt: "La montée la plus pentue de Dinan : depuis le viaduc, on grimpe par la rue du Petit-Fort, la vieille route tout en pavés, et ça monte très, très dur ! Passé la porte du Jerzual, elle devient la rue du Jerzual, entre les ateliers d'artisans, jusqu'à la vieille ville : en haut, c'est magnifique. Dans la moitié haute, sur la droite, la crêperie du Gouverneur et sa belle terrasse. Ensuite, la redescente n'est que du bonheur : tout en bas, face à la Rance, la boulangerie Gât'&Vous fait des kouign-amann délicieux, juste avant de retrouver le camping-car.", pos: [48.4556, -2.0405] },
