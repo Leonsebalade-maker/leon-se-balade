@@ -1,5 +1,5 @@
 // Garde le roadbook disponible hors connexion (sur la grève, le réseau joue à marée basse).
-const VERSION = "rb35-v48";
+const VERSION = "rb35-v49";
 const SHELL = ["./", "index.html", "data.js", "../commun/app.css", "../commun/app.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "photos/05-grande-rue-soir.jpg", "photos/09-mont-heure-bleue.jpg", "photos/11-vue-terrasse-passerelle.jpg", "photos/15-cloitre.jpg", "photos/16-refectoire.jpg", "photos/18-omelette-mere-poulard.jpg", "photos/21-vue-aleth-intra-muros.jpg", "photos/24-tour-solidor-nuit.jpg", "photos/26-ruines-aleth.jpg", "photos/27-vue-haut-cite-aleth.jpg", "photos/30-arche-saint-servan.jpg", "photos/33-porte-intra-muros-soir.jpg", "/Logo.PNG"];
 self.addEventListener("install", e => {
