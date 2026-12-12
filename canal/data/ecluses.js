@@ -126,7 +126,7 @@ window.ECLUSES = {
    "hist": [
     "Les dernières écluses suivent les méandres encaissés de l'Aulne, entre Montagnes Noires et monts d'Arrée. C'est le pays des ardoisières : en 1840, 32 ardoisières autour de Châteaulin produisaient 24 millions d'ardoises par an.",
     "Les écluses, d'abord dépourvues d'échelles à poissons, ont bloqué la remontée des saumons jusqu'à la fin du XIXᵉ siècle.",
-    "C'est ici que tout a commencé : 28 écluses étaient déjà ouvertes entre Port-Launay et Pont-Triffen en 1829, et la toute première pierre fut posée à Guily-Glaz le 7 septembre 1811."
+    "C'est ici que tout a commencé : 28 écluses étaient déjà ouvertes entre Port-Launay et Pont-Triffen en 1829 et la toute première pierre fut posée à Guily-Glaz le 7 septembre 1811."
    ]
   }
  ],
@@ -136,7 +136,7 @@ window.ECLUSES = {
    "paras": [
     "Plus de 360 km, 239 écluses, deux siècles d'histoire : le canal de Nantes à Brest traverse toute la Bretagne, de la Loire à la rade de Brest, par l'Erdre, l'Isac, l'Oust, le Blavet, l'Hyères et l'Aulne.",
     "Avec Léon, nous y avons passé beaucoup de temps… et pris énormément de plaisir. Le chemin de halage, plat et ombragé, se parcourt à pied ou à vélo : il fait partie de la Vélodyssée et du GR 37. On y croise des éclusiers, des pêcheurs, des kayakistes, des habitants qui tondent devant leur maison éclusière et qui ont toujours une histoire à raconter.",
-    "Chaque écluse a son numéro, son nom, sa maison et ses secrets : forçats et prisonniers de guerre qui l'ont creusée, chalands chargés d'ardoises, maquis de la Résistance, écluses englouties sous le lac de Guerlédan… Cette appli te les raconte une par une. Coche celles que tu as faites, ajoute tes photos et tes souvenirs, et vise les 239 !"
+    "Chaque écluse a son numéro, son nom, sa maison et ses secrets : forçats et prisonniers de guerre qui l'ont creusée, chalands chargés d'ardoises, maquis de la Résistance, écluses englouties sous le lac de Guerlédan… Cette appli te les raconte une par une. Coche celles que tu as faites, ajoute tes photos et tes souvenirs, puis vise les 239 !"
    ]
   },
   {
@@ -155,7 +155,7 @@ window.ECLUSES = {
    "paras": [
     "C'est la guerre qui va tout décider. Au début du XIXᵉ siècle, la Royal Navy bloque Brest, le grand port de guerre français. Les convois qui longent la côte sont pris ou coulés. Or les arsenaux de Brest et de Lorient ont besoin de vivres, de bois, de munitions.",
     "Napoléon Bonaparte, alors Premier Consul, comprend l'intérêt stratégique d'un passage par l'arrière-pays : ravitailler Brest et Lorient depuis Nantes et Saint-Malo, à l'abri des canons ennemis, par un réseau de canaux bretons.",
-    "Le 17 septembre 1802, deux arrêtés du Premier Consul lancent le programme : canaliser le Blavet entre Pontivy et Hennebont (travaux de 1804 à 1826), creuser un canal de Nantes à Brest, et faire de Pontivy, au cœur de la Bretagne, une ville nouvelle avec tribunal, sous-préfecture, prison et caserne.",
+    "Le 17 septembre 1802, deux arrêtés du Premier Consul lancent le programme : canaliser le Blavet entre Pontivy et Hennebont (travaux de 1804 à 1826), creuser un canal de Nantes à Brest et faire de Pontivy, au cœur de la Bretagne, une ville nouvelle avec tribunal, sous-préfecture, prison et caserne.",
     "Pontivy prend alors le nom de « Napoléonville » (1804-1815). La ville est rebaptisée Pontivy à la chute de l'Empire, reprend son nom impérial pendant les Cent-Jours, puis à nouveau de 1852 à la fin du Second Empire. Napoléon avait prévu de venir la visiter en 1808 : il n'en eut jamais le temps. C'est là que le canal de Nantes à Brest croise le Blavet canalisé, à l'île des Récollets.",
     "Le 7 juin 1811, Napoléon signe le décret impérial de construction des canaux de Bretagne. Les travaux démarrent aux deux extrémités, en Loire-Inférieure et dans le Finistère. Le 7 septembre 1811, on pose la première pierre de la première écluse, à Guily-Glaz, entre Port-Launay et Châteaulin."
    ]
@@ -166,7 +166,7 @@ window.ECLUSES = {
     "Les ingénieurs des Ponts et Chaussées. En 1803, l'ingénieur en chef Guy Bouessel est chargé d'étudier le tracé ; dès 1804, il parcourt le terrain, des marais de l'Erdre aux montagnes Noires.",
     "Le comte Jean-Marie de Silguy, polytechnicien né à Quimerc'h, dans le Finistère, dirige ensuite les travaux jusqu'en 1830, d'abord dans le Finistère puis en Loire-Inférieure. Ce grand amateur d'art léguera plus tard sa collection à la ville de Quimper : elle est à l'origine du musée des Beaux-Arts.",
     "Avec la chute de l'Empire, l'argent manque et le chantier s'enlise. En 1822, la Compagnie des Canaux de Bretagne lance des emprunts et relance les travaux. Des entrepreneurs privés remportent les chantiers par adjudication, comme le jeune Charles Beslay à Glomel.",
-    "Et sur le terrain ? Des paysans recrutés par des recruteurs qui battent la campagne, quelques mendiants (le préfet des Côtes-du-Nord, le comte de Bagneux, prend même un arrêté anti-mendicité à cet effet), et surtout des prisonniers de guerre et des condamnés. Payés 30 centimes, puis un franc par jour, ils voient une bonne part de leur salaire retenue pour la nourriture, les vêtements, le logement et les soins. Révoltes et désertions poussent les entrepreneurs à payer au volume de terre déblayée.",
+    "Et sur le terrain ? Des paysans recrutés par des recruteurs qui battent la campagne, quelques mendiants (le préfet des Côtes-du-Nord, le comte de Bagneux, prend même un arrêté anti-mendicité à cet effet) et surtout des prisonniers de guerre et des condamnés. Payés 30 centimes, puis un franc par jour, ils voient une bonne part de leur salaire retenue pour la nourriture, les vêtements, le logement et les soins. Révoltes et désertions poussent les entrepreneurs à payer au volume de terre déblayée.",
     "Au total, ouvriers et ingénieurs aménagent près de 600 km de voies d'eau et 325 écluses dans les cinq départements bretons."
    ]
   },
@@ -223,7 +223,7 @@ window.ECLUSES = {
    "title": "Guerlédan : le canal coupé en deux",
    "paras": [
     "En 1923 commence la construction du barrage hydroélectrique de Guerlédan, inauguré le 12 octobre 1930. Une échelle d'écluses ou un ascenseur à bateaux devaient rétablir la navigation : ils ne furent jamais construits.",
-    "Le lac noie 12 km de la vallée du Blavet : 17 écluses (n° 120 à 136), 16 maisons éclusières, des fermes, des jardinets et des vergers. Aucune ville n'a été engloutie, mais toute une vie de vallée a disparu sous l'eau. En septembre 1928, la dernière péniche décharge à l'écluse du Moulin-Neuf. Le canal est coupé en deux : la branche finistérienne décline, le dernier chaland passe Châteauneuf-du-Faou en 1942, et la section Port-Launay – Guerlédan est rayée des voies navigables en 1957.",
+    "Le lac noie 12 km de la vallée du Blavet : 17 écluses (n° 120 à 136), 16 maisons éclusières, des fermes, des jardinets et des vergers. Aucune ville n'a été engloutie, mais toute une vie de vallée a disparu sous l'eau. En septembre 1928, la dernière péniche décharge à l'écluse du Moulin-Neuf. Le canal est coupé en deux : la branche finistérienne décline, le dernier chaland passe Châteauneuf-du-Faou en 1942 et la section Port-Launay – Guerlédan est rayée des voies navigables en 1957.",
     "Lors des vidanges du lac (1951, 1966, 1975, 1985, 2015), les écluses et maisons englouties réapparaissent, avec le chemin de halage et les jardinets."
    ]
   },
@@ -239,7 +239,7 @@ window.ECLUSES = {
    "title": "Aujourd'hui",
    "paras": [
     "La dernière péniche commerciale, le Mistral, décharge son sable à Saint-Congard en 1977. Place aux plaisanciers, kayaks, pêcheurs, randonneurs et cyclistes : le chemin de halage fait partie de la Vélodyssée (EuroVelo 1) et du GR 37.",
-    "Entre Pontivy et le lac de Guerlédan, et de Gouarec à la Pitié, des écluses ont été restaurées pour la navigation de loisir. Bon voyage avec Léon !"
+    "Entre Pontivy et le lac de Guerlédan ainsi que de Gouarec à la Pitié, des écluses ont été restaurées pour la navigation de loisir. Bon voyage avec Léon !"
    ]
   }
  ],
@@ -580,7 +580,7 @@ window.ECLUSES = {
    "sec": "D",
    "hist": [
     "L'écluse de Rieux existait dès le XVIᵉ siècle, avec celle de Beaumont : parmi les toutes premières écluses à sas de France, elles rendaient l'Oust navigable de Malestroit à Redon « pendant plus de neuf mois dans l'année ».",
-    "C'est à Saint-Congard que fut construite l'une des premières écluses à sas de France, et c'est ici que le Mistral, dernière péniche commerciale du canal, a déchargé sa dernière cargaison de sable en 1977.",
+    "C'est à Saint-Congard que fut construite l'une des premières écluses à sas de France et c'est ici que le Mistral, dernière péniche commerciale du canal, a déchargé sa dernière cargaison de sable en 1977.",
     "Au XIXᵉ siècle, on rejoignait les ruines d'une ancienne abbaye en longeant l'Oust depuis l'écluse de Foveno. La commune compte trois écluses et leurs maisons éclusières : Beaumont (Coët Leu), Foveno et Rieux."
    ]
   },
@@ -595,7 +595,7 @@ window.ECLUSES = {
    "sec": "D",
    "hist": [
     "L'écluse de Beaumont (Coët Leu) existait dès le XVIᵉ siècle, avec celle de Rieux : parmi les premières écluses à sas de France.",
-    "C'est à Saint-Congard que fut construite l'une des premières écluses à sas de France, et c'est ici que le Mistral, dernière péniche commerciale du canal, a déchargé sa dernière cargaison de sable en 1977.",
+    "C'est à Saint-Congard que fut construite l'une des premières écluses à sas de France et c'est ici que le Mistral, dernière péniche commerciale du canal, a déchargé sa dernière cargaison de sable en 1977.",
     "Au XIXᵉ siècle, on rejoignait les ruines d'une ancienne abbaye en longeant l'Oust depuis l'écluse de Foveno. La commune compte trois écluses et leurs maisons éclusières : Beaumont (Coët Leu), Foveno et Rieux."
    ]
   },
@@ -610,7 +610,7 @@ window.ECLUSES = {
    "sec": "D",
    "hist": [
     "Au XIXᵉ siècle, on partait de l'écluse de Foveno pour rejoindre, le long de l'Oust, les ruines d'une ancienne abbaye.",
-    "C'est à Saint-Congard que fut construite l'une des premières écluses à sas de France, et c'est ici que le Mistral, dernière péniche commerciale du canal, a déchargé sa dernière cargaison de sable en 1977.",
+    "C'est à Saint-Congard que fut construite l'une des premières écluses à sas de France et c'est ici que le Mistral, dernière péniche commerciale du canal, a déchargé sa dernière cargaison de sable en 1977.",
     "Au XIXᵉ siècle, on rejoignait les ruines d'une ancienne abbaye en longeant l'Oust depuis l'écluse de Foveno. La commune compte trois écluses et leurs maisons éclusières : Beaumont (Coët Leu), Foveno et Rieux."
    ]
   },
@@ -1680,7 +1680,7 @@ window.ECLUSES = {
    "lon": -2.94926,
    "sec": "F",
    "hist": [
-    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest, et fait de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
+    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest ; il fait aussi de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
     "Avant le canal, le Blavet se divisait en deux bras à hauteur de l'actuelle écluse n° 108, dite de la Cascade. Les écluses de Pontivy ont rouvert à la plaisance : 98 bateaux en 2016, 140 en 2018 à l'écluse des Récollets."
    ]
   },
@@ -1694,7 +1694,7 @@ window.ECLUSES = {
    "lon": -2.95392,
    "sec": "F",
    "hist": [
-    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest, et fait de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
+    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest ; il fait aussi de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
     "Avant le canal, le Blavet se divisait en deux bras à hauteur de l'actuelle écluse n° 108, dite de la Cascade. Les écluses de Pontivy ont rouvert à la plaisance : 98 bateaux en 2016, 140 en 2018 à l'écluse des Récollets."
    ]
   },
@@ -1708,7 +1708,7 @@ window.ECLUSES = {
    "lon": -2.95786,
    "sec": "F",
    "hist": [
-    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest, et fait de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
+    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest ; il fait aussi de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
     "Avant le canal, le Blavet se divisait en deux bras à hauteur de l'actuelle écluse n° 108, dite de la Cascade. Les écluses de Pontivy ont rouvert à la plaisance : 98 bateaux en 2016, 140 en 2018 à l'écluse des Récollets."
    ]
   },
@@ -1722,7 +1722,7 @@ window.ECLUSES = {
    "lon": -2.96211,
    "sec": "F",
    "hist": [
-    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest, et fait de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
+    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest ; il fait aussi de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
     "Avant le canal, le Blavet se divisait en deux bras à hauteur de l'actuelle écluse n° 108, dite de la Cascade. Les écluses de Pontivy ont rouvert à la plaisance : 98 bateaux en 2016, 140 en 2018 à l'écluse des Récollets."
    ]
   },
@@ -1738,7 +1738,7 @@ window.ECLUSES = {
    "sec": "F",
    "hist": [
     "L'écluse n° 108, dite « de la Cascade », se trouve à l'endroit où le Blavet se divisait autrefois en deux bras (le bras principal et la « Vieille Rivière »). Sa position sur la carte est approximative.",
-    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest, et fait de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
+    "Par deux arrêtés de 1802, Bonaparte prescrit la canalisation du Blavet vers Hennebont et le canal de Nantes à Brest ; il fait aussi de Pontivy une ville nouvelle aux rues tracées au cordeau : « Napoléonville ».",
     "Avant le canal, le Blavet se divisait en deux bras à hauteur de l'actuelle écluse n° 108, dite de la Cascade. Les écluses de Pontivy ont rouvert à la plaisance : 98 bateaux en 2016, 140 en 2018 à l'écluse des Récollets."
    ]
   },
@@ -1831,7 +1831,7 @@ window.ECLUSES = {
    "lon": -2.99868,
    "sec": "G",
    "hist": [
-    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862), et l'on venait de construire un embarcadère à Penerpont.",
+    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862) et l'on venait de construire un embarcadère à Penerpont.",
     "Le point le plus bas de la commune (environ 70 m) est à l'écluse de Boloré, qui possède sa petite centrale électrique."
    ]
   },
@@ -1845,7 +1845,7 @@ window.ECLUSES = {
    "lon": -2.99684,
    "sec": "G",
    "hist": [
-    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862), et l'on venait de construire un embarcadère à Penerpont.",
+    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862) et l'on venait de construire un embarcadère à Penerpont.",
     "Le point le plus bas de la commune (environ 70 m) est à l'écluse de Boloré, qui possède sa petite centrale électrique."
    ]
   },
@@ -1859,7 +1859,7 @@ window.ECLUSES = {
    "lon": -3.00556,
    "sec": "G",
    "hist": [
-    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862), et l'on venait de construire un embarcadère à Penerpont.",
+    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862) et l'on venait de construire un embarcadère à Penerpont.",
     "Le point le plus bas de la commune (environ 70 m) est à l'écluse de Boloré, qui possède sa petite centrale électrique."
    ]
   },
@@ -1873,7 +1873,7 @@ window.ECLUSES = {
    "lon": -3.00891,
    "sec": "G",
    "hist": [
-    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862), et l'on venait de construire un embarcadère à Penerpont.",
+    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862) et l'on venait de construire un embarcadère à Penerpont.",
     "Le point le plus bas de la commune (environ 70 m) est à l'écluse de Boloré, qui possède sa petite centrale électrique."
    ]
   },
@@ -1888,7 +1888,7 @@ window.ECLUSES = {
    "sec": "G",
    "hist": [
     "L'écluse n° 119 de Guerlédan (ou de Trévejean) comportait déjà une chute d'eau et une petite usine hydraulique au début du XXᵉ siècle : c'est ce qui donna l'idée du grand barrage. Photographiée par J. Duclos vers 1890.",
-    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862), et l'on venait de construire un embarcadère à Penerpont."
+    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862) et l'on venait de construire un embarcadère à Penerpont."
    ]
   },
   {
@@ -1905,7 +1905,7 @@ window.ECLUSES = {
    "km": 227.3,
    "hist": [
     "L'écluse du Moulin-Neuf était au pied même du barrage. En septembre 1928, la dernière péniche y débarque ses marchandises ; le tunnel qui permettait de franchir le chantier est ensuite bouché.",
-    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862), et l'on venait de construire un embarcadère à Penerpont."
+    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862) et l'on venait de construire un embarcadère à Penerpont."
    ]
   },
   {
@@ -1921,7 +1921,7 @@ window.ECLUSES = {
    "alt": 85.64,
    "km": 228.3,
    "hist": [
-    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862), et l'on venait de construire un embarcadère à Penerpont.",
+    "Mûr est concerné par la construction du canal entre 1822 et 1842. On y exploitait des ardoises « d'excellente qualité » qui passaient « pour ne pas oxyder les clous » (1862) et l'on venait de construire un embarcadère à Penerpont.",
     "Les ardoisières de Keriven employaient vers 1860 jusqu'à 200 personnes et produisaient chaque année 1,5 à 1,8 million d'ardoises, expédiées par le canal.",
     "Une navigation de croisière s'est développée sur le lac à partir de Beau-Rivage."
    ]
@@ -3235,7 +3235,7 @@ window.ECLUSES = {
    "sec": "L",
    "hist": [
     "L'écluse de Pénity est à la limite de la commune de Landeleau.",
-    "Entre 1806 et 1821, la population bondit de près de 300 habitants avec l'afflux des ouvriers du canal, et reste élevée jusqu'à la fin des travaux en 1836.",
+    "Entre 1806 et 1821, la population bondit de près de 300 habitants avec l'afflux des ouvriers du canal et reste élevée jusqu'à la fin des travaux en 1836.",
     "En 1893, on note que du côté du canal, par où arrivent engrais et outils modernes, « le pain blanc a presque partout remplacé le pain noir »."
    ]
   },
