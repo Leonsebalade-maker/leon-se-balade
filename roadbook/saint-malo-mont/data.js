@@ -3,6 +3,7 @@
    Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb35",
+  langues: ["fr", "en"],
   court: "Saint-Malo & la Côte d'Émeraude",
   titre: "Saint‑Malo & la Côte d'Émeraude",
   sousTitre: "Du cap Fréhel au Mont‑Saint‑Michel",

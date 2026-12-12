@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../commun/lib/leaflet.css">
-<link rel="stylesheet" href="../commun/app.css?v=7">
+<link rel="stylesheet" href="../commun/app.css?v=8">
 </head>
 <body>
 
@@ -26,6 +26,7 @@
   <a class="back" id="back" href="#/" hidden aria-label="Retour au sommaire">‹</a>
   <a class="logo" href="/" aria-label="Léon se balade"><img src="/Logo.PNG" alt="Léon se balade"></a>
   <span class="top-title" id="topTitle">Roadbook</span>
+  <select class="lang" id="lang" hidden></select>
   <span class="net" id="net" title="État de la connexion"></span>
 </header>
 
@@ -33,7 +34,7 @@
   <section class="hero">
     <div id="map" class="map" aria-label="Carte de l'itinéraire"></div>
     <div class="hero-text">
-      <p class="eyebrow">Roadbook Léon se balade · 7 jours</p>
+      <p class="eyebrow" id="eyebrow">Roadbook Léon se balade · 7 jours</p>
       <h1 id="titre"></h1>
       <p class="sub" id="soustitre"></p>
       <p class="meta" id="meta"></p>
@@ -42,7 +43,7 @@
   </section>
 
   <section class="card start">
-    <label for="startDate">📅 Date de départ</label>
+    <label for="startDate" id="startLabel">📅 Date de départ</label>
     <input type="date" id="startDate">
     <p class="hint" id="startHint">Indique ta date de départ : le roadbook t'ouvrira directement le bon jour.</p>
   </section>
@@ -52,28 +53,28 @@
   <ol class="days" id="days"></ol>
 
   <section class="card tips">
-    <h2>Avant de partir</h2>
+    <h2 id="avantTitle">Avant de partir</h2>
     <ul id="avant"></ul>
   </section>
 
   <section class="card offline">
-    <h2>📶 Sans réseau ? Pas de souci.</h2>
-    <p>Ce roadbook s'enregistre dans ton téléphone. Pour l'avoir sous la main comme une appli :</p>
+    <h2 id="offTitle">📶 Sans réseau ? Pas de souci.</h2>
+    <div id="offBody"><p>Ce roadbook s'enregistre dans ton téléphone. Pour l'avoir sous la main comme une appli :</p>
     <p><strong>iPhone :</strong> bouton Partager ⬆️ puis « Sur l'écran d'accueil ».<br>
        <strong>Android :</strong> menu ⋮ puis « Installer l'application ».</p>
-    <p class="hint">Astuce : ouvre chaque jour une fois avant de partir, pour garder aussi les cartes en mémoire.</p>
+    <p class="hint">Astuce : ouvre chaque jour une fois avant de partir, pour garder aussi les cartes en mémoire.</p></div>
   </section>
 </main>
 
 <main id="day" class="view" hidden></main>
 
 <footer class="foot">
-  <p>© 2026 <a href="/">Léon se balade</a> · Roadbook réservé à son acheteur.<br>Copie, partage ou revente interdits sans autorisation.<br>Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.<br>
+  <p id="footText">© 2026 <a href="/">Léon se balade</a> · Roadbook réservé à son acheteur.<br>Copie, partage ou revente interdits sans autorisation.<br>Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.<br>
   <span class="small">Cartes © contributeurs OpenStreetMap. Infos pratiques à vérifier avant le départ.</span></p>
 </footer>
 
 <script src="../commun/lib/leaflet.js"></script>
 <script src="data.js?v=5"></script>
-<script src="../commun/app.js?v=7"></script>
+<script src="../commun/app.js?v=8"></script>
 </body>
 </html>
