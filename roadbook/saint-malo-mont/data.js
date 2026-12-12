@@ -3,9 +3,9 @@
    Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication. */
 window.ROADBOOK = {
   id: "rb35",
-  court: "Côte d'Émeraude & Mont-Saint-Michel",
-  titre: "Côte d'Émeraude & Mont-Saint-Michel",
-  sousTitre: "Autour de Saint‑Malo, jusqu'au cap Fréhel et à Fort La Latte",
+  court: "Saint-Malo & la Côte d'Émeraude",
+  titre: "Saint‑Malo & la Côte d'Émeraude",
+  sousTitre: "Du cap Fréhel au Mont‑Saint‑Michel",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
   totalKm: 230,
   intro: "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller et des pépites de gens du coin.",
