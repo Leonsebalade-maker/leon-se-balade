@@ -17,7 +17,7 @@ window.ROADBOOK = {
       photos: [{ src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, la Grand'Porte" }],
       voir: [
         { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la cité, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
-        { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
+        { nom: "Le Grand Bé", txt: "L'îlot où repose Chateaubriand, face au large. Une légende tenace raconte qu'il y serait enterré debout… Les historiens disent que non, mais les Malouins aiment encore la raconter. ⚠️ On n'y va qu'à marée basse : vérifie l'horaire, la mer remonte vite et coupe le passage.", pos: [48.6510, -2.0310] },
         { nom: "Le Fort National", txt: "Le fort de Vauban posé sur un rocher, accessible lui aussi à marée basse seulement.", pos: [48.6525, -2.0210] },
         { nom: "La piscine de Bon-Secours", txt: "Un bassin d'eau de mer au pied des remparts, avec son plongeoir : la baignade la plus photogénique de la ville, remplie à chaque marée.", pos: [48.6497, -2.0290] }
       ],
@@ -47,7 +47,7 @@ window.ROADBOOK = {
         { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" }
       ],
       voir: [
-        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : les ruines de l'ancienne cathédrale d'Aleth et, dans le fort, un mémorial de la Seconde Guerre mondiale. On fait le tour de la presqu'île à pied depuis le camping, avec intra-muros, l'entrée du port et Dinard en face. Puis on descend à pied vers intra-muros en passant par les Bas-Sablons.", pos: [48.6385, -2.0300] },
+        { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : la presqu'île est fortifiée depuis le IVᵉ siècle, à l'époque gallo-romaine. On y voit les ruines de l'ancienne cathédrale d'Aleth, un rare témoin de l'architecture paléochrétienne en Bretagne, et, dans le fort, un mémorial de la Seconde Guerre mondiale. Un peu partout, des blockhaus très abîmés racontent encore les combats de 1944. On fait le tour de la presqu'île à pied depuis le camping, avec intra-muros, l'entrée du port et Dinard en face. Puis on descend à pied vers intra-muros en passant par les Bas-Sablons.", pos: [48.6385, -2.0300] },
         { nom: "La tour Solidor", txt: "Le donjon du XIVᵉ siècle qui garde l'embouchure de la Rance, juste au pied du camping. Superbe de jour, magique une fois illuminée. Juste devant, sur le rocher de Bizeux, la statue de la Vierge de Bizeux lève le bras pour bénir les bateaux.", pos: [48.6340, -2.0262] },
         { nom: "Saint-Servan", txt: "L'anse Solidor et le port Saint-Père à marée basse, avec l'église Sainte-Croix en toile de fond : le Saint-Malo des habitants, loin de la foule.", pos: [48.6365, -2.0230] },
         { nom: "Dinard par le bateau", txt: "La navette maritime relie Saint-Malo (cale près de la porte de Dinan) à Dinard en une dizaine de minutes. Tu laisses le camping-car au camping et tu vas à la porte de Dinan prendre la navette, qui te dépose à Dinard : ni bouchons ni stationnement. Service saisonnier : horaires et tarifs sur le site de la Compagnie Corsaire (compagniecorsaire.com). À Dinard, elle accoste sur la promenade du Clair de Lune.", pos: [48.6465, -2.0255] },
@@ -66,7 +66,7 @@ window.ROADBOOK = {
       pos: [48.6830, -1.9700],
       trace: [[48.6361, -2.0283], [48.6560, -2.0060], [48.6830, -1.9700]],
       voir: [
-        { nom: "La plage du Sillon", txt: "La grande plage de Saint-Malo et ses brise-lames en bois, ces milliers de troncs plantés dans le sable pour casser les vagues.", pos: [48.6560, -2.0060] },
+        { nom: "La plage du Sillon", txt: "La grande plage de Saint-Malo et ses brise-lames en bois, ces milliers de troncs plantés dans le sable pour casser les vagues. Ils ont presque deux siècles : en 2021, un grand chantier en a retiré un millier. La moitié a été replantée, l'autre remplacée à l'identique par des troncs de chêne de 7 m, enfoncés profondément dans le sable.", pos: [48.6560, -2.0060] },
         { nom: "La pointe de la Varde", txt: "En longeant la côte vers l'est, une pointe sauvage avec vue sur toute la baie de Saint-Malo.", pos: [48.6740, -1.9850] },
         { nom: "Les rochers sculptés de Rothéneuf", txt: "À la fin du XIXᵉ siècle, l'abbé Fouré a taillé dans la falaise environ 300 personnages : la légende d'une famille de corsaires, face à la mer. Une curiosité unique que beaucoup de visiteurs ratent.", pos: [48.6830, -1.9700] },
         { nom: "Le havre de Rothéneuf", txt: "Une petite baie presque fermée : à marée basse, balade pieds nus garantie.", pos: [48.6790, -1.9620] }
