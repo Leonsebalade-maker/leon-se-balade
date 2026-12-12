@@ -86,5 +86,5 @@ Script des deux filigranes : `roadbook/outils/filigrane.py`.
   Une précision (incise) qui se termine juste avant « et » garde sa virgule. La virgule reste devant « mais », « car », « donc ».
 - « intra-muros » sans article (Pat) : « dans intra-muros », jamais « l'intra-muros ».
 
-- Photo 33 : porte de Dinan (brasserie Monsieur Madame, 1 rue Saint-Philippe, visible juste derrière, d'après OSM), à confirmer par Pat.
+- Photo 33 : PAS la porte de Dinan (Pat). C'est la première porte à gauche de la porte Saint-Vincent, à l'autre bout de la « rue de la Soif » : la Grand'Porte (orthographe OSM), qui ouvre sur la Grand'Rue.
 - Port traversé entre Aleth et intra-muros : port des Bas-Sablons (Saint-Servan).
