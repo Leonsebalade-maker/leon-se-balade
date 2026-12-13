@@ -169,6 +169,8 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "Rue du Petit-Fort, climbing from the port up to the Jerzual gate" },
         { legende: "Rue du Jerzual, cobbled and properly steep" },
+        { legende: "Place des Merciers, its half-timbered houses resting on wooden-post porches" },
+        { legende: "A half-timbered house on the corner of Place des Merciers" },
         { legende: "Fort La Latte, perched above the sea" },
         { legende: "The path up to the fort" },
         { legende: "On the GR 34, Fort La Latte in the distance" },

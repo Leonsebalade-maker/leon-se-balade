@@ -169,6 +169,8 @@ window.ROADBOOK_I18N.nl = {
       photos: [
         { legende: "De rue du Petit-Fort, die vanaf de haven omhoog klimt naar de Jerzualpoort" },
         { legende: "De rue du Jerzual, met kasseien en flink steil" },
+        { legende: "De place des Merciers, met vakwerkhuizen op houten zuilengangen" },
+        { legende: "Een vakwerkhuis op de hoek van de place des Merciers" },
         { legende: "Fort La Latte, hoog boven de zee" },
         { legende: "Het pad naar het fort" },
         { legende: "Op de GR 34, Fort La Latte in de verte" },
