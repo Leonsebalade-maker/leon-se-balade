@@ -65,6 +65,7 @@ window.ROADBOOK_I18N.nl = {
       ville: "Rothéneuf", theme: "Langs de kust naar de gebeeldhouwde rotsen van abbé Fouré",
       photos: [
         { legende: "Het strand van de Sillon bij eb, de golfbrekers en het Fort National" },
+        { legende: "Zonsondergang tussen de golfbrekers, strand van l'Éventail, aan het eind van de Sillon" },
         { legende: "De gebeeldhouwde rotsen, door abbé Fouré in de klif uitgehouwen" },
         { legende: "Een van de figuren van abbé Fouré, met uitzicht op zee" },
         { legende: "Een gebaard gezicht, rechtstreeks in het graniet gehouwen" }

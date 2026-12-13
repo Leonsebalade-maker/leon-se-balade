@@ -65,6 +65,7 @@ window.ROADBOOK_I18N.es = {
       ville: "Rothéneuf", theme: "Por la costa, hasta las rocas esculpidas del abate Fouré",
       photos: [
         { legende: "La playa del Sillon con la marea baja, sus rompeolas y el Fort National" },
+        { legende: "Puesta de sol a través de los rompeolas, playa de l'Éventail, al final del Sillon" },
         { legende: "Las rocas esculpidas, talladas en el acantilado por el abad Fouré" },
         { legende: "Uno de los personajes del abad Fouré, frente al mar" },
         { legende: "Un rostro barbudo, esculpido directamente en el granito" }

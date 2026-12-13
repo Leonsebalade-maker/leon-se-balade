@@ -65,6 +65,7 @@ window.ROADBOOK_I18N.en = {
       ville: "Rothéneuf", theme: "Along the coast to Father Fouré's carved rocks",
       photos: [
         { legende: "Sillon beach at low tide, its breakwaters and Fort National" },
+        { legende: "Sunset through the breakwaters, plage de l'Éventail, at the end of the Sillon" },
         { legende: "The carved rocks, cut into the cliff by Father Fouré" },
         { legende: "One of Father Fouré's figures, facing the sea" },
         { legende: "A bearded face, carved straight into the granite" }
