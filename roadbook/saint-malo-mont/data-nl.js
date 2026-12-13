@@ -203,6 +203,7 @@ window.ROADBOOK_I18N.nl = {
   ],
   avantDepart: [
     "Neem goede schoenen mee: de GR 34, het douanepad, loopt langs de hele kust en je kunt er bij elke etappe een stukje van lopen.",
+    "Een fiets is niet verplicht, maar eerlijk gezegd zijn er zoveel mooie routes en zoveel leuke dingen te doen en te zien dat hij voor ons onmisbaar is.",
     "Download de getijdentabel: de Grand Bé, het Fort National, de havre de Rothéneuf en de baai hangen ervan af.",
     "Reserveer de camping van de Cité d'Aleth in de zomer op tijd. En valt je reis samen met de Route du Rhum (om de vier jaar, in november; volgende editie in 2030), reserveer dan maanden van tevoren.",
     "Pendelboot Saint-Malo – Dinard (Compagnie Corsaire): controleer het seizoen, de dienstregeling en de laatste boot terug op compagniecorsaire.com.",

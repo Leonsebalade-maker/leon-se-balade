@@ -203,6 +203,7 @@ window.ROADBOOK_I18N.es = {
   ],
   avantDepart: [
     "Lleva buen calzado: el GR 34, el sendero de los aduaneros, recorre toda la costa y se camina a tramos cortos en cada etapa.",
+    "La bici no es obligatoria, pero, sinceramente, hay tantas rutas bonitas y tantas cosas que hacer y ver que, para nosotros, es imprescindible.",
     "Descarga la tabla de mareas: el Grand Bé, el Fort National, el havre de Rothéneuf y la bahía dependen de ella.",
     "Reserva pronto el camping de la Cité d'Aleth en verano. Y si tu viaje coincide con la Route du Rhum (cada cuatro años, en noviembre; próxima edición en 2030), reserva con meses de antelación.",
     "Lanzadera marítima Saint-Malo – Dinard (Compagnie Corsaire): comprueba la temporada, los horarios y el último regreso en compagniecorsaire.com.",

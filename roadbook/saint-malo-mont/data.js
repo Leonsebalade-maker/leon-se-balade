@@ -220,6 +220,7 @@ window.ROADBOOK = {
   ],
   avantDepart: [
     "Prévois de bonnes chaussures : le GR 34, le sentier des douaniers, longe toute la côte et se parcourt par petits tronçons à chaque étape.",
+    "Un vélo n'est pas obligatoire, mais franchement, il y a tellement de beaux parcours et de belles choses à faire et à voir que, pour nous, il est indispensable.",
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
     "Réserve le camping de la Cité d'Aleth tôt en été. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
     "Navette maritime Saint-Malo – Dinard (Compagnie Corsaire) : vérifie la saison, les horaires et le dernier retour sur compagniecorsaire.com.",

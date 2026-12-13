@@ -203,6 +203,7 @@ window.ROADBOOK_I18N.de = {
   ],
   avantDepart: [
     "Nimm gute Schuhe mit: Der GR 34, der Zöllnerpfad, führt die ganze Küste entlang und lässt sich auf jeder Etappe in kleinen Abschnitten erwandern.",
+    "Ein Fahrrad ist kein Muss, aber ehrlich gesagt gibt es so viele schöne Strecken und so viel zu tun und zu sehen, dass es für uns unverzichtbar ist.",
     "Lade dir den Gezeitenkalender herunter: Der Grand Bé, das Fort National, der Havre de Rothéneuf und die Bucht hängen davon ab.",
     "Reserviere den Campingplatz der Cité d'Aleth im Sommer früh. Und wenn deine Reise in die Zeit der Route du Rhum fällt (alle vier Jahre im November; nächste Ausgabe 2030), reserviere Monate im Voraus.",
     "Fähre Saint-Malo – Dinard (Compagnie Corsaire): Prüf Saison, Fahrplan und letzte Rückfahrt auf compagniecorsaire.com.",
