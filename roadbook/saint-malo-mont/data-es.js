@@ -92,6 +92,8 @@ window.ROADBOOK_I18N.es = {
       photos: [
         { legende: "Cancale y el puerto de la Houle con la marea baja" },
         { legende: "El puerto de la Houle, el espigón y el faro" },
+        { legende: "Desde la pointe du Grouin, los tojos en flor y la île des Landes" },
+        { legende: "Las rocas de la pointe du Grouin, frente a mar abierto" },
         { legende: "El sendero de los aduaneros, sobre la ensenada de Port-Mer" }
       ],
       voir: [
@@ -114,6 +116,8 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "El Mont-Saint-Michel", theme: "Llegar cuando los demás se van",
       photos: [
+        { legende: "Una pequeña capilla entre las marismas, en la carretera de la bahía" },
+        { legende: "El Mont a lo lejos, al final de las marismas" },
         { legende: "El Mont a la hora azul" },
         { legende: "La Grande Rue al anochecer, cuando la multitud ya se ha ido" },
         { legende: "La tortilla de la Mère Poulard: para fotografiar antes de comerla" }

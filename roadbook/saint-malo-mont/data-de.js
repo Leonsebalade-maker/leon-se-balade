@@ -92,6 +92,8 @@ window.ROADBOOK_I18N.de = {
       photos: [
         { legende: "Cancale und der Hafen La Houle bei Ebbe" },
         { legende: "Der Hafen La Houle, die Mole und der Leuchtturm" },
+        { legende: "Von der Pointe du Grouin: blühender Ginster und die Île des Landes" },
+        { legende: "Die Felsen der Pointe du Grouin, mit Blick aufs offene Meer" },
         { legende: "Der Zöllnerpfad oberhalb der Bucht von Port-Mer" }
       ],
       voir: [
@@ -114,6 +116,8 @@ window.ROADBOOK_I18N.de = {
     {
       ville: "Der Mont-Saint-Michel", theme: "Ankommen, wenn die anderen gehen",
       photos: [
+        { legende: "Eine winzige Kapelle inmitten der Salzwiesen, an der Straße entlang der Bucht" },
+        { legende: "Der Mont in der Ferne, hinter den Salzwiesen" },
         { legende: "Der Mont zur blauen Stunde" },
         { legende: "Die Grande Rue am Abend, wenn die Menge wieder weg ist" },
         { legende: "Das Omelett der Mère Poulard: vor dem Essen fotografieren" }

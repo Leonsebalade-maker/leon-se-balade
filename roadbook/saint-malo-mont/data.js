@@ -103,6 +103,8 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/35-cancale-houle-maree-basse.jpg", legende: "Cancale et le port de la Houle à marée basse" },
         { src: "photos/36-cancale-port-houle.jpg", legende: "Le port de la Houle, la jetée et le phare" },
+        { src: "photos/66-pointe-du-grouin-ile-des-landes.jpg", legende: "Depuis la pointe du Grouin, les ajoncs en fleurs et l'île des Landes" },
+        { src: "photos/67-pointe-du-grouin-rochers.jpg", legende: "Les rochers de la pointe du Grouin, face au grand large" },
         { src: "photos/60-cancale-sentier-douaniers.jpg", legende: "Le sentier des douaniers, au-dessus de l'anse de Port-Mer", credit: { auteur: "René Hourdry", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Cancale_-_Port-Mer-_Le_Chemin_des_Douaniers_23.jpg" } }
       ],
       voir: [
@@ -127,6 +129,8 @@ window.ROADBOOK = {
       pos: [48.6361, -1.5115],
       trace: [[48.6735, -1.8530], [48.6050, -1.7050], [48.6086, -1.5082], [48.6361, -1.5115]],
       photos: [
+        { src: "photos/68-baie-chapelle-herbus.jpg", legende: "Une petite chapelle au milieu des herbus, sur la route de la baie" },
+        { src: "photos/69-baie-mont-au-loin.jpg", legende: "Le Mont au loin, au bout des herbus" },
         { src: "photos/09-mont-heure-bleue.jpg", legende: "Le Mont à l'heure bleue" },
         { src: "photos/05-grande-rue-soir.jpg", legende: "La Grande Rue, le soir, quand la foule est repartie" },
         { src: "photos/18-omelette-mere-poulard.jpg", legende: "L'omelette de la Mère Poulard : à photographier avant de la manger" }

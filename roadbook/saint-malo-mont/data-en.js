@@ -92,6 +92,8 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "Cancale and the port de la Houle at low tide" },
         { legende: "The port de la Houle, the jetty and the lighthouse" },
+        { legende: "From the pointe du Grouin, gorse in bloom and the île des Landes" },
+        { legende: "The rocks of the pointe du Grouin, facing the open sea" },
         { legende: "The coastguard path, above the Port-Mer cove" }
       ],
       voir: [
@@ -114,6 +116,8 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "Mont-Saint-Michel", theme: "Arrive when everyone else is leaving",
       photos: [
+        { legende: "A tiny chapel among the salt meadows, on the bay road" },
+        { legende: "The Mont in the distance, beyond the salt meadows" },
         { legende: "The Mont at the blue hour" },
         { legende: "The Grande Rue in the evening, once the crowds have gone" },
         { legende: "La Mère Poulard's omelette: take a photo before you eat it" }

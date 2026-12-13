@@ -92,6 +92,8 @@ window.ROADBOOK_I18N.nl = {
       photos: [
         { legende: "Cancale en de haven van La Houle bij eb" },
         { legende: "De haven van La Houle, de pier en de vuurtoren" },
+        { legende: "Vanaf de pointe du Grouin: bloeiende gaspeldoorn en het île des Landes" },
+        { legende: "De rotsen van de pointe du Grouin, met uitzicht op open zee" },
         { legende: "Het douanepad, boven de baai van Port-Mer" }
       ],
       voir: [
@@ -114,6 +116,8 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "De Mont-Saint-Michel", theme: "Aankomen als de anderen vertrekken",
       photos: [
+        { legende: "Een piepkleine kapel tussen de kwelders, aan de weg langs de baai" },
+        { legende: "De Mont in de verte, achter de kwelders" },
         { legende: "De Mont tijdens het blauwe uur" },
         { legende: "De Grande Rue 's avonds, als de drukte weg is" },
         { legende: "De omelet van La Mère Poulard: eerst fotograferen, dan opeten" }
