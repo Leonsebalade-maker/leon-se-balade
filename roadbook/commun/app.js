@@ -17,7 +17,8 @@
       photos: "{n} photos · fais glisser ➜", photosAria: "Photos de l'étape (fais glisser)",
       avant: "Avant de partir", offTitle: "📶 Sans réseau{N}? Pas de souci.",
       off: "<p>Ce roadbook s'enregistre dans ton téléphone. Pour l'avoir sous la main comme une appli{N}:</p><p><strong>iPhone{N}:</strong> bouton Partager ⬆️ puis «{N}Sur l'écran d'accueil{N}».<br><strong>Android{N}:</strong> menu ⋮ puis «{N}Installer l'application{N}».</p><p class=\"hint\">Astuce{N}: ouvre chaque jour une fois avant de partir, pour garder aussi les cartes en mémoire.</p>",
-      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook réservé à son acheteur.<br>Copie, partage ou revente interdits sans autorisation.<br>Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.<br><span class=\"small\">Cartes © contributeurs OpenStreetMap. Infos pratiques à vérifier avant le départ.</span>"
+      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook réservé à son acheteur.<br>Copie, partage ou revente interdits sans autorisation.<br>Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.<br><span class=\"small\">Cartes © contributeurs OpenStreetMap. Infos pratiques à vérifier avant le départ.</span>",
+      photosOwn: "Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.", photosMix: "Sauf mention contraire, les photos sont des photos personnelles, prises par nous au fil de nos voyages.", photoBy: "Photo :"
     },
     en: {
       back: "Back to contents", net: "Connection status", map: "Route map", lang: "Language",
@@ -32,7 +33,8 @@
       photos: "{n} photos · swipe ➜", photosAria: "Photos of the stage (swipe)",
       avant: "Before you go", offTitle: "📶 No signal? No problem.",
       off: "<p>This roadbook saves itself on your phone. To keep it handy like an app:</p><p><strong>iPhone:</strong> Share button ⬆️ then “Add to Home Screen”.<br><strong>Android:</strong> menu ⋮ then “Install app”.</p><p class=\"hint\">Tip: open each day once before you leave, so the maps are saved too.</p>",
-      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook for the buyer's personal use only.<br>No copying, sharing or reselling without permission.<br>All the photos are our own, taken on our travels.<br><span class=\"small\">Maps © OpenStreetMap contributors. Check practical details before you set off.</span>"
+      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook for the buyer's personal use only.<br>No copying, sharing or reselling without permission.<br>All the photos are our own, taken on our travels.<br><span class=\"small\">Maps © OpenStreetMap contributors. Check practical details before you set off.</span>",
+      photosOwn: "All the photos are our own, taken on our travels.", photosMix: "Unless otherwise credited, all the photos are our own, taken on our travels.", photoBy: "Photo:"
     },
     es: {
       back: "Volver al índice", net: "Estado de la conexión", map: "Mapa del itinerario", lang: "Idioma",
@@ -47,7 +49,8 @@
       photos: "{n} fotos · desliza ➜", photosAria: "Fotos de la etapa (desliza)",
       avant: "Antes de salir", offTitle: "📶 ¿Sin cobertura? No pasa nada.",
       off: "<p>Este roadbook se guarda en tu móvil. Para tenerlo a mano como una app:</p><p><strong>iPhone:</strong> botón Compartir ⬆️ y luego «Añadir a pantalla de inicio».<br><strong>Android:</strong> menú ⋮ y luego «Instalar aplicación».</p><p class=\"hint\">Consejo: abre cada día una vez antes de salir, así los mapas también se guardan.</p>",
-      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook reservado a su comprador.<br>Prohibido copiarlo, compartirlo o revenderlo sin autorización.<br>Todas las fotos son nuestras, tomadas a lo largo de nuestros viajes.<br><span class=\"small\">Mapas © colaboradores de OpenStreetMap. Comprueba la información práctica antes de salir.</span>"
+      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook reservado a su comprador.<br>Prohibido copiarlo, compartirlo o revenderlo sin autorización.<br>Todas las fotos son nuestras, tomadas a lo largo de nuestros viajes.<br><span class=\"small\">Mapas © colaboradores de OpenStreetMap. Comprueba la información práctica antes de salir.</span>",
+      photosOwn: "Todas las fotos son nuestras, tomadas a lo largo de nuestros viajes.", photosMix: "Salvo indicación contraria, las fotos son nuestras, tomadas a lo largo de nuestros viajes.", photoBy: "Foto:"
     },
     de: {
       back: "Zurück zur Übersicht", net: "Verbindungsstatus", map: "Karte der Route", lang: "Sprache",
@@ -62,7 +65,8 @@
       photos: "{n} Fotos · wischen ➜", photosAria: "Fotos der Etappe (wischen)",
       avant: "Vor der Abfahrt", offTitle: "📶 Kein Netz? Kein Problem.",
       off: "<p>Dieses Roadbook speichert sich auf deinem Handy. So hast du es wie eine App griffbereit:</p><p><strong>iPhone:</strong> Teilen-Taste ⬆️, dann „Zum Home-Bildschirm“.<br><strong>Android:</strong> Menü ⋮, dann „App installieren“.</p><p class=\"hint\">Tipp: Öffne jeden Tag einmal vor der Abfahrt, damit auch die Karten gespeichert werden.</p>",
-      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook nur für den Käufer bestimmt.<br>Kopieren, Weitergeben oder Weiterverkaufen ohne Erlaubnis verboten.<br>Alle Fotos sind unsere eigenen, auf unseren Reisen aufgenommen.<br><span class=\"small\">Karten © OpenStreetMap-Mitwirkende. Praktische Angaben vor der Abreise prüfen.</span>"
+      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook nur für den Käufer bestimmt.<br>Kopieren, Weitergeben oder Weiterverkaufen ohne Erlaubnis verboten.<br>Alle Fotos sind unsere eigenen, auf unseren Reisen aufgenommen.<br><span class=\"small\">Karten © OpenStreetMap-Mitwirkende. Praktische Angaben vor der Abreise prüfen.</span>",
+      photosOwn: "Alle Fotos sind unsere eigenen, auf unseren Reisen aufgenommen.", photosMix: "Sofern nicht anders angegeben, sind alle Fotos unsere eigenen, auf unseren Reisen aufgenommen.", photoBy: "Foto:"
     },
     nl: {
       back: "Terug naar het overzicht", net: "Verbindingsstatus", map: "Kaart van de route", lang: "Taal",
@@ -77,7 +81,8 @@
       photos: "{n} foto's · veeg ➜", photosAria: "Foto's van de etappe (veeg)",
       avant: "Voor vertrek", offTitle: "📶 Geen bereik? Geen probleem.",
       off: "<p>Dit roadbook wordt op je telefoon bewaard. Zo heb je het bij de hand als een app:</p><p><strong>iPhone:</strong> knop Deel ⬆️ en dan ‘Zet op beginscherm’.<br><strong>Android:</strong> menu ⋮ en dan ‘App installeren’.</p><p class=\"hint\">Tip: open elke dag één keer voor vertrek, zodat ook de kaarten bewaard worden.</p>",
-      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook alleen voor de koper.<br>Kopiëren, delen of doorverkopen zonder toestemming verboden.<br>Alle foto's zijn van onszelf, genomen tijdens onze reizen.<br><span class=\"small\">Kaarten © OpenStreetMap-bijdragers. Controleer de praktische info voor vertrek.</span>"
+      foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook alleen voor de koper.<br>Kopiëren, delen of doorverkopen zonder toestemming verboden.<br>Alle foto's zijn van onszelf, genomen tijdens onze reizen.<br><span class=\"small\">Kaarten © OpenStreetMap-bijdragers. Controleer de praktische info voor vertrek.</span>",
+      photosOwn: "Alle foto's zijn van onszelf, genomen tijdens onze reizen.", photosMix: "Tenzij anders vermeld, zijn alle foto's van onszelf, genomen tijdens onze reizen.", photoBy: "Foto:"
     }
   };
   const BASE = window.ROADBOOK;
@@ -121,7 +126,9 @@ function start(R, LG) {
   function photosHtml(j) {
   const ph = j.photos || (j.photo ? [j.photo] : []);
   if (!ph.length) return "";
-  const fig = p => `<figure class="day-photo"><img src="${esc(p.src)}" alt="${esc(p.legende || j.ville)}" loading="lazy">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`;
+  // Photo empruntée (licence libre) : crédit obligatoire, avec l'auteur, la licence et la source
+  const credit = c => c ? `<span class="credit">${tr("photoBy")} <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.auteur)}</a>, <a href="${esc(c.licenceUrl)}" target="_blank" rel="noopener">${esc(c.licence)}</a>, via Wikimedia Commons</span>` : "";
+  const fig = p => `<figure class="day-photo"><img src="${esc(p.src)}" alt="${esc(p.legende || j.ville)}" loading="lazy">${p.legende || p.credit ? `<figcaption>${esc(p.legende || "")}${credit(p.credit)}</figcaption>` : ""}</figure>`;
   if (ph.length === 1) return fig(ph[0]);
   return `<div class="day-photos" aria-label="${tr("photosAria")}">${ph.map(fig).join("")}</div><p class="day-photos-hint">${tr("photos", { n: ph.length })}</p>`;
 }
@@ -267,6 +274,8 @@ function todayIndex() {
   const set = (id, k, html) => { const el = $(id); if (el) el[html ? "innerHTML" : "textContent"] = tr(k, { n: R.jours.length }); };
   set("eyebrow", "eyebrow"); set("startLabel", "start"); set("avantTitle", "avant"); set("offTitle", "offTitle");
   set("offBody", "off", 1); set("footText", "foot", 1);
+  // Dès qu'une photo empruntée est créditée, la mention devient « Sauf mention contraire… »
+  if (R.jours.some(j => (j.photos || []).some(p => p.credit)) && $("footText")) $("footText").innerHTML = $("footText").innerHTML.replace(T.photosOwn, T.photosMix);
   $("back").setAttribute("aria-label", T.back); $("net").title = T.net; $("map").setAttribute("aria-label", T.map);
   const sel = $("lang");
   if (sel && dispo.length > 1) {

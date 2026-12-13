@@ -7,7 +7,7 @@ vm.runInNewContext(fs.readFileSync(path.join(dir, "data.js"), "utf8"), ctx);
 vm.runInNewContext(fs.readFileSync(path.join(dir, `data-${lang}.js`), "utf8"), ctx);
 const base = ctx.window.ROADBOOK, tr = (ctx.window.ROADBOOK_I18N || {})[lang];
 if (!tr) { console.error(`Aucune traduction « ${lang} » trouvée.`); process.exit(1); }
-const SKIP = new Set(["id", "src", "j", "pos", "trace", "verif", "km", "totalKm", "langues"]);
+const SKIP = new Set(["id", "src", "j", "pos", "trace", "verif", "km", "totalKm", "langues", "credit"]);
 const errs = [];
 (function walk(a, b, p) {
   if (Array.isArray(a)) {

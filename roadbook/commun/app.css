@@ -112,6 +112,8 @@ a{color:inherit}
 .day-photos .day-photo{flex:0 0 86%;margin:0;scroll-snap-align:center}
 .day-photos-hint{margin:.3rem 1rem 0;font-size:.75rem;color:var(--olive-l);text-align:right}
 .day-photo figcaption{margin-top:.35rem;font-size:.8rem;color:var(--olive-l);font-style:italic;text-align:center}
+.day-photo figcaption .credit{display:block;font-size:.68rem;font-style:normal;opacity:.85}
+.day-photo figcaption .credit a{color:inherit}
 
 /* Encart vécu « Testé par Léon » (champ "teste" dans data.js) */
 .teste{margin:1.4rem 1rem 0;padding:1rem 1.1rem;border-radius:14px;background:#fff;border:2px solid var(--olive)}
