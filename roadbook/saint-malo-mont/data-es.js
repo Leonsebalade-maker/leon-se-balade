@@ -92,6 +92,7 @@ window.ROADBOOK_I18N.es = {
       photos: [
         { legende: "Cancale y el puerto de la Houle con la marea baja" },
         { legende: "El puerto de la Houle, el espigón y el faro" },
+        { legende: "En el mercado de ostras, se comen en las escaleras y las conchas acaban en la playa" },
         { legende: "Desde la pointe du Grouin, los tojos en flor y la île des Landes" },
         { legende: "Las rocas de la pointe du Grouin, frente a mar abierto" },
         { legende: "El sendero de los aduaneros, sobre la ensenada de Port-Mer" }

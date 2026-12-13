@@ -92,6 +92,7 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "Cancale and the port de la Houle at low tide" },
         { legende: "The port de la Houle, the jetty and the lighthouse" },
+        { legende: "At the oyster market, people eat on the steps and the shells end up on the shore" },
         { legende: "From the pointe du Grouin, gorse in bloom and the île des Landes" },
         { legende: "The rocks of the pointe du Grouin, facing the open sea" },
         { legende: "The coastguard path, above the Port-Mer cove" }

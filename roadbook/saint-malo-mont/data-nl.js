@@ -92,6 +92,7 @@ window.ROADBOOK_I18N.nl = {
       photos: [
         { legende: "Cancale en de haven van La Houle bij eb" },
         { legende: "De haven van La Houle, de pier en de vuurtoren" },
+        { legende: "Op de oestermarkt eet je op de trappen en de schelpen belanden op het strand" },
         { legende: "Vanaf de pointe du Grouin: bloeiende gaspeldoorn en het île des Landes" },
         { legende: "De rotsen van de pointe du Grouin, met uitzicht op open zee" },
         { legende: "Het douanepad, boven de baai van Port-Mer" }

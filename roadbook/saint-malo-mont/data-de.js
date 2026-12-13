@@ -92,6 +92,7 @@ window.ROADBOOK_I18N.de = {
       photos: [
         { legende: "Cancale und der Hafen La Houle bei Ebbe" },
         { legende: "Der Hafen La Houle, die Mole und der Leuchtturm" },
+        { legende: "Am Austernmarkt isst man auf den Stufen, und die Schalen landen am Strand" },
         { legende: "Von der Pointe du Grouin: blühender Ginster und die Île des Landes" },
         { legende: "Die Felsen der Pointe du Grouin, mit Blick aufs offene Meer" },
         { legende: "Der Zöllnerpfad oberhalb der Bucht von Port-Mer" }

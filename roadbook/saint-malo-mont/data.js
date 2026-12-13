@@ -103,6 +103,7 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/35-cancale-houle-maree-basse.jpg", legende: "Cancale et le port de la Houle à marée basse" },
         { src: "photos/36-cancale-port-houle.jpg", legende: "Le port de la Houle, la jetée et le phare" },
+        { src: "photos/70-cancale-huitres-greve.jpg", legende: "Au marché aux huîtres, on déguste sur les marches et les coquilles finissent sur la grève", credit: { auteur: "Fuzheado", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Cancale_-_2026-08-13_-_March%C3%A9_aux_Hu%C3%AEtres_-_oyster_beach_wide.jpg" } },
         { src: "photos/66-pointe-du-grouin-ile-des-landes.jpg", legende: "Depuis la pointe du Grouin, les ajoncs en fleurs et l'île des Landes" },
         { src: "photos/67-pointe-du-grouin-rochers.jpg", legende: "Les rochers de la pointe du Grouin, face au grand large" },
         { src: "photos/60-cancale-sentier-douaniers.jpg", legende: "Le sentier des douaniers, au-dessus de l'anse de Port-Mer", credit: { auteur: "René Hourdry", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Cancale_-_Port-Mer-_Le_Chemin_des_Douaniers_23.jpg" } }
