@@ -211,7 +211,7 @@ window.ROADBOOK = {
         { type: "Parking", nom: "Parking du cap Fréhel", txt: "En pleine lande, à deux pas du phare. Autorisé de 8 h à 22 h seulement : on n'a pas eu le droit d'y dormir. Payant jusqu'à 20 h (environ 5 € les 3 h), toilettes, mais aucun service pour le camping-car.", pos: [48.6816, -2.3174] }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "À Plévenon, le plus proche du cap : pour une dernière nuit au bout du monde. Ouvert en saison, jusqu'au 15 septembre. Pas de réservation : arrive tôt, la réception ferme vers 19 h en juin et septembre, vers 20 h 30 en juillet-août. Vidange, électricité, douches, wifi et pain le matin.", pos: [48.6636, -2.3399], verif: true },
+        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "À Plévenon, le plus proche du cap : pour une dernière nuit au bout du monde. Ouvert en saison, jusqu'au 15 septembre. Pas de réservation : arrive tôt, la réception ferme vers 19 h en juin et septembre, vers 20 h 30 en juillet-août. Vidange, électricité, douches, wifi et pain le matin. Téléphone : 02 96 41 43 34.", pos: [48.6636, -2.3399], verif: true },
         { type: "Aire", nom: "Aire de Fréhel, la Ville Oie", txt: "À Pléhérel-Plage, environ 45 places, avec vidange et électricité. Payante, autour de 15 € d'après OpenStreetMap.", pos: [48.6506, -2.3533], verif: true },
         { type: "Aire", nom: "Aire de la Roche aux Cygrons", txt: "À Plévenon, sur la route du cap : eau et vidange, environ 3,50 € d'après OpenStreetMap. Pratique pour refaire le plein.", pos: [48.6558, -2.3280], verif: true },
         { type: "Camping", nom: "Retour à la Cité d'Aleth", txt: "Pour boucler la boucle là où tout a commencé.", pos: [48.6361, -2.0283], verif: true }

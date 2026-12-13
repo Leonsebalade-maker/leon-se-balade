@@ -194,7 +194,7 @@ window.ROADBOOK_I18N.en = {
         { type: "Car park", nom: "Cap Fréhel car park", txt: "Out on the heath, a stone's throw from the lighthouse. Only allowed from 8 am to 10 pm: we weren't allowed to sleep there. Paid until 8 pm (about €5 for 3 h), toilets, but no motorhome services." }
       ],
       nuits: [
-        { type: "Campsite", nom: "Camping municipal du Cap Fréhel", txt: "In Plévenon, the closest to the cape: for a last night at the end of the world. Open in season, until 15 September. No bookings: arrive early, reception closes around 7 pm in June and September, around 8:30 pm in July and August. Emptying, electricity, showers, wifi and bread in the morning." },
+        { type: "Campsite", nom: "Camping municipal du Cap Fréhel", txt: "In Plévenon, the closest to the cape: for a last night at the end of the world. Open in season, until 15 September. No bookings: arrive early, reception closes around 7 pm in June and September, around 8:30 pm in July and August. Emptying, electricity, showers, wifi and bread in the morning. Phone: +33 2 96 41 43 34." },
         { type: "Aire", nom: "Fréhel aire, la Ville Oie", txt: "In Pléhérel-Plage, about 45 spaces, with emptying and electricity. Paid, around €15 according to OpenStreetMap." },
         { type: "Aire", nom: "Roche aux Cygrons aire", txt: "In Plévenon, on the road to the cape: water and emptying, about €3.50 according to OpenStreetMap. Handy for filling up." },
         { type: "Campsite", nom: "Back to the Cité d'Aleth", txt: "To come full circle where it all began." }

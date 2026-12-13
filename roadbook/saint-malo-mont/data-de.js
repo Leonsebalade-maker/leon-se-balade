@@ -194,7 +194,7 @@ window.ROADBOOK_I18N.de = {
         { type: "Parkplatz", nom: "Parkplatz am Cap Fréhel", txt: "Mitten in der Heide, nur ein paar Schritte vom Leuchtturm. Nur von 8 bis 22 Uhr erlaubt: Wir durften dort nicht übernachten. Gebührenpflichtig bis 20 Uhr (etwa 5 € für 3 Std.), Toiletten, aber kein Service für Wohnmobile." }
       ],
       nuits: [
-        { type: "Campingplatz", nom: "Camping municipal du Cap Fréhel", txt: "In Plévenon, der nächstgelegene zum Kap: für eine letzte Nacht am Ende der Welt. In der Saison geöffnet, bis zum 15. September. Keine Reservierung: Komm früh, die Rezeption schließt im Juni und September gegen 19 Uhr, im Juli und August gegen 20:30 Uhr. Entsorgung, Strom, Duschen, WLAN und morgens Brot." },
+        { type: "Campingplatz", nom: "Camping municipal du Cap Fréhel", txt: "In Plévenon, der nächstgelegene zum Kap: für eine letzte Nacht am Ende der Welt. In der Saison geöffnet, bis zum 15. September. Keine Reservierung: Komm früh, die Rezeption schließt im Juni und September gegen 19 Uhr, im Juli und August gegen 20:30 Uhr. Entsorgung, Strom, Duschen, WLAN und morgens Brot. Telefon: +33 2 96 41 43 34." },
         { type: "Stellplatz", nom: "Stellplatz Fréhel, la Ville Oie", txt: "In Pléhérel-Plage, etwa 45 Plätze, mit Entsorgung und Strom. Gebührenpflichtig, laut OpenStreetMap um die 15 €." },
         { type: "Stellplatz", nom: "Stellplatz La Roche aux Cygrons", txt: "In Plévenon, an der Straße zum Kap: Wasser und Entsorgung, laut OpenStreetMap etwa 3,50 €. Praktisch zum Auffüllen." },
         { type: "Campingplatz", nom: "Zurück zur Cité d'Aleth", txt: "Damit sich der Kreis dort schließt, wo alles begann." }

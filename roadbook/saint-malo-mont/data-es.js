@@ -194,7 +194,7 @@ window.ROADBOOK_I18N.es = {
         { type: "Aparcamiento", nom: "Aparcamiento del cabo Fréhel", txt: "En pleno brezal, a dos pasos del faro. Permitido solo de 8 h a 22 h: no nos dejaron dormir allí. De pago hasta las 20 h (unos 5 € las 3 h), aseos, pero ningún servicio para autocaravanas." }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "En Plévenon, el más cercano al cabo: para una última noche en el fin del mundo. Abierto en temporada, hasta el 15 de septiembre. Sin reserva: llega pronto, la recepción cierra hacia las 19 h en junio y septiembre, y hacia las 20:30 en julio y agosto. Vaciado, electricidad, duchas, wifi y pan por la mañana." },
+        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "En Plévenon, el más cercano al cabo: para una última noche en el fin del mundo. Abierto en temporada, hasta el 15 de septiembre. Sin reserva: llega pronto, la recepción cierra hacia las 19 h en junio y septiembre, y hacia las 20:30 en julio y agosto. Vaciado, electricidad, duchas, wifi y pan por la mañana. Teléfono: +33 2 96 41 43 34." },
         { type: "Área", nom: "Área de Fréhel, la Ville Oie", txt: "En Pléhérel-Plage, unas 45 plazas, con vaciado y electricidad. De pago, unos 15 € según OpenStreetMap." },
         { type: "Área", nom: "Área de la Roche aux Cygrons", txt: "En Plévenon, en la carretera del cabo: agua y vaciado, unos 3,50 € según OpenStreetMap. Práctica para llenar y vaciar." },
         { type: "Camping", nom: "Vuelta a la Cité d'Aleth", txt: "Para cerrar el círculo donde empezó todo." }

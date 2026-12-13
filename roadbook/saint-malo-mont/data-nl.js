@@ -194,7 +194,7 @@ window.ROADBOOK_I18N.nl = {
         { type: "Parkeerterrein", nom: "Parkeerterrein van kaap Fréhel", txt: "Midden op de heide, op een steenworp van de vuurtoren. Alleen toegestaan van 8 tot 22 uur: we mochten er niet overnachten. Betalend tot 20 uur (ongeveer € 5 voor 3 uur), toiletten, maar geen voorzieningen voor campers." }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "In Plévenon, het dichtst bij de kaap: voor een laatste nacht aan het einde van de wereld. Open in het seizoen, tot 15 september. Geen reserveringen: kom op tijd, de receptie sluit rond 19 uur in juni en september en rond 20.30 uur in juli en augustus. Lozen, stroom, douches, wifi en 's ochtends brood." },
+        { type: "Camping", nom: "Camping municipal du Cap Fréhel", txt: "In Plévenon, het dichtst bij de kaap: voor een laatste nacht aan het einde van de wereld. Open in het seizoen, tot 15 september. Geen reserveringen: kom op tijd, de receptie sluit rond 19 uur in juni en september en rond 20.30 uur in juli en augustus. Lozen, stroom, douches, wifi en 's ochtends brood. Telefoon: +33 2 96 41 43 34." },
         { type: "Camperplaats", nom: "Camperplaats Fréhel, la Ville Oie", txt: "In Pléhérel-Plage, ongeveer 45 plaatsen, met lozen en stroom. Betalend, rond € 15 volgens OpenStreetMap." },
         { type: "Camperplaats", nom: "Camperplaats La Roche aux Cygrons", txt: "In Plévenon, aan de weg naar de kaap: water en lozen, ongeveer € 3,50 volgens OpenStreetMap. Handig om bij te tanken." },
         { type: "Camping", nom: "Terug naar de Cité d'Aleth", txt: "Om de cirkel rond te maken waar alles begon." }
