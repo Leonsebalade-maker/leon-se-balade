@@ -189,7 +189,7 @@ window.ROADBOOK_I18N.nl = {
       adresses: [
         { type: "Crêperie", nom: "Crêperie du Gouverneur", txt: "15 rue du Petit-Fort, halverwege de klim: gezellig, met een mooi terras." },
         { type: "Bakkerij", nom: "Gât'&Vous", txt: "82 rue du Petit-Fort, helemaal beneden, tegenover de Rance: heerlijke kouign-amann." },
-        { type: "Bar-restaurant", nom: "Quai N7", txt: "7 rue du Port, aan de haven van Dinan: een heel fijn terras boven het water, en gezellige drukte." },
+        { type: "Bar-restaurant", nom: "Quai N7", txt: "7 rue du Port, aan de haven van Dinan: een heel fijn terras boven het water, en gezellige drukte. Reserveren: +33 2 96 80 55 84." },
         { type: "Parkeerterrein", nom: "Camperparkeerterrein onder het viaduct van Dinan", txt: "Het ideale parkeerterrein om Dinan te bezoeken: ongeveer 20 minuten lopen naar het oude centrum, via de rue du Petit-Fort. 12 plaatsen, zonder voorzieningen en niet geweldig om te overnachten. Overdag betalend op het geplaveide deel (parkeerautomaat, ongeveer € 1,80 per uur), gratis op het grasveld erachter. Toiletten en lozen van grijs water op een minuut, richting haven. De gratis buslijn 4 rijdt vanaf de halte aan de overkant naar het centrum." },
         { type: "Parkeerterrein", nom: "Parkeerterrein van kaap Fréhel", txt: "Midden op de heide, op een steenworp van de vuurtoren. Alleen toegestaan van 8 tot 22 uur: we mochten er niet overnachten. Betalend tot 20 uur (ongeveer € 5 voor 3 uur), toiletten, maar geen voorzieningen voor campers." }
       ],

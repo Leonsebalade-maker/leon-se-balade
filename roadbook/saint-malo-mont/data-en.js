@@ -189,7 +189,7 @@ window.ROADBOOK_I18N.en = {
       adresses: [
         { type: "Crêperie", nom: "Crêperie du Gouverneur", txt: "15 rue du Petit-Fort, on the way up: friendly, with a lovely terrace." },
         { type: "Bakery", nom: "Gât'&Vous", txt: "82 rue du Petit-Fort, at the very bottom, facing the Rance: delicious kouign-amann." },
-        { type: "Bar-restaurant", nom: "Quai N7", txt: "7 rue du Port, on Dinan's harbour: a really nice terrace above the water, and a lively atmosphere." },
+        { type: "Bar-restaurant", nom: "Quai N7", txt: "7 rue du Port, on Dinan's harbour: a really nice terrace above the water, and a lively atmosphere. Bookings: +33 2 96 80 55 84." },
         { type: "Car park", nom: "Motorhome car park under the Dinan viaduct", txt: "The ideal car park for visiting Dinan: about 20 minutes' walk to the old town, via the rue du Petit-Fort. 12 spaces, no services and not great for sleeping. Paid during the day on the paved area (pay-and-display, about €1.80 an hour), free on the grassy area behind. Toilets and grey-water emptying a minute away, towards the harbour. The free bus line 4 goes up to the centre from the stop opposite." },
         { type: "Car park", nom: "Cap Fréhel car park", txt: "Out on the heath, a stone's throw from the lighthouse. Only allowed from 8 am to 10 pm: we weren't allowed to sleep there. Paid until 8 pm (about €5 for 3 h), toilets, but no motorhome services." }
       ],

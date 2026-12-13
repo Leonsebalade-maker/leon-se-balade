@@ -189,7 +189,7 @@ window.ROADBOOK_I18N.de = {
       adresses: [
         { type: "Crêperie", nom: "Crêperie du Gouverneur", txt: "15 Rue du Petit-Fort, mitten im Aufstieg: nett, mit schöner Terrasse." },
         { type: "Bäckerei", nom: "Gât'&Vous", txt: "82 Rue du Petit-Fort, ganz unten, gegenüber der Rance: köstliche Kouign-Amann." },
-        { type: "Bar-Restaurant", nom: "Quai N7", txt: "7 Rue du Port, am Hafen von Dinan: eine richtig schöne Terrasse über dem Wasser, und viel Leben." },
+        { type: "Bar-Restaurant", nom: "Quai N7", txt: "7 Rue du Port, am Hafen von Dinan: eine richtig schöne Terrasse über dem Wasser, und viel Leben. Reservierung: +33 2 96 80 55 84." },
         { type: "Parkplatz", nom: "Wohnmobilparkplatz unter dem Viadukt von Dinan", txt: "Der ideale Parkplatz, um Dinan zu besichtigen: etwa 20 Minuten zu Fuß bis zur Altstadt, über die Rue du Petit-Fort. 12 Plätze, ohne Service und zum Übernachten nicht toll. Tagsüber gebührenpflichtig auf der gepflasterten Fläche (Parkautomat, etwa 1,80 € pro Stunde), kostenlos auf der Grünfläche dahinter. Toiletten und Grauwasserentsorgung eine Minute entfernt, Richtung Hafen. Die kostenlose Buslinie 4 fährt von der Haltestelle gegenüber ins Zentrum." },
         { type: "Parkplatz", nom: "Parkplatz am Cap Fréhel", txt: "Mitten in der Heide, nur ein paar Schritte vom Leuchtturm. Nur von 8 bis 22 Uhr erlaubt: Wir durften dort nicht übernachten. Gebührenpflichtig bis 20 Uhr (etwa 5 € für 3 Std.), Toiletten, aber kein Service für Wohnmobile." }
       ],
