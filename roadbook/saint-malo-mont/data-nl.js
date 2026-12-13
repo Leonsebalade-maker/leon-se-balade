@@ -136,8 +136,7 @@ window.ROADBOOK_I18N.nl = {
         { legende: "Kleurrijke gevels en huizen op pilaren in de Grande Rue" },
         { legende: "De poort van de Cour Chartier, een herenhuis uit de 15e eeuw" },
         { legende: "Het gotische portaal van de kathedraal Saint-Samson" },
-        { legende: "Het schip van de kathedraal Saint-Samson" },
-        { legende: "Het koor en zijn grote glas-in-loodraam" }
+        { legende: "Het schip van de kathedraal Saint-Samson" }
       ],
       voir: [
         { nom: "De abdij bij opening", txt: "Met je tijdslot dat je de avond ervoor hebt gereserveerd, ben je bij de eersten: de abdijkerk, de kloostergang tussen hemel en zee, de refter en de overwelfde zalen, bijna voor jou alleen. Een werkelijk majestueuze plek, echt ongelooflijk." },

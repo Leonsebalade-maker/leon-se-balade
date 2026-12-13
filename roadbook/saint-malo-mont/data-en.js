@@ -136,8 +136,7 @@ window.ROADBOOK_I18N.en = {
         { legende: "Colourful façades and houses on pillars in the Grande Rue" },
         { legende: "The porch of the Cour Chartier, a 15th-century town mansion" },
         { legende: "The Gothic porch of Saint-Samson cathedral" },
-        { legende: "The nave of Saint-Samson cathedral" },
-        { legende: "The choir and its great stained-glass window" }
+        { legende: "The nave of Saint-Samson cathedral" }
       ],
       voir: [
         { nom: "The abbey at opening time", txt: "With the slot you booked the day before, you're among the first in: the abbey church, the cloister suspended between sky and sea, the refectory and its vaulted halls, almost all to yourself. A truly majestic place, quite incredible." },

@@ -136,8 +136,7 @@ window.ROADBOOK_I18N.de = {
         { legende: "Bunte Fassaden und Häuser auf Pfeilern in der Grande Rue" },
         { legende: "Das Portal der Cour Chartier, eines Stadtpalais aus dem 15. Jahrhundert" },
         { legende: "Das gotische Portal der Kathedrale Saint-Samson" },
-        { legende: "Das Kirchenschiff der Kathedrale Saint-Samson" },
-        { legende: "Der Chor und sein großes Buntglasfenster" }
+        { legende: "Das Kirchenschiff der Kathedrale Saint-Samson" }
       ],
       voir: [
         { nom: "Die Abtei zur Öffnung", txt: "Mit deinem am Vortag reservierten Zeitfenster gehörst du zu den Ersten: die Abteikirche, der Kreuzgang zwischen Himmel und Meer, das Refektorium und die gewölbten Säle, fast für dich allein. Ein wirklich majestätischer Ort, ziemlich unglaublich." },

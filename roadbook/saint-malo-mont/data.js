@@ -151,8 +151,7 @@ window.ROADBOOK = {
         { src: "photos/48-dol-facades-colorees.jpg", legende: "Façades colorées et maisons à piliers dans la Grande Rue" },
         { src: "photos/49-dol-cour-chartier.jpg", legende: "Le porche de la Cour Chartier, un hôtel particulier du XVᵉ siècle" },
         { src: "photos/50-dol-cathedrale-porche.jpg", legende: "Le porche gothique de la cathédrale Saint-Samson" },
-        { src: "photos/51-dol-cathedrale-nef.jpg", legende: "La nef de la cathédrale Saint-Samson" },
-        { src: "photos/52-dol-cathedrale-choeur.jpg", legende: "Le chœur et son grand vitrail" }
+        { src: "photos/51-dol-cathedrale-nef.jpg", legende: "La nef de la cathédrale Saint-Samson" }
       ],
       voir: [
         { nom: "L'abbaye à l'ouverture", txt: "Avec ton créneau réservé la veille, tu entres parmi les premiers : l'abbatiale, le cloître suspendu entre ciel et mer, le réfectoire et ses salles voûtées, presque pour toi seul. Un endroit vraiment majestueux, c'est assez incroyable.", pos: [48.6361, -1.5115] },

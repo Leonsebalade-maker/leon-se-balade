@@ -136,8 +136,7 @@ window.ROADBOOK_I18N.es = {
         { legende: "Fachadas de colores y casas sobre pilares en la Grande Rue" },
         { legende: "El pórtico de la Cour Chartier, una casa señorial del siglo XV" },
         { legende: "El pórtico gótico de la catedral de Saint-Samson" },
-        { legende: "La nave de la catedral de Saint-Samson" },
-        { legende: "El coro y su gran vidriera" }
+        { legende: "La nave de la catedral de Saint-Samson" }
       ],
       voir: [
         { nom: "La abadía a la hora de apertura", txt: "Con tu franja reservada la víspera, entras entre los primeros: la iglesia abacial, el claustro suspendido entre cielo y mar, el refectorio y sus salas abovedadas, casi para ti solo. Un lugar realmente majestuoso, es bastante increíble." },
