@@ -71,6 +71,10 @@ window.ROADBOOK = {
       j: 3, ville: "Rothéneuf", theme: "Par la côte, jusqu'aux rochers sculptés de l'abbé Fouré", km: 10,
       pos: [48.6830, -1.9700],
       trace: [[48.6361, -2.0283], [48.6560, -2.0060], [48.6830, -1.9700]],
+      photos: [
+        { src: "photos/53-rotheneuf-rochers-sculptes.jpg", legende: "Les rochers sculptés, taillés dans la falaise par l'abbé Fouré", credit: { auteur: "Thérèse Gaigé", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_sculpt%C3%A9s_de_Roth%C3%A9neuf.jpg" } },
+        { src: "photos/55-rotheneuf-visage-barbu.jpg", legende: "Un visage barbu, sculpté à même le granit", credit: { auteur: "Selmoval", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_de_Roth%C3%A9neuf_09.jpg" } }
+      ],
       voir: [
         { nom: "La plage du Sillon", txt: "La grande plage de Saint-Malo et ses brise-lames en bois, ces milliers de troncs plantés dans le sable pour casser les vagues. Ils ont presque deux siècles : en 2021, un grand chantier en a retiré un millier. La moitié a été replantée, l'autre remplacée à l'identique par des troncs de chêne de 7 m, enfoncés profondément dans le sable.", pos: [48.6560, -2.0060] },
         { nom: "La pointe de la Varde", txt: "En longeant la côte vers l'est, une pointe sauvage avec vue sur toute la baie de Saint-Malo.", pos: [48.6740, -1.9850] },

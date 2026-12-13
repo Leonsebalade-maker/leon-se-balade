@@ -62,6 +62,10 @@ window.ROADBOOK_I18N.en = {
     },
     {
       ville: "Rothéneuf", theme: "Along the coast to Father Fouré's carved rocks",
+      photos: [
+        { legende: "The carved rocks, cut into the cliff by Father Fouré" },
+        { legende: "A bearded face, carved straight into the granite" }
+      ],
       voir: [
         { nom: "Sillon beach", txt: "Saint-Malo's big beach and its wooden breakwaters, thousands of tree trunks planted in the sand to break the waves. They're almost two centuries old: in 2021, major works removed about a thousand of them. Half were replanted, the other half replaced with identical 7 m oak trunks, driven deep into the sand." },
         { nom: "The pointe de la Varde", txt: "Heading east along the coast, a wild headland with a view over the whole bay of Saint-Malo." },

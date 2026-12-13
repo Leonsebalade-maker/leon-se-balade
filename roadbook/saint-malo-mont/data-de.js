@@ -62,6 +62,10 @@ window.ROADBOOK_I18N.de = {
     },
     {
       ville: "Rothéneuf", theme: "An der Küste entlang zu den Felsskulpturen von Abbé Fouré",
+      photos: [
+        { legende: "Die gemeißelten Felsen, vom Abbé Fouré in die Klippe gehauen" },
+        { legende: "Ein bärtiges Gesicht, direkt in den Granit gemeißelt" }
+      ],
       voir: [
         { nom: "Der Strand Le Sillon", txt: "Der große Strand von Saint-Malo mit seinen hölzernen Wellenbrechern, Tausenden Baumstämmen, die in den Sand gerammt wurden, um die Wellen zu brechen. Sie sind fast zwei Jahrhunderte alt: 2021 wurden bei großen Bauarbeiten rund tausend davon herausgezogen. Die Hälfte wurde wieder eingesetzt, die andere durch identische, 7 m lange Eichenstämme ersetzt, die tief in den Sand getrieben wurden." },
         { nom: "Die Pointe de la Varde", txt: "Weiter an der Küste Richtung Osten, eine wilde Landspitze mit Blick über die ganze Bucht von Saint-Malo." },

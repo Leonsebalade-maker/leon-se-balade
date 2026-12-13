@@ -62,6 +62,10 @@ window.ROADBOOK_I18N.nl = {
     },
     {
       ville: "Rothéneuf", theme: "Langs de kust naar de gebeeldhouwde rotsen van abbé Fouré",
+      photos: [
+        { legende: "De gebeeldhouwde rotsen, door abbé Fouré in de klif uitgehouwen" },
+        { legende: "Een gebaard gezicht, rechtstreeks in het graniet gehouwen" }
+      ],
       voir: [
         { nom: "Het strand van de Sillon", txt: "Het grote strand van Saint-Malo met zijn houten golfbrekers, duizenden boomstammen die in het zand zijn geslagen om de golven te breken. Ze zijn bijna twee eeuwen oud: in 2021 werden er bij grote werken zo'n duizend weggehaald. De helft werd teruggeplaatst, de andere helft vervangen door identieke eikenstammen van 7 m, diep in het zand geslagen." },
         { nom: "De pointe de la Varde", txt: "Verder langs de kust naar het oosten, een wilde landpunt met uitzicht over de hele baai van Saint-Malo." },

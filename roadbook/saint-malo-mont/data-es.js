@@ -62,6 +62,10 @@ window.ROADBOOK_I18N.es = {
     },
     {
       ville: "Rothéneuf", theme: "Por la costa, hasta las rocas esculpidas del abate Fouré",
+      photos: [
+        { legende: "Las rocas esculpidas, talladas en el acantilado por el abad Fouré" },
+        { legende: "Un rostro barbudo, esculpido directamente en el granito" }
+      ],
       voir: [
         { nom: "La playa del Sillon", txt: "La gran playa de Saint-Malo y sus rompeolas de madera, miles de troncos clavados en la arena para romper las olas. Tienen casi dos siglos: en 2021, unas grandes obras retiraron un millar. La mitad se volvió a plantar y la otra se sustituyó por troncos de roble idénticos de 7 m, hundidos profundamente en la arena." },
         { nom: "La punta de la Varde", txt: "Siguiendo la costa hacia el este, una punta salvaje con vistas a toda la bahía de Saint-Malo." },

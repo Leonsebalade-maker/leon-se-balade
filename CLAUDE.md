@@ -21,6 +21,10 @@ Ces règles s'appliquent à tous les textes écrits pour Léon se balade : site,
 - Chaque photo perso reçoit deux versions : `photos/` (petit « © Léon se balade ») et `photos-reseaux/` (logo sans fond).
   Script : `roadbook/outils/filigrane.py`.
 - Mention obligatoire partout où il y a des photos perso : « Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages. »
+- Photos empruntées (licence libre, surtout Wikimedia Commons), avec parcimonie, quand on n'a pas la nôtre :
+  - champ `credit` dans `data.js` : auteur, licence, lien de la licence et page source ; le crédit s'affiche sous la photo ;
+  - pas de filigrane Léon se balade et pas de version `photos-reseaux/` ;
+  - dans un roadbook qui en contient, la mention devient automatiquement « Sauf mention contraire, les photos sont des photos personnelles, prises par nous au fil de nos voyages. »
 
 ## Roadbooks : références, icônes, registre et catalogue
 - Tout est décrit dans `roadbook/REFERENCES.md` : la charte des icônes, la nomenclature (35A, 44 • 35 A, BZH A, IE A, EU A…), le registre, la création, la publication et la technique.
