@@ -27,7 +27,7 @@ window.ROADBOOK_I18N.es = {
       route: "En autocaravana, olvídate de intra-muros: calles estrechas, imposible aparcar. Déjala en el camping de la Cité d'Aleth y hazlo todo a pie: es lo ideal.",
       adresses: [
         { type: "Crepería", nom: "Le Comptoir Breizh Café", txt: "La crepería bretona reinventada con un toque japonés por Bertrand Larcher: trigo sarraceno bretón, productos locales y combinaciones de sabores originales. Para nosotros, las galettes (crepes saladas de trigo sarraceno) son extraordinarias. Reservas: +33 2 99 56 96 08." },
-        { type: "Crepería", nom: "Chez Chantal", txt: "Más clásica, una pequeña crepería en intra-muros: para nosotros, imprescindible desde hace muchísimos años." },
+        { type: "Crepería", nom: "Chez Chantal 1955", txt: "Más clásica, una pequeña crepería en intra-muros: para nosotros, imprescindible desde hace muchísimos años." },
         { type: "Bar", nom: "Le Shamrock", txt: "Nuestro barecito preferido de Saint-Malo, para terminar el día en intra-muros antes de volver a pie al camping." }
       ],
       nuits: [

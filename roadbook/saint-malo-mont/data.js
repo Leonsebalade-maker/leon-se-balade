@@ -32,7 +32,7 @@ window.ROADBOOK = {
       route: "En camping-car, oublie intra-muros : rues étroites, stationnement impossible. Pose-le au camping de la Cité d'Aleth et fais tout à pied : c'est l'idéal.",
       adresses: [
         { type: "Crêperie", nom: "Le Comptoir Breizh Café", txt: "La crêperie bretonne revisitée avec une touche japonaise par Bertrand Larcher : sarrasin breton, produits locaux et associations de saveurs originales. Pour nous, les galettes y sont extra. Réservation : 02 99 56 96 08.", pos: [48.6481, -2.0251] },
-        { type: "Crêperie", nom: "Chez Chantal", txt: "Plus classique, une petite crêperie dans intra-muros : pour nous, un incontournable et depuis de très nombreuses années.", pos: [48.6486, -2.0266] },
+        { type: "Crêperie", nom: "Chez Chantal 1955", txt: "Plus classique, une petite crêperie dans intra-muros : pour nous, un incontournable et depuis de très nombreuses années.", pos: [48.6486, -2.0266] },
         { type: "Bar", nom: "Le Shamrock", txt: "Notre petit bar préféré à Saint-Malo, pour finir la journée intra-muros avant de rentrer à pied au camping.", pos: [48.6487, -2.0249] }
       ],
       nuits: [
