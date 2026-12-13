@@ -119,3 +119,23 @@ Dans `index.html` :
 - Dans les textes des roadbooks (spots, adresses, nuits, pépites, route, « Testé par Léon », « Avant de partir »), un site (`www.exemple.fr`, `exemple.com`…), une adresse mail ou un numéro de téléphone devient cliquable tout seul : on l'écrit simplement en clair.
 - Quand il faut réserver (restaurant, camping, visite, bateau…), on donne le moyen de réservation officiel : site, mail ou téléphone. Jamais un revendeur, et seulement une info vérifiée (sinon « à vérifier »).
 - Bloc optionnel `encore: { titre, txt }` dans `data.js` : encadré terracotta en bas de l'accueil.
+
+## 9. Protection des roadbooks vendus (clé d'accès)
+
+Principe : la page, les photos et l'appli restent publiques ; seul le contenu (`data.js` et `data-xx.js`) est protégé. Sans clé activée, le roadbook affiche l'écran « Active ton roadbook » (`roadbook/commun/acces.js`, 5 langues).
+
+- **Vente** : Lemon Squeezy, produit numérique avec **clés de licence** activées, limite d'activations = 3 (réglable dans Lemon Squeezy ; le chiffre affiché à l'écran vient de `appareils` dans `index.html`, à garder identique).
+- **Serveur** : fonctions Cloudflare Pages (gratuites) : `functions/api/roadbook/activer.js` (active la clé chez Lemon Squeezy et pose un cookie signé, valable 10 ans) et `functions/roadbook/_middleware.js` (refuse `data*.js` sans cookie valide, revérifie la licence tous les 30 jours). Code commun : `functions-lib/acces.js`.
+- **Hors connexion** : après activation, le service worker garde le contenu ; une réponse refusée n'écrase jamais la copie gardée.
+- **Aperçu** : la clé de test `TEST-35A` (TEST- + référence) marche partout sauf sur leonsebalade.com et leon-se-balade.pages.dev.
+
+Pour protéger un roadbook :
+1. l'ajouter dans `PROTEGES` (`functions-lib/acces.js`) ;
+2. ajouter ses fichiers `data*.js` dans `/_routes.json` ;
+3. dans son `index.html`, avant `data.js` : `window.ROADBOOK_ACCES = { ref, slug, appareils, langues, achat }`, puis charger `../commun/acces.js` entre `data.js` et `app.js` ;
+4. dans son `sw.js`, sortir les `data*.js` de `SHELL` et les mettre dans `PROTEGES`.
+
+À régler une fois dans Cloudflare (Pages › leon-se-balade › Paramètres › Variables, environnement Production, type « Secret ») avant la mise en vente :
+- `LSB_SECRET` : une longue phrase aléatoire, à ne jamais changer (sinon tous les acheteurs devront réactiver) ;
+- `LSB_PRODUIT_35A` : le numéro du produit Lemon Squeezy du roadbook 35A.
+Sans ces variables, en production, la vente reste « pas encore ouverte » et le contenu protégé est refusé à tout le monde.

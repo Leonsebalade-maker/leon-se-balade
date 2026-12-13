@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "include": [
+    "/api/*",
+    "/roadbook/saint-malo-mont/data.js",
+    "/roadbook/saint-malo-mont/data-en.js",
+    "/roadbook/saint-malo-mont/data-es.js",
+    "/roadbook/saint-malo-mont/data-de.js",
+    "/roadbook/saint-malo-mont/data-nl.js"
+  ],
+  "exclude": []
+}

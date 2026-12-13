@@ -123,3 +123,12 @@ a{color:inherit}
 .teste{margin:1.4rem 1rem 0;padding:1rem 1.1rem;border-radius:14px;background:#fff;border:2px solid var(--olive)}
 .teste p{margin:0}
 .teste strong{display:block;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--olive);margin-bottom:.3rem}
+/* Activation d'un roadbook vendu */
+.acces form{display:flex;flex-direction:column;gap:.6rem;margin-top:.8rem}
+.acces input{width:100%;box-sizing:border-box;-webkit-appearance:none;appearance:none;min-height:2.9rem;font:600 1rem var(--font);letter-spacing:.04em;padding:.65rem .8rem;border:1px solid #d6d0c0;border-radius:12px;background:var(--cream);color:var(--olive-d)}
+.acces button{min-height:2.9rem;border:0;border-radius:12px;background:var(--terra);color:#fff;font:700 1rem var(--font);cursor:pointer}
+.acces button:disabled{opacity:.6}
+.acces .acces-msg{margin:.8rem 0 0;color:var(--terra);font-weight:600}
+.acces .hint{font-size:.85rem;color:var(--olive-l)}
+.acces-liens{text-align:center;font-size:.9rem;margin:0 1rem 1rem}
+.acces-liens a{color:var(--terra);font-weight:700}

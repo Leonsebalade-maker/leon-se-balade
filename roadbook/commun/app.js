@@ -86,6 +86,7 @@
     }
   };
   const BASE = window.ROADBOOK;
+  if (!BASE) return; // roadbook protégé pas encore activé : acces.js affiche l'écran d'activation
   const dispo = BASE.langues || ["fr"];
   const wanted = localStorage.getItem("lsb-lang") || (navigator.language || "fr").slice(0, 2).toLowerCase();
   const lang = dispo.includes(wanted) ? wanted : "fr";
