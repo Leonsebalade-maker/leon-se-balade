@@ -4,7 +4,7 @@ Ce document est la référence officielle. Il complète `CLAUDE.md` (règles d'�
 
 ## 1. Charte graphique des icônes
 
-Maquette officielle de Pat, seule référence graphique : `roadbook/charte/maquette-icones.jpg`.
+Maquette officielle de Pat, seule référence graphique : `roadbook/charte/maquette-icones.jpg` (rendu validé par Pat le 13 décembre 2026 : olive de la charte, coins carrés).
 Rendu du générateur : `roadbook/charte/collection-icones.jpg` (exemples graphiques, pas des projets).
 Le modèle graphique maître est le générateur `roadbook/outils/icones/generer.js` : toutes les icônes en sortent, sans IA générative.
 
