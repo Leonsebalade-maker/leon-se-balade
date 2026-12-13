@@ -113,3 +113,9 @@ Dans `index.html` :
 
 - Travail sur la branche de développement, aperçu Cloudflare Pages, validation de Pat.
 - Puis pull request groupée vers `main`, seulement quand Pat la demande.
+
+## 8. Liens dans les textes
+
+- Dans les textes des roadbooks (spots, adresses, nuits, pépites, route, « Testé par Léon », « Avant de partir »), un site (`www.exemple.fr`, `exemple.com`…), une adresse mail ou un numéro de téléphone devient cliquable tout seul : on l'écrit simplement en clair.
+- Quand il faut réserver (restaurant, camping, visite, bateau…), on donne le moyen de réservation officiel : site, mail ou téléphone. Jamais un revendeur, et seulement une info vérifiée (sinon « à vérifier »).
+- Bloc optionnel `encore: { titre, txt }` dans `data.js` : encadré terracotta en bas de l'accueil.

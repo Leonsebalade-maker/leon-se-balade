@@ -119,6 +119,13 @@ function start(R, LG) {
   const save = () => localStorage.setItem(KEY, JSON.stringify(store));
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // Texte enrichi : sites, mails et téléphones deviennent cliquables.
+  const rich = s => esc(s)
+    .replace(/\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b/g, m => `<a href="mailto:${m}">${m}</a>`)
+    .replace(/(^|[\s(])((?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|fr|bzh|org|net|eu)(?:\/[^\s<)]*[^\s<).,;:!?])?)(?![\w@])/gi,
+      (m, p, u) => `${p}<a href="https://${u}" target="_blank" rel="noopener">${u}</a>`)
+    .replace(/(?:\+33[\s ]?[1-9]|\b0[1-9])(?:[\s .]?\d{2}){4}\b/g,
+      m => `<a href="tel:${m.replace(/[^\d+]/g, "").replace(/^0/, "+33")}">${m}</a>`);
   const TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
   const ATTR = "© OpenStreetMap";
 
@@ -150,7 +157,7 @@ function todayIndex() {
     $("soustitre").textContent = R.sousTitre;
     $("meta").textContent = tr("meta", { n: R.jours.length, km: R.totalKm, g: R.gabarit });
     $("intro").textContent = R.intro;
-    $("avant").innerHTML = R.avantDepart.map(t => `<li>${esc(t)}</li>`).join("");
+    $("avant").innerHTML = R.avantDepart.map(t => `<li>${rich(t)}</li>`).join("");
     const enc = $("encore");
     if (enc) { enc.hidden = !R.encore; if (R.encore) { $("encoreTitre").textContent = R.encore.titre; $("encoreTxt").textContent = R.encore.txt; } }
     $("startDate").value = store.start || "";
@@ -204,23 +211,23 @@ function todayIndex() {
       <div class="spots">${j.voir.map((v, i) => `
         <article class="spot">
           <h3>${i + 1}. ${esc(v.nom)}</h3>
-          <p>${esc(v.txt)}</p>
+          <p>${rich(v.txt)}</p>
           ${v.pos ? `<a class="go" href="${gmaps(v.pos)}" target="_blank" rel="noopener">${T.go}</a>` : ""}
         </article>`).join("")}
       </div>
 
       <h2 class="section-title">${T.pepite}</h2>
-      <div class="note pepite"><p>💎 ${esc(j.pepite)}</p></div>
+      <div class="note pepite"><p>💎 ${rich(j.pepite)}</p></div>
 
       <h2 class="section-title">${T.route}</h2>
-      <div class="note route"><p>🚐 ${esc(j.route)}</p></div>
+      <div class="note route"><p>🚐 ${rich(j.route)}</p></div>
 
       ${j.adresses ? `<h2 class="section-title">${T.adresses}</h2>
       <div class="spots">${j.adresses.map(ad => `
         <article class="spot adresse">
           <span class="type">${esc(ad.type)}</span>
           <h3>${esc(ad.nom)}</h3>
-          <p>${esc(ad.txt)}</p>
+          <p>${rich(ad.txt)}</p>
           ${ad.pos ? `<a class="go" href="${gmaps(ad.pos)}" target="_blank" rel="noopener">${T.go}</a>` : ""}
         </article>`).join("")}
       </div>` : ""}
@@ -230,12 +237,12 @@ function todayIndex() {
         <article class="spot nuit">
           <span class="type">${esc(nu.type)}</span>
           <h3>${esc(nu.nom)}</h3>
-          <p>${esc(nu.txt)}</p>
+          <p>${rich(nu.txt)}</p>
           <div>${nu.verif ? `<span class="verif">${T.verif}</span> ` : ""}${nu.pos ? `<a class="go" href="${gmaps(nu.pos)}" target="_blank" rel="noopener">${T.go}</a>` : ""}</div>
         </article>`).join("")}
       </div>
 
-      ${j.teste ? `<div class="teste"><p><strong>🚐 ${T.teste}</strong>${esc(j.teste)}</p></div>` : ""}
+      ${j.teste ? `<div class="teste"><p><strong>🚐 ${T.teste}</strong>${rich(j.teste)}</p></div>` : ""}
 
       ${j.leon ? `<div class="leon"><span>😉</span><p><strong>${T.leon}</strong>${esc(j.leon)}</p></div>` : ""}
 

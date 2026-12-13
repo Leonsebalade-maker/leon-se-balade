@@ -31,7 +31,7 @@ window.ROADBOOK_I18N.nl = {
         { type: "Bar", nom: "Le Shamrock", txt: "Ons favoriete barretje in Saint-Malo, om de dag in intra-muros af te sluiten voor je te voet terugloopt naar de camping." }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Helemaal boven op het schiereiland Aleth, iets boven de Tour Solidor, met overal zee om je heen. Je loopt naar intra-muros via de haven van Bas-Sablons. Onze absolute favoriet. Reserveer in de zomer op tijd." },
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Helemaal boven op het schiereiland Aleth, iets boven de Tour Solidor, met overal zee om je heen. Je loopt naar intra-muros via de haven van Bas-Sablons. Onze absolute favoriet. Reserveer in de zomer op tijd, telefonisch: +33 2 23 16 03 07." },
         { type: "Camperplaats", nom: "Camperplaats bij de renbaan en parkeerterrein Paul Féval", txt: "Het handige plan B, in de wijk Marville. De camperplaats bij de renbaan is alleen om water te tanken en te lozen: je mag er niet staan en we vonden hem vaak niet erg schoon. Om te slapen ga je naar het grote parkeerterrein Paul Féval, er recht tegenover. Campers zijn er dag en nacht welkom: ongeveer 100 plaatsen, € 7,50 per 24 uur, toiletten. Met je parkeerkaartje brengt een gratis bus op 100 m tot 5 personen naar intra-muros. Hij sluit alleen tijdens de Route du Rhum, de trans-Atlantische zeilrace." }
       ],
       teste: "Onze favoriete plek, zonder twijfel: de camping van de Cité d'Aleth. We komen er bij elke start van de Route du Rhum terug. De camper blijft staan en Saint-Malo doen we helemaal te voet. Het is een beetje magisch.",
@@ -128,7 +128,7 @@ window.ROADBOOK_I18N.nl = {
         { nom: "De Mont in de rust van de avond", txt: "Kom aan het einde van de dag, als de bussen vertrekken. De Grande Rue loopt leeg, de stadswallen zijn van jou en de Mont wordt verlicht. ⚠️ Controleer goed of de pendelbussen nog rijden om terug te gaan, anders is het lopen." },
         { nom: "Dineren op de Mont", txt: "La Mère Poulard is legendarisch: omelet, sinds 1888 geklopt en gebakken boven houtvuur. Prijzen ter plaatse gezien: € 39 tot € 46 voor een omelet en € 99 met truffel. Voor de ervaring, ja; voor je budget: hou je vast! De crêperies in de Grande Rue zijn een vriendelijker alternatief." }
       ],
-      pepite: "Reserveer vanavond nog online het eerste bezoekmoment van de abdij voor morgenochtend. Dat is HET geheim om hem zonder drukte te bezoeken.",
+      pepite: "Reserveer vanavond nog online via www.abbaye-mont-saint-michel.fr het eerste bezoekmoment van de abdij voor morgenochtend. Dat is HET geheim om hem zonder drukte te bezoeken.",
       route: "Voertuigen blijven op het grote parkeerterrein op het vasteland. Vanaf het camperterrein ligt de halte van de gratis pendelbus ‘Le Passeur’ op 400 m, met ongeveer elke 12 minuten een vertrek; anders reken je op zo'n 45 minuten lopen. ⚠️ Honden mogen niet mee in de pendelbus, en controleer hoe laat de laatste 's avonds rijdt. En waag je nooit alleen in de baai: zeer snelle getijden en drijfzand, alleen met een gids.",
       nuits: [
         { type: "Camperplaats", nom: "Parkeerterrein P8, alleen voor campers", txt: "Op het grote parkeerterrein op het vasteland, in Beauvoir: 110 plaatsen, het hele jaar open, € 25 per 24 uur. De ingang ligt aan de andere kant, laat je niet verrassen. Er staat een servicepunt aangegeven (een blauwe, als we het ons goed herinneren), maar het lukt niet altijd om er vlak naast te parkeren: reken er niet op en kom aan met volle tanks en lege cassettes!" },
@@ -211,9 +211,9 @@ window.ROADBOOK_I18N.nl = {
     "Neem goede schoenen mee: de GR 34, het douanepad, loopt langs de hele kust en je kunt er bij elke etappe een stukje van lopen.",
     "Een fiets is niet verplicht, maar eerlijk gezegd zijn er zoveel mooie routes en zoveel leuke dingen te doen en te zien dat hij voor ons onmisbaar is.",
     "Download de getijdentabel: de Grand Bé, het Fort National, de havre de Rothéneuf en de baai hangen ervan af.",
-    "Reserveer de camping van de Cité d'Aleth in de zomer op tijd. En valt je reis samen met de Route du Rhum (om de vier jaar, in november; volgende editie in 2030), reserveer dan maanden van tevoren.",
+    "Reserveer de camping van de Cité d'Aleth in de zomer op tijd, telefonisch: +33 2 23 16 03 07. En valt je reis samen met de Route du Rhum (om de vier jaar, in november; volgende editie in 2030), reserveer dan maanden van tevoren.",
     "Pendelboot Saint-Malo – Dinard (Compagnie Corsaire): controleer het seizoen, de dienstregeling en de laatste boot terug op compagniecorsaire.com.",
-    "Mont-Saint-Michel: het servicepunt van het parkeerterrein is moeilijk bereikbaar, dus tank water en loos de dag ervoor. Reserveer de abdij de dag ervoor online voor het eerste tijdslot en controleer de tijden van de pendelbussen.",
+    "Mont-Saint-Michel: het servicepunt van het parkeerterrein is moeilijk bereikbaar, dus tank water en loos de dag ervoor. Reserveer de abdij de dag ervoor online voor het eerste tijdslot (www.abbaye-mont-saint-michel.fr) en controleer de tijden van de pendelbussen (montsaintmichel.gouv.fr).",
     "Overnachtingsplekken met ‘⚠️ Controleer de info voor je gaat’: check prijzen en openingstijden op Park4Night of CamperContact voor vertrek."
   ]
 };

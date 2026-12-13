@@ -36,7 +36,7 @@ window.ROADBOOK = {
         { type: "Bar", nom: "Le Shamrock", txt: "Notre petit bar préféré à Saint-Malo, pour finir la journée intra-muros avant de rentrer à pied au camping.", pos: [48.6487, -2.0249] }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, un peu au-dessus de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied en passant par le port des Bas-Sablons. Notre coup de cœur absolu. Réserve tôt en été.", pos: [48.6361, -2.0283], verif: true },
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, un peu au-dessus de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied en passant par le port des Bas-Sablons. Notre coup de cœur absolu. Réserve tôt en été, par téléphone : 02 23 16 03 07.", pos: [48.6361, -2.0283], verif: true },
         { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome sert seulement pour l'eau et la vidange : on n'y stationne pas et on la trouve souvent peu propre. Pour dormir, direction le grand parking Paul Féval, juste en face. Il accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes dans intra-muros. Il ne ferme que pendant la Route du Rhum.", pos: [48.6437, -1.9931], verif: true }
       ],
       teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
@@ -141,7 +141,7 @@ window.ROADBOOK = {
         { nom: "Le Mont au calme du soir", txt: "Arrive en fin de journée, quand les cars repartent. La Grande Rue se vide, les remparts sont à toi et le Mont s'illumine. ⚠️ Vérifie bien que les navettes tournent encore pour redescendre, sinon le retour se fait à pied.", pos: [48.6361, -1.5115] },
         { nom: "Dîner sur le Mont", txt: "La Mère Poulard est mythique : omelette battue et cuite au feu de bois depuis 1888. Prix relevés sur place : de 39 à 46 € l'omelette et 99 € à la truffe. Pour l'expérience, oui ; pour le budget, accroche-toi ! Les crêperies de la Grande Rue sont une alternative plus douce." }
       ],
-      pepite: "Réserve dès ce soir, en ligne, le premier créneau de visite de l'abbaye pour demain matin. C'est LE secret pour la visiter sans la foule.",
+      pepite: "Réserve dès ce soir, en ligne sur www.abbaye-mont-saint-michel.fr, le premier créneau de visite de l'abbaye pour demain matin. C'est LE secret pour la visiter sans la foule.",
       route: "Les véhicules s'arrêtent au grand parking du continent. Depuis l'aire camping-car, l'arrêt de la navette gratuite « Le Passeur » est à 400 m, avec un départ environ toutes les 12 minutes ; sinon, compte environ 45 minutes à pied. ⚠️ Les chiens ne sont pas admis dans la navette et vérifie l'heure de la dernière du soir. Et ne t'aventure jamais seul dans la baie : marées très rapides et sables mouvants, uniquement avec un guide.",
       nuits: [
         { type: "Aire", nom: "Parking P8, réservé aux camping-cars", txt: "Sur le grand parking du continent, à Beauvoir : 110 places, ouvert toute l'année, 25 € les 24 h. L'entrée se fait par le côté opposé, ne te laisse pas surprendre. Une borne de services est signalée (une borne bleue, de mémoire), mais il faut réussir à se garer juste à côté : ne compte pas dessus et arrive avec les réservoirs pleins et les cassettes vides !", pos: [48.6086, -1.5082], verif: true },
@@ -228,9 +228,9 @@ window.ROADBOOK = {
     "Prévois de bonnes chaussures : le GR 34, le sentier des douaniers, longe toute la côte et se parcourt par petits tronçons à chaque étape.",
     "Un vélo n'est pas obligatoire, mais franchement, il y a tellement de beaux parcours et de belles choses à faire et à voir que, pour nous, il est indispensable.",
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
-    "Réserve le camping de la Cité d'Aleth tôt en été. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
+    "Réserve le camping de la Cité d'Aleth tôt en été, par téléphone : 02 23 16 03 07. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
     "Navette maritime Saint-Malo – Dinard (Compagnie Corsaire) : vérifie la saison, les horaires et le dernier retour sur compagniecorsaire.com.",
-    "Mont-Saint-Michel : la borne de services du parking est difficile d'accès, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye en ligne la veille pour le premier créneau et vérifie les horaires des navettes.",
+    "Mont-Saint-Michel : la borne de services du parking est difficile d'accès, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye en ligne la veille pour le premier créneau (www.abbaye-mont-saint-michel.fr) et vérifie les horaires des navettes (montsaintmichel.gouv.fr).",
     "Les nuits marquées « à vérifier » : contrôle tarifs et ouvertures sur Park4Night ou CamperContact avant de partir."
   ]
 };
