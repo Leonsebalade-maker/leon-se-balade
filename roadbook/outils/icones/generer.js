@@ -15,7 +15,7 @@ const opentype = require("opentype.js");
 
 const RACINE = path.resolve(__dirname, "../../..");
 const POL = n => opentype.loadSync(path.join(__dirname, "polices", n));
-const F = { code: POL("PlayfairDisplay-Bold.ttf"), mention: POL("DMSans-Bold.ttf") };
+const F = { code: POL("PlayfairDisplay-ExtraBold.ttf"), lettre: POL("PlayfairDisplay-SemiBoldItalic.ttf"), mention: POL("DMSans-SemiBold.ttf") };
 
 // Charte : couleurs officielles
 const C = { olive: "#59634c", oliveClair: "#636d55", oliveFonce: "#4d5641", ombre: "#262b20", creme: "#f7f3e9", terra: "#b26f45" };
@@ -34,8 +34,8 @@ function trace(font, txt, size, x = 0, y = 0, tracking = 0) {
 
 
 /* Chiffres alignés (« .lf ») de Playfair, comme sur la maquette : aucun chiffre ne descend sous la ligne. */
-function traceCode(txt, size, x = 0, y = 0) {
-  const f0 = F.code, u = size / f0.unitsPerEm;
+function traceCode(txt, size, x = 0, y = 0, f0 = F.code) {
+  const u = size / f0.unitsPerEm;
   let d = "", cx = x, bb = { x1: Infinity, y1: Infinity, x2: -Infinity, y2: -Infinity };
   for (const ch of txt) {
     let g = f0.charToGlyph(ch);
@@ -48,7 +48,7 @@ function traceCode(txt, size, x = 0, y = 0) {
 }
 
 /* Bloc « code + lettre encerclée », construit à l'échelle 100 (ligne de base y = 0).
-   La lettre, en capitale, est placée dans un cercle fin, en haut à droite, comme un exposant.
+   La lettre, capitale en Playfair italique, est placée dans un cercle fin, en haut à droite, comme un exposant.
    Diamètre du cercle ≈ moitié de la hauteur des chiffres (rc = rapport diamètre / hauteur). */
 function bloc(code, lettre, rc = 0.5) {
   const S = 100;
@@ -56,20 +56,20 @@ function bloc(code, lettre, rc = 0.5) {
   const hRef = traceCode("H", S).bb, hc = hRef.y2 - hRef.y1;
   let x = 0, d = "", points = [];
   parts.forEach((p, i) => {
-    if (i) { const r = 0.1 * S, gap = 0.15 * S; x += gap + r; points.push({ cx: x, cy: -hc / 2, r }); x += r + gap; }
+    if (i) { const r = 0.075 * S, gap = 0.07 * S; x += gap + r; points.push({ cx: x, cy: -hc / 2, r }); x += r + gap; }
     const t = traceCode(p, S, 0, 0), t2 = traceCode(p, S, x - t.bb.x1, 0);
     d += t2.d; x = t2.bb.x2;
   });
   // Cercle (ou pastille arrondie pour AA, AB…) et lettre capitale centrée dedans
-  const D = rc * hc, trait = 0.035 * hc;
-  const lt = traceCode(lettre, 100), lH = lt.bb.y2 - lt.bb.y1, taille = (0.5 * D) / lH * 100;
-  const l0 = traceCode(lettre, taille), lw = l0.bb.x2 - l0.bb.x1;
-  const W = Math.max(D, lw + 0.5 * D), gapC = 0.07 * hc;
-  const cx0 = x + gapC, cy0 = -hc; // coin haut gauche : aligné sur le haut des chiffres
+  const D = rc * hc, trait = 0.04 * hc;
+  const lt = traceCode(lettre, 100, 0, 0, F.lettre), lH = lt.bb.y2 - lt.bb.y1, taille = (0.6 * D) / lH * 100;
+  const l0 = traceCode(lettre, taille, 0, 0, F.lettre), lw = l0.bb.x2 - l0.bb.x1;
+  const W = Math.max(D, lw + 0.45 * D), gapC = 0.05 * hc;
+  const cx0 = x + gapC, cy0 = -hc - 0.04 * hc; // coin haut gauche : aligné sur le haut des chiffres
   const centre = { x: cx0 + W / 2, y: cy0 + D / 2 };
-  const L = traceCode(lettre, taille, centre.x - lw / 2 - l0.bb.x1, centre.y + (l0.bb.y2 - l0.bb.y1) / 2 - l0.bb.y2);
+  const L = traceCode(lettre, taille, centre.x - lw / 2 - l0.bb.x1, centre.y + (l0.bb.y2 - l0.bb.y1) / 2 - l0.bb.y2, F.lettre);
   const cercle = { x: cx0 + trait / 2, y: cy0 + trait / 2, w: W - trait, h: D - trait, r: (D - trait) / 2, trait };
-  const bb = { x1: 0, y1: -hc, x2: cx0 + W, y2: 0 };
+  const bb = { x1: 0, y1: cy0, x2: cx0 + W, y2: 0 };
   return { d, points, L: L.d, cercle, bb, hc };
 }
 const dessinBloc = (b, rempl) => `<path d="${b.d}"/>${b.points.map(p => `<circle cx="${f(p.cx)}" cy="${f(p.cy)}" r="${f(p.r)}"/>`).join("")}` +
@@ -81,10 +81,10 @@ const dessinBloc = (b, rempl) => `<path d="${b.d}"/>${b.points.map(p => `<circle
 function svgComplet(code, lettre) {
   const b = bloc(code, lettre);
   const W = b.bb.x2 - b.bb.x1;
-  const k = Math.min(820 / W, 330 / b.hc);
-  const tx = 512 - (b.bb.x1 + W / 2) * k, base = 395 + b.hc * k / 2; // chiffres centrés vers y = 395
-  const T = 112, tr = 0.045;
-  const m0 = trace(F.mention, "ROADBOOK", T, 0, 0, tr), ms = Math.min(T, T * 700 / (m0.bb.x2 - m0.bb.x1));
+  const k = Math.min(800 / W, 340 / b.hc);
+  const tx = 512 - (b.bb.x1 + W / 2) * k, base = 400 + b.hc * k / 2; // chiffres centrés vers y = 395
+  const T = 104, tr = 0.06;
+  const m0 = trace(F.mention, "ROADBOOK", T, 0, 0, tr), ms = Math.min(T, T * 660 / (m0.bb.x2 - m0.bb.x1));
   const m1 = trace(F.mention, "ROADBOOK", ms, 0, 0, tr);
   const mention = trace(F.mention, "ROADBOOK", ms, 512 - (m1.bb.x2 - m1.bb.x1) / 2 - m1.bb.x1, 822, tr).d;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
@@ -101,7 +101,7 @@ function svgComplet(code, lettre) {
 <rect width="1024" height="1024" fill="url(#fond)"/>
 <g filter="url(#relief)">
   <g transform="translate(${f(tx)},${f(base)}) scale(${f(k)})" fill="url(#reflet)">${dessinBloc(b, C.creme)}</g>
-  <rect x="342" y="628" width="340" height="24" rx="12" fill="${C.terra}"/>
+  <rect x="282" y="626" width="460" height="26" rx="13" fill="${C.terra}"/>
   <path d="${mention}" fill="url(#reflet)"/>
 </g>
 </svg>

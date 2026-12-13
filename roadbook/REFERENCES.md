@@ -4,16 +4,17 @@ Ce document est la référence officielle. Il complète `CLAUDE.md` (règles d'�
 
 ## 1. Charte graphique des icônes
 
-Modèle validé : `roadbook/charte/collection-icones.jpg` (exemples graphiques, pas des projets).
+Maquette officielle de Pat, seule référence graphique : `roadbook/charte/maquette-icones.jpg`.
+Rendu du générateur : `roadbook/charte/collection-icones.jpg` (exemples graphiques, pas des projets).
 Le modèle graphique maître est le générateur `roadbook/outils/icones/generer.js` : toutes les icônes en sortent, sans IA générative.
 
 - Fond plein vert olive `#59634c` (léger dégradé de lumière), carré, **sans coins arrondis** : le téléphone les arrondit lui-même.
-- Référence (chiffres ou abréviation) en crème `#f7f3e9`, Playfair Display Bold, chiffres alignés.
-- **Lettre encerclée en exposant** : petite capitale (même police) dans un cercle fin crème, en haut à droite de la référence.
+- Référence (chiffres ou abréviation) en crème `#f7f3e9`, Playfair Display ExtraBold, chiffres alignés.
+- **Lettre encerclée en exposant** : petite capitale en Playfair Display italique (demi-gras) dans un cercle fin crème, en haut à droite de la référence.
   Diamètre du cercle ≈ la moitié de la hauteur des chiffres. Au-delà de Z (AA, AB…), le cercle s'allonge en pastille arrondie.
 - Pas d'entrelacement, pas d'arabesque, pas de vague.
 - Petit trait horizontal terracotta `#b26f45` sous la référence.
-- Mention `ROADBOOK` en capitales crème (DM Sans Bold) sous le trait.
+- Mention `ROADBOOK` en capitales crème (DM Sans SemiBold, légèrement espacé) sous le trait.
 - Léger relief : ombre portée douce sous les éléments crème et terracotta.
 - Deux départements : point médian épais `•` entre les numéros (jamais de tiret ni de barre oblique) ; la taille s'adapte toute seule.
 - Favicons (16 à 48 px) : version simplifiée, la référence et sa lettre encerclée seules, en grand.
@@ -79,7 +80,7 @@ La lettre encerclée est un élément graphique. Dans le registre, la référenc
 - Recherche et filtres (pays, région, département, référence) : seules les valeurs réellement présentes sont proposées.
 - Au-delà de 4 roadbooks affichés, ils sont regroupés par zone (pays · région).
 - Les encarts « Comprendre les références de nos roadbooks » et « Répertoire des correspondances » :
-  - le répertoire se remplit seul, à partir du registre ;
+  - le répertoire se remplit seul, à partir du registre : icône, référence, titre, territoire et durée ;
   - sur téléphone, les deux encarts se replient.
 
 ## 6. Installation technique des icônes (dans `roadbook/<nom>/icons/`)

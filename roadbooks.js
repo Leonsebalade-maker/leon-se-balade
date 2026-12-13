@@ -85,6 +85,7 @@
       <td><strong>${esc(r.ref)}</strong></td>
       <td>${esc(r.titre)}</td>
       <td>${esc(terr)}</td>
+      <td class="rbc-duree">${esc(r.duree || "")}</td>
       <td><a href="${esc(lien(r))}" aria-label="Ouvrir le roadbook ${esc(r.ref)}">↗</a></td>
     </tr>`).join("");
 

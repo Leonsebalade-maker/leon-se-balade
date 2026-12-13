@@ -66,6 +66,7 @@
 .rbc-rep thead th{background:var(--olive);color:#fff;text-align:left;padding:9px 10px;font-weight:700}
 .rbc-rep td{padding:8px 10px;border-top:1px solid #ebe5d6;vertical-align:middle;background:#fff}
 .rbc-rep img{display:block;width:48px;height:48px;border-radius:10px}
+.rbc-rep .rbc-duree{white-space:nowrap;font-variant-numeric:lining-nums}
 .rbc-rep a{font-size:22px;text-decoration:none;color:var(--terra)}
 
 @media (max-width:980px){
@@ -85,5 +86,9 @@
   .rbc-icone img{width:84px;height:84px;border-radius:18px}
   .rbc-photo{height:110px}
   .rbc-rep thead th:nth-child(4),.rbc-rep td:nth-child(4){display:none}
+  .rbc-rep{font-size:13px}
+  .rbc-rep thead th,.rbc-rep td{padding:7px 6px}
+  .rbc-rep img{width:40px;height:40px;border-radius:9px}
+  .rbc-rep thead th:nth-child(1) span{display:none}
   .rbc-codes-grille{grid-template-columns:1fr}
 }
