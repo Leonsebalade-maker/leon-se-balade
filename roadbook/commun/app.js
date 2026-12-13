@@ -151,6 +151,8 @@ function todayIndex() {
     $("meta").textContent = tr("meta", { n: R.jours.length, km: R.totalKm, g: R.gabarit });
     $("intro").textContent = R.intro;
     $("avant").innerHTML = R.avantDepart.map(t => `<li>${esc(t)}</li>`).join("");
+    const enc = $("encore");
+    if (enc) { enc.hidden = !R.encore; if (R.encore) { $("encoreTitre").textContent = R.encore.titre; $("encoreTxt").textContent = R.encore.txt; } }
     $("startDate").value = store.start || "";
     const t = todayIndex();
     $("startHint").textContent = store.start

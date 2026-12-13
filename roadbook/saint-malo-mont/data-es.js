@@ -201,6 +201,10 @@ window.ROADBOOK_I18N.es = {
       leon: "Siete días, mareas, un barco, una tortilla carísima y miles de fotos. Lo más difícil ahora es elegir cuál poner de fondo de pantalla."
     }
   ],
+  encore: {
+    titre: "¡Y esto es solo un anticipo!",
+    txt: "Siete días no bastan para visitar toda esta zona. Nos perdimos Saint-Briac, Saint-Lunaire, Saint-Suliac y tantos otros lugares preciosos. Si puedes regalarte unos días más, no lo dudes."
+  },
   avantDepart: [
     "Lleva buen calzado: el GR 34, el sendero de los aduaneros, recorre toda la costa y se camina a tramos cortos en cada etapa.",
     "La bici no es obligatoria, pero, sinceramente, hay tantas rutas bonitas y tantas cosas que hacer y ver que, para nosotros, es imprescindible.",

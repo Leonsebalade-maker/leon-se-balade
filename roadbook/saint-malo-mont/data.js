@@ -218,6 +218,10 @@ window.ROADBOOK = {
       leon: "Sept jours, des marées, un bateau, une omelette hors de prix et des milliers de photos. Le plus dur, maintenant, c'est de choisir laquelle mettre en fond d'écran."
     }
   ],
+  encore: {
+    titre: "Et ce n'est qu'un aperçu !",
+    txt: "Sept jours, ce n'est vraiment pas assez pour visiter tout ce coin. Nous sommes passés à côté de Saint-Briac, Saint-Lunaire, Saint-Suliac et de tellement d'autres endroits magnifiques. Si tu peux t'offrir quelques jours de plus, n'hésite pas."
+  },
   avantDepart: [
     "Prévois de bonnes chaussures : le GR 34, le sentier des douaniers, longe toute la côte et se parcourt par petits tronçons à chaque étape.",
     "Un vélo n'est pas obligatoire, mais franchement, il y a tellement de beaux parcours et de belles choses à faire et à voir que, pour nous, il est indispensable.",

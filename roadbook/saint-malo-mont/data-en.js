@@ -201,6 +201,10 @@ window.ROADBOOK_I18N.en = {
       leon: "Seven days, tides, a boat, an outrageously expensive omelette and thousands of photos. The hardest part now is choosing which one to use as your wallpaper."
     }
   ],
+  encore: {
+    titre: "And that's just a taste!",
+    txt: "Seven days really isn't enough to explore this whole area. We missed out on Saint-Briac, Saint-Lunaire, Saint-Suliac and so many other beautiful places. If you can treat yourself to a few extra days, go for it."
+  },
   avantDepart: [
     "Bring good walking shoes: the GR 34, the coastguard path, runs along the whole coast and you can walk a short stretch of it at every stage.",
     "A bike isn't essential, but honestly, there are so many lovely routes and so many great things to do and see that, for us, it's a must.",

@@ -201,6 +201,10 @@ window.ROADBOOK_I18N.nl = {
       leon: "Zeven dagen, getijden, een boot, een peperdure omelet en duizenden foto's. Het moeilijkste is nu kiezen welke je als achtergrond op je telefoon zet."
     }
   ],
+  encore: {
+    titre: "En dit is nog maar een voorproefje!",
+    txt: "Zeven dagen is echt niet genoeg om deze hele streek te ontdekken. We hebben Saint-Briac, Saint-Lunaire, Saint-Suliac en zoveel andere prachtige plekken gemist. Kun je jezelf een paar extra dagen gunnen? Twijfel dan niet."
+  },
   avantDepart: [
     "Neem goede schoenen mee: de GR 34, het douanepad, loopt langs de hele kust en je kunt er bij elke etappe een stukje van lopen.",
     "Een fiets is niet verplicht, maar eerlijk gezegd zijn er zoveel mooie routes en zoveel leuke dingen te doen en te zien dat hij voor ons onmisbaar is.",

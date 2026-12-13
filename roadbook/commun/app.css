@@ -60,6 +60,8 @@ a{color:inherit}
 .tips li{margin:.35rem 0}
 .offline{background:var(--olive);color:var(--cream)}
 .offline .hint{color:var(--sand)}
+.encore{background:var(--terra);color:#fff}
+.encore h2{color:#fff}
 
 /* Jour */
 .day-hero{background:var(--forest);color:var(--cream)}

@@ -201,6 +201,10 @@ window.ROADBOOK_I18N.de = {
       leon: "Sieben Tage, Gezeiten, ein Boot, ein sündhaft teures Omelett und Tausende Fotos. Das Schwierigste ist jetzt, das richtige als Bildschirmhintergrund auszusuchen."
     }
   ],
+  encore: {
+    titre: "Und das ist nur ein Vorgeschmack!",
+    txt: "Sieben Tage reichen wirklich nicht, um diese ganze Gegend zu entdecken. Saint-Briac, Saint-Lunaire, Saint-Suliac und so viele andere wunderschöne Orte haben wir verpasst. Wenn du dir ein paar Tage mehr gönnen kannst, zögere nicht."
+  },
   avantDepart: [
     "Nimm gute Schuhe mit: Der GR 34, der Zöllnerpfad, führt die ganze Küste entlang und lässt sich auf jeder Etappe in kleinen Abschnitten erwandern.",
     "Ein Fahrrad ist kein Muss, aber ehrlich gesagt gibt es so viele schöne Strecken und so viel zu tun und zu sehen, dass es für uns unverzichtbar ist.",
