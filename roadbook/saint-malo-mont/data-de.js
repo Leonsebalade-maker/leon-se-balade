@@ -66,6 +66,7 @@ window.ROADBOOK_I18N.de = {
       photos: [
         { legende: "Der Strand Le Sillon bei Ebbe, seine Wellenbrecher und das Fort National" },
         { legende: "Sonnenuntergang zwischen den Wellenbrechern, Strand de l'Éventail, am Ende des Sillon" },
+        { legende: "Der große Strand Le Sillon und seine Wellenbrecher im Jahr 1927, hinten intra-muros" },
         { legende: "Die gemeißelten Felsen, vom Abbé Fouré in die Klippe gehauen" },
         { legende: "Eine der Figuren des Abbé Fouré, dem Meer zugewandt" },
         { legende: "Ein bärtiges Gesicht, direkt in den Granit gemeißelt" }

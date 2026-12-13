@@ -66,6 +66,7 @@ window.ROADBOOK_I18N.es = {
       photos: [
         { legende: "La playa del Sillon con la marea baja, sus rompeolas y el Fort National" },
         { legende: "Puesta de sol a través de los rompeolas, playa de l'Éventail, al final del Sillon" },
+        { legende: "La gran playa del Sillon y sus rompeolas en 1927, con intra-muros al fondo" },
         { legende: "Las rocas esculpidas, talladas en el acantilado por el abad Fouré" },
         { legende: "Uno de los personajes del abad Fouré, frente al mar" },
         { legende: "Un rostro barbudo, esculpido directamente en el granito" }

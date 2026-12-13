@@ -66,6 +66,7 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "Sillon beach at low tide, its breakwaters and Fort National" },
         { legende: "Sunset through the breakwaters, plage de l'Éventail, at the end of the Sillon" },
+        { legende: "Sillon beach and its breakwaters in 1927, intra-muros in the distance" },
         { legende: "The carved rocks, cut into the cliff by Father Fouré" },
         { legende: "One of Father Fouré's figures, facing the sea" },
         { legende: "A bearded face, carved straight into the granite" }
