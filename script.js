@@ -15,7 +15,25 @@ document.querySelectorAll('#menu a').forEach(link => {
   });
 });
 
-document.querySelector('#year').textContent = new Date().getFullYear();
+const yearEl = document.querySelector('#year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// Contact : l'adresse est assemblée ici pour gêner les robots spammeurs.
+(() => {
+  const mail = ['leon.se.balade', 'gmail.com'].join('@');
+  document.querySelectorAll('.js-mail').forEach(a => { a.href = 'mailto:' + mail; });
+  const footer = document.querySelector('footer');
+  if (!footer || footer.querySelector('.footer-contact')) return;
+  const p = document.createElement('p');
+  p.className = 'footer-contact';
+  p.style.cssText = 'flex-basis:100%;width:100%;text-align:center;margin:18px 0 0;font-size:14px;line-height:1.8';
+  const lien = (href, texte, ext) => `<a href="${href}"${ext ? ' target="_blank" rel="noopener"' : ''} style="color:inherit;font-weight:700">${texte}</a>`;
+  p.innerHTML = 'Nous écrire\u00a0: ' + lien('mailto:' + mail, mail) + ' · ' +
+    lien('https://www.instagram.com/leon_se_balade', 'Instagram', 1) + ' · ' +
+    lien('https://www.facebook.com/share/186YTNaUfZ/?mibextid=wwXIfr', 'Facebook', 1) + ' · ' +
+    lien('https://leonsebalade.com/', 'leonsebalade.com');
+  footer.appendChild(p);
+})();
 
 const translations = {
   en: {
@@ -84,16 +102,18 @@ function setLanguage(lang) {
   localStorage.setItem('leon-language', lang);
 }
 
-langEn.addEventListener('click', () => {
-  setLanguage('en');
-});
+if (langEn && langFr) {
+  langEn.addEventListener('click', () => {
+    setLanguage('en');
+  });
 
-langFr.addEventListener('click', () => {
-  setLanguage('fr');
-});
+  langFr.addEventListener('click', () => {
+    setLanguage('fr');
+  });
 
-const savedLanguage = localStorage.getItem('leon-language') || 'fr';
-setLanguage(savedLanguage);
+  const savedLanguage = localStorage.getItem('leon-language') || 'fr';
+  setLanguage(savedLanguage);
+}
 // Navigation des régions - Page France
 document.querySelectorAll('.france-region-links a').forEach(link => {
   link.addEventListener('click', function (event) {
