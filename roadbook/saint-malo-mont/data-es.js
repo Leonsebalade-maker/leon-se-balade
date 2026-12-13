@@ -27,7 +27,7 @@ window.ROADBOOK_I18N.es = {
       route: "En autocaravana, olvídate de intra-muros: calles estrechas, imposible aparcar. Déjala en el camping de la Cité d'Aleth y hazlo todo a pie: es lo ideal.",
       adresses: [
         { type: "Crepería", nom: "Breizh Café", txt: "Para nosotros, las galettes (crepes saladas de trigo sarraceno) son extraordinarias." },
-        { type: "Crepería", nom: "Chez Chantal", txt: "Más clásica, una pequeña crepería en intra-muros: para nosotros, imprescindible." },
+        { type: "Crepería", nom: "Chez Chantal", txt: "Más clásica, una pequeña crepería en intra-muros: para nosotros, imprescindible desde hace muchísimos años." },
         { type: "Bar", nom: "Le Shamrock", txt: "Nuestro barecito preferido de Saint-Malo, para terminar el día en intra-muros antes de volver a pie al camping." }
       ],
       nuits: [

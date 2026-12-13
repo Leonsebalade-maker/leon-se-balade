@@ -27,7 +27,7 @@ window.ROADBOOK_I18N.nl = {
       route: "Met de camper kun je intra-muros vergeten: smalle straatjes, parkeren onmogelijk. Zet hem op de camping van de Cité d'Aleth en doe alles te voet: dat is ideaal.",
       adresses: [
         { type: "Crêperie", nom: "Breizh Café", txt: "Voor ons zijn de galettes (hartige boekweitpannenkoeken) er geweldig." },
-        { type: "Crêperie", nom: "Chez Chantal", txt: "Klassieker, een kleine crêperie in intra-muros: voor ons een must." },
+        { type: "Crêperie", nom: "Chez Chantal", txt: "Klassieker, een kleine crêperie in intra-muros: voor ons een must, en dat al heel veel jaren." },
         { type: "Bar", nom: "Le Shamrock", txt: "Ons favoriete barretje in Saint-Malo, om de dag in intra-muros af te sluiten voor je te voet terugloopt naar de camping." }
       ],
       nuits: [

@@ -27,7 +27,7 @@ window.ROADBOOK_I18N.en = {
       route: "In a motorhome, forget about intra-muros: narrow streets and no way to park. Leave it at the Cité d'Aleth campsite and do everything on foot: that's the ideal way.",
       adresses: [
         { type: "Crêperie", nom: "Breizh Café", txt: "For us, the galettes (savoury buckwheat crêpes) are superb." },
-        { type: "Crêperie", nom: "Chez Chantal", txt: "More traditional, a small crêperie inside intra-muros: for us, a must." },
+        { type: "Crêperie", nom: "Chez Chantal", txt: "More traditional, a small crêperie inside intra-muros: for us, a must, and has been for many, many years." },
         { type: "Bar", nom: "Le Shamrock", txt: "Our favourite little bar in Saint-Malo, to end the day inside intra-muros before walking back to the campsite." }
       ],
       nuits: [

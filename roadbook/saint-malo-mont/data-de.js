@@ -27,7 +27,7 @@ window.ROADBOOK_I18N.de = {
       route: "Mit dem Wohnmobil vergiss intra-muros: enge Gassen, parken unmöglich. Stell es auf dem Campingplatz der Cité d'Aleth ab und mach alles zu Fuß: Das ist ideal.",
       adresses: [
         { type: "Crêperie", nom: "Breizh Café", txt: "Für uns sind die Galettes (herzhafte Buchweizen-Crêpes) dort großartig." },
-        { type: "Crêperie", nom: "Chez Chantal", txt: "Klassischer, eine kleine Crêperie in intra-muros: für uns ein Muss." },
+        { type: "Crêperie", nom: "Chez Chantal", txt: "Klassischer, eine kleine Crêperie in intra-muros: für uns ein Muss, und das seit sehr vielen Jahren." },
         { type: "Bar", nom: "Le Shamrock", txt: "Unsere kleine Lieblingsbar in Saint-Malo, um den Tag in intra-muros ausklingen zu lassen, bevor es zu Fuß zurück zum Campingplatz geht." }
       ],
       nuits: [
