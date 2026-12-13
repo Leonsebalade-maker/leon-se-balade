@@ -26,7 +26,7 @@ window.ROADBOOK_I18N.es = {
       pepite: "La puesta de sol desde las murallas, del lado del Grand Bé. Y para volver, el paseo por la orilla del mar por Saint-Servan hasta la Cité d'Aleth.",
       route: "En autocaravana, olvídate de intra-muros: calles estrechas, imposible aparcar. Déjala en el camping de la Cité d'Aleth y hazlo todo a pie: es lo ideal.",
       adresses: [
-        { type: "Crepería", nom: "Breizh Café", txt: "Para nosotros, las galettes (crepes saladas de trigo sarraceno) son extraordinarias." },
+        { type: "Crepería", nom: "Breizh Café", txt: "La crepería bretona reinventada con un toque japonés por Bertrand Larcher: trigo sarraceno bretón, productos locales y combinaciones de sabores originales. Para nosotros, las galettes (crepes saladas de trigo sarraceno) son extraordinarias." },
         { type: "Crepería", nom: "Chez Chantal", txt: "Más clásica, una pequeña crepería en intra-muros: para nosotros, imprescindible desde hace muchísimos años." },
         { type: "Bar", nom: "Le Shamrock", txt: "Nuestro barecito preferido de Saint-Malo, para terminar el día en intra-muros antes de volver a pie al camping." }
       ],
