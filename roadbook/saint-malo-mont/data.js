@@ -206,7 +206,7 @@ window.ROADBOOK = {
       adresses: [
         { type: "Crêperie", nom: "Crêperie du Gouverneur", txt: "15 rue du Petit-Fort, dans la montée : sympa, avec une belle terrasse.", pos: [48.4560, -2.0406] },
         { type: "Boulangerie", nom: "Gât'&Vous", txt: "82 rue du Petit-Fort, tout en bas, face à la Rance : des kouign-amann délicieux.", pos: [48.4563, -2.0385] },
-        { type: "Bar-restaurant", nom: "Quai N7", txt: "7 rue du Port, sur le port de Dinan : une très chouette terrasse au-dessus de l'eau, et de l'animation. Réservation : 02 96 80 55 84.", pos: [48.4559, -2.0387] },
+        { type: "Bar-restaurant", nom: "Quai N7", txt: "7 rue du Port, sur le port de Dinan : une très chouette terrasse au-dessus de l'eau et de l'animation. Réservation : 02 96 80 55 84.", pos: [48.4559, -2.0387] },
         { type: "Parking", nom: "Parking camping-car sous le viaduc de Dinan", txt: "Le parking idéal pour visiter Dinan : environ 20 minutes de marche jusqu'à la vieille ville, par la rue du Petit-Fort. 12 places, sans services et pas terrible pour dormir. Payant en journée sur la zone pavée (horodateur, environ 1,80 € l'heure), gratuit sur l'espace vert derrière. Toilettes et vidange des eaux usées à une minute, vers le port. La ligne de bus 4, gratuite, monte au centre depuis l'arrêt d'en face.", pos: [48.4542, -2.0381] },
         { type: "Parking", nom: "Parking du cap Fréhel", txt: "En pleine lande, à deux pas du phare. Autorisé de 8 h à 22 h seulement : on n'a pas eu le droit d'y dormir. Payant jusqu'à 20 h (environ 5 € les 3 h), toilettes, mais aucun service pour le camping-car.", pos: [48.6816, -2.3174] }
       ],
