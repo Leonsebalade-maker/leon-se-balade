@@ -65,7 +65,7 @@
       (!q || q.split(/\s+/).every(m => cle.includes(m))) && (!p || r.pays.includes(p)) && (!g || r.regions.includes(g)) &&
       (!d || r.departements.includes(d)) && (!x || r.ref === x));
     $("compte").textContent = `(${vues.length} roadbook${vues.length > 1 ? "s" : ""})`;
-    if (!vues.length) { $("catalogue").innerHTML = `<p class="rbc-vide">Aucun roadbook ne correspond à cette recherche.</p>`; return; }
+    if (!vues.length) { $("catalogue").innerHTML = `<p class="rbc-vide">${liste.length ? "Aucun roadbook ne correspond à cette recherche." : "Aucun roadbook n'est disponible pour le moment."}</p>`; return; }
     // Regroupement par zone géographique dès que la collection grandit
     if (vues.length > 4) {
       const groupes = {};
