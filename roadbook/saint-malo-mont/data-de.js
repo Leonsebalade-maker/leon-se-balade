@@ -31,7 +31,7 @@ window.ROADBOOK_I18N.de = {
         { type: "Bar", nom: "Le Shamrock", txt: "Unsere kleine Lieblingsbar in Saint-Malo, um den Tag in intra-muros ausklingen zu lassen, bevor es zu Fuß zurück zum Campingplatz geht." }
       ],
       nuits: [
-        { type: "Campingplatz", nom: "Camping de la Cité d'Aleth", txt: "Ganz oben auf der Halbinsel Aleth, etwas oberhalb des Tour Solidor, rundherum das Meer. Nach intra-muros geht es zu Fuß über den Hafen Bas-Sablons. Unser absoluter Lieblingsplatz. Im Sommer früh reservieren, telefonisch: +33 2 23 16 03 07." },
+        { type: "Campingplatz", nom: "Camping de la Cité d'Aleth", txt: "Ganz oben auf der Halbinsel Aleth, etwas oberhalb des Tour Solidor, rundherum das Meer. Nach intra-muros geht es zu Fuß über den Hafen Bas-Sablons. Unser absoluter Lieblingsplatz. Im Sommer früh reservieren, telefonisch unter +33 2 90 63 02 13 oder per E-Mail: campingsaintmalo@gmail.com." },
         { type: "Stellplatz", nom: "Stellplatz am Hippodrom und Parkplatz Paul Féval", txt: "Der praktische Plan B, im Viertel Marville. Der Stellplatz am Hippodrom dient nur zum Wasserfassen und Entsorgen: Parken ist dort nicht erlaubt, und wir fanden ihn oft wenig sauber. Zum Schlafen geht es auf den großen Parkplatz Paul Féval direkt gegenüber. Er nimmt Wohnmobile Tag und Nacht auf: etwa 100 Plätze, 7,50 € für 24 Std., Toiletten. Mit dem Parkticket bringt ein kostenloser Bus 100 m weiter bis zu 5 Personen nach intra-muros. Geschlossen ist er nur während der Route du Rhum, der Transatlantik-Regatta." }
       ],
       teste: "Unser Lieblingsplatz, ganz klar: der Campingplatz der Cité d'Aleth. Wir kommen bei jedem Start der Route du Rhum wieder. Das Wohnmobil bleibt stehen und Saint-Malo wird komplett zu Fuß erkundet. Das ist ein bisschen magisch.",
@@ -210,7 +210,7 @@ window.ROADBOOK_I18N.de = {
     "Nimm gute Schuhe mit: Der GR 34, der Zöllnerpfad, führt die ganze Küste entlang und lässt sich auf jeder Etappe in kleinen Abschnitten erwandern.",
     "Ein Fahrrad ist kein Muss, aber ehrlich gesagt gibt es so viele schöne Strecken und so viel zu tun und zu sehen, dass es für uns unverzichtbar ist.",
     "Lade dir den Gezeitenkalender herunter: Der Grand Bé, das Fort National, der Havre de Rothéneuf und die Bucht hängen davon ab.",
-    "Reserviere den Campingplatz der Cité d'Aleth im Sommer früh, telefonisch: +33 2 23 16 03 07. Und wenn deine Reise in die Zeit der Route du Rhum fällt (alle vier Jahre im November; nächste Ausgabe 2030), reserviere Monate im Voraus.",
+    "Reserviere den Campingplatz der Cité d'Aleth im Sommer früh, telefonisch unter +33 2 90 63 02 13 oder per E-Mail: campingsaintmalo@gmail.com. Und wenn deine Reise in die Zeit der Route du Rhum fällt (alle vier Jahre im November; nächste Ausgabe 2030), reserviere Monate im Voraus.",
     "Fähre Saint-Malo – Dinard (Compagnie Corsaire): Prüf Saison, Fahrplan und letzte Rückfahrt auf compagniecorsaire.com.",
     "Mont-Saint-Michel: Die Ver- und Entsorgungsstation am Parkplatz ist schwer zu erreichen, also tanke Wasser und entsorge am Vortag. Reserviere die Abtei am Vortag online für das erste Zeitfenster (www.abbaye-mont-saint-michel.fr) und prüf die Shuttle-Zeiten (montsaintmichel.gouv.fr).",
     "Übernachtungsplätze mit dem Hinweis „⚠️ Angaben vor der Fahrt prüfen“: Kontrolliere Preise und Öffnungszeiten vor der Abreise auf Park4Night oder CamperContact."

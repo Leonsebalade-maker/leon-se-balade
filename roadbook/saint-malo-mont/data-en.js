@@ -31,7 +31,7 @@ window.ROADBOOK_I18N.en = {
         { type: "Bar", nom: "Le Shamrock", txt: "Our favourite little bar in Saint-Malo, to end the day inside intra-muros before walking back to the campsite." }
       ],
       nuits: [
-        { type: "Campsite", nom: "Camping de la Cité d'Aleth", txt: "Right at the top of the Aleth peninsula, just above the tour Solidor, with the sea all around. You walk to intra-muros via the port des Bas-Sablons. Our absolute favourite. Book early in summer, by phone: +33 2 23 16 03 07." },
+        { type: "Campsite", nom: "Camping de la Cité d'Aleth", txt: "Right at the top of the Aleth peninsula, just above the tour Solidor, with the sea all around. You walk to intra-muros via the port des Bas-Sablons. Our absolute favourite. Book early in summer, by phone on +33 2 90 63 02 13 or by email: campingsaintmalo@gmail.com." },
         { type: "Aire", nom: "Hippodrome aire and Paul Féval car park", txt: "The handy plan B, in the Marville area. The hippodrome aire is only for water and emptying: you can't stay there and we often found it not very clean. To sleep, head for the big Paul Féval car park, just opposite. It takes motorhomes day and night: about 100 spaces, €7.50 for 24 h, toilets. With your parking ticket, a free bus 100 m away takes up to 5 people into intra-muros. It only closes during the Route du Rhum sailing race." }
       ],
       teste: "Our favourite spot, no question: the Cité d'Aleth campsite. We come back every time the Route du Rhum sets off. We leave the motorhome and Saint-Malo is done entirely on foot. It's a bit magical.",
@@ -210,7 +210,7 @@ window.ROADBOOK_I18N.en = {
     "Bring good walking shoes: the GR 34, the coastguard path, runs along the whole coast and you can walk a short stretch of it at every stage.",
     "A bike isn't essential, but honestly, there are so many lovely routes and so many great things to do and see that, for us, it's a must.",
     "Download the tide tables: the Grand Bé, Fort National, the havre de Rothéneuf and the bay all depend on them.",
-    "Book the Cité d'Aleth campsite early in summer, by phone: +33 2 23 16 03 07. And if your trip coincides with the Route du Rhum (every four years, in November; next edition in 2030), book months ahead.",
+    "Book the Cité d'Aleth campsite early in summer, by phone on +33 2 90 63 02 13 or by email: campingsaintmalo@gmail.com. And if your trip coincides with the Route du Rhum (every four years, in November; next edition in 2030), book months ahead.",
     "Saint-Malo – Dinard ferry (Compagnie Corsaire): check the season, the timetable and the last boat back on compagniecorsaire.com.",
     "Mont-Saint-Michel: the service point at the car park is hard to reach, so fill up with water and empty your tanks the day before. Book the abbey online the day before for the first slot (www.abbaye-mont-saint-michel.fr) and check the shuttle times (montsaintmichel.gouv.fr).",
     "Nights flagged “⚠️ Check the details before you go”: confirm prices and opening times on Park4Night or CamperContact before you leave."

@@ -36,7 +36,7 @@ window.ROADBOOK = {
         { type: "Bar", nom: "Le Shamrock", txt: "Notre petit bar préféré à Saint-Malo, pour finir la journée intra-muros avant de rentrer à pied au camping.", pos: [48.6487, -2.0249] }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, un peu au-dessus de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied en passant par le port des Bas-Sablons. Notre coup de cœur absolu. Réserve tôt en été, par téléphone : 02 23 16 03 07.", pos: [48.6361, -2.0283], verif: true },
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tout en haut de la presqu'île d'Aleth, un peu au-dessus de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied en passant par le port des Bas-Sablons. Notre coup de cœur absolu. Réserve tôt en été, par téléphone au 02 90 63 02 13 ou par mail : campingsaintmalo@gmail.com.", pos: [48.6361, -2.0283], verif: true },
         { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome sert seulement pour l'eau et la vidange : on n'y stationne pas et on la trouve souvent peu propre. Pour dormir, direction le grand parking Paul Féval, juste en face. Il accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes dans intra-muros. Il ne ferme que pendant la Route du Rhum.", pos: [48.6437, -1.9931], verif: true }
       ],
       teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
@@ -227,7 +227,7 @@ window.ROADBOOK = {
     "Prévois de bonnes chaussures : le GR 34, le sentier des douaniers, longe toute la côte et se parcourt par petits tronçons à chaque étape.",
     "Un vélo n'est pas obligatoire, mais franchement, il y a tellement de beaux parcours et de belles choses à faire et à voir que, pour nous, il est indispensable.",
     "Télécharge l'annuaire des marées : le Grand Bé, le Fort National, le havre de Rothéneuf et la baie en dépendent.",
-    "Réserve le camping de la Cité d'Aleth tôt en été, par téléphone : 02 23 16 03 07. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
+    "Réserve le camping de la Cité d'Aleth tôt en été, par téléphone au 02 90 63 02 13 ou par mail : campingsaintmalo@gmail.com. Et si ton voyage tombe pendant la Route du Rhum (tous les quatre ans, en novembre ; prochaine édition en 2030), réserve des mois à l'avance.",
     "Navette maritime Saint-Malo – Dinard (Compagnie Corsaire) : vérifie la saison, les horaires et le dernier retour sur compagniecorsaire.com.",
     "Mont-Saint-Michel : la borne de services du parking est difficile d'accès, fais le plein d'eau et les vidanges la veille. Réserve l'abbaye en ligne la veille pour le premier créneau (www.abbaye-mont-saint-michel.fr) et vérifie les horaires des navettes (montsaintmichel.gouv.fr).",
     "Les nuits marquées « à vérifier » : contrôle tarifs et ouvertures sur Park4Night ou CamperContact avant de partir."
