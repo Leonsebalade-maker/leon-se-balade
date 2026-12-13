@@ -18,8 +18,7 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, la Grand'Porte" },
         { src: "photos/41-chateau-saint-malo.jpg", legende: "Le château de Saint-Malo, à l'entrée d'intra-muros" },
-        { src: "photos/42-hotel-de-ville-chateau.jpg", legende: "L'hôtel de ville, installé dans le château" },
-        { src: "photos/40-fort-national-brise-lames.jpg", legende: "Le Fort National à marée basse, derrière les brise-lames" }
+        { src: "photos/42-hotel-de-ville-chateau.jpg", legende: "L'hôtel de ville, installé dans le château" }
       ],
       voir: [
         { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la cité, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
@@ -46,13 +45,13 @@ window.ROADBOOK = {
       pos: [48.6340, -2.0300],
       trace: [[48.6361, -2.0283], [48.6465, -2.0255], [48.6330, -2.0570]],
       photos: [
-        { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
         { src: "photos/21-vue-aleth-intra-muros.jpg", legende: "Intra-muros vu depuis la pointe d'Aleth" },
         { src: "photos/27-vue-haut-cite-aleth.jpg", legende: "La vue depuis le haut de la Cité d'Aleth, au-dessus du camping" },
-        { src: "photos/30-arche-saint-servan.jpg", legende: "Saint-Servan à marée basse, sous une arche du bord de mer" },
         { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" },
-        { src: "photos/56-dinard-plage-ecluse-villas.jpg", legende: "Dinard, la plage de l'Écluse et ses villas Belle Époque", credit: { auteur: "Avi1111 dr. avishai teicher", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Dinard_beach_(3).jpg" } },
-        { src: "photos/57-dinard-chemin-de-ronde.jpg", legende: "La promenade du bord de mer et son chemin de ronde, au pied des villas", credit: { auteur: "chisloup", licence: "CC BY 3.0", licenceUrl: "https://creativecommons.org/licenses/by/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Le_chemin_de_ronde_a_dinard_-_panoramio.jpg" } }
+        { src: "photos/24-tour-solidor-nuit.jpg", legende: "La tour Solidor, la nuit, à deux pas du camping de la Cité d'Aleth" },
+        { src: "photos/30-arche-saint-servan.jpg", legende: "Saint-Servan à marée basse, sous une arche du bord de mer" },
+        { src: "photos/61-dinard-clair-de-lune-moulinet.jpg", legende: "La promenade du Clair de Lune, vers la pointe du Moulinet", credit: { auteur: "Rémih", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Pointe_du_Moulinet.jpg" } },
+        { src: "photos/56-dinard-plage-ecluse-villas.jpg", legende: "Dinard, la plage de l'Écluse et ses villas Belle Époque", credit: { auteur: "Avi1111 dr. avishai teicher", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Dinard_beach_(3).jpg" } }
       ],
       voir: [
         { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : la presqu'île est fortifiée depuis le IVᵉ siècle, à l'époque gallo-romaine. On y voit les ruines de l'ancienne cathédrale d'Aleth, un rare témoin de l'architecture paléochrétienne en Bretagne, et, dans le fort, un mémorial de la Seconde Guerre mondiale. Un peu partout, des blockhaus très abîmés racontent encore les combats de 1944. On fait le tour de la presqu'île à pied depuis le camping, avec intra-muros, l'entrée du port et Dinard en face. Puis on descend à pied vers intra-muros en passant par les Bas-Sablons.", pos: [48.6385, -2.0300] },
@@ -74,6 +73,7 @@ window.ROADBOOK = {
       pos: [48.6830, -1.9700],
       trace: [[48.6361, -2.0283], [48.6560, -2.0060], [48.6830, -1.9700]],
       photos: [
+        { src: "photos/40-fort-national-brise-lames.jpg", legende: "La plage du Sillon à marée basse, ses brise-lames et le Fort National" },
         { src: "photos/53-rotheneuf-rochers-sculptes.jpg", legende: "Les rochers sculptés, taillés dans la falaise par l'abbé Fouré", credit: { auteur: "Thérèse Gaigé", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_sculpt%C3%A9s_de_Roth%C3%A9neuf.jpg" } },
         { src: "photos/54-rotheneuf-personnage-mer.jpg", legende: "Un personnage de l'abbé Fouré, face à la mer", credit: { auteur: "Selmoval", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_de_Roth%C3%A9neuf_11.jpg" } },
         { src: "photos/55-rotheneuf-visage-barbu.jpg", legende: "Un visage barbu, sculpté à même le granit", credit: { auteur: "Selmoval", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_de_Roth%C3%A9neuf_09.jpg" } }
@@ -87,8 +87,7 @@ window.ROADBOOK = {
       pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade et on y dort facilement.",
       route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
       nuits: [
-        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m et la ligne de bus 3 rejoint intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true },
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Rester une nuit de plus dans le plus beau camping de Saint-Malo, c'est aussi une option.", pos: [48.6361, -2.0283], verif: true }
+        { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m et la ligne de bus 3 rejoint intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true }
       ],
       teste: "Rothéneuf, c'est un spot où l'on aime s'arrêter : l'aire est un ancien camping municipal, vraiment chouette, y dormir est facile et la plage est à moins de 200 mètres. Les rochers sculptés sont juste à côté.",
       leon: "300 personnages sculptés par un seul homme dans la falaise… et toi, tu te plains de devoir vider la cassette ?"
@@ -99,7 +98,8 @@ window.ROADBOOK = {
       trace: [[48.6830, -1.9700], [48.7095, -1.8425], [48.6735, -1.8530]],
       photos: [
         { src: "photos/35-cancale-houle-maree-basse.jpg", legende: "Cancale et le port de la Houle à marée basse" },
-        { src: "photos/36-cancale-port-houle.jpg", legende: "Le port de la Houle, la jetée et le phare" }
+        { src: "photos/36-cancale-port-houle.jpg", legende: "Le port de la Houle, la jetée et le phare" },
+        { src: "photos/60-cancale-sentier-douaniers.jpg", legende: "Le sentier des douaniers, au-dessus de l'anse de Port-Mer", credit: { auteur: "René Hourdry", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Cancale_-_Port-Mer-_Le_Chemin_des_Douaniers_23.jpg" } }
       ],
       voir: [
         { nom: "Les huîtres du port de la Houle", txt: "Au bout du port, les étals des ostréiculteurs : on achète sa douzaine, on la mange assis sur la cale face à la baie, avec un petit verre de blanc, et on jette les coquilles sur la grève, comme tout le monde ici.", pos: [48.6735, -1.8530] },
@@ -123,8 +123,8 @@ window.ROADBOOK = {
       pos: [48.6361, -1.5115],
       trace: [[48.6735, -1.8530], [48.6050, -1.7050], [48.6086, -1.5082], [48.6361, -1.5115]],
       photos: [
-        { src: "photos/05-grande-rue-soir.jpg", legende: "La Grande Rue, le soir, quand la foule est repartie" },
         { src: "photos/09-mont-heure-bleue.jpg", legende: "Le Mont à l'heure bleue" },
+        { src: "photos/05-grande-rue-soir.jpg", legende: "La Grande Rue, le soir, quand la foule est repartie" },
         { src: "photos/18-omelette-mere-poulard.jpg", legende: "L'omelette de la Mère Poulard : à photographier avant de la manger" }
       ],
       voir: [
@@ -146,12 +146,11 @@ window.ROADBOOK = {
       pos: [48.5505, -1.7585],
       trace: [[48.6086, -1.5082], [48.5700, -1.7620], [48.5505, -1.7585]],
       photos: [
-        { src: "photos/11-vue-terrasse-passerelle.jpg", legende: "Depuis la terrasse de l'abbaye, au petit matin" },
         { src: "photos/15-cloitre.jpg", legende: "Le cloître, presque pour nous seuls" },
         { src: "photos/16-refectoire.jpg", legende: "Le réfectoire des moines" },
+        { src: "photos/11-vue-terrasse-passerelle.jpg", legende: "Depuis la terrasse de l'abbaye, au petit matin" },
         { src: "photos/46-dol-grande-rue-stuarts.jpg", legende: "Dol-de-Bretagne, la Grande Rue des Stuarts" },
         { src: "photos/47-dol-maison-guillotiere.jpg", legende: "La Guillotière, maison à pans de bois du XVᵉ siècle sur ses piliers de granit" },
-        { src: "photos/48-dol-facades-colorees.jpg", legende: "Façades colorées et maisons à piliers dans la Grande Rue" },
         { src: "photos/49-dol-cour-chartier.jpg", legende: "Le porche de la Cour Chartier, un hôtel particulier du XVᵉ siècle" },
         { src: "photos/50-dol-cathedrale-porche.jpg", legende: "Le porche gothique de la cathédrale Saint-Samson" },
         { src: "photos/51-dol-cathedrale-nef.jpg", legende: "La nef de la cathédrale Saint-Samson" }
@@ -175,6 +174,8 @@ window.ROADBOOK = {
       pos: [48.6840, -2.3170],
       trace: [[48.5467, -1.7581], [48.4542, -2.0381], [48.6705, -2.2860], [48.6840, -2.3170]],
       photos: [
+        { src: "photos/58-dinan-rue-du-petit-fort.jpg", legende: "La rue du Petit-Fort, qui grimpe du port vers la porte du Jerzual", credit: { auteur: "Patrick from Compiègne", licence: "CC BY-SA 2.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Dinan_(C%C3%B4tes-d%27Armor)_-_Rue_du_Petit-Fort_-_Porte_du_Jerzual_(50508656441).jpg" } },
+        { src: "photos/59-dinan-rue-du-jerzual.jpg", legende: "La rue du Jerzual, pavée et bien pentue", credit: { auteur: "chisloup", licence: "CC BY 3.0", licenceUrl: "https://creativecommons.org/licenses/by/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rue_du_jerzual_a_dinan_-_panoramio_(4).jpg" } },
         { src: "photos/37-fort-la-latte-fougeres.jpg", legende: "Fort La Latte, perché au-dessus de la mer" },
         { src: "photos/38-fort-la-latte-chemin.jpg", legende: "Le chemin d'accès au fort" },
         { src: "photos/43-gr34-vers-fort-la-latte.jpg", legende: "Sur le GR 34, Fort La Latte au loin" },

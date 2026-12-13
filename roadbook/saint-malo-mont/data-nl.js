@@ -13,8 +13,7 @@ window.ROADBOOK_I18N.nl = {
       photos: [
         { legende: "De Grand'Porte in de avond" },
         { legende: "Het kasteel van Saint-Malo, bij de ingang van intra-muros" },
-        { legende: "Het stadhuis, gevestigd in het kasteel" },
-        { legende: "Het Fort National bij eb, achter de golfbrekers" }
+        { legende: "Het stadhuis, gevestigd in het kasteel" }
       ],
       voir: [
         { nom: "Rondje over de stadswallen", txt: "Bijna 2 km weergang rond de oude stad, met aan de ene kant de zee en aan de andere kant de granieten daken. Gratis en de mooiste manier om Saint-Malo te ontdekken." },
@@ -39,13 +38,13 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "Cité d'Aleth & Dinard", theme: "Het schiereiland, daarna met de boot naar Dinard",
       photos: [
-        { legende: "De Tour Solidor bij nacht, op een steenworp van de camping van de Cité d'Aleth" },
         { legende: "Intra-muros gezien vanaf de pointe d'Aleth" },
         { legende: "Het uitzicht vanaf de top van de Cité d'Aleth, boven de camping" },
-        { legende: "Saint-Servan bij eb, onder een boog langs de zee" },
         { legende: "De ruïnes van de oude kathedraal van Aleth" },
-        { legende: "Dinard, het strand van l'Écluse en zijn belle-époquevilla's" },
-        { legende: "De boulevard langs zee en zijn weergang, onder de villa's" }
+        { legende: "De Tour Solidor bij nacht, op een steenworp van de camping van de Cité d'Aleth" },
+        { legende: "Saint-Servan bij eb, onder een boog langs de zee" },
+        { legende: "De promenade du Clair de Lune, richting de pointe du Moulinet" },
+        { legende: "Dinard, het strand van l'Écluse en zijn belle-époquevilla's" }
       ],
       voir: [
         { nom: "Rondje Cité d'Aleth", txt: "De bakermat van Saint-Malo: het schiereiland is versterkt sinds de 4e eeuw, in de Gallo-Romeinse tijd. Je ziet er de ruïnes van de oude kathedraal van Aleth, een zeldzaam voorbeeld van vroegchristelijke architectuur in Bretagne, en in het fort een gedenkplaats van de Tweede Wereldoorlog. Overal vertellen zwaar beschadigde bunkers nog over de gevechten van 1944. Vanaf de camping loop je rond het schiereiland, met intra-muros, de haveningang en Dinard aan de overkant. Daarna loop je naar intra-muros via de Bas-Sablons." },
@@ -65,6 +64,7 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "Rothéneuf", theme: "Langs de kust naar de gebeeldhouwde rotsen van abbé Fouré",
       photos: [
+        { legende: "Het strand van de Sillon bij eb, de golfbrekers en het Fort National" },
         { legende: "De gebeeldhouwde rotsen, door abbé Fouré in de klif uitgehouwen" },
         { legende: "Een van de figuren van abbé Fouré, met uitzicht op zee" },
         { legende: "Een gebaard gezicht, rechtstreeks in het graniet gehouwen" }
@@ -78,8 +78,7 @@ window.ROADBOOK_I18N.nl = {
       pepite: "Rothéneuf is de etappe waar je de camper neerzet zonder er lang over na te denken: je stopt, je wandelt en je overnacht er makkelijk.",
       route: "De boulevard van de Sillon raakt in de zomer snel vol: loop er liever te voet langs. Neem naar Rothéneuf rustig de kustweg: mooi, maar niet voor wie haast heeft.",
       nuits: [
-        { type: "Camperplaats", nom: "Camperplaats des Îlots, in Rothéneuf", txt: "Een voormalige gemeentecamping die een camperplaats is geworden: echt fijn, makkelijk om te overnachten, met de zee en het strand op minder dan 200 meter en de gebeeldhouwde rotsen vlakbij. Het hele jaar open, met een all-in tarief: plaats, stroom, water, lozen en wifi (rond € 15 per nacht volgens OpenStreetMap, nog te controleren). De winkels liggen op 300 m en buslijn 3 rijdt ongeveer elke 30 minuten naar intra-muros." },
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Nog een nacht blijven op de mooiste camping van Saint-Malo kan natuurlijk ook." }
+        { type: "Camperplaats", nom: "Camperplaats des Îlots, in Rothéneuf", txt: "Een voormalige gemeentecamping die een camperplaats is geworden: echt fijn, makkelijk om te overnachten, met de zee en het strand op minder dan 200 meter en de gebeeldhouwde rotsen vlakbij. Het hele jaar open, met een all-in tarief: plaats, stroom, water, lozen en wifi (rond € 15 per nacht volgens OpenStreetMap, nog te controleren). De winkels liggen op 300 m en buslijn 3 rijdt ongeveer elke 30 minuten naar intra-muros." }
       ],
       teste: "Rothéneuf is een plek waar we graag stoppen: de camperplaats is een voormalige gemeentecamping, echt fijn, je overnacht er makkelijk en het strand ligt op minder dan 200 meter. De gebeeldhouwde rotsen liggen er vlak naast.",
       leon: "300 figuren in de klif gehakt door één man… en jij klaagt dat je de toiletcassette moet legen?"
@@ -88,7 +87,8 @@ window.ROADBOOK_I18N.nl = {
       ville: "Cancale & de pointe du Grouin", theme: "Oesters en open zee",
       photos: [
         { legende: "Cancale en de haven van La Houle bij eb" },
-        { legende: "De haven van La Houle, de pier en de vuurtoren" }
+        { legende: "De haven van La Houle, de pier en de vuurtoren" },
+        { legende: "Het douanepad, boven de baai van Port-Mer" }
       ],
       voir: [
         { nom: "De oesters van de haven van La Houle", txt: "Aan het einde van de haven de kraampjes van de oesterkwekers: je koopt je dozijn, eet ze op de helling met uitzicht op de baai, met een glaasje witte wijn, en gooit de schelpen op het strand, zoals iedereen hier." },
@@ -110,8 +110,8 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "De Mont-Saint-Michel", theme: "Aankomen als de anderen vertrekken",
       photos: [
-        { legende: "De Grande Rue 's avonds, als de drukte weg is" },
         { legende: "De Mont tijdens het blauwe uur" },
+        { legende: "De Grande Rue 's avonds, als de drukte weg is" },
         { legende: "De omelet van La Mère Poulard: eerst fotograferen, dan opeten" }
       ],
       voir: [
@@ -131,12 +131,11 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "De abdij, daarna Dol-de-Bretagne", theme: "De Mont vroeg in de ochtend",
       photos: [
-        { legende: "Vanaf het terras van de abdij, vroeg in de ochtend" },
         { legende: "De kloostergang, bijna voor ons alleen" },
         { legende: "De refter van de monniken" },
+        { legende: "Vanaf het terras van de abdij, vroeg in de ochtend" },
         { legende: "Dol-de-Bretagne, de Grande Rue des Stuarts" },
         { legende: "La Guillotière, een vakwerkhuis uit de 15e eeuw op granieten pilaren" },
-        { legende: "Kleurrijke gevels en huizen op pilaren in de Grande Rue" },
         { legende: "De poort van de Cour Chartier, een herenhuis uit de 15e eeuw" },
         { legende: "Het gotische portaal van de kathedraal Saint-Samson" },
         { legende: "Het schip van de kathedraal Saint-Samson" }
@@ -158,6 +157,8 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "Dinan & kaap Fréhel", theme: "De Jerzual, Fort La Latte en de kliffen als grande finale",
       photos: [
+        { legende: "De rue du Petit-Fort, die vanaf de haven omhoog klimt naar de Jerzualpoort" },
+        { legende: "De rue du Jerzual, met kasseien en flink steil" },
         { legende: "Fort La Latte, hoog boven de zee" },
         { legende: "Het pad naar het fort" },
         { legende: "Op de GR 34, Fort La Latte in de verte" },

@@ -13,8 +13,7 @@ window.ROADBOOK_I18N.es = {
       photos: [
         { legende: "La Grand'Porte al atardecer" },
         { legende: "El castillo de Saint-Malo, a la entrada de intra-muros" },
-        { legende: "El ayuntamiento, instalado en el castillo" },
-        { legende: "El Fort National con la marea baja, detrás de los rompeolas" }
+        { legende: "El ayuntamiento, instalado en el castillo" }
       ],
       voir: [
         { nom: "La vuelta a las murallas", txt: "Casi 2 km de camino de ronda alrededor de la ciudad, con el mar a un lado y los tejados de granito al otro. Gratis y la forma más bonita de descubrir Saint-Malo." },
@@ -39,13 +38,13 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "Cité d'Aleth y Dinard", theme: "La península y después Dinard en barco",
       photos: [
-        { legende: "La torre Solidor de noche, a dos pasos del camping de la Cité d'Aleth" },
         { legende: "Intra-muros visto desde la punta de Aleth" },
         { legende: "La vista desde lo alto de la Cité d'Aleth, por encima del camping" },
-        { legende: "Saint-Servan con la marea baja, bajo un arco del paseo marítimo" },
         { legende: "Las ruinas de la antigua catedral de Aleth" },
-        { legende: "Dinard, la playa de l'Écluse y sus villas Belle Époque" },
-        { legende: "El paseo marítimo y su camino de ronda, al pie de las villas" }
+        { legende: "La torre Solidor de noche, a dos pasos del camping de la Cité d'Aleth" },
+        { legende: "Saint-Servan con la marea baja, bajo un arco del paseo marítimo" },
+        { legende: "El paseo del Clair de Lune, hacia la punta del Moulinet" },
+        { legende: "Dinard, la playa de l'Écluse y sus villas Belle Époque" }
       ],
       voir: [
         { nom: "La vuelta a la Cité d'Aleth", txt: "La cuna de Saint-Malo: la península está fortificada desde el siglo IV, en época galorromana. Se ven las ruinas de la antigua catedral de Aleth, un raro testimonio de la arquitectura paleocristiana en Bretaña, y, dentro del fuerte, un memorial de la Segunda Guerra Mundial. Por todas partes, búnkeres muy dañados recuerdan aún los combates de 1944. Se da la vuelta a la península a pie desde el camping, con intra-muros, la entrada del puerto y Dinard enfrente. Después se baja a pie hacia intra-muros pasando por los Bas-Sablons." },
@@ -65,6 +64,7 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "Rothéneuf", theme: "Por la costa, hasta las rocas esculpidas del abate Fouré",
       photos: [
+        { legende: "La playa del Sillon con la marea baja, sus rompeolas y el Fort National" },
         { legende: "Las rocas esculpidas, talladas en el acantilado por el abad Fouré" },
         { legende: "Uno de los personajes del abad Fouré, frente al mar" },
         { legende: "Un rostro barbudo, esculpido directamente en el granito" }
@@ -78,8 +78,7 @@ window.ROADBOOK_I18N.es = {
       pepite: "Rothéneuf es la etapa en la que aparcas la autocaravana sin darle vueltas: te paras, paseas y duermes allí sin problema.",
       route: "El paseo marítimo del Sillon se satura enseguida en verano: mejor recórrelo a pie. Para llegar a Rothéneuf, toma la carretera de la costa con calma: es bonita, pero no es para ir con prisas.",
       nuits: [
-        { type: "Área", nom: "Área des Îlots, en Rothéneuf", txt: "Un antiguo camping municipal convertido en área: muy agradable, fácil para dormir, con el mar y la playa a menos de 200 metros y las rocas esculpidas al lado. Abierta todo el año, con una tarifa todo incluido: parcela, electricidad, agua, vaciado y wifi (unos 15 € la noche según OpenStreetMap, por comprobar). Las tiendas están a 300 m y la línea de autobús 3 va a intra-muros cada 30 minutos aproximadamente." },
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Quedarse una noche más en el camping más bonito de Saint-Malo también es una opción." }
+        { type: "Área", nom: "Área des Îlots, en Rothéneuf", txt: "Un antiguo camping municipal convertido en área: muy agradable, fácil para dormir, con el mar y la playa a menos de 200 metros y las rocas esculpidas al lado. Abierta todo el año, con una tarifa todo incluido: parcela, electricidad, agua, vaciado y wifi (unos 15 € la noche según OpenStreetMap, por comprobar). Las tiendas están a 300 m y la línea de autobús 3 va a intra-muros cada 30 minutos aproximadamente." }
       ],
       teste: "Rothéneuf es un sitio donde nos gusta parar: el área es un antiguo camping municipal, muy agradable, se duerme fácilmente y la playa está a menos de 200 metros. Las rocas esculpidas están justo al lado.",
       leon: "300 personajes esculpidos en el acantilado por un solo hombre… ¿y tú te quejas de tener que vaciar el WC químico?"
@@ -88,7 +87,8 @@ window.ROADBOOK_I18N.es = {
       ville: "Cancale y la punta del Grouin", theme: "Ostras y mar abierto",
       photos: [
         { legende: "Cancale y el puerto de la Houle con la marea baja" },
-        { legende: "El puerto de la Houle, el espigón y el faro" }
+        { legende: "El puerto de la Houle, el espigón y el faro" },
+        { legende: "El sendero de los aduaneros, sobre la ensenada de Port-Mer" }
       ],
       voir: [
         { nom: "Las ostras del puerto de la Houle", txt: "Al final del puerto, los puestos de los ostricultores: compras tu docena, te la comes sentado en la rampa frente a la bahía, con una copita de vino blanco, y tiras las conchas a la playa, como todo el mundo aquí." },
@@ -110,8 +110,8 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "El Mont-Saint-Michel", theme: "Llegar cuando los demás se van",
       photos: [
-        { legende: "La Grande Rue al anochecer, cuando la multitud ya se ha ido" },
         { legende: "El Mont a la hora azul" },
+        { legende: "La Grande Rue al anochecer, cuando la multitud ya se ha ido" },
         { legende: "La tortilla de la Mère Poulard: para fotografiar antes de comerla" }
       ],
       voir: [
@@ -131,12 +131,11 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "La abadía y después Dol-de-Bretagne", theme: "El Mont a primera hora de la mañana",
       photos: [
-        { legende: "Desde la terraza de la abadía, a primera hora" },
         { legende: "El claustro, casi para nosotros solos" },
         { legende: "El refectorio de los monjes" },
+        { legende: "Desde la terraza de la abadía, a primera hora" },
         { legende: "Dol-de-Bretagne, la Grande Rue des Stuarts" },
         { legende: "La Guillotière, casa de entramado de madera del siglo XV sobre pilares de granito" },
-        { legende: "Fachadas de colores y casas sobre pilares en la Grande Rue" },
         { legende: "El pórtico de la Cour Chartier, una casa señorial del siglo XV" },
         { legende: "El pórtico gótico de la catedral de Saint-Samson" },
         { legende: "La nave de la catedral de Saint-Samson" }
@@ -158,6 +157,8 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "Dinan y el cabo Fréhel", theme: "El Jerzual, Fort La Latte y los acantilados para terminar a lo grande",
       photos: [
+        { legende: "La rue du Petit-Fort, que sube desde el puerto hasta la puerta del Jerzual" },
+        { legende: "La rue du Jerzual, empedrada y muy empinada" },
         { legende: "Fort La Latte, encaramado sobre el mar" },
         { legende: "El camino de acceso al fuerte" },
         { legende: "En el GR 34, Fort La Latte a lo lejos" },

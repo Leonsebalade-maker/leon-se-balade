@@ -13,8 +13,7 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "The Grand'Porte in the evening" },
         { legende: "Saint-Malo castle, at the entrance to intra-muros" },
-        { legende: "The town hall, housed in the castle" },
-        { legende: "Fort National at low tide, behind the breakwaters" }
+        { legende: "The town hall, housed in the castle" }
       ],
       voir: [
         { nom: "Walking the ramparts", txt: "Almost 2 km of wall walk around the old town, with the sea on one side and the granite roofs on the other. Free, and the best way to discover Saint-Malo." },
@@ -39,13 +38,13 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "Cité d'Aleth & Dinard", theme: "The peninsula, then Dinard by boat",
       photos: [
-        { legende: "The tour Solidor at night, a stone's throw from the Cité d'Aleth campsite" },
         { legende: "Intra-muros seen from the pointe d'Aleth" },
         { legende: "The view from the top of the Cité d'Aleth, above the campsite" },
-        { legende: "Saint-Servan at low tide, under a seafront arch" },
         { legende: "The ruins of the old Aleth cathedral" },
-        { legende: "Dinard, the plage de l'Écluse and its Belle Époque villas" },
-        { legende: "The seafront promenade and its sentry walk, below the villas" }
+        { legende: "The tour Solidor at night, a stone's throw from the Cité d'Aleth campsite" },
+        { legende: "Saint-Servan at low tide, under a seafront arch" },
+        { legende: "The promenade du Clair de Lune, towards the pointe du Moulinet" },
+        { legende: "Dinard, the plage de l'Écluse and its Belle Époque villas" }
       ],
       voir: [
         { nom: "Around the Cité d'Aleth", txt: "The cradle of Saint-Malo: the peninsula has been fortified since the 4th century, in Gallo-Roman times. You'll see the ruins of the old Aleth cathedral, a rare example of early Christian architecture in Brittany, and, inside the fort, a Second World War memorial. Here and there, badly damaged bunkers still tell the story of the fighting in 1944. Walk round the peninsula from the campsite, with intra-muros, the harbour entrance and Dinard opposite. Then walk down to intra-muros via the Bas-Sablons." },
@@ -65,6 +64,7 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "Rothéneuf", theme: "Along the coast to Father Fouré's carved rocks",
       photos: [
+        { legende: "Sillon beach at low tide, its breakwaters and Fort National" },
         { legende: "The carved rocks, cut into the cliff by Father Fouré" },
         { legende: "One of Father Fouré's figures, facing the sea" },
         { legende: "A bearded face, carved straight into the granite" }
@@ -78,8 +78,7 @@ window.ROADBOOK_I18N.en = {
       pepite: "Rothéneuf is the stage where you park the motorhome without a second thought: you stop, you wander around and it's an easy place to spend the night.",
       route: "The Sillon seafront fills up fast in summer: walk along it instead. To get to Rothéneuf, take the coast road at a gentle pace; it's pretty but not one to rush.",
       nuits: [
-        { type: "Aire", nom: "Aire des Îlots, Rothéneuf", txt: "A former municipal campsite turned into an aire: really lovely, an easy place to sleep, with the sea and the beach less than 200 metres away and the carved rocks close by. Open all year, with an all-in price: pitch, electricity, water, emptying and wifi (around €15 a night according to OpenStreetMap, to be checked). Shops are 300 m away and bus line 3 goes to intra-muros about every 30 minutes." },
-        { type: "Campsite", nom: "Camping de la Cité d'Aleth", txt: "Staying one more night at the most beautiful campsite in Saint-Malo is also an option." }
+        { type: "Aire", nom: "Aire des Îlots, Rothéneuf", txt: "A former municipal campsite turned into an aire: really lovely, an easy place to sleep, with the sea and the beach less than 200 metres away and the carved rocks close by. Open all year, with an all-in price: pitch, electricity, water, emptying and wifi (around €15 a night according to OpenStreetMap, to be checked). Shops are 300 m away and bus line 3 goes to intra-muros about every 30 minutes." }
       ],
       teste: "Rothéneuf is a spot where we love to stop: the aire is a former municipal campsite, really lovely, sleeping there is easy and the beach is less than 200 metres away. The carved rocks are right next to it.",
       leon: "300 figures carved into the cliff by one man… and you're complaining about emptying the toilet cassette?"
@@ -88,7 +87,8 @@ window.ROADBOOK_I18N.en = {
       ville: "Cancale & the pointe du Grouin", theme: "Oysters and the open sea",
       photos: [
         { legende: "Cancale and the port de la Houle at low tide" },
-        { legende: "The port de la Houle, the jetty and the lighthouse" }
+        { legende: "The port de la Houle, the jetty and the lighthouse" },
+        { legende: "The coastguard path, above the Port-Mer cove" }
       ],
       voir: [
         { nom: "Oysters at the port de la Houle", txt: "At the end of the harbour, the oyster farmers' stalls: buy your dozen, eat them sitting on the slipway facing the bay, with a little glass of white wine, and throw the shells onto the shore, like everyone here." },
@@ -110,8 +110,8 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "Mont-Saint-Michel", theme: "Arrive when everyone else is leaving",
       photos: [
-        { legende: "The Grande Rue in the evening, once the crowds have gone" },
         { legende: "The Mont at the blue hour" },
+        { legende: "The Grande Rue in the evening, once the crowds have gone" },
         { legende: "La Mère Poulard's omelette: take a photo before you eat it" }
       ],
       voir: [
@@ -131,12 +131,11 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "The abbey, then Dol-de-Bretagne", theme: "The Mont in the early morning",
       photos: [
-        { legende: "From the abbey terrace, early in the morning" },
         { legende: "The cloister, almost all to ourselves" },
         { legende: "The monks' refectory" },
+        { legende: "From the abbey terrace, early in the morning" },
         { legende: "Dol-de-Bretagne, the Grande Rue des Stuarts" },
         { legende: "La Guillotière, a 15th-century half-timbered house on granite pillars" },
-        { legende: "Colourful façades and houses on pillars in the Grande Rue" },
         { legende: "The porch of the Cour Chartier, a 15th-century town mansion" },
         { legende: "The Gothic porch of Saint-Samson cathedral" },
         { legende: "The nave of Saint-Samson cathedral" }
@@ -158,6 +157,8 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "Dinan & cap Fréhel", theme: "The Jerzual, Fort La Latte and the cliffs for a grand finale",
       photos: [
+        { legende: "Rue du Petit-Fort, climbing from the port up to the Jerzual gate" },
+        { legende: "Rue du Jerzual, cobbled and properly steep" },
         { legende: "Fort La Latte, perched above the sea" },
         { legende: "The path up to the fort" },
         { legende: "On the GR 34, Fort La Latte in the distance" },
