@@ -133,6 +133,7 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "The abbey, then Dol-de-Bretagne", theme: "The Mont in the early morning",
       photos: [
+        { legende: "The nave of the abbey church" },
         { legende: "The cloister, almost all to ourselves" },
         { legende: "The monks' refectory" },
         { legende: "From the abbey terrace, early in the morning" },

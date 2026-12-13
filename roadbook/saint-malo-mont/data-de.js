@@ -133,6 +133,7 @@ window.ROADBOOK_I18N.de = {
     {
       ville: "Die Abtei, dann Dol-de-Bretagne", theme: "Der Mont am frühen Morgen",
       photos: [
+        { legende: "Das Kirchenschiff der Abteikirche" },
         { legende: "Der Kreuzgang, fast für uns allein" },
         { legende: "Das Refektorium der Mönche" },
         { legende: "Von der Terrasse der Abtei, am frühen Morgen" },

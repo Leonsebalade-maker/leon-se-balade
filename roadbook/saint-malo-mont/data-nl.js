@@ -133,6 +133,7 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "De abdij, daarna Dol-de-Bretagne", theme: "De Mont vroeg in de ochtend",
       photos: [
+        { legende: "Het schip van de abdijkerk" },
         { legende: "De kloostergang, bijna voor ons alleen" },
         { legende: "De refter van de monniken" },
         { legende: "Vanaf het terras van de abdij, vroeg in de ochtend" },

@@ -148,6 +148,7 @@ window.ROADBOOK = {
       pos: [48.5505, -1.7585],
       trace: [[48.6086, -1.5082], [48.5700, -1.7620], [48.5505, -1.7585]],
       photos: [
+        { src: "photos/14-abbatiale-nef.jpg", legende: "La nef de l'église abbatiale" },
         { src: "photos/15-cloitre.jpg", legende: "Le cloître, presque pour nous seuls" },
         { src: "photos/16-refectoire.jpg", legende: "Le réfectoire des moines" },
         { src: "photos/11-vue-terrasse-passerelle.jpg", legende: "Depuis la terrasse de l'abbaye, au petit matin" },

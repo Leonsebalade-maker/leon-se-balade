@@ -133,6 +133,7 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "La abadía y después Dol-de-Bretagne", theme: "El Mont a primera hora de la mañana",
       photos: [
+        { legende: "La nave de la iglesia abacial" },
         { legende: "El claustro, casi para nosotros solos" },
         { legende: "El refectorio de los monjes" },
         { legende: "Desde la terraza de la abadía, a primera hora" },
