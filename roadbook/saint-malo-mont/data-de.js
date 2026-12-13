@@ -27,7 +27,7 @@ window.ROADBOOK_I18N.de = {
       route: "Mit dem Wohnmobil vergiss intra-muros: enge Gassen, parken unmöglich. Stell es auf dem Campingplatz der Cité d'Aleth ab und mach alles zu Fuß: Das ist ideal.",
       adresses: [
         { type: "Crêperie", nom: "Le Comptoir Breizh Café", txt: "Die bretonische Crêperie, neu interpretiert mit japanischem Touch von Bertrand Larcher: bretonischer Buchweizen, regionale Produkte und originelle Geschmackskombinationen. Für uns sind die Galettes (herzhafte Buchweizen-Crêpes) dort großartig. Reservierung: +33 2 99 56 96 08." },
-        { type: "Crêperie", nom: "Chez Chantal 1955", txt: "Klassischer, eine kleine Crêperie in intra-muros: für uns ein Muss, und das seit sehr vielen Jahren." },
+        { type: "Crêperie", nom: "Chez Chantal 1955", txt: "Klassischer, eine kleine Crêperie in intra-muros: für uns ein Muss, und das seit sehr vielen Jahren. Reservierung: +33 2 99 40 93 97." },
         { type: "Bar", nom: "Le Shamrock", txt: "Unsere kleine Lieblingsbar in Saint-Malo, um den Tag in intra-muros ausklingen zu lassen, bevor es zu Fuß zurück zum Campingplatz geht." }
       ],
       nuits: [
