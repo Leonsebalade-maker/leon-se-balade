@@ -105,7 +105,7 @@ window.ROADBOOK_I18N.de = {
       pepite: "Die Austernparks bei Ebbe, von oben vom Pfad aus gesehen: ein Schachbrett, das bis zum Mont reicht.",
       route: "Die Abfahrt zum Hafen La Houle ist eng, aber mit dem Wohnmobil machbar: Wir sind sie mit unserem gefahren. Weiter unten haben die Parkplätze Höhenbegrenzungen, also park lieber am Anfang, auf den Schrägparkplätzen, auf die ein Wohnmobil passt. Sonst lass es auf dem Stellplatz La Ville Ballet und geh zu Fuß hinunter, es sind nur 10 Minuten. Für die Pointe du Grouin parkst du auf dem Parkplatz von Port-Mer, am Anfang der Straße zur Spitze, und gehst den Rest zu Fuß.",
       adresses: [
-        { type: "Restaurant", nom: "Le Querrien", txt: "Ein Fischrestaurant am Hafen La Houle: für uns wirklich sehr gut." },
+        { type: "Restaurant", nom: "Le Querrien", txt: "Ein Fischrestaurant am Hafen La Houle: für uns wirklich sehr gut. Reservierung: +33 2 99 89 64 56." },
         { type: "Parkplatz", nom: "Parkplatz Port-Mer, Straße zur Pointe du Grouin", txt: "Gegenüber dem Campingplatz, am Anfang der Straße zur Spitze: Parken tagsüber, ohne Höhenbegrenzung. ⚠️ Nachts verboten, von 22 bis 7 Uhr. Grauwasser und Toilettenkassetten kann man hier entsorgen, Frischwasser gibt es gegen Bezahlung auf dem Campingplatz." }
       ],
       nuits: [

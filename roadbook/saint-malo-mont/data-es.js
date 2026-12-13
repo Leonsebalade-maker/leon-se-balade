@@ -105,7 +105,7 @@ window.ROADBOOK_I18N.es = {
       pepite: "Los criaderos de ostras con la marea baja, vistos desde arriba en el sendero: un tablero de damas que se extiende hasta el Mont.",
       route: "La bajada hacia el puerto de la Houle es estrecha, pero se puede ir en autocaravana: nosotros lo hicimos con la nuestra. Más abajo, los aparcamientos tienen barreras de altura, así que aparca mejor a la entrada, en las plazas en batería donde cabe una autocaravana. Si no, déjala en el área de la Ville Ballet y baja a pie, son solo 10 minutos. Para la punta del Grouin, aparca en el aparcamiento de Port-Mer, al principio de la carretera de la punta, y termina a pie.",
       adresses: [
-        { type: "Restaurante", nom: "Le Querrien", txt: "Un restaurante de pescado en el puerto de la Houle: para nosotros, está realmente muy bueno." },
+        { type: "Restaurante", nom: "Le Querrien", txt: "Un restaurante de pescado en el puerto de la Houle: para nosotros, está realmente muy bueno. Reservas: +33 2 99 89 64 56." },
         { type: "Aparcamiento", nom: "Aparcamiento de Port-Mer, carretera de la punta del Grouin", txt: "Frente al camping, al principio de la carretera de la punta: estacionamiento de día, sin límite de altura. ⚠️ Prohibido por la noche, de 22 h a 7 h. Se pueden vaciar las aguas grises y el WC químico, pero el agua potable se paga en el camping." }
       ],
       nuits: [

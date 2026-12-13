@@ -105,7 +105,7 @@ window.ROADBOOK_I18N.nl = {
       pepite: "De oesterbedden bij eb, van bovenaf gezien vanaf het pad: een dambord dat zich uitstrekt tot aan de Mont.",
       route: "De afdaling naar de haven van La Houle is smal, maar met de camper te doen: wij hebben het met de onze gedaan. Verderop hebben de parkeerplaatsen hoogtebalken, dus parkeer liever bovenaan, op de schuine vakken waar een camper in past. Anders laat je hem op de camperplaats van La Ville Ballet staan en loop je naar beneden, het is maar 10 minuten. Voor de pointe du Grouin parkeer je op het parkeerterrein van Port-Mer, aan het begin van de weg naar de punt, en loop je het laatste stuk.",
       adresses: [
-        { type: "Restaurant", nom: "Le Querrien", txt: "Een visrestaurant aan de haven van La Houle: voor ons echt heel goed." },
+        { type: "Restaurant", nom: "Le Querrien", txt: "Een visrestaurant aan de haven van La Houle: voor ons echt heel goed. Reserveren: +33 2 99 89 64 56." },
         { type: "Parkeerterrein", nom: "Parkeerterrein Port-Mer, weg naar de pointe du Grouin", txt: "Tegenover de camping, aan het begin van de weg naar de punt: parkeren overdag, zonder hoogtebeperking. ⚠️ 's Nachts verboden, van 22 tot 7 uur. Je kunt er grijs water en toiletcassettes lozen, maar water tanken betaal je op de camping." }
       ],
       nuits: [

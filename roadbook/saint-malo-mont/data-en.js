@@ -105,7 +105,7 @@ window.ROADBOOK_I18N.en = {
       pepite: "The oyster beds at low tide, seen from above on the path: a chequerboard stretching all the way to the Mont.",
       route: "The road down to the port de la Houle is narrow, but you can drive down in a motorhome: we did it in ours. Further down, the car parks have height barriers, so park at the top instead, in the angled spaces where a motorhome fits. Otherwise, leave it at the Ville Ballet aire and walk down, it's only 10 minutes. For the pointe du Grouin, park at the Port-Mer car park, where the road to the headland begins, and finish on foot.",
       adresses: [
-        { type: "Restaurant", nom: "Le Querrien", txt: "A fish restaurant on the port de la Houle: for us, it's really very good." },
+        { type: "Restaurant", nom: "Le Querrien", txt: "A fish restaurant on the port de la Houle: for us, it's really very good. Bookings: +33 2 99 89 64 56." },
         { type: "Car park", nom: "Port-Mer car park, road to the pointe du Grouin", txt: "Opposite the campsite, where the road to the headland begins: daytime parking, no height limit. ⚠️ No parking at night, from 10 pm to 7 am. You can empty your grey water and toilet cassettes there, but filling up with water is paid for at the campsite." }
       ],
       nuits: [
