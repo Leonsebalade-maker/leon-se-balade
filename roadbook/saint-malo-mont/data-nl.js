@@ -43,7 +43,9 @@ window.ROADBOOK_I18N.nl = {
         { legende: "Intra-muros gezien vanaf de pointe d'Aleth" },
         { legende: "Het uitzicht vanaf de top van de Cité d'Aleth, boven de camping" },
         { legende: "Saint-Servan bij eb, onder een boog langs de zee" },
-        { legende: "De ruïnes van de oude kathedraal van Aleth" }
+        { legende: "De ruïnes van de oude kathedraal van Aleth" },
+        { legende: "Dinard, het strand van l'Écluse en zijn belle-époquevilla's" },
+        { legende: "De boulevard langs zee en zijn weergang, onder de villa's" }
       ],
       voir: [
         { nom: "Rondje Cité d'Aleth", txt: "De bakermat van Saint-Malo: het schiereiland is versterkt sinds de 4e eeuw, in de Gallo-Romeinse tijd. Je ziet er de ruïnes van de oude kathedraal van Aleth, een zeldzaam voorbeeld van vroegchristelijke architectuur in Bretagne, en in het fort een gedenkplaats van de Tweede Wereldoorlog. Overal vertellen zwaar beschadigde bunkers nog over de gevechten van 1944. Vanaf de camping loop je rond het schiereiland, met intra-muros, de haveningang en Dinard aan de overkant. Daarna loop je naar intra-muros via de Bas-Sablons." },
@@ -64,6 +66,7 @@ window.ROADBOOK_I18N.nl = {
       ville: "Rothéneuf", theme: "Langs de kust naar de gebeeldhouwde rotsen van abbé Fouré",
       photos: [
         { legende: "De gebeeldhouwde rotsen, door abbé Fouré in de klif uitgehouwen" },
+        { legende: "Een van de figuren van abbé Fouré, met uitzicht op zee" },
         { legende: "Een gebaard gezicht, rechtstreeks in het graniet gehouwen" }
       ],
       voir: [

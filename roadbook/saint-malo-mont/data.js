@@ -50,7 +50,9 @@ window.ROADBOOK = {
         { src: "photos/21-vue-aleth-intra-muros.jpg", legende: "Intra-muros vu depuis la pointe d'Aleth" },
         { src: "photos/27-vue-haut-cite-aleth.jpg", legende: "La vue depuis le haut de la Cité d'Aleth, au-dessus du camping" },
         { src: "photos/30-arche-saint-servan.jpg", legende: "Saint-Servan à marée basse, sous une arche du bord de mer" },
-        { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" }
+        { src: "photos/26-ruines-aleth.jpg", legende: "Les ruines de l'ancienne cathédrale d'Aleth" },
+        { src: "photos/56-dinard-plage-ecluse-villas.jpg", legende: "Dinard, la plage de l'Écluse et ses villas Belle Époque", credit: { auteur: "Avi1111 dr. avishai teicher", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Dinard_beach_(3).jpg" } },
+        { src: "photos/57-dinard-chemin-de-ronde.jpg", legende: "La promenade du bord de mer et son chemin de ronde, au pied des villas", credit: { auteur: "chisloup", licence: "CC BY 3.0", licenceUrl: "https://creativecommons.org/licenses/by/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Le_chemin_de_ronde_a_dinard_-_panoramio.jpg" } }
       ],
       voir: [
         { nom: "Le tour de la Cité d'Aleth", txt: "Le berceau de Saint-Malo : la presqu'île est fortifiée depuis le IVᵉ siècle, à l'époque gallo-romaine. On y voit les ruines de l'ancienne cathédrale d'Aleth, un rare témoin de l'architecture paléochrétienne en Bretagne, et, dans le fort, un mémorial de la Seconde Guerre mondiale. Un peu partout, des blockhaus très abîmés racontent encore les combats de 1944. On fait le tour de la presqu'île à pied depuis le camping, avec intra-muros, l'entrée du port et Dinard en face. Puis on descend à pied vers intra-muros en passant par les Bas-Sablons.", pos: [48.6385, -2.0300] },
@@ -73,6 +75,7 @@ window.ROADBOOK = {
       trace: [[48.6361, -2.0283], [48.6560, -2.0060], [48.6830, -1.9700]],
       photos: [
         { src: "photos/53-rotheneuf-rochers-sculptes.jpg", legende: "Les rochers sculptés, taillés dans la falaise par l'abbé Fouré", credit: { auteur: "Thérèse Gaigé", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_sculpt%C3%A9s_de_Roth%C3%A9neuf.jpg" } },
+        { src: "photos/54-rotheneuf-personnage-mer.jpg", legende: "Un personnage de l'abbé Fouré, face à la mer", credit: { auteur: "Selmoval", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_de_Roth%C3%A9neuf_11.jpg" } },
         { src: "photos/55-rotheneuf-visage-barbu.jpg", legende: "Un visage barbu, sculpté à même le granit", credit: { auteur: "Selmoval", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Rochers_de_Roth%C3%A9neuf_09.jpg" } }
       ],
       voir: [

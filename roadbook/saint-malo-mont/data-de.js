@@ -43,7 +43,9 @@ window.ROADBOOK_I18N.de = {
         { legende: "Intra-muros, von der Pointe d'Aleth aus gesehen" },
         { legende: "Der Blick von der Cité d'Aleth, oberhalb des Campingplatzes" },
         { legende: "Saint-Servan bei Ebbe, unter einem Bogen an der Uferpromenade" },
-        { legende: "Die Ruinen der alten Kathedrale von Aleth" }
+        { legende: "Die Ruinen der alten Kathedrale von Aleth" },
+        { legende: "Dinard, der Strand von l'Écluse und seine Belle-Époque-Villen" },
+        { legende: "Die Strandpromenade und ihr Wehrgang, unterhalb der Villen" }
       ],
       voir: [
         { nom: "Rundgang um die Cité d'Aleth", txt: "Die Wiege von Saint-Malo: Die Halbinsel ist seit dem 4. Jahrhundert befestigt, zur gallorömischen Zeit. Zu sehen sind die Ruinen der alten Kathedrale von Aleth, ein seltenes Zeugnis frühchristlicher Architektur in der Bretagne, und im Fort eine Gedenkstätte des Zweiten Weltkriegs. Überall erzählen stark beschädigte Bunker noch von den Kämpfen 1944. Vom Campingplatz aus geht es zu Fuß rund um die Halbinsel, mit intra-muros, der Hafeneinfahrt und Dinard gegenüber. Dann zu Fuß hinunter nach intra-muros, über die Bas-Sablons." },
@@ -64,6 +66,7 @@ window.ROADBOOK_I18N.de = {
       ville: "Rothéneuf", theme: "An der Küste entlang zu den Felsskulpturen von Abbé Fouré",
       photos: [
         { legende: "Die gemeißelten Felsen, vom Abbé Fouré in die Klippe gehauen" },
+        { legende: "Eine der Figuren des Abbé Fouré, dem Meer zugewandt" },
         { legende: "Ein bärtiges Gesicht, direkt in den Granit gemeißelt" }
       ],
       voir: [

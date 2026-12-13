@@ -43,7 +43,9 @@ window.ROADBOOK_I18N.es = {
         { legende: "Intra-muros visto desde la punta de Aleth" },
         { legende: "La vista desde lo alto de la Cité d'Aleth, por encima del camping" },
         { legende: "Saint-Servan con la marea baja, bajo un arco del paseo marítimo" },
-        { legende: "Las ruinas de la antigua catedral de Aleth" }
+        { legende: "Las ruinas de la antigua catedral de Aleth" },
+        { legende: "Dinard, la playa de l'Écluse y sus villas Belle Époque" },
+        { legende: "El paseo marítimo y su camino de ronda, al pie de las villas" }
       ],
       voir: [
         { nom: "La vuelta a la Cité d'Aleth", txt: "La cuna de Saint-Malo: la península está fortificada desde el siglo IV, en época galorromana. Se ven las ruinas de la antigua catedral de Aleth, un raro testimonio de la arquitectura paleocristiana en Bretaña, y, dentro del fuerte, un memorial de la Segunda Guerra Mundial. Por todas partes, búnkeres muy dañados recuerdan aún los combates de 1944. Se da la vuelta a la península a pie desde el camping, con intra-muros, la entrada del puerto y Dinard enfrente. Después se baja a pie hacia intra-muros pasando por los Bas-Sablons." },
@@ -64,6 +66,7 @@ window.ROADBOOK_I18N.es = {
       ville: "Rothéneuf", theme: "Por la costa, hasta las rocas esculpidas del abate Fouré",
       photos: [
         { legende: "Las rocas esculpidas, talladas en el acantilado por el abad Fouré" },
+        { legende: "Uno de los personajes del abad Fouré, frente al mar" },
         { legende: "Un rostro barbudo, esculpido directamente en el granito" }
       ],
       voir: [

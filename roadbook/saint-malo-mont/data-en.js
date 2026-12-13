@@ -43,7 +43,9 @@ window.ROADBOOK_I18N.en = {
         { legende: "Intra-muros seen from the pointe d'Aleth" },
         { legende: "The view from the top of the Cité d'Aleth, above the campsite" },
         { legende: "Saint-Servan at low tide, under a seafront arch" },
-        { legende: "The ruins of the old Aleth cathedral" }
+        { legende: "The ruins of the old Aleth cathedral" },
+        { legende: "Dinard, the plage de l'Écluse and its Belle Époque villas" },
+        { legende: "The seafront promenade and its sentry walk, below the villas" }
       ],
       voir: [
         { nom: "Around the Cité d'Aleth", txt: "The cradle of Saint-Malo: the peninsula has been fortified since the 4th century, in Gallo-Roman times. You'll see the ruins of the old Aleth cathedral, a rare example of early Christian architecture in Brittany, and, inside the fort, a Second World War memorial. Here and there, badly damaged bunkers still tell the story of the fighting in 1944. Walk round the peninsula from the campsite, with intra-muros, the harbour entrance and Dinard opposite. Then walk down to intra-muros via the Bas-Sablons." },
@@ -64,6 +66,7 @@ window.ROADBOOK_I18N.en = {
       ville: "Rothéneuf", theme: "Along the coast to Father Fouré's carved rocks",
       photos: [
         { legende: "The carved rocks, cut into the cliff by Father Fouré" },
+        { legende: "One of Father Fouré's figures, facing the sea" },
         { legende: "A bearded face, carved straight into the granite" }
       ],
       voir: [
