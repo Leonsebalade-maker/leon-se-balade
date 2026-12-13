@@ -13,7 +13,9 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "The Grand'Porte in the evening" },
         { legende: "Saint-Malo castle, at the entrance to intra-muros" },
-        { legende: "The town hall, housed in the castle" }
+        { legende: "The town hall, housed in the castle" },
+        { legende: "The Grand Bé at low tide, the Petit Bé fort on the left and the Bon-Secours pool in the foreground" },
+        { legende: "Fort National at low tide, seen from the castle" }
       ],
       voir: [
         { nom: "Walking the ramparts", txt: "Almost 2 km of wall walk around the old town, with the sea on one side and the granite roofs on the other. Free, and the best way to discover Saint-Malo." },

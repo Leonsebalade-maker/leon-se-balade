@@ -13,7 +13,9 @@ window.ROADBOOK_I18N.es = {
       photos: [
         { legende: "La Grand'Porte al atardecer" },
         { legende: "El castillo de Saint-Malo, a la entrada de intra-muros" },
-        { legende: "El ayuntamiento, instalado en el castillo" }
+        { legende: "El ayuntamiento, instalado en el castillo" },
+        { legende: "El Grand Bé con la marea baja, el fuerte del Petit Bé a la izquierda y la piscina de Bon-Secours en primer plano" },
+        { legende: "El Fort National con la marea baja, visto desde el castillo" }
       ],
       voir: [
         { nom: "La vuelta a las murallas", txt: "Casi 2 km de camino de ronda alrededor de la ciudad, con el mar a un lado y los tejados de granito al otro. Gratis y la forma más bonita de descubrir Saint-Malo." },

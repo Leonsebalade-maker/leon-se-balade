@@ -13,7 +13,9 @@ window.ROADBOOK_I18N.nl = {
       photos: [
         { legende: "De Grand'Porte in de avond" },
         { legende: "Het kasteel van Saint-Malo, bij de ingang van intra-muros" },
-        { legende: "Het stadhuis, gevestigd in het kasteel" }
+        { legende: "Het stadhuis, gevestigd in het kasteel" },
+        { legende: "De Grand Bé bij eb, links het fort van de Petit Bé en vooraan het zeebad van Bon-Secours" },
+        { legende: "Het Fort National bij eb, gezien vanaf het kasteel" }
       ],
       voir: [
         { nom: "Rondje over de stadswallen", txt: "Bijna 2 km weergang rond de oude stad, met aan de ene kant de zee en aan de andere kant de granieten daken. Gratis en de mooiste manier om Saint-Malo te ontdekken." },

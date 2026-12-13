@@ -13,7 +13,9 @@ window.ROADBOOK_I18N.de = {
       photos: [
         { legende: "Die Grand'Porte am Abend" },
         { legende: "Das Schloss von Saint-Malo am Eingang von intra-muros" },
-        { legende: "Das Rathaus, im Schloss untergebracht" }
+        { legende: "Das Rathaus, im Schloss untergebracht" },
+        { legende: "Der Grand Bé bei Ebbe, links das Fort du Petit Bé und vorne das Meerwasserbecken von Bon-Secours" },
+        { legende: "Das Fort National bei Ebbe, vom Schloss aus gesehen" }
       ],
       voir: [
         { nom: "Rundgang auf den Stadtmauern", txt: "Fast 2 km Wehrgang rund um die Altstadt, auf der einen Seite das Meer, auf der anderen die Granitdächer. Kostenlos und die schönste Art, Saint-Malo zu entdecken." },

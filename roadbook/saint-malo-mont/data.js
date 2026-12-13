@@ -18,7 +18,9 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/33-porte-intra-muros-soir.jpg", legende: "Le soir, la Grand'Porte" },
         { src: "photos/41-chateau-saint-malo.jpg", legende: "Le château de Saint-Malo, à l'entrée d'intra-muros" },
-        { src: "photos/42-hotel-de-ville-chateau.jpg", legende: "L'hôtel de ville, installé dans le château" }
+        { src: "photos/42-hotel-de-ville-chateau.jpg", legende: "L'hôtel de ville, installé dans le château" },
+        { src: "photos/64-saint-malo-grand-be.jpg", legende: "Le Grand Bé à marée basse, le fort du Petit Bé à gauche et la piscine de Bon-Secours au premier plan", credit: { auteur: "W. Bulach", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:00_0564_Saint_Malo_-_Grand_B%C3%A9_-_Fort_du_Petit_B%C3%A9_(%C3%8Ele-de-mar%C3%A9e).jpg" } },
+        { src: "photos/65-saint-malo-fort-national.jpg", legende: "Le Fort National à marée basse, vu depuis le château", credit: { auteur: "Pline", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Fort-National-DSC_6293.jpg" } }
       ],
       voir: [
         { nom: "Le tour des remparts", txt: "Près de 2 km de chemin de ronde autour de la cité, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.", pos: [48.6490, -2.0245] },
