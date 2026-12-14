@@ -5,7 +5,7 @@ window.ROADBOOK_I18N["en"] = {
  "court": "Saint-Malo & the Emerald Coast",
  "titre": "Saint‑Malo & the Emerald Coast",
  "sousTitre": "From cap Fréhel to Mont‑Saint‑Michel",
- "gabarit": "Designed for motorhomes and campervans up to 7.50 m",
+ "gabarit": "Designed for campervans and motorhomes up to 7.50 m",
  "intro": "From Saint-Malo to Mont-Saint-Michel, the Emerald Coast the way we love it: intra-muros on foot, Dinard by boat, oysters in Cancale, the Mont in the calm of the evening, then Dinan and cap Fréhel. Short stages, tides to keep an eye on and our favourite places.",
  "jours": [
   {

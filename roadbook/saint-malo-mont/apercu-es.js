@@ -5,7 +5,7 @@ window.ROADBOOK_I18N["es"] = {
  "court": "Saint-Malo y la Costa Esmeralda",
  "titre": "Saint‑Malo y la Costa Esmeralda",
  "sousTitre": "Del cabo Fréhel al Mont‑Saint‑Michel",
- "gabarit": "Pensado para autocaravanas y furgonetas camper de hasta 7,50 m",
+ "gabarit": "Pensado para furgonetas camper y autocaravanas de hasta 7,50 m",
  "intro": "De Saint-Malo al Mont-Saint-Michel, la Costa Esmeralda como nos gusta: intra-muros a pie, Dinard en barco, las ostras de Cancale, el Mont en la calma de la tarde y después Dinan y el cabo Fréhel. Etapas cortas, mareas que vigilar y nuestras direcciones favoritas.",
  "jours": [
   {
