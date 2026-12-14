@@ -138,7 +138,8 @@ window.ROADBOOK_I18N.en = {
       route: "Vehicles stop at the big car park on the mainland. From the motorhome area, the stop for the free “Le Passeur” shuttle is 400 m away, with a departure about every 12 minutes; otherwise, allow about 45 minutes on foot. ⚠️ Dogs aren't allowed on the shuttle, and check the time of the last one in the evening. And never venture into the bay alone: very fast tides and quicksand, only with a guide.",
       nuits: [
         { type: "Aire", nom: "P8 car park, for motorhomes only", txt: "On the big mainland car park, in Beauvoir: 110 spaces, open all year, €25 for 24 h. The entrance is on the opposite side, don't get caught out. A service point is signposted (a blue one, from memory), but you have to manage to park right next to it: don't count on it, and arrive with full tanks and empty cassettes!" },
-        { type: "Campsite", nom: "Campsites in Beauvoir and nearby", txt: "Several campsites a few kilometres away, linked to the Mont by bike." }
+        { type: "Campsite", nom: "Campsites in Beauvoir and nearby", txt: "Several campsites a few kilometres away, linked to the Mont by bike." },
+        { type: "Aire", nom: "Saint-Benoît-des-Ondes aire", txt: "On the bay road, an aire where we often stop and always feel at home. Right next door, a little bakery and a fish and oyster seller: everything you need. According to OpenStreetMap, 33 spaces, free, open all year, with waste disposal and electricity." }
       ],
       teste: "The best thing is to arrive at the end of the day, just as everyone is leaving. You walk up almost alone, have dinner there, and the empty Grande Rue at nightfall is magical.",
       leon: "A €46 omelette is best photographed before you eat it. At least the photo is free."

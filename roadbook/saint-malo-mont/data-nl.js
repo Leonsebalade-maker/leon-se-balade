@@ -138,7 +138,8 @@ window.ROADBOOK_I18N.nl = {
       route: "Voertuigen blijven op het grote parkeerterrein op het vasteland. Vanaf het camperterrein ligt de halte van de gratis pendelbus ‘Le Passeur’ op 400 m, met ongeveer elke 12 minuten een vertrek; anders reken je op zo'n 45 minuten lopen. ⚠️ Honden mogen niet mee in de pendelbus, en controleer hoe laat de laatste 's avonds rijdt. En waag je nooit alleen in de baai: zeer snelle getijden en drijfzand, alleen met een gids.",
       nuits: [
         { type: "Camperplaats", nom: "Parkeerterrein P8, alleen voor campers", txt: "Op het grote parkeerterrein op het vasteland, in Beauvoir: 110 plaatsen, het hele jaar open, € 25 per 24 uur. De ingang ligt aan de andere kant, laat je niet verrassen. Er staat een servicepunt aangegeven (een blauwe, als we het ons goed herinneren), maar het lukt niet altijd om er vlak naast te parkeren: reken er niet op en kom aan met volle tanks en lege cassettes!" },
-        { type: "Camping", nom: "Campings in Beauvoir en omgeving", txt: "Verschillende campings op een paar kilometer, per fiets verbonden met de Mont." }
+        { type: "Camping", nom: "Campings in Beauvoir en omgeving", txt: "Verschillende campings op een paar kilometer, per fiets verbonden met de Mont." },
+        { type: "Camperplaats", nom: "Camperplaats Saint-Benoît-des-Ondes", txt: "Aan de weg langs de baai, een camperplaats waar we vaak stoppen en ons echt thuis voelen. Vlak ernaast een bakkertje en een vis- en oesterverkoper: alles wat je nodig hebt. Volgens OpenStreetMap 33 plaatsen, gratis, het hele jaar open, met lozen en stroom." }
       ],
       teste: "Het beste is om aan het einde van de dag aan te komen, net als iedereen vertrekt. Je loopt bijna alleen naar boven, je eet er, en de verlaten Grande Rue bij het vallen van de avond is magisch.",
       leon: "Een omelet van € 46 kun je beter fotograferen voor je hem opeet. De foto is tenminste gratis."

@@ -138,7 +138,8 @@ window.ROADBOOK_I18N.es = {
       route: "Los vehículos se quedan en el gran aparcamiento del continente. Desde el área de autocaravanas, la parada de la lanzadera gratuita «Le Passeur» está a 400 m, con una salida cada 12 minutos aproximadamente; si no, cuenta unos 45 minutos a pie. ⚠️ Los perros no pueden subir a la lanzadera y comprueba la hora de la última de la noche. Y nunca te aventures solo por la bahía: mareas muy rápidas y arenas movedizas, solo con guía.",
       nuits: [
         { type: "Área", nom: "Aparcamiento P8, reservado a autocaravanas", txt: "En el gran aparcamiento del continente, en Beauvoir: 110 plazas, abierto todo el año, 25 € las 24 h. La entrada está en el lado opuesto, que no te pille por sorpresa. Hay un punto de servicio señalizado (uno azul, si no recordamos mal), pero hay que conseguir aparcar justo al lado: no cuentes con él y llega con los depósitos llenos y el WC químico vacío." },
-        { type: "Camping", nom: "Campings de Beauvoir y alrededores", txt: "Varios campings a pocos kilómetros, unidos al Mont en bici." }
+        { type: "Camping", nom: "Campings de Beauvoir y alrededores", txt: "Varios campings a pocos kilómetros, unidos al Mont en bici." },
+        { type: "Área", nom: "Área de Saint-Benoît-des-Ondes", txt: "En la carretera de la bahía, un área donde paramos a menudo y donde estamos a gusto. Justo al lado, una pequeña panadería y un vendedor de pescado y ostras: todo lo necesario. Según OpenStreetMap, 33 plazas, gratuita, abierta todo el año, con vaciado y electricidad." }
       ],
       teste: "Lo mejor es llegar al final del día, cuando todo el mundo se va. Subimos casi solos, cenamos allí, y la Grande Rue desierta al caer la noche es mágica.",
       leon: "Una tortilla de 46 €, mejor fotografiarla antes de comerla. Por lo menos la foto es gratis."
