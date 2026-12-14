@@ -7,7 +7,7 @@ window.ROADBOOK = {
   court: "Saint-Malo & la Côte d'Émeraude",
   titre: "Saint‑Malo & la Côte d'Émeraude",
   sousTitre: "Du cap Fréhel au Mont‑Saint‑Michel",
-  gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
+  gabarit: "Pensé pour les camping-cars et les vans jusqu'à 7,50 m",
   totalKm: 230,
   intro: "De Saint-Malo au Mont-Saint-Michel, la Côte d'Émeraude comme on l'aime : intra-muros à pied, Dinard en bateau, les huîtres de Cancale, le Mont au calme du soir, puis Dinan et le cap Fréhel. Des étapes courtes, des marées à surveiller et nos adresses de cœur.",
   jours: [

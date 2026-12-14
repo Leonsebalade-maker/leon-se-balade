@@ -5,7 +5,7 @@ window.ROADBOOK_I18N.nl = {
   court: "Saint-Malo & de Smaragdkust",
   titre: "Saint‑Malo & de Smaragdkust",
   sousTitre: "Van kaap Fréhel tot de Mont‑Saint‑Michel",
-  gabarit: "Bedacht voor campers tot 7,50 m",
+  gabarit: "Bedacht voor campers en buscampers tot 7,50 m",
   intro: "Van Saint-Malo tot de Mont-Saint-Michel, de Smaragdkust zoals wij hem graag zien: intra-muros te voet, met de boot naar Dinard, de oesters van Cancale, de Mont in de rust van de avond en daarna Dinan en kaap Fréhel. Korte etappes, getijden om in de gaten te houden en onze favoriete adresjes.",
   jours: [
     {

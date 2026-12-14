@@ -5,7 +5,7 @@ window.ROADBOOK_I18N.de = {
   court: "Saint-Malo & die Smaragdküste",
   titre: "Saint‑Malo & die Smaragdküste",
   sousTitre: "Vom Cap Fréhel bis zum Mont‑Saint‑Michel",
-  gabarit: "Gedacht für Wohnmobile bis 7,50 m",
+  gabarit: "Gedacht für Wohnmobile und Campervans bis 7,50 m",
   intro: "Von Saint-Malo bis zum Mont-Saint-Michel, die Smaragdküste, wie wir sie lieben: Intra-muros zu Fuß, Dinard mit dem Boot, die Austern von Cancale, der Mont in der Ruhe des Abends, dann Dinan und das Cap Fréhel. Kurze Etappen, Gezeiten, die man im Blick behalten muss, und unsere Lieblingsadressen.",
   jours: [
     {
