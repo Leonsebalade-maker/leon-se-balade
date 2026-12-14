@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["nl"] = {
    "voir": [
     {
      "nom": "Rondje over de stadswallen",
-     "txt": "Bijna 2 km weergang rond de oude stad, met aan de ene kant de zee en aan de andere kant de granieten daken. Gratis en de mooiste manier om Saint-Malo te ontdekken."
+     "txt": "Bijna 2 km weergang rond de oude stad, met aan de ene kant de zee en aan de andere kant de granieten daken. Gratis en de mooiste manier om Saint-Malo te ontdekken. Meer dan 600 jaar lang werd de stad 's nachts bewaakt door 24 doggen, de ‘wachthonden’. Om 22 uur luidde de klok Noguette de avondklok en werden de honden losgelaten in de straten en op het strand, om de stad en de ladingen van de schepen te beschermen tegen dieven. Je kon maar beter niet buiten blijven treuzelen! De honden verdwenen in 1770 en in 1804 verhuisde Noguette naar de klokkentoren van de kathedraal, waar de stad de traditie van haar tien avondslagen in ere hield."
     },
     {
      "nom": "De Grand Bé",

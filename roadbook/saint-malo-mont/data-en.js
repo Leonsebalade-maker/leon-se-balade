@@ -18,7 +18,7 @@ window.ROADBOOK_I18N.en = {
         { legende: "Fort National at low tide, seen from the castle" }
       ],
       voir: [
-        { nom: "Walking the ramparts", txt: "Almost 2 km of wall walk around the old town, with the sea on one side and the granite roofs on the other. Free, and the best way to discover Saint-Malo." },
+        { nom: "Walking the ramparts", txt: "Almost 2 km of wall walk around the old town, with the sea on one side and the granite roofs on the other. Free, and the best way to discover Saint-Malo. For more than 600 years, the town was guarded at night by 24 mastiffs, the “watch dogs”. At 10 pm, the bell known as Noguette rang the curfew and the dogs were let loose in the streets and on the shore, to protect the town and the ships' cargoes from thieves. Best not to linger outside! The dogs disappeared in 1770 and in 1804 Noguette moved to the cathedral bell tower, where the town kept up the tradition of its ten evening chimes." },
         { nom: "Grand Bé", txt: "The little island where Chateaubriand lies, facing the open sea. A stubborn legend says he was buried standing up… Historians say he wasn't, but the people of Saint-Malo still love telling the story. ⚠️ You can only walk there at low tide: check the times, the sea comes back fast and cuts off the path." },
         { nom: "Fort National", txt: "Vauban's fort sitting on a rock, also only reachable at low tide." },
         { nom: "Bon-Secours pool", txt: "A seawater pool at the foot of the ramparts, with its diving board: the most photogenic swim in town, refilled at every high tide." }

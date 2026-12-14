@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["en"] = {
    "voir": [
     {
      "nom": "Walking the ramparts",
-     "txt": "Almost 2 km of wall walk around the old town, with the sea on one side and the granite roofs on the other. Free, and the best way to discover Saint-Malo."
+     "txt": "Almost 2 km of wall walk around the old town, with the sea on one side and the granite roofs on the other. Free, and the best way to discover Saint-Malo. For more than 600 years, the town was guarded at night by 24 mastiffs, the “watch dogs”. At 10 pm, the bell known as Noguette rang the curfew and the dogs were let loose in the streets and on the shore, to protect the town and the ships' cargoes from thieves. Best not to linger outside! The dogs disappeared in 1770 and in 1804 Noguette moved to the cathedral bell tower, where the town kept up the tradition of its ten evening chimes."
     },
     {
      "nom": "Grand Bé",

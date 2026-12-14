@@ -72,7 +72,7 @@ window.ROADBOOK = {
    "voir": [
     {
      "nom": "Le tour des remparts",
-     "txt": "Près de 2 km de chemin de ronde autour de la cité, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo.",
+     "txt": "Près de 2 km de chemin de ronde autour de la cité, avec la mer d'un côté et les toits de granit de l'autre. Gratuit et la plus belle façon de découvrir Saint-Malo. Pendant plus de 600 ans, la ville a été gardée la nuit par 24 dogues, les chiens du guet. À 22 h, la cloche Noguette sonnait le couvre-feu et on lâchait les chiens dans les rues et sur la grève, pour protéger la ville et les cargaisons des bateaux contre les voleurs. Mieux valait ne pas traîner dehors ! Les chiens ont disparu en 1770 et Noguette a rejoint en 1804 le clocher de la cathédrale, où la ville a gardé la tradition de ses dix coups du soir.",
      "pos": [
       48.649,
       -2.0245

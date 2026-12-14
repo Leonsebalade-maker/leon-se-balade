@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["de"] = {
    "voir": [
     {
      "nom": "Rundgang auf den Stadtmauern",
-     "txt": "Fast 2 km Wehrgang rund um die Altstadt, auf der einen Seite das Meer, auf der anderen die Granitdächer. Kostenlos und die schönste Art, Saint-Malo zu entdecken."
+     "txt": "Fast 2 km Wehrgang rund um die Altstadt, auf der einen Seite das Meer, auf der anderen die Granitdächer. Kostenlos und die schönste Art, Saint-Malo zu entdecken. Mehr als 600 Jahre lang wurde die Stadt nachts von 24 Doggen bewacht, den „Wachhunden“. Um 22 Uhr läutete die Glocke Noguette die Sperrstunde und die Hunde wurden in den Gassen und am Strand losgelassen, um die Stadt und die Ladungen der Schiffe vor Dieben zu schützen. Besser, man trödelte nicht draußen herum! Die Hunde verschwanden 1770 und 1804 kam Noguette in den Glockenturm der Kathedrale, wo die Stadt die Tradition ihrer zehn Abendschläge bewahrt hat."
     },
     {
      "nom": "Der Grand Bé",
