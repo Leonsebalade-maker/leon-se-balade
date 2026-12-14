@@ -93,6 +93,9 @@ window.ROADBOOK = {
       ],
       pepite: "Rothéneuf, c'est l'étape où l'on pose le camping-car sans se poser de questions : on s'arrête, on se balade et on y dort facilement.",
       route: "Le front de mer du Sillon est vite saturé en été : longe-le plutôt à pied. Pour rejoindre Rothéneuf, prends la route côtière tranquillement, elle est jolie mais pas pressée.",
+      adresses: [
+        { type: "Restaurant", nom: "Le Bénétin", txt: "Juste à l'entrée des rochers sculptés. Il était fermé lors de notre passage, on ne l'a donc pas encore testé. Mais les avis des clients sont unanimes : une vue sur la mer magnifique, surtout au coucher du soleil, et une cuisine raffinée, avec des poissons parfaitement cuisinés. Une adresse plutôt chic, à réserver.", pos: [48.6861, -1.9676] }
+      ],
       nuits: [
         { type: "Aire", nom: "Aire des Îlots, à Rothéneuf", txt: "Un ancien camping municipal transformé en aire : vraiment chouette, facile pour dormir, avec la mer et la plage à moins de 200 mètres et les rochers sculptés à deux pas. Ouverte toute l'année, avec un tarif tout compris : emplacement, électricité, eau, vidange et wifi (autour de 15 € la nuit d'après OpenStreetMap, à vérifier). Les commerces sont à 300 m et la ligne de bus 3 rejoint intra-muros environ toutes les 30 minutes.", pos: [48.6799, -1.9630], verif: true }
       ],

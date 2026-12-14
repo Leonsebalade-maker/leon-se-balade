@@ -84,6 +84,9 @@ window.ROADBOOK_I18N.nl = {
       ],
       pepite: "Rothéneuf is de etappe waar je de camper neerzet zonder er lang over na te denken: je stopt, je wandelt en je overnacht er makkelijk.",
       route: "De boulevard van de Sillon raakt in de zomer snel vol: loop er liever te voet langs. Neem naar Rothéneuf rustig de kustweg: mooi, maar niet voor wie haast heeft.",
+      adresses: [
+        { type: "Restaurant", nom: "Le Bénétin", txt: "Vlak bij de ingang van de gebeeldhouwde rotsen. Het was dicht toen we langskwamen, dus we hebben het nog niet getest. Maar de recensies zijn unaniem: een prachtig uitzicht op zee, vooral bij zonsondergang, en een verfijnde keuken met perfect bereide vis. Eerder chic, reserveren aanbevolen." }
+      ],
       nuits: [
         { type: "Camperplaats", nom: "Camperplaats des Îlots, in Rothéneuf", txt: "Een voormalige gemeentecamping die een camperplaats is geworden: echt fijn, makkelijk om te overnachten, met de zee en het strand op minder dan 200 meter en de gebeeldhouwde rotsen vlakbij. Het hele jaar open, met een all-in tarief: plaats, stroom, water, lozen en wifi (rond € 15 per nacht volgens OpenStreetMap, nog te controleren). De winkels liggen op 300 m en buslijn 3 rijdt ongeveer elke 30 minuten naar intra-muros." }
       ],
