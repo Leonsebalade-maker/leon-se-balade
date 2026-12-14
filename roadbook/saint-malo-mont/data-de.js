@@ -57,6 +57,9 @@ window.ROADBOOK_I18N.de = {
       ],
       pepite: "Schau von Dinard aus auf Saint-Malo auf der anderen Seite des Wassers: Diesen Blick hast du nicht, wenn du dort bist. Und die Rückfahrt mit dem Boot, intra-muros direkt vor dir, ist die Überfahrt allein schon wert.",
       route: "Das Wohnmobil bleibt heute stehen. Für die Fähre rechne mit 20 bis 25 Minuten zu Fuß vom Campingplatz zum Anleger, am Meer entlang. ⚠️ Merk dir die Abfahrtszeit des letzten Boots zurück.",
+      adresses: [
+        { type: "Bar", nom: "Le Cancalais", txt: "Eine Eckbar am Hafen Solidor, direkt am Meer. Sehr sympathisch, wir gehen jedes Mal hin." }
+      ],
       nuits: [
         { type: "Campingplatz", nom: "Camping de la Cité d'Aleth", txt: "Zweite Nacht am selben Ort: Wir werden es nie leid." }
       ],

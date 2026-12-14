@@ -57,6 +57,9 @@ window.ROADBOOK_I18N.es = {
       ],
       pepite: "Desde Dinard, mira Saint-Malo al otro lado del agua: es la vista que no tienes cuando estás allí. Y la vuelta en barco, con intra-muros de frente, ya justifica la travesía.",
       route: "Hoy la autocaravana no se mueve. Para la lanzadera, cuenta de 20 a 25 minutos a pie del camping al embarcadero, por la orilla del mar. ⚠️ Fíjate en la hora del último barco de vuelta.",
+      adresses: [
+        { type: "Bar", nom: "Le Cancalais", txt: "Un bar de esquina en el puerto Solidor, frente al mar. Muy agradable, vamos cada vez." }
+      ],
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Segunda noche en el mismo sitio: no nos cansamos." }
       ],
