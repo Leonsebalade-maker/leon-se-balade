@@ -78,7 +78,7 @@ window.ROADBOOK_I18N.nl = {
       ],
       voir: [
         { nom: "Het strand van de Sillon", txt: "Het grote strand van Saint-Malo met zijn houten golfbrekers, duizenden boomstammen die in het zand zijn geslagen om de golven te breken. Ze zijn bijna twee eeuwen oud: in 2021 werden er bij grote werken zo'n duizend weggehaald. De helft werd teruggeplaatst, de andere helft vervangen door identieke eikenstammen van 7 m, diep in het zand geslagen." },
-        { nom: "De pointe de la Varde", txt: "Verder langs de kust naar het oosten, een wilde landpunt met uitzicht over de hele baai van Saint-Malo." },
+        { nom: "De pointe de la Varde", txt: "Verder langs de kust naar het oosten, een wilde landpunt 32 m boven zee, met uitzicht over de hele baai van Saint-Malo. Zijn oude naam, l'Arboulé of ‘L'Avarde’, werd uiteindelijk ‘la Varde’. In 1694 werd hier in allerijl een fort gebouwd om Saint-Malo te beschermen tegen aanvallen vanaf zee, en de Duitse bunkers uit 1942 staan er nog steeds." },
         { nom: "De gebeeldhouwde rotsen van Rothéneuf", txt: "Aan het einde van de 19e eeuw hakte abbé Fouré zo'n 300 figuren in de klif: de legende van een kapersfamilie, met uitzicht op zee. Een unieke bezienswaardigheid die veel bezoekers missen." },
         { nom: "De havre de Rothéneuf", txt: "Een kleine, bijna afgesloten baai: bij eb is een blootsvoetse wandeling gegarandeerd." }
       ],

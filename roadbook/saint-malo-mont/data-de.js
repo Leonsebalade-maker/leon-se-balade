@@ -78,7 +78,7 @@ window.ROADBOOK_I18N.de = {
       ],
       voir: [
         { nom: "Der Strand Le Sillon", txt: "Der große Strand von Saint-Malo mit seinen hölzernen Wellenbrechern, Tausenden Baumstämmen, die in den Sand gerammt wurden, um die Wellen zu brechen. Sie sind fast zwei Jahrhunderte alt: 2021 wurden bei großen Bauarbeiten rund tausend davon herausgezogen. Die Hälfte wurde wieder eingesetzt, die andere durch identische, 7 m lange Eichenstämme ersetzt, die tief in den Sand getrieben wurden." },
-        { nom: "Die Pointe de la Varde", txt: "Weiter an der Küste Richtung Osten, eine wilde Landspitze mit Blick über die ganze Bucht von Saint-Malo." },
+        { nom: "Die Pointe de la Varde", txt: "Weiter an der Küste Richtung Osten, eine wilde Landspitze 32 m über dem Meer, mit Blick über die ganze Bucht von Saint-Malo. Ihr alter Name, l'Arboulé oder „L'Avarde“, wurde mit der Zeit zu „la Varde“. 1694 wurde hier in aller Eile ein Fort gebaut, um Saint-Malo vor Angriffen von der See zu schützen, und die deutschen Bunker von 1942 stehen noch heute." },
         { nom: "Die Felsskulpturen von Rothéneuf", txt: "Ende des 19. Jahrhunderts meißelte Abbé Fouré rund 300 Figuren in die Klippe: die Legende einer Korsarenfamilie, mit Blick aufs Meer. Eine einzigartige Kuriosität, die viele Besucher verpassen." },
         { nom: "Der Havre de Rothéneuf", txt: "Eine kleine, fast geschlossene Bucht: Bei Ebbe ist ein Barfußspaziergang garantiert." }
       ],

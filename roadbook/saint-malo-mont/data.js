@@ -87,7 +87,7 @@ window.ROADBOOK = {
       ],
       voir: [
         { nom: "La plage du Sillon", txt: "La grande plage de Saint-Malo et ses brise-lames en bois, ces milliers de troncs plantés dans le sable pour casser les vagues. Ils ont presque deux siècles : en 2021, un grand chantier en a retiré un millier. La moitié a été replantée, l'autre remplacée à l'identique par des troncs de chêne de 7 m, enfoncés profondément dans le sable.", pos: [48.6560, -2.0060] },
-        { nom: "La pointe de la Varde", txt: "En longeant la côte vers l'est, une pointe sauvage avec vue sur toute la baie de Saint-Malo.", pos: [48.6740, -1.9850] },
+        { nom: "La pointe de la Varde", txt: "En longeant la côte vers l'est, une pointe sauvage à 32 m au-dessus de la mer, avec vue sur toute la baie de Saint-Malo. Son ancien nom, l'Arboulé ou « L'Avarde », a fini par donner « la Varde ». En 1694, on y a bâti un fort à la va-vite pour protéger Saint-Malo des attaques venues de la mer, et les bunkers allemands de 1942 sont toujours là.", pos: [48.6740, -1.9850] },
         { nom: "Les rochers sculptés de Rothéneuf", txt: "À la fin du XIXᵉ siècle, l'abbé Fouré a taillé dans la falaise environ 300 personnages : la légende d'une famille de corsaires, face à la mer. Une curiosité unique que beaucoup de visiteurs ratent.", pos: [48.6830, -1.9700] },
         { nom: "Le havre de Rothéneuf", txt: "Une petite baie presque fermée : à marée basse, balade pieds nus garantie.", pos: [48.6790, -1.9620] }
       ],

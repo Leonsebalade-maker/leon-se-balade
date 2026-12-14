@@ -78,7 +78,7 @@ window.ROADBOOK_I18N.en = {
       ],
       voir: [
         { nom: "Sillon beach", txt: "Saint-Malo's big beach and its wooden breakwaters, thousands of tree trunks planted in the sand to break the waves. They're almost two centuries old: in 2021, major works removed about a thousand of them. Half were replanted, the other half replaced with identical 7 m oak trunks, driven deep into the sand." },
-        { nom: "The pointe de la Varde", txt: "Heading east along the coast, a wild headland with a view over the whole bay of Saint-Malo." },
+        { nom: "The pointe de la Varde", txt: "Heading east along the coast, a wild headland 32 m above the sea, with a view over the whole bay of Saint-Malo. Its old name, l'Arboulé or “L'Avarde”, eventually became “la Varde”. In 1694, a fort was hastily built here to protect Saint-Malo from attacks from the sea, and the German bunkers from 1942 are still there." },
         { nom: "The carved rocks of Rothéneuf", txt: "At the end of the 19th century, Father Fouré carved about 300 figures into the cliff: the legend of a family of privateers, facing the sea. A unique curiosity that many visitors miss." },
         { nom: "The havre de Rothéneuf", txt: "A small, almost enclosed bay: at low tide, a barefoot walk is guaranteed." }
       ],

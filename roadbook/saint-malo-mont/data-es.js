@@ -78,7 +78,7 @@ window.ROADBOOK_I18N.es = {
       ],
       voir: [
         { nom: "La playa del Sillon", txt: "La gran playa de Saint-Malo y sus rompeolas de madera, miles de troncos clavados en la arena para romper las olas. Tienen casi dos siglos: en 2021, unas grandes obras retiraron un millar. La mitad se volvió a plantar y la otra se sustituyó por troncos de roble idénticos de 7 m, hundidos profundamente en la arena." },
-        { nom: "La punta de la Varde", txt: "Siguiendo la costa hacia el este, una punta salvaje con vistas a toda la bahía de Saint-Malo." },
+        { nom: "La punta de la Varde", txt: "Siguiendo la costa hacia el este, una punta salvaje a 32 m sobre el mar, con vistas a toda la bahía de Saint-Malo. Su antiguo nombre, l'Arboulé o «L'Avarde», acabó dando «la Varde». En 1694 se construyó aquí a toda prisa un fuerte para proteger Saint-Malo de los ataques llegados del mar, y los búnkeres alemanes de 1942 siguen ahí." },
         { nom: "Las rocas esculpidas de Rothéneuf", txt: "A finales del siglo XIX, el abate Fouré talló en el acantilado unos 300 personajes: la leyenda de una familia de corsarios, frente al mar. Una curiosidad única que muchos visitantes se pierden." },
         { nom: "El havre de Rothéneuf", txt: "Una pequeña bahía casi cerrada: con la marea baja, paseo descalzo garantizado." }
       ],
