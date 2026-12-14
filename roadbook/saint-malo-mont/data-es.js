@@ -130,8 +130,8 @@ window.ROADBOOK_I18N.es = {
         { legende: "La tortilla de la Mère Poulard: para fotografiar antes de comerla" }
       ],
       voir: [
-        { nom: "La carretera de la bahía", txt: "De Cancale al Mont por la costa: Saint-Benoît-des-Ondes, los molinos y los carros a vela de Cherrueix, con el Mont creciendo en el horizonte." },
-        { nom: "El Mont en la calma de la tarde", txt: "Llega al final del día, cuando se van los autocares. La Grande Rue se vacía, las murallas son para ti y el Mont se ilumina. ⚠️ Comprueba que las lanzaderas siguen funcionando para bajar; si no, la vuelta es a pie." },
+        { nom: "La carretera de la bahía", txt: "De Cancale al Mont por la costa: Saint-Benoît-des-Ondes, los molinos y los carros a vela de Cherrueix, con el Mont creciendo en el horizonte. Dicen que el mar vuelve «a la velocidad de un caballo al galope». En realidad, sube más bien a la velocidad de alguien que camina, pero llega por todas partes a la vez: nunca te adentres a pie en la bahía sin guía." },
+        { nom: "El Mont en la calma de la tarde", txt: "Llega al final del día, cuando se van los autocares. La Grande Rue se vacía, las murallas son para ti y el Mont se ilumina. Solo tiene 23 habitantes, los montois. Durante la guerra de los Cien Años, fue la única plaza de Normandía que los ingleses nunca lograron tomar. Y si te preguntas por qué el Mont es normando y no bretón, el refrán te responde: «El Couesnon, en su locura, puso el Mont en Normandía». ⚠️ Comprueba que las lanzaderas siguen funcionando para bajar; si no, la vuelta es a pie." },
         { nom: "Cenar en el Mont", txt: "La Mère Poulard es mítica: tortilla batida y cocinada al fuego de leña desde 1888. Precios vistos allí: de 39 a 46 € la tortilla y 99 € con trufa. Por la experiencia, sí; para el bolsillo, ¡agárrate! Reservas: +33 2 33 89 68 68. Las creperías de la Grande Rue son una alternativa más suave." }
       ],
       pepite: "Reserva esta misma noche, por internet en www.abbaye-mont-saint-michel.fr, la primera franja de visita de la abadía para mañana por la mañana. Es EL secreto para visitarla sin multitudes.",

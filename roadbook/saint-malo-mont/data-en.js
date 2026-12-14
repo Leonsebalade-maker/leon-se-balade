@@ -130,8 +130,8 @@ window.ROADBOOK_I18N.en = {
         { legende: "La Mère Poulard's omelette: take a photo before you eat it" }
       ],
       voir: [
-        { nom: "The bay road", txt: "From Cancale to the Mont along the coast: Saint-Benoît-des-Ondes, the windmills and the sand yachts of Cherrueix, with the Mont growing bigger on the horizon." },
-        { nom: "The Mont in the calm of the evening", txt: "Arrive at the end of the day, when the coaches leave. The Grande Rue empties, the ramparts are yours and the Mont lights up. ⚠️ Make sure the shuttles are still running to get back down, otherwise it's a walk back." },
+        { nom: "The bay road", txt: "From Cancale to the Mont along the coast: Saint-Benoît-des-Ondes, the windmills and the sand yachts of Cherrueix, with the Mont growing bigger on the horizon. They say the sea comes back in “as fast as a galloping horse”. In reality, it rises more at walking pace, but it comes in from all sides at once: never head out on foot into the bay without a guide." },
+        { nom: "The Mont in the calm of the evening", txt: "Arrive at the end of the day, when the coaches leave. The Grande Rue empties, the ramparts are yours and the Mont lights up. It has only 23 inhabitants, the Montois. During the Hundred Years' War, it was the only stronghold in Normandy the English never managed to take. And if you wonder why the Mont is Norman and not Breton, the old saying has the answer: “The Couesnon in its madness put the Mont in Normandy.” ⚠️ Make sure the shuttles are still running to get back down, otherwise it's a walk back." },
         { nom: "Dinner on the Mont", txt: "La Mère Poulard is legendary: an omelette whisked and cooked over a wood fire since 1888. Prices we saw on site: €39 to €46 for an omelette and €99 with truffle. For the experience, yes; for the budget, hold on tight! Bookings: +33 2 33 89 68 68. The crêperies in the Grande Rue are a gentler alternative." }
       ],
       pepite: "Tonight, book online at www.abbaye-mont-saint-michel.fr the first visiting slot for the abbey tomorrow morning. That's THE secret to seeing it without the crowds.",
