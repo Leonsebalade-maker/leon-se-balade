@@ -80,7 +80,7 @@ window.ROADBOOK_I18N.en = {
         { nom: "Sillon beach", txt: "Saint-Malo's big beach and its wooden breakwaters, thousands of tree trunks planted in the sand to break the waves. They're almost two centuries old: in 2021, major works removed about a thousand of them. Half were replanted, the other half replaced with identical 7 m oak trunks, driven deep into the sand." },
         { nom: "The pointe de la Varde", txt: "Heading east along the coast, a wild headland 32 m above the sea, with a view over the whole bay of Saint-Malo. Its old name, l'Arboulé or “L'Avarde”, eventually became “la Varde”. In 1694, a fort was hastily built here to protect Saint-Malo from attacks from the sea, and the German bunkers from 1942 are still there." },
         { nom: "The carved rocks of Rothéneuf", txt: "At the end of the 19th century, Father Fouré carved about 300 figures into the cliff: the legend of a family of privateers, facing the sea. A unique curiosity that many visitors miss." },
-        { nom: "The havre de Rothéneuf", txt: "A small, almost enclosed bay: at low tide, a barefoot walk is guaranteed." }
+        { nom: "The havre de Rothéneuf", txt: "A small, almost enclosed bay: at low tide, a barefoot walk is guaranteed. At the entrance to the havre, don't miss the tiny chapelle Notre-Dame-des-Flots: it was once a customs officers' sentry box, turned into a chapel in 1889." }
       ],
       pepite: "Rothéneuf is the stage where you park the motorhome without a second thought: you stop, you wander around and it's an easy place to spend the night.",
       route: "The Sillon seafront fills up fast in summer: walk along it instead. To get to Rothéneuf, take the coast road at a gentle pace; it's pretty but not one to rush.",
