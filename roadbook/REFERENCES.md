@@ -139,3 +139,9 @@ Pour protéger un roadbook :
 - `LSB_SECRET` : une longue phrase aléatoire, à ne jamais changer (sinon tous les acheteurs devront réactiver) ;
 - `LSB_PRODUIT_35A` : le numéro du produit Lemon Squeezy du roadbook 35A.
 Sans ces variables, en production, la vente reste « pas encore ouverte » et le contenu protégé est refusé à tout le monde.
+
+### Jour offert (aperçu gratuit)
+- `node roadbook/outils/apercu.js <dossier> [jours offerts, 1 par défaut]` fabrique `apercu.js` et `apercu-xx.js` : les jours offerts complets, les autres réduits à la ville, au thème, aux km, à la carte et à la première photo, marqués `verrou`.
+- **À relancer après chaque modification de `data.js` ou d'une traduction**, sinon l'aperçu montre l'ancienne version du jour offert.
+- Dans `ROADBOOK_ACCES`, ajouter `apercu: true, prix: "7,90 €", jours: 7` : sans clé, le roadbook s'ouvre sur l'aperçu avec un encart « Le jour 1 est offert » (bouton d'achat et champ « Tu as déjà une clé ? ») ; les jours verrouillés montrent le même bouton.
+- Les fichiers `apercu*.js` vont dans le `SHELL` du `sw.js` (ils sont publics).

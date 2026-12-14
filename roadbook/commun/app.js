@@ -18,7 +18,8 @@
       avant: "Avant de partir", offTitle: "📶 Sans réseau{N}? Pas de souci.",
       off: "<p>Ce roadbook s'enregistre dans ton téléphone. Pour l'avoir sous la main comme une appli{N}:</p><p><strong>iPhone{N}:</strong> bouton Partager ⬆️ puis «{N}Sur l'écran d'accueil{N}».<br><strong>Android{N}:</strong> menu ⋮ puis «{N}Installer l'application{N}».</p><p class=\"hint\">Astuce{N}: ouvre chaque jour une fois avant de partir, pour garder aussi les cartes en mémoire.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook réservé à son acheteur.<br>Copie, partage ou revente interdits sans autorisation.<br>Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.<br><span class=\"small\">Cartes © contributeurs OpenStreetMap. Infos pratiques à vérifier avant le départ.</span>",
-      photosOwn: "Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.", photosMix: "Sauf mention contraire, les photos sont des photos personnelles, prises par nous au fil de nos voyages.", photoBy: "Photo :", contact: "Une remarque, une info qui a changé ou une bonne adresse à partager ? N'hésite pas à nous écrire :"
+      photosOwn: "Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.", photosMix: "Sauf mention contraire, les photos sont des photos personnelles, prises par nous au fil de nos voyages.", photoBy: "Photo :", contact: "Une remarque, une info qui a changé ou une bonne adresse à partager ? N'hésite pas à nous écrire :",
+      lockTitle: "Ce jour fait partie du roadbook complet", lockTxt: "Débloque les {n} jours pour découvrir les spots, la pépite, nos bonnes adresses et où dormir.", lockBuy: "Débloquer les {n} jours · {prix}", lockKey: "J'ai déjà une clé"
     },
     en: {
       back: "Back to contents", net: "Connection status", map: "Route map", lang: "Language",
@@ -34,7 +35,8 @@
       avant: "Before you go", offTitle: "📶 No signal? No problem.",
       off: "<p>This roadbook saves itself on your phone. To keep it handy like an app:</p><p><strong>iPhone:</strong> Share button ⬆️ then “Add to Home Screen”.<br><strong>Android:</strong> menu ⋮ then “Install app”.</p><p class=\"hint\">Tip: open each day once before you leave, so the maps are saved too.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook for the buyer's personal use only.<br>No copying, sharing or reselling without permission.<br>All the photos are our own, taken on our travels.<br><span class=\"small\">Maps © OpenStreetMap contributors. Check practical details before you set off.</span>",
-      photosOwn: "All the photos are our own, taken on our travels.", photosMix: "Unless otherwise credited, all the photos are our own, taken on our travels.", photoBy: "Photo:", contact: "A comment, something that has changed or a good spot to share? Feel free to write to us:"
+      photosOwn: "All the photos are our own, taken on our travels.", photosMix: "Unless otherwise credited, all the photos are our own, taken on our travels.", photoBy: "Photo:", contact: "A comment, something that has changed or a good spot to share? Feel free to write to us:",
+      lockTitle: "This day is part of the full roadbook", lockTxt: "Unlock all {n} days to discover the sights, the hidden gem, our favourite places and where to sleep.", lockBuy: "Unlock all {n} days · {prix}", lockKey: "I already have a key"
     },
     es: {
       back: "Volver al índice", net: "Estado de la conexión", map: "Mapa del itinerario", lang: "Idioma",
@@ -50,7 +52,8 @@
       avant: "Antes de salir", offTitle: "📶 ¿Sin cobertura? No pasa nada.",
       off: "<p>Este roadbook se guarda en tu móvil. Para tenerlo a mano como una app:</p><p><strong>iPhone:</strong> botón Compartir ⬆️ y luego «Añadir a pantalla de inicio».<br><strong>Android:</strong> menú ⋮ y luego «Instalar aplicación».</p><p class=\"hint\">Consejo: abre cada día una vez antes de salir, así los mapas también se guardan.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook reservado a su comprador.<br>Prohibido copiarlo, compartirlo o revenderlo sin autorización.<br>Todas las fotos son nuestras, tomadas a lo largo de nuestros viajes.<br><span class=\"small\">Mapas © colaboradores de OpenStreetMap. Comprueba la información práctica antes de salir.</span>",
-      photosOwn: "Todas las fotos son nuestras, tomadas a lo largo de nuestros viajes.", photosMix: "Salvo indicación contraria, las fotos son nuestras, tomadas a lo largo de nuestros viajes.", photoBy: "Foto:", contact: "¿Un comentario, algo que ha cambiado o un buen sitio que compartir? No dudes en escribirnos:"
+      photosOwn: "Todas las fotos son nuestras, tomadas a lo largo de nuestros viajes.", photosMix: "Salvo indicación contraria, las fotos son nuestras, tomadas a lo largo de nuestros viajes.", photoBy: "Foto:", contact: "¿Un comentario, algo que ha cambiado o un buen sitio que compartir? No dudes en escribirnos:",
+      lockTitle: "Este día forma parte del roadbook completo", lockTxt: "Desbloquea los {n} días para descubrir los lugares, la joya, nuestras direcciones favoritas y dónde dormir.", lockBuy: "Desbloquear los {n} días · {prix}", lockKey: "Ya tengo una clave"
     },
     de: {
       back: "Zurück zur Übersicht", net: "Verbindungsstatus", map: "Karte der Route", lang: "Sprache",
@@ -66,7 +69,8 @@
       avant: "Vor der Abfahrt", offTitle: "📶 Kein Netz? Kein Problem.",
       off: "<p>Dieses Roadbook speichert sich auf deinem Handy. So hast du es wie eine App griffbereit:</p><p><strong>iPhone:</strong> Teilen-Taste ⬆️, dann „Zum Home-Bildschirm“.<br><strong>Android:</strong> Menü ⋮, dann „App installieren“.</p><p class=\"hint\">Tipp: Öffne jeden Tag einmal vor der Abfahrt, damit auch die Karten gespeichert werden.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook nur für den Käufer bestimmt.<br>Kopieren, Weitergeben oder Weiterverkaufen ohne Erlaubnis verboten.<br>Alle Fotos sind unsere eigenen, auf unseren Reisen aufgenommen.<br><span class=\"small\">Karten © OpenStreetMap-Mitwirkende. Praktische Angaben vor der Abreise prüfen.</span>",
-      photosOwn: "Alle Fotos sind unsere eigenen, auf unseren Reisen aufgenommen.", photosMix: "Sofern nicht anders angegeben, sind alle Fotos unsere eigenen, auf unseren Reisen aufgenommen.", photoBy: "Foto:", contact: "Eine Anmerkung, etwas hat sich geändert oder ein guter Tipp zum Teilen? Schreib uns gern:"
+      photosOwn: "Alle Fotos sind unsere eigenen, auf unseren Reisen aufgenommen.", photosMix: "Sofern nicht anders angegeben, sind alle Fotos unsere eigenen, auf unseren Reisen aufgenommen.", photoBy: "Foto:", contact: "Eine Anmerkung, etwas hat sich geändert oder ein guter Tipp zum Teilen? Schreib uns gern:",
+      lockTitle: "Dieser Tag gehört zum vollständigen Roadbook", lockTxt: "Schalte alle {n} Tage frei: Sehenswertes, Geheimtipp, unsere Lieblingsadressen und Übernachtungsplätze.", lockBuy: "Alle {n} Tage freischalten · {prix}", lockKey: "Ich habe schon einen Schlüssel"
     },
     nl: {
       back: "Terug naar het overzicht", net: "Verbindingsstatus", map: "Kaart van de route", lang: "Taal",
@@ -82,7 +86,8 @@
       avant: "Voor vertrek", offTitle: "📶 Geen bereik? Geen probleem.",
       off: "<p>Dit roadbook wordt op je telefoon bewaard. Zo heb je het bij de hand als een app:</p><p><strong>iPhone:</strong> knop Deel ⬆️ en dan ‘Zet op beginscherm’.<br><strong>Android:</strong> menu ⋮ en dan ‘App installeren’.</p><p class=\"hint\">Tip: open elke dag één keer voor vertrek, zodat ook de kaarten bewaard worden.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook alleen voor de koper.<br>Kopiëren, delen of doorverkopen zonder toestemming verboden.<br>Alle foto's zijn van onszelf, genomen tijdens onze reizen.<br><span class=\"small\">Kaarten © OpenStreetMap-bijdragers. Controleer de praktische info voor vertrek.</span>",
-      photosOwn: "Alle foto's zijn van onszelf, genomen tijdens onze reizen.", photosMix: "Tenzij anders vermeld, zijn alle foto's van onszelf, genomen tijdens onze reizen.", photoBy: "Foto:", contact: "Een opmerking, iets dat veranderd is of een goed adres om te delen? Schrijf ons gerust:"
+      photosOwn: "Alle foto's zijn van onszelf, genomen tijdens onze reizen.", photosMix: "Tenzij anders vermeld, zijn alle foto's van onszelf, genomen tijdens onze reizen.", photoBy: "Foto:", contact: "Een opmerking, iets dat veranderd is of een goed adres om te delen? Schrijf ons gerust:",
+      lockTitle: "Deze dag hoort bij het volledige roadbook", lockTxt: "Ontgrendel alle {n} dagen voor de bezienswaardigheden, de parel, onze favoriete adressen en waar je slaapt.", lockBuy: "Alle {n} dagen ontgrendelen · {prix}", lockKey: "Ik heb al een sleutel"
     }
   };
   const BASE = window.ROADBOOK;
@@ -106,7 +111,7 @@
     const me = [...document.scripts].find(s => /data\.js/.test(s.src));
     const v = me ? (me.src.split("?")[1] || "") : "";
     const sc = document.createElement("script");
-    sc.src = `data-${lang}.js${v ? "?" + v : ""}`;
+    sc.src = `${BASE.apercu ? "apercu" : "data"}-${lang}.js${v ? "?" + v : ""}`;
     sc.onload = go; sc.onerror = go;
     document.head.appendChild(sc);
   }
@@ -173,7 +178,7 @@ function todayIndex() {
           <span class="n">${T.abbr}${j.j}</span>
           <span><strong>${esc(j.ville)}${j.j === t ? '<span class="badge">${esc(T.today)}</span>' : ""}</strong>
           <small>${esc(j.theme)}${j.km ? " · " + j.km + " km" : ""}</small></span>
-          <span class="chev">›</span>
+          <span class="chev">${j.verrou ? "🔒" : "›"}</span>
         </a>
       </li>`).join("");
 
@@ -196,6 +201,14 @@ function todayIndex() {
     if (!j) { location.hash = "#/"; return; }
     const t = todayIndex();
     const prev = R.jours.find(x => x.j === n - 1), next = R.jours.find(x => x.j === n + 1);
+    const A = window.ROADBOOK_ACCES || {};
+    const verrou = j.verrou ? `
+      <section class="card verrou">
+        <h2>🔒 ${esc(T.lockTitle)}</h2>
+        <p>${esc(tr("lockTxt", { n: R.jours.length }))}</p>
+        <a class="done-btn" href="${esc(A.achat || "/roadbooks.html")}">${esc(tr("lockBuy", { n: R.jours.length, prix: A.prix || "" }))}</a>
+        <a class="verrou-cle" href="#/cle">${esc(T.lockKey)}</a>
+      </section>` : "";
     $("day").innerHTML = `
       <section class="day-hero">
         <div id="dayMap" class="map"></div>
@@ -207,7 +220,7 @@ function todayIndex() {
         </div>
       </section>
       ${photosHtml(j)}
-
+      ${j.verrou ? verrou : `
       <h2 class="section-title">${T.voir}</h2>
       <div class="spots">${j.voir.map((v, i) => `
         <article class="spot">
@@ -247,7 +260,7 @@ function todayIndex() {
 
       ${j.leon ? `<div class="leon"><span>😉</span><p><strong>${T.leon}</strong>${esc(j.leon)}</p></div>` : ""}
 
-      <button class="done-btn ${store.done[n] ? "is-done" : ""}" id="doneBtn">${store.done[n] ? T.done : tr("todo")}</button>
+      <button class="done-btn ${store.done[n] ? "is-done" : ""}" id="doneBtn">${store.done[n] ? T.done : tr("todo")}</button>`}
 
       <nav class="nav-days">
         <a href="#/jour/${prev ? prev.j : ""}" class="${prev ? "" : "empty"}">‹ ${T.abbr}${prev ? prev.j : ""}</a>
@@ -255,15 +268,15 @@ function todayIndex() {
         <a href="#/jour/${next ? next.j : ""}" class="${next ? "" : "empty"}">${T.abbr}${next ? next.j : ""} ›</a>
       </nav>`;
 
-    $("doneBtn").onclick = () => { store.done[n] = !store.done[n]; save(); renderDay(n); };
+    if ($("doneBtn")) $("doneBtn").onclick = () => { store.done[n] = !store.done[n]; save(); renderDay(n); };
 
     if (dayMap) dayMap.remove();
     dayMap = L.map("dayMap", { zoomControl: false, scrollWheelZoom: false });
     L.tileLayer(TILES, { maxZoom: 18, attribution: ATTR }).addTo(dayMap);
     const pts = [j.pos];
     L.polyline(j.trace, { color: "#b26f45", weight: 4, opacity: .9, dashArray: "1 8", lineCap: "round" }).addTo(dayMap);
-    j.voir.forEach((v, i) => { if (v.pos) { pts.push(v.pos); L.marker(v.pos, { icon: pin(i + 1, "spot-pin") }).bindPopup(esc(v.nom)).addTo(dayMap); } });
-    j.nuits.forEach(nu => { if (nu.pos) { pts.push(nu.pos); L.marker(nu.pos, { icon: pin("🌙", "night") }).bindPopup(tr("night") + esc(nu.nom)).addTo(dayMap); } });
+    (j.voir || []).forEach((v, i) => { if (v.pos) { pts.push(v.pos); L.marker(v.pos, { icon: pin(i + 1, "spot-pin") }).bindPopup(esc(v.nom)).addTo(dayMap); } });
+    (j.nuits || []).forEach(nu => { if (nu.pos) { pts.push(nu.pos); L.marker(nu.pos, { icon: pin("🌙", "night") }).bindPopup(tr("night") + esc(nu.nom)).addTo(dayMap); } });
     dayMap.fitBounds(L.latLngBounds(pts), { padding: [28, 28], maxZoom: 13 });
   }
 

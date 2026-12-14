@@ -132,3 +132,13 @@ a{color:inherit}
 .acces .hint{font-size:.85rem;color:var(--olive-l)}
 .acces-liens{text-align:center;font-size:.9rem;margin:0 1rem 1rem}
 .acces-liens a{color:var(--terra);font-weight:700}
+.acces.offert{border:2px solid var(--terra)}
+.acces.offert h2{color:var(--terra)}
+.acces-achat{display:block;text-align:center;min-height:2.9rem;line-height:2.9rem;border-radius:12px;background:var(--terra);color:#fff;font-weight:700;text-decoration:none;margin:.8rem 0}
+.acces.offert details summary{cursor:pointer;font-weight:600;color:var(--olive-d)}
+.acces .acces-aide{font-size:.85rem;margin:.8rem 0 0}
+.acces .acces-aide a{color:var(--terra)}
+.verrou{border:2px solid var(--terra);text-align:center}
+.verrou h2{color:var(--terra)}
+.verrou .done-btn{display:block;width:100%;margin:1rem 0 0;box-sizing:border-box;text-decoration:none}
+.verrou-cle{display:inline-block;margin-top:.7rem;color:var(--terra);font-weight:600}
