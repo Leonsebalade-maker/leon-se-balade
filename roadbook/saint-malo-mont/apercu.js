@@ -14,7 +14,7 @@ window.ROADBOOK = {
  "sousTitre": "Du cap Fréhel au Mont‑Saint‑Michel",
  "gabarit": "Pensé pour les camping-cars jusqu'à 7,50 m",
  "totalKm": 230,
- "intro": "Deux jours à Saint-Malo vécus à pied depuis le plus beau camping de la ville, Dinard en bateau, les huîtres de Cancale, le Mont-Saint-Michel au calme du soir et au petit matin, puis Dinan et les falaises du cap Fréhel. Des étapes courtes, des marées à surveiller et des pépites de gens du coin.",
+ "intro": "De Saint-Malo au Mont-Saint-Michel, la Côte d'Émeraude comme on l'aime : intra-muros à pied, Dinard en bateau, les huîtres de Cancale, le Mont au calme du soir, puis Dinan et le cap Fréhel. Des étapes courtes, des marées à surveiller et nos adresses de cœur.",
  "jours": [
   {
    "j": 1,

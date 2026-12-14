@@ -6,7 +6,7 @@ window.ROADBOOK_I18N["en"] = {
  "titre": "Saint‑Malo & the Emerald Coast",
  "sousTitre": "From cap Fréhel to Mont‑Saint‑Michel",
  "gabarit": "Designed for motorhomes up to 7.50 m",
- "intro": "Two days in Saint-Malo on foot from the most beautiful campsite in town, Dinard by boat, oysters in Cancale, Mont-Saint-Michel in the calm of the evening and early morning, then Dinan and the cliffs of cap Fréhel. Short stages, tides to keep an eye on and hidden gems from people who know the area.",
+ "intro": "From Saint-Malo to Mont-Saint-Michel, the Emerald Coast the way we love it: intra-muros on foot, Dinard by boat, oysters in Cancale, the Mont in the calm of the evening, then Dinan and cap Fréhel. Short stages, tides to keep an eye on and our favourite places.",
  "jours": [
   {
    "ville": "Saint-Malo",

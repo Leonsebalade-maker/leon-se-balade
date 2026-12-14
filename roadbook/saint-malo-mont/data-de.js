@@ -6,7 +6,7 @@ window.ROADBOOK_I18N.de = {
   titre: "Saint‑Malo & die Smaragdküste",
   sousTitre: "Vom Cap Fréhel bis zum Mont‑Saint‑Michel",
   gabarit: "Gedacht für Wohnmobile bis 7,50 m",
-  intro: "Zwei Tage Saint-Malo zu Fuß vom schönsten Campingplatz der Stadt aus, Dinard mit dem Boot, die Austern von Cancale, der Mont-Saint-Michel in der Ruhe des Abends und am frühen Morgen, dann Dinan und die Klippen am Cap Fréhel. Kurze Etappen, Gezeiten, die man im Blick behalten muss, und Geheimtipps von Leuten, die sich hier auskennen.",
+  intro: "Von Saint-Malo bis zum Mont-Saint-Michel, die Smaragdküste, wie wir sie lieben: Intra-muros zu Fuß, Dinard mit dem Boot, die Austern von Cancale, der Mont in der Ruhe des Abends, dann Dinan und das Cap Fréhel. Kurze Etappen, Gezeiten, die man im Blick behalten muss, und unsere Lieblingsadressen.",
   jours: [
     {
       ville: "Saint-Malo", theme: "Intra-muros, zu Fuß",

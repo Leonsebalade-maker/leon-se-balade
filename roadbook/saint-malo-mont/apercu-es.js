@@ -6,7 +6,7 @@ window.ROADBOOK_I18N["es"] = {
  "titre": "Saint‑Malo y la Costa Esmeralda",
  "sousTitre": "Del cabo Fréhel al Mont‑Saint‑Michel",
  "gabarit": "Pensado para autocaravanas de hasta 7,50 m",
- "intro": "Dos días en Saint-Malo a pie desde el camping más bonito de la ciudad, Dinard en barco, las ostras de Cancale, el Mont-Saint-Michel en la calma de la tarde y a primera hora de la mañana, y después Dinan y los acantilados del cabo Fréhel. Etapas cortas, mareas que vigilar y joyas escondidas de gente que conoce la zona.",
+ "intro": "De Saint-Malo al Mont-Saint-Michel, la Costa Esmeralda como nos gusta: intra-muros a pie, Dinard en barco, las ostras de Cancale, el Mont en la calma de la tarde y después Dinan y el cabo Fréhel. Etapas cortas, mareas que vigilar y nuestras direcciones favoritas.",
  "jours": [
   {
    "ville": "Saint-Malo",

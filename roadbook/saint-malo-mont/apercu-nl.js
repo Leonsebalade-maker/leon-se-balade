@@ -6,7 +6,7 @@ window.ROADBOOK_I18N["nl"] = {
  "titre": "Saint‑Malo & de Smaragdkust",
  "sousTitre": "Van kaap Fréhel tot de Mont‑Saint‑Michel",
  "gabarit": "Bedacht voor campers tot 7,50 m",
- "intro": "Twee dagen Saint-Malo te voet vanaf de mooiste camping van de stad, met de boot naar Dinard, de oesters van Cancale, de Mont-Saint-Michel in de rust van de avond en vroeg in de ochtend, en daarna Dinan en de kliffen van kaap Fréhel. Korte etappes, getijden om in de gaten te houden en verborgen parels van mensen die de streek kennen.",
+ "intro": "Van Saint-Malo tot de Mont-Saint-Michel, de Smaragdkust zoals wij hem graag zien: intra-muros te voet, met de boot naar Dinard, de oesters van Cancale, de Mont in de rust van de avond en daarna Dinan en kaap Fréhel. Korte etappes, getijden om in de gaten te houden en onze favoriete adresjes.",
  "jours": [
   {
    "ville": "Saint-Malo",
