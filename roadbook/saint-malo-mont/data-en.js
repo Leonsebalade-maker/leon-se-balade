@@ -58,7 +58,7 @@ window.ROADBOOK_I18N.en = {
       pepite: "From Dinard, look at Saint-Malo across the water: it's the view you don't get when you're there. And the boat trip back, with intra-muros straight ahead, is worth the crossing on its own.",
       route: "The motorhome stays put today. For the ferry, allow 20 to 25 minutes on foot from the campsite to the landing stage, along the seafront. ⚠️ Check the time of the last boat back.",
       adresses: [
-        { type: "Bar", nom: "Le Cancalais", txt: "A corner bar on the port Solidor, facing the sea. Really friendly, we go there every time." }
+        { type: "Bar", nom: "Le Cancalais", txt: "A corner bar on the port Solidor, facing the sea. Really friendly, we go there every time. Phone: +33 2 99 81 15 79." }
       ],
       nuits: [
         { type: "Campsite", nom: "Camping de la Cité d'Aleth", txt: "Second night in the same place: we never get tired of it." }

@@ -58,7 +58,7 @@ window.ROADBOOK_I18N.nl = {
       pepite: "Kijk vanuit Dinard naar Saint-Malo aan de overkant van het water: dat uitzicht heb je niet als je er bent. En de terugtocht per boot, met intra-muros recht voor je, is de overtocht alleen al waard.",
       route: "De camper blijft vandaag staan. Reken voor de boot op 20 tot 25 minuten lopen van de camping naar de aanlegsteiger, langs zee. ⚠️ Let goed op het uur van de laatste boot terug.",
       adresses: [
-        { type: "Bar", nom: "Le Cancalais", txt: "Een hoekcafé aan de haven Solidor, met uitzicht op zee. Heel gezellig, we gaan er elke keer naartoe." }
+        { type: "Bar", nom: "Le Cancalais", txt: "Een hoekcafé aan de haven Solidor, met uitzicht op zee. Heel gezellig, we gaan er elke keer naartoe. Telefoon: +33 2 99 81 15 79." }
       ],
       nuits: [
         { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "Tweede nacht op dezelfde plek: we krijgen er nooit genoeg van." }
