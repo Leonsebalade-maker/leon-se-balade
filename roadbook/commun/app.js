@@ -14,7 +14,7 @@
       voir: "À voir", pepite: "La pépite", route: "Côté route", adresses: "Nos bonnes adresses", nuits: "Où dormir ce soir",
       teste: "Testé par Léon", leon: "Le clin d'œil", go: "📍 Y aller", verif: "⚠️ Infos à vérifier avant d'y aller", night: "Nuit{N}: ",
       done: "✓ Étape faite (annuler)", todo: "J'ai fait cette étape{N}!", sommaire: "Sommaire",
-      photos: "{n} photos · fais glisser ➜", photosAria: "Photos de l'étape (fais glisser)",
+      photos: "{n} photos · fais glisser ➜", photosAria: "Photos de l'étape (fais glisser)", photoPrev: "Photo précédente", photoNext: "Photo suivante",
       avant: "Avant de partir", offTitle: "📶 Sans réseau{N}? Pas de souci.",
       off: "<p>Ce roadbook s'enregistre dans ton téléphone. Pour l'avoir sous la main comme une appli{N}:</p><p><strong>iPhone{N}:</strong> bouton Partager ⬆️ puis «{N}Sur l'écran d'accueil{N}».<br><strong>Android{N}:</strong> menu ⋮ puis «{N}Installer l'application{N}».</p><p class=\"hint\">Astuce{N}: ouvre chaque jour une fois avant de partir, pour garder aussi les cartes en mémoire.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook réservé à son acheteur.<br>Copie, partage ou revente interdits sans autorisation.<br>Toutes les photos sont des photos personnelles, prises par nous au fil de nos voyages.<br><span class=\"small\">Cartes © contributeurs OpenStreetMap. Infos pratiques à vérifier avant le départ.</span>",
@@ -31,7 +31,7 @@
       voir: "Must-sees", pepite: "The hidden gem", route: "On the road", adresses: "Our favourite places", nuits: "Where to sleep tonight",
       teste: "Tested by Léon", leon: "With a wink", go: "📍 Take me there", verif: "⚠️ Check the details before you go", night: "Night: ",
       done: "✓ Stage done (undo)", todo: "I've done this stage!", sommaire: "Contents",
-      photos: "{n} photos · swipe ➜", photosAria: "Photos of the stage (swipe)",
+      photos: "{n} photos · swipe ➜", photosAria: "Photos of the stage (swipe)", photoPrev: "Previous photo", photoNext: "Next photo",
       avant: "Before you go", offTitle: "📶 No signal? No problem.",
       off: "<p>This roadbook saves itself on your phone. To keep it handy like an app:</p><p><strong>iPhone:</strong> Share button ⬆️ then “Add to Home Screen”.<br><strong>Android:</strong> menu ⋮ then “Install app”.</p><p class=\"hint\">Tip: open each day once before you leave, so the maps are saved too.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook for the buyer's personal use only.<br>No copying, sharing or reselling without permission.<br>All the photos are our own, taken on our travels.<br><span class=\"small\">Maps © OpenStreetMap contributors. Check practical details before you set off.</span>",
@@ -48,7 +48,7 @@
       voir: "Qué ver", pepite: "La joya escondida", route: "En carretera", adresses: "Nuestras direcciones", nuits: "Dónde dormir esta noche",
       teste: "Probado por Léon", leon: "El guiño", go: "📍 Cómo llegar", verif: "⚠️ Comprueba los datos antes de ir", night: "Noche: ",
       done: "✓ Etapa hecha (deshacer)", todo: "¡He hecho esta etapa!", sommaire: "Índice",
-      photos: "{n} fotos · desliza ➜", photosAria: "Fotos de la etapa (desliza)",
+      photos: "{n} fotos · desliza ➜", photosAria: "Fotos de la etapa (desliza)", photoPrev: "Foto anterior", photoNext: "Foto siguiente",
       avant: "Antes de salir", offTitle: "📶 ¿Sin cobertura? No pasa nada.",
       off: "<p>Este roadbook se guarda en tu móvil. Para tenerlo a mano como una app:</p><p><strong>iPhone:</strong> botón Compartir ⬆️ y luego «Añadir a pantalla de inicio».<br><strong>Android:</strong> menú ⋮ y luego «Instalar aplicación».</p><p class=\"hint\">Consejo: abre cada día una vez antes de salir, así los mapas también se guardan.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook reservado a su comprador.<br>Prohibido copiarlo, compartirlo o revenderlo sin autorización.<br>Todas las fotos son nuestras, tomadas a lo largo de nuestros viajes.<br><span class=\"small\">Mapas © colaboradores de OpenStreetMap. Comprueba la información práctica antes de salir.</span>",
@@ -65,7 +65,7 @@
       voir: "Sehenswert", pepite: "Der Geheimtipp", route: "Unterwegs", adresses: "Unsere Adressen", nuits: "Wo du heute Nacht schläfst",
       teste: "Von Léon getestet", leon: "Mit einem Augenzwinkern", go: "📍 Hinfahren", verif: "⚠️ Angaben vor der Fahrt prüfen", night: "Nacht: ",
       done: "✓ Etappe erledigt (rückgängig)", todo: "Diese Etappe habe ich gemacht!", sommaire: "Übersicht",
-      photos: "{n} Fotos · wischen ➜", photosAria: "Fotos der Etappe (wischen)",
+      photos: "{n} Fotos · wischen ➜", photosAria: "Fotos der Etappe (wischen)", photoPrev: "Vorheriges Foto", photoNext: "Nächstes Foto",
       avant: "Vor der Abfahrt", offTitle: "📶 Kein Netz? Kein Problem.",
       off: "<p>Dieses Roadbook speichert sich auf deinem Handy. So hast du es wie eine App griffbereit:</p><p><strong>iPhone:</strong> Teilen-Taste ⬆️, dann „Zum Home-Bildschirm“.<br><strong>Android:</strong> Menü ⋮, dann „App installieren“.</p><p class=\"hint\">Tipp: Öffne jeden Tag einmal vor der Abfahrt, damit auch die Karten gespeichert werden.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook nur für den Käufer bestimmt.<br>Kopieren, Weitergeben oder Weiterverkaufen ohne Erlaubnis verboten.<br>Alle Fotos sind unsere eigenen, auf unseren Reisen aufgenommen.<br><span class=\"small\">Karten © OpenStreetMap-Mitwirkende. Praktische Angaben vor der Abreise prüfen.</span>",
@@ -82,7 +82,7 @@
       voir: "Bezienswaardig", pepite: "De verborgen parel", route: "Onderweg", adresses: "Onze adresjes", nuits: "Waar je vannacht slaapt",
       teste: "Getest door Léon", leon: "Met een knipoog", go: "📍 Erheen", verif: "⚠️ Controleer de info voor je gaat", night: "Nacht: ",
       done: "✓ Etappe gedaan (ongedaan maken)", todo: "Deze etappe heb ik gedaan!", sommaire: "Overzicht",
-      photos: "{n} foto's · veeg ➜", photosAria: "Foto's van de etappe (veeg)",
+      photos: "{n} foto's · veeg ➜", photosAria: "Foto's van de etappe (veeg)", photoPrev: "Vorige foto", photoNext: "Volgende foto",
       avant: "Voor vertrek", offTitle: "📶 Geen bereik? Geen probleem.",
       off: "<p>Dit roadbook wordt op je telefoon bewaard. Zo heb je het bij de hand als een app:</p><p><strong>iPhone:</strong> knop Deel ⬆️ en dan ‘Zet op beginscherm’.<br><strong>Android:</strong> menu ⋮ en dan ‘App installeren’.</p><p class=\"hint\">Tip: open elke dag één keer voor vertrek, zodat ook de kaarten bewaard worden.</p>",
       foot: "© 2026 <a href=\"/\">Léon se balade</a> · Roadbook alleen voor de koper.<br>Kopiëren, delen of doorverkopen zonder toestemming verboden.<br>Alle foto's zijn van onszelf, genomen tijdens onze reizen.<br><span class=\"small\">Kaarten © OpenStreetMap-bijdragers. Controleer de praktische info voor vertrek.</span>",
@@ -143,7 +143,11 @@ function start(R, LG) {
   const credit = c => c ? `<span class="credit">${tr("photoBy")} <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.auteur)}</a>, <a href="${esc(c.licenceUrl)}" target="_blank" rel="noopener">${esc(c.licence)}</a>, via Wikimedia Commons</span>` : "";
   const fig = p => `<figure class="day-photo"><img src="${esc(p.src)}" alt="${esc(p.legende || j.ville)}" loading="lazy">${p.legende || p.credit ? `<figcaption>${esc(p.legende || "")}${credit(p.credit)}</figcaption>` : ""}</figure>`;
   if (ph.length === 1) return fig(ph[0]);
-  return `<div class="day-photos" aria-label="${tr("photosAria")}">${ph.map(fig).join("")}</div><p class="day-photos-hint">${tr("photos", { n: ph.length })}</p>`;
+  // Sur ordinateur, pas de glisser au doigt : deux flèches font défiler les photos.
+  const [nb, glisser] = tr("photos", { n: ph.length }).split(" · ");
+  return `<div class="day-photos-wrap"><div class="day-photos" aria-label="${tr("photosAria")}">${ph.map(fig).join("")}</div>
+    <button type="button" class="ph-nav ph-prev" aria-label="${esc(T.photoPrev)}" hidden>‹</button><button type="button" class="ph-nav ph-next" aria-label="${esc(T.photoNext)}">›</button></div>
+    <p class="day-photos-hint">${nb}<span class="ph-glisser"> · ${glisser}</span></p>`;
 }
 
 function todayIndex() {
@@ -268,6 +272,14 @@ function todayIndex() {
         <a href="#/jour/${next ? next.j : ""}" class="${next ? "" : "empty"}">${T.abbr}${next ? next.j : ""} ›</a>
       </nav>`;
 
+    document.querySelectorAll("#day .day-photos-wrap").forEach(w => {
+      const g = w.querySelector(".day-photos"), prev = w.querySelector(".ph-prev"), next = w.querySelector(".ph-next");
+      const pas = () => (g.querySelector(".day-photo") || g).offsetWidth + 10;
+      const maj = () => { prev.hidden = g.scrollLeft < 5; next.hidden = g.scrollLeft + g.clientWidth > g.scrollWidth - 5; };
+      prev.onclick = () => g.scrollBy({ left: -pas(), behavior: "smooth" });
+      next.onclick = () => g.scrollBy({ left: pas(), behavior: "smooth" });
+      g.addEventListener("scroll", maj, { passive: true }); maj();
+    });
     if ($("doneBtn")) $("doneBtn").onclick = () => { store.done[n] = !store.done[n]; save(); renderDay(n); };
 
     if (dayMap) dayMap.remove();

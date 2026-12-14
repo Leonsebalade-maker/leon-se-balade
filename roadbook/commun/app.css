@@ -114,6 +114,12 @@ a{color:inherit}
 .day-photos{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1rem;margin-top:1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .day-photos::-webkit-scrollbar{display:none}
 .day-photos .day-photo{flex:0 0 86%;margin:0;scroll-snap-align:center}
+.day-photos-wrap{position:relative}
+.ph-nav{display:none;position:absolute;top:calc(50% - 2.6rem);width:2.6rem;height:2.6rem;border:0;border-radius:50%;background:rgba(247,243,233,.92);color:var(--olive-d);font:700 1.7rem/1 var(--font);cursor:pointer;box-shadow:0 3px 12px rgba(0,0,0,.25);place-items:center;padding:0 0 .2rem}
+.ph-prev{left:1.4rem}.ph-next{right:1.4rem}
+.ph-nav[hidden]{display:none!important}
+.ph-nav:hover{background:#fff}
+@media (hover:hover) and (pointer:fine){.ph-nav{display:grid}.ph-glisser{display:none}}
 .day-photos-hint{margin:.3rem 1rem 0;font-size:.75rem;color:var(--olive-l);text-align:right}
 .day-photo figcaption{margin-top:.35rem;font-size:.8rem;color:var(--olive-l);font-style:italic;text-align:center}
 .day-photo figcaption .credit{display:block;font-size:.68rem;font-style:normal;opacity:.85}
