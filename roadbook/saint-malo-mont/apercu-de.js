@@ -69,7 +69,7 @@ window.ROADBOOK_I18N["de"] = {
     {
      "type": "Campingplatz",
      "nom": "Camping de la Cité d'Aleth",
-     "txt": "Ganz oben auf der Halbinsel Aleth, etwas oberhalb des Tour Solidor, rundherum das Meer. Nach intra-muros geht es zu Fuß über den Hafen Bas-Sablons. Unser absoluter Lieblingsplatz. Im Sommer früh reservieren, telefonisch unter +33 2 90 63 02 13 oder per E-Mail: campingsaintmalo@gmail.com."
+     "txt": "Ganz oben auf der Halbinsel Aleth, etwas oberhalb des Tour Solidor, rundherum das Meer. Nach intra-muros sind es zu Fuß etwa zwanzig Minuten, über den Hafen Bas-Sablons. Unser absoluter Lieblingsplatz. Im Sommer früh reservieren, telefonisch unter +33 2 90 63 02 13 oder per E-Mail: campingsaintmalo@gmail.com."
     },
     {
      "type": "Stellplatz",

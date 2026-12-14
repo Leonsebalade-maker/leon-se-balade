@@ -31,7 +31,7 @@ window.ROADBOOK_I18N.es = {
         { type: "Bar", nom: "Le Shamrock", txt: "Nuestro barecito preferido de Saint-Malo, para terminar el día en intra-muros antes de volver a pie al camping." }
       ],
       nuits: [
-        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "En lo más alto de la península de Aleth, un poco por encima de la torre Solidor, con el mar alrededor. Se llega a intra-muros a pie pasando por el puerto de los Bas-Sablons. Nuestro flechazo absoluto. Reserva pronto en verano, por teléfono al +33 2 90 63 02 13 o por correo: campingsaintmalo@gmail.com." },
+        { type: "Camping", nom: "Camping de la Cité d'Aleth", txt: "En lo más alto de la península de Aleth, un poco por encima de la torre Solidor, con el mar alrededor. Se llega a intra-muros a pie en unos veinte minutos, pasando por el puerto de los Bas-Sablons. Nuestro flechazo absoluto. Reserva pronto en verano, por teléfono al +33 2 90 63 02 13 o por correo: campingsaintmalo@gmail.com." },
         { type: "Área", nom: "Área del hipódromo y aparcamiento Paul Féval", txt: "El plan B práctico, en la zona de Marville. El área del hipódromo sirve solo para el agua y el vaciado: no se puede estacionar y a menudo la encontramos poco limpia. Para dormir, ve al gran aparcamiento Paul Féval, justo enfrente. Acoge autocaravanas día y noche: unas 100 plazas, 7,50 € las 24 h, aseos. Con el tique de aparcamiento, un autobús gratuito a 100 m lleva hasta 5 personas a intra-muros. Solo cierra durante la Route du Rhum, la regata transatlántica." }
       ],
       teste: "Nuestro sitio preferido, sin dudarlo: el camping de la Cité d'Aleth. Volvemos en cada salida de la Route du Rhum. Dejamos la autocaravana y Saint-Malo se recorre entero a pie. Es un poco mágico.",

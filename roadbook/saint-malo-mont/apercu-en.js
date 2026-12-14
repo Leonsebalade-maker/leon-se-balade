@@ -69,7 +69,7 @@ window.ROADBOOK_I18N["en"] = {
     {
      "type": "Campsite",
      "nom": "Camping de la Cité d'Aleth",
-     "txt": "Right at the top of the Aleth peninsula, just above the tour Solidor, with the sea all around. You walk to intra-muros via the port des Bas-Sablons. Our absolute favourite. Book early in summer, by phone on +33 2 90 63 02 13 or by email: campingsaintmalo@gmail.com."
+     "txt": "Right at the top of the Aleth peninsula, just above the tour Solidor, with the sea all around. Intra-muros is about a 20-minute walk away, via the port des Bas-Sablons. Our absolute favourite. Book early in summer, by phone on +33 2 90 63 02 13 or by email: campingsaintmalo@gmail.com."
     },
     {
      "type": "Aire",

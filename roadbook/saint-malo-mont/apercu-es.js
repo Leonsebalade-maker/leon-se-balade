@@ -69,7 +69,7 @@ window.ROADBOOK_I18N["es"] = {
     {
      "type": "Camping",
      "nom": "Camping de la Cité d'Aleth",
-     "txt": "En lo más alto de la península de Aleth, un poco por encima de la torre Solidor, con el mar alrededor. Se llega a intra-muros a pie pasando por el puerto de los Bas-Sablons. Nuestro flechazo absoluto. Reserva pronto en verano, por teléfono al +33 2 90 63 02 13 o por correo: campingsaintmalo@gmail.com."
+     "txt": "En lo más alto de la península de Aleth, un poco por encima de la torre Solidor, con el mar alrededor. Se llega a intra-muros a pie en unos veinte minutos, pasando por el puerto de los Bas-Sablons. Nuestro flechazo absoluto. Reserva pronto en verano, por teléfono al +33 2 90 63 02 13 o por correo: campingsaintmalo@gmail.com."
     },
     {
      "type": "Área",

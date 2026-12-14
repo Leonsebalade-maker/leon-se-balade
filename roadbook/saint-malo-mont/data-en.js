@@ -31,7 +31,7 @@ window.ROADBOOK_I18N.en = {
         { type: "Bar", nom: "Le Shamrock", txt: "Our favourite little bar in Saint-Malo, to end the day inside intra-muros before walking back to the campsite." }
       ],
       nuits: [
-        { type: "Campsite", nom: "Camping de la Cité d'Aleth", txt: "Right at the top of the Aleth peninsula, just above the tour Solidor, with the sea all around. You walk to intra-muros via the port des Bas-Sablons. Our absolute favourite. Book early in summer, by phone on +33 2 90 63 02 13 or by email: campingsaintmalo@gmail.com." },
+        { type: "Campsite", nom: "Camping de la Cité d'Aleth", txt: "Right at the top of the Aleth peninsula, just above the tour Solidor, with the sea all around. Intra-muros is about a 20-minute walk away, via the port des Bas-Sablons. Our absolute favourite. Book early in summer, by phone on +33 2 90 63 02 13 or by email: campingsaintmalo@gmail.com." },
         { type: "Aire", nom: "Hippodrome aire and Paul Féval car park", txt: "The handy plan B, in the Marville area. The hippodrome aire is only for water and emptying: you can't stay there and we often found it not very clean. To sleep, head for the big Paul Féval car park, just opposite. It takes motorhomes day and night: about 100 spaces, €7.50 for 24 h, toilets. With your parking ticket, a free bus 100 m away takes up to 5 people into intra-muros. It only closes during the Route du Rhum sailing race." }
       ],
       teste: "Our favourite spot, no question: the Cité d'Aleth campsite. We come back every time the Route du Rhum sets off. We leave the motorhome and Saint-Malo is done entirely on foot. It's a bit magical.",

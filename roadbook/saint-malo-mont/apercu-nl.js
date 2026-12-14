@@ -69,7 +69,7 @@ window.ROADBOOK_I18N["nl"] = {
     {
      "type": "Camping",
      "nom": "Camping de la Cité d'Aleth",
-     "txt": "Helemaal boven op het schiereiland Aleth, iets boven de Tour Solidor, met overal zee om je heen. Je loopt naar intra-muros via de haven van Bas-Sablons. Onze absolute favoriet. Reserveer in de zomer op tijd, telefonisch via +33 2 90 63 02 13 of per e-mail: campingsaintmalo@gmail.com."
+     "txt": "Helemaal boven op het schiereiland Aleth, iets boven de Tour Solidor, met overal zee om je heen. Je loopt in een twintigtal minuten naar intra-muros, via de haven van Bas-Sablons. Onze absolute favoriet. Reserveer in de zomer op tijd, telefonisch via +33 2 90 63 02 13 of per e-mail: campingsaintmalo@gmail.com."
     },
     {
      "type": "Camperplaats",

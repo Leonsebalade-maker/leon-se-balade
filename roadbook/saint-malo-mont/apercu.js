@@ -138,7 +138,7 @@ window.ROADBOOK = {
     {
      "type": "Camping",
      "nom": "Camping de la Cité d'Aleth",
-     "txt": "Tout en haut de la presqu'île d'Aleth, un peu au-dessus de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied en passant par le port des Bas-Sablons. Notre coup de cœur absolu. Réserve tôt en été, par téléphone au 02 90 63 02 13 ou par mail : campingsaintmalo@gmail.com.",
+     "txt": "Tout en haut de la presqu'île d'Aleth, un peu au-dessus de la tour Solidor, avec la mer tout autour. On rejoint intra-muros à pied en une vingtaine de minutes, en passant par le port des Bas-Sablons. Notre coup de cœur absolu. Réserve tôt en été, par téléphone au 02 90 63 02 13 ou par mail : campingsaintmalo@gmail.com.",
      "pos": [
       48.6361,
       -2.0283
