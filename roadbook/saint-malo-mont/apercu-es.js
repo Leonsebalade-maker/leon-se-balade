@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["es"] = {
    "voir": [
     {
      "nom": "La vuelta a las murallas",
-     "txt": "Casi 2 km de camino de ronda alrededor de la ciudad, con el mar a un lado y los tejados de granito al otro. Gratis y la forma más bonita de descubrir Saint-Malo. Durante más de 600 años, la ciudad estuvo vigilada de noche por 24 dogos, los «perros de la guardia». A las 22 h, la campana Noguette tocaba el toque de queda y se soltaba a los perros por las calles y la playa, para proteger la ciudad y las mercancías de los barcos de los ladrones. ¡Más valía no entretenerse fuera! Los perros desaparecieron en 1770 y en 1804 Noguette pasó al campanario de la catedral, donde la ciudad mantuvo la tradición de sus diez campanadas de la noche."
+     "txt": "Casi 2 km de camino de ronda alrededor de la ciudad, con el mar a un lado y los tejados de granito al otro. Gratis y la forma más bonita de descubrir Saint-Malo. Durante más de 600 años, la ciudad estuvo vigilada de noche por 24 dogos, los «perros de la guardia». A las 22 h, la campana Noguette tocaba el toque de queda y se cerraban las puertas de la ciudad y se soltaba a los perros al pie de las murallas, en la playa, para proteger la ciudad y las mercancías de los barcos de los ladrones. ¡Más valía volver a tiempo! Los perros desaparecieron en 1770 y en 1804 Noguette pasó al campanario de la catedral, donde la ciudad mantuvo la tradición de sus diez campanadas de la noche."
     },
     {
      "nom": "El Grand Bé",
