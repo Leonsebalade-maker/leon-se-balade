@@ -85,7 +85,7 @@ window.ROADBOOK_I18N.es = {
       pepite: "Rothéneuf es la etapa en la que aparcas la autocaravana sin darle vueltas: te paras, paseas y duermes allí sin problema.",
       route: "El paseo marítimo del Sillon se satura enseguida en verano: mejor recórrelo a pie. Para llegar a Rothéneuf, toma la carretera de la costa con calma: es bonita, pero no es para ir con prisas.",
       adresses: [
-        { type: "Restaurante", nom: "Le Bénétin", txt: "Justo a la entrada de las rocas esculpidas. Estaba cerrado cuando pasamos, así que todavía no lo hemos probado. Pero las opiniones de los clientes son unánimes: unas vistas al mar magníficas, sobre todo al atardecer, y una cocina refinada, con pescados perfectamente cocinados. Un sitio más bien elegante, mejor reservar." }
+        { type: "Restaurante", nom: "Le Bénétin", txt: "Justo a la entrada de las rocas esculpidas. Estaba cerrado cuando pasamos, así que todavía no lo hemos probado. Pero las opiniones de los clientes son unánimes: unas vistas al mar magníficas, sobre todo al atardecer, y una cocina refinada, con pescados perfectamente cocinados. Un sitio más bien elegante, mejor reservar. Reservas: +33 2 99 56 97 64." }
       ],
       nuits: [
         { type: "Área", nom: "Área des Îlots, en Rothéneuf", txt: "Un antiguo camping municipal convertido en área: muy agradable, fácil para dormir, con el mar y la playa a menos de 200 metros y las rocas esculpidas al lado. Abierta todo el año, con una tarifa todo incluido: parcela, electricidad, agua, vaciado y wifi (unos 15 € la noche según OpenStreetMap, por comprobar). Las tiendas están a 300 m y la línea de autobús 3 va a intra-muros cada 30 minutos aproximadamente." }

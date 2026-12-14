@@ -85,7 +85,7 @@ window.ROADBOOK_I18N.de = {
       pepite: "Rothéneuf ist die Etappe, auf der man das Wohnmobil abstellt, ohne lange zu überlegen: anhalten, spazieren gehen und ganz entspannt dort übernachten.",
       route: "Die Uferstraße am Sillon ist im Sommer schnell verstopft: Lauf lieber zu Fuß daran entlang. Nach Rothéneuf nimm in aller Ruhe die Küstenstraße: Sie ist hübsch, aber nichts für Eilige.",
       adresses: [
-        { type: "Restaurant", nom: "Le Bénétin", txt: "Direkt am Eingang zu den gemeißelten Felsen. Bei unserem Besuch war es geschlossen, deshalb haben wir es noch nicht getestet. Aber die Gästebewertungen sind sich einig: ein herrlicher Meerblick, vor allem bei Sonnenuntergang, und eine raffinierte Küche mit perfekt zubereitetem Fisch. Eher gehoben, besser reservieren." }
+        { type: "Restaurant", nom: "Le Bénétin", txt: "Direkt am Eingang zu den gemeißelten Felsen. Bei unserem Besuch war es geschlossen, deshalb haben wir es noch nicht getestet. Aber die Gästebewertungen sind sich einig: ein herrlicher Meerblick, vor allem bei Sonnenuntergang, und eine raffinierte Küche mit perfekt zubereitetem Fisch. Eher gehoben, besser reservieren. Reservierung: +33 2 99 56 97 64." }
       ],
       nuits: [
         { type: "Stellplatz", nom: "Stellplatz des Îlots, in Rothéneuf", txt: "Ein ehemaliger städtischer Campingplatz, umgebaut zum Stellplatz: richtig schön, unkompliziert zum Übernachten, mit Meer und Strand weniger als 200 Meter entfernt und den Felsskulpturen gleich nebenan. Ganzjährig geöffnet, mit Pauschalpreis: Stellplatz, Strom, Wasser, Entsorgung und WLAN (laut OpenStreetMap um die 15 € pro Nacht, bitte prüfen). Geschäfte gibt es 300 m entfernt, und die Buslinie 3 fährt etwa alle 30 Minuten nach intra-muros." }

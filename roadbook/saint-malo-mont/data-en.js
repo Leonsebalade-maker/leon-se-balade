@@ -85,7 +85,7 @@ window.ROADBOOK_I18N.en = {
       pepite: "Rothéneuf is the stage where you park the motorhome without a second thought: you stop, you wander around and it's an easy place to spend the night.",
       route: "The Sillon seafront fills up fast in summer: walk along it instead. To get to Rothéneuf, take the coast road at a gentle pace; it's pretty but not one to rush.",
       adresses: [
-        { type: "Restaurant", nom: "Le Bénétin", txt: "Right at the entrance to the carved rocks. It was closed when we came by, so we haven't tried it yet. But the reviews are unanimous: a magnificent sea view, especially at sunset, and refined cooking, with perfectly prepared fish. A rather upmarket place, best booked ahead." }
+        { type: "Restaurant", nom: "Le Bénétin", txt: "Right at the entrance to the carved rocks. It was closed when we came by, so we haven't tried it yet. But the reviews are unanimous: a magnificent sea view, especially at sunset, and refined cooking, with perfectly prepared fish. A rather upmarket place, best booked ahead. Bookings: +33 2 99 56 97 64." }
       ],
       nuits: [
         { type: "Aire", nom: "Aire des Îlots, Rothéneuf", txt: "A former municipal campsite turned into an aire: really lovely, an easy place to sleep, with the sea and the beach less than 200 metres away and the carved rocks close by. Open all year, with an all-in price: pitch, electricity, water, emptying and wifi (around €15 a night according to OpenStreetMap, to be checked). Shops are 300 m away and bus line 3 goes to intra-muros about every 30 minutes." }
