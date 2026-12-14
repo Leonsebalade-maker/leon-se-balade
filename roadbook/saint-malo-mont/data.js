@@ -40,7 +40,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de l'hippodrome et parking Paul Féval", txt: "Le plan B pratique, côté Marville. L'aire de l'hippodrome sert seulement pour l'eau et la vidange : on n'y stationne pas et on la trouve souvent peu propre. Pour dormir, direction le grand parking Paul Féval, juste en face. Il accueille les camping-cars jour et nuit : environ 100 places, 7,50 € les 24 h, toilettes. Avec le ticket de parking, un bus gratuit à 100 m emmène jusqu'à 5 personnes dans intra-muros. Il ne ferme que pendant la Route du Rhum.", pos: [48.6437, -1.9931], verif: true }
       ],
       teste: "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
-      leon: "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
+      leon: "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Normal : on est à l'entrée de la baie du Mont-Saint-Michel, là où la mer monte et descend le plus en Europe, avec jusqu'à 12 mètres d'écart lors des grandes marées. Ces jours-là, le spectacle est grandiose : sur la digue du Sillon, les vagues passent parfois par-dessus les immeubles. À admirer de loin ! Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
     },
     {
       j: 2, ville: "Cité d'Aleth & Dinard", theme: "La presqu'île, puis Dinard en bateau", km: 0,

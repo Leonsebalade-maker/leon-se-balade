@@ -35,7 +35,7 @@ window.ROADBOOK_I18N.en = {
         { type: "Aire", nom: "Hippodrome aire and Paul Féval car park", txt: "The handy plan B, in the Marville area. The hippodrome aire is only for water and emptying: you can't stay there and we often found it not very clean. To sleep, head for the big Paul Féval car park, just opposite. It takes motorhomes day and night: about 100 spaces, €7.50 for 24 h, toilets. With your parking ticket, a free bus 100 m away takes up to 5 people into intra-muros. It only closes during the Route du Rhum sailing race." }
       ],
       teste: "Our favourite spot, no question: the Cité d'Aleth campsite. We come back every time the Route du Rhum sets off. We leave the motorhome and Saint-Malo is done entirely on foot. It's a bit magical.",
-      leon: "In Saint-Malo, the tide decides everything, even when you go for a walk. Here, nobody looks at their watch, they look at the tide tables."
+      leon: "In Saint-Malo, the tide decides everything, even when you go for a walk. No wonder: you're at the mouth of the bay of Mont-Saint-Michel, where the sea rises and falls more than anywhere else in Europe, with up to 12 metres between high and low tide during the big spring tides. On those days, it's a grand show: on the Sillon seawall, the waves sometimes crash right over the buildings. Best admired from a distance! Here, nobody looks at their watch, they look at the tide tables."
     },
     {
       ville: "Cité d'Aleth & Dinard", theme: "The peninsula, then Dinard by boat",

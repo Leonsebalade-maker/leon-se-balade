@@ -35,7 +35,7 @@ window.ROADBOOK_I18N.de = {
         { type: "Stellplatz", nom: "Stellplatz am Hippodrom und Parkplatz Paul Féval", txt: "Der praktische Plan B, im Viertel Marville. Der Stellplatz am Hippodrom dient nur zum Wasserfassen und Entsorgen: Parken ist dort nicht erlaubt, und wir fanden ihn oft wenig sauber. Zum Schlafen geht es auf den großen Parkplatz Paul Féval direkt gegenüber. Er nimmt Wohnmobile Tag und Nacht auf: etwa 100 Plätze, 7,50 € für 24 Std., Toiletten. Mit dem Parkticket bringt ein kostenloser Bus 100 m weiter bis zu 5 Personen nach intra-muros. Geschlossen ist er nur während der Route du Rhum, der Transatlantik-Regatta." }
       ],
       teste: "Unser Lieblingsplatz, ganz klar: der Campingplatz der Cité d'Aleth. Wir kommen bei jedem Start der Route du Rhum wieder. Das Wohnmobil bleibt stehen und Saint-Malo wird komplett zu Fuß erkundet. Das ist ein bisschen magisch.",
-      leon: "In Saint-Malo bestimmen die Gezeiten alles, sogar die Uhrzeit deines Spaziergangs. Hier schaut man nicht auf die Uhr, sondern in den Gezeitenkalender."
+      leon: "In Saint-Malo bestimmen die Gezeiten alles, sogar die Uhrzeit deines Spaziergangs. Kein Wunder: Du bist am Eingang der Bucht des Mont-Saint-Michel, wo das Meer stärker steigt und fällt als irgendwo sonst in Europa, mit bis zu 12 Metern Unterschied bei Springflut. An solchen Tagen ist das Schauspiel gewaltig: Am Deich des Sillon schlagen die Wellen manchmal über die Häuser hinweg. Nur aus sicherer Entfernung bewundern! Hier schaut man nicht auf die Uhr, sondern in den Gezeitenkalender."
     },
     {
       ville: "Cité d'Aleth & Dinard", theme: "Die Halbinsel, dann mit dem Boot nach Dinard",

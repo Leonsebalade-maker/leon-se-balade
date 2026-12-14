@@ -157,7 +157,7 @@ window.ROADBOOK = {
     }
    ],
    "teste": "Notre spot préféré, sans hésiter : le camping de la Cité d'Aleth. On y revient à chaque départ de la Route du Rhum. On laisse le camping-car et Saint-Malo se fait entièrement à pied. C'est un peu magique.",
-   "leon": "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
+   "leon": "À Saint-Malo, la marée décide de tout, même de l'heure de ta balade. Normal : on est à l'entrée de la baie du Mont-Saint-Michel, là où la mer monte et descend le plus en Europe, avec jusqu'à 12 mètres d'écart lors des grandes marées. Ces jours-là, le spectacle est grandiose : sur la digue du Sillon, les vagues passent parfois par-dessus les immeubles. À admirer de loin ! Ici, on ne regarde pas sa montre, on regarde l'annuaire des marées."
   },
   {
    "j": 2,

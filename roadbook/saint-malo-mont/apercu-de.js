@@ -78,7 +78,7 @@ window.ROADBOOK_I18N["de"] = {
     }
    ],
    "teste": "Unser Lieblingsplatz, ganz klar: der Campingplatz der Cité d'Aleth. Wir kommen bei jedem Start der Route du Rhum wieder. Das Wohnmobil bleibt stehen und Saint-Malo wird komplett zu Fuß erkundet. Das ist ein bisschen magisch.",
-   "leon": "In Saint-Malo bestimmen die Gezeiten alles, sogar die Uhrzeit deines Spaziergangs. Hier schaut man nicht auf die Uhr, sondern in den Gezeitenkalender."
+   "leon": "In Saint-Malo bestimmen die Gezeiten alles, sogar die Uhrzeit deines Spaziergangs. Kein Wunder: Du bist am Eingang der Bucht des Mont-Saint-Michel, wo das Meer stärker steigt und fällt als irgendwo sonst in Europa, mit bis zu 12 Metern Unterschied bei Springflut. An solchen Tagen ist das Schauspiel gewaltig: Am Deich des Sillon schlagen die Wellen manchmal über die Häuser hinweg. Nur aus sicherer Entfernung bewundern! Hier schaut man nicht auf die Uhr, sondern in den Gezeitenkalender."
   },
   {
    "ville": "Cité d'Aleth & Dinard",

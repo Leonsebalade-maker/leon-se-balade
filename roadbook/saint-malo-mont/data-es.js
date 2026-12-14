@@ -35,7 +35,7 @@ window.ROADBOOK_I18N.es = {
         { type: "Área", nom: "Área del hipódromo y aparcamiento Paul Féval", txt: "El plan B práctico, en la zona de Marville. El área del hipódromo sirve solo para el agua y el vaciado: no se puede estacionar y a menudo la encontramos poco limpia. Para dormir, ve al gran aparcamiento Paul Féval, justo enfrente. Acoge autocaravanas día y noche: unas 100 plazas, 7,50 € las 24 h, aseos. Con el tique de aparcamiento, un autobús gratuito a 100 m lleva hasta 5 personas a intra-muros. Solo cierra durante la Route du Rhum, la regata transatlántica." }
       ],
       teste: "Nuestro sitio preferido, sin dudarlo: el camping de la Cité d'Aleth. Volvemos en cada salida de la Route du Rhum. Dejamos la autocaravana y Saint-Malo se recorre entero a pie. Es un poco mágico.",
-      leon: "En Saint-Malo, la marea lo decide todo, hasta la hora de tu paseo. Aquí nadie mira el reloj: se mira la tabla de mareas."
+      leon: "En Saint-Malo, la marea lo decide todo, hasta la hora de tu paseo. Normal: estás a la entrada de la bahía del Mont-Saint-Michel, donde el mar sube y baja más que en ningún otro lugar de Europa, con hasta 12 metros de diferencia en las grandes mareas. Esos días, el espectáculo es grandioso: en el dique del Sillon, las olas a veces pasan por encima de los edificios. ¡Para admirarlo de lejos! Aquí no se mira el reloj, se mira el calendario de mareas."
     },
     {
       ville: "Cité d'Aleth y Dinard", theme: "La península y después Dinard en barco",

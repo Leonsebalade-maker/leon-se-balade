@@ -35,7 +35,7 @@ window.ROADBOOK_I18N.nl = {
         { type: "Camperplaats", nom: "Camperplaats bij de renbaan en parkeerterrein Paul Féval", txt: "Het handige plan B, in de wijk Marville. De camperplaats bij de renbaan is alleen om water te tanken en te lozen: je mag er niet staan en we vonden hem vaak niet erg schoon. Om te slapen ga je naar het grote parkeerterrein Paul Féval, er recht tegenover. Campers zijn er dag en nacht welkom: ongeveer 100 plaatsen, € 7,50 per 24 uur, toiletten. Met je parkeerkaartje brengt een gratis bus op 100 m tot 5 personen naar intra-muros. Hij sluit alleen tijdens de Route du Rhum, de trans-Atlantische zeilrace." }
       ],
       teste: "Onze favoriete plek, zonder twijfel: de camping van de Cité d'Aleth. We komen er bij elke start van de Route du Rhum terug. De camper blijft staan en Saint-Malo doen we helemaal te voet. Het is een beetje magisch.",
-      leon: "In Saint-Malo bepaalt het getij alles, zelfs het uur van je wandeling. Hier kijkt niemand op zijn horloge, maar in de getijdentabel."
+      leon: "In Saint-Malo bepaalt het getij alles, zelfs het uur van je wandeling. Logisch: je staat aan de ingang van de baai van de Mont-Saint-Michel, waar de zee meer stijgt en daalt dan waar ook in Europa, met tot 12 meter verschil bij springtij. Op zulke dagen is het een grandioos schouwspel: op de dijk van de Sillon slaan de golven soms over de gebouwen heen. Bewonder het van een afstand! Hier kijkt niemand op zijn horloge, maar in de getijdentabel."
     },
     {
       ville: "Cité d'Aleth & Dinard", theme: "Het schiereiland, daarna met de boot naar Dinard",

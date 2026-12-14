@@ -78,7 +78,7 @@ window.ROADBOOK_I18N["en"] = {
     }
    ],
    "teste": "Our favourite spot, no question: the Cité d'Aleth campsite. We come back every time the Route du Rhum sets off. We leave the motorhome and Saint-Malo is done entirely on foot. It's a bit magical.",
-   "leon": "In Saint-Malo, the tide decides everything, even when you go for a walk. Here, nobody looks at their watch, they look at the tide tables."
+   "leon": "In Saint-Malo, the tide decides everything, even when you go for a walk. No wonder: you're at the mouth of the bay of Mont-Saint-Michel, where the sea rises and falls more than anywhere else in Europe, with up to 12 metres between high and low tide during the big spring tides. On those days, it's a grand show: on the Sillon seawall, the waves sometimes crash right over the buildings. Best admired from a distance! Here, nobody looks at their watch, they look at the tide tables."
   },
   {
    "ville": "Cité d'Aleth & Dinard",

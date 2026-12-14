@@ -78,7 +78,7 @@ window.ROADBOOK_I18N["es"] = {
     }
    ],
    "teste": "Nuestro sitio preferido, sin dudarlo: el camping de la Cité d'Aleth. Volvemos en cada salida de la Route du Rhum. Dejamos la autocaravana y Saint-Malo se recorre entero a pie. Es un poco mágico.",
-   "leon": "En Saint-Malo, la marea lo decide todo, hasta la hora de tu paseo. Aquí nadie mira el reloj: se mira la tabla de mareas."
+   "leon": "En Saint-Malo, la marea lo decide todo, hasta la hora de tu paseo. Normal: estás a la entrada de la bahía del Mont-Saint-Michel, donde el mar sube y baja más que en ningún otro lugar de Europa, con hasta 12 metros de diferencia en las grandes mareas. Esos días, el espectáculo es grandioso: en el dique del Sillon, las olas a veces pasan por encima de los edificios. ¡Para admirarlo de lejos! Aquí no se mira el reloj, se mira el calendario de mareas."
   },
   {
    "ville": "Cité d'Aleth y Dinard",

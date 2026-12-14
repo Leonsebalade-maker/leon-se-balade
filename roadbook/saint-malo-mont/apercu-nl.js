@@ -78,7 +78,7 @@ window.ROADBOOK_I18N["nl"] = {
     }
    ],
    "teste": "Onze favoriete plek, zonder twijfel: de camping van de Cité d'Aleth. We komen er bij elke start van de Route du Rhum terug. De camper blijft staan en Saint-Malo doen we helemaal te voet. Het is een beetje magisch.",
-   "leon": "In Saint-Malo bepaalt het getij alles, zelfs het uur van je wandeling. Hier kijkt niemand op zijn horloge, maar in de getijdentabel."
+   "leon": "In Saint-Malo bepaalt het getij alles, zelfs het uur van je wandeling. Logisch: je staat aan de ingang van de baai van de Mont-Saint-Michel, waar de zee meer stijgt en daalt dan waar ook in Europa, met tot 12 meter verschil bij springtij. Op zulke dagen is het een grandioos schouwspel: op de dijk van de Sillon slaan de golven soms over de gebouwen heen. Bewonder het van een afstand! Hier kijkt niemand op zijn horloge, maar in de getijdentabel."
   },
   {
    "ville": "Cité d'Aleth & Dinard",
