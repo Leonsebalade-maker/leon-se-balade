@@ -15,18 +15,21 @@ window.ROADBOOK = {
       trace: [[47.2436, -1.5601], [47.2160, -1.5497], [47.2066, -1.5641]],
       voir: [
         { nom: "Les Machines de l'île", txt: "Sur l'île de Nantes, à la place des anciens chantiers navals. Le Grand Éléphant, en bois et en acier, mesure 12 m de haut, pèse plus de 48 tonnes et emmène jusqu'à 52 passagers sur son dos. À côté, la Galerie des Machines et le Carrousel des Mondes Marins, un manège géant de 25 m de haut sur trois étages, peuplé de créatures marines. Réserve tes billets en ligne en saison : la balade à dos d'éléphant part vite.", pos: [47.2066, -1.5641] },
-        { nom: "Château des ducs de Bretagne", txt: "La cour et les remparts sont en accès libre : un tour de chemin de ronde suffit déjà à ton bonheur. Le musée d'histoire est payant.", pos: [47.2160, -1.5497] },
-        { nom: "Passage Pommeraye", txt: "Une galerie marchande du XIXᵉ siècle sur trois niveaux, tout en escaliers sculptés. 10 minutes, mais quel décor !", pos: [47.2128, -1.5594] },
-        { nom: "Trentemoult en Navibus", txt: "Le petit bateau-bus traverse la Loire avec un simple ticket de tram. De l'autre côté, un ancien village de pêcheurs aux maisons multicolores et des terrasses au bord de l'eau.", pos: [47.1955, -1.5767] }
+        { nom: "Château des ducs de Bretagne", txt: "La cour et les remparts sont en accès libre : un tour de chemin de ronde suffit déjà à ton bonheur. Le musée d'histoire est payant. C'était la résidence du duc François II, le père d'Anne de Bretagne, née à Nantes en 1477. En 1440, Gilles de Rais, souvent associé à la légende de Barbe-Bleue, y a été enfermé. En 1598, Henri IV s'y serait exclamé : « Ventre Saint-Gris, les ducs de Bretagne n'étaient pas de petits compagnons ! » C'est sans doute ici qu'il a signé l'édit de Nantes. Et le 25 mai 1800, la tour des Espagnols, qui servait de poudrière, a explosé.", pos: [47.2160, -1.5497] },
+        { nom: "Passage Pommeraye", txt: "Une galerie marchande construite de 1840 à 1843, sur trois niveaux, tout en escaliers sculptés. 10 minutes, mais quel décor ! Adolescent, le cinéaste Jacques Demy y fréquentait un ciné-club et y a échangé son Meccano contre sa première petite caméra. Il en a fait plus tard le décor de son film Lola (1961).", pos: [47.2128, -1.5594] },
+        { nom: "Trentemoult en Navibus", txt: "Le petit bateau-bus traverse la Loire avec un simple ticket de tram. De l'autre côté, l'ancien village de pêcheurs est devenu un quartier d'artistes aux maisons très colorées. Au XIXᵉ siècle, des capitaines au long cours, dont des cap-horniers, s'y sont fait construire de belles maisons, avec des jardins plantés de végétaux rapportés de leurs voyages.", pos: [47.1955, -1.5767] }
       ],
       pepite: "Le soir, file au bout de l'île de Nantes, sur le quai des Antilles : les anneaux de Buren s'illuminent au-dessus de la Loire. Coucher de soleil gratuit garanti.",
       route: "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
       nuits: [
-        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "On habite à côté, alors on dort chez nous, mais c'est le camping qu'on recommande : un bar-restaurant avec une super terrasse, la patinoire du Petit Port presque en face, le quartier des facs tout autour et le tram juste à côté pour rejoindre le centre-ville en peu de temps. Téléphone : 02 40 74 47 94 (d'après OpenStreetMap).", pos: [47.2436, -1.5601] },
-        { type: "Aire", nom: "Aires des communes voisines", txt: "Plusieurs communes de la périphérie (bords de l'Erdre, de la Sèvre) proposent des aires : à repérer selon ta saison.", verif: true },
-        { type: "Accueil", nom: "France Passion / vigneron", txt: "Si tu as le guide France Passion, un domaine du vignoble au sud de Nantes t'avance déjà sur l'étape de demain.", verif: true }
+        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "On habite à côté, alors on dort chez nous, mais c'est le camping qu'on recommande : un bar-restaurant avec une super terrasse, la patinoire du Petit Port presque en face, le quartier des facs tout autour et le tram juste à côté pour rejoindre le centre-ville en peu de temps. Téléphone : 02 40 74 47 94 (d'après OpenStreetMap).", pos: [47.2436, -1.5601] }
       ],
-      leon: "Le Grand Éléphant est incroyable, on adore ! Et le Carrousel des Mondes Marins est fou, tellement grand. C'est assez cher, mais fabuleux."
+      adresses: [
+        { type: "Restaurant", nom: "La Civelle", txt: "Au bord de la Loire, à Trentemoult : une adresse très chouette. Téléphone : 02 40 75 46 60 (d'après OpenStreetMap).", pos: [47.1949, -1.5830] },
+        { type: "Guinguette", nom: "La Cantine du Voyage", txt: "L'été, une grande cantine en plein air s'installe à côté du Hangar à Bananes, au bout de l'île de Nantes, tout près des anneaux de Buren. Ouverte seulement à la belle saison : horaires à vérifier.", pos: [47.2018, -1.5724] }
+      ],
+      teste: "Le Grand Éléphant est incroyable, on adore ! Et le Carrousel des Mondes Marins est fou, tellement grand. C'est assez cher, mais fabuleux.",
+      leon: "Un éléphant de 12 mètres qui se promène dans la rue… Pour une fois, ton camping-car ne sera pas le plus gros du quartier !"
     },
     {
       j: 2, ville: "Clisson", theme: "Un air d'Italie au pays du Muscadet", km: 35,
