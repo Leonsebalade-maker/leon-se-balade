@@ -84,6 +84,9 @@ window.ROADBOOK = {
       j: 4, ville: "Saint-Nazaire", theme: "Le serpent, le pont et les paquebots", km: 35,
       pos: [47.2783, -2.2018],
       trace: [[47.1330, -2.2440], [47.2336, -2.1683], [47.2850, -2.1700], [47.2783, -2.2018], [47.2836, -2.3920]],
+      photos: [
+        { src: "photos/80-saint-nazaire-base-sous-marine.jpg", legende: "La base sous-marine de Saint-Nazaire, vue de l'autre côté du bassin", credit: { auteur: "Seb35", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Base_sous-marine_de_Saint-Nazaire_vue_d%E2%80%99en_face.jpg" } }
+      ],
       voir: [
         { nom: "Le Serpent d'océan", txt: "À Saint-Brevin, un squelette de serpent géant de 130 m qui sort de la mer (œuvre de Huang Yong Ping). À marée basse, on peut marcher le long de ses vertèbres.", pos: [47.2336, -2.1683] },
         { nom: "Le pont de Saint-Nazaire", txt: "3,3 km au-dessus de l'estuaire, gratuit : la traversée la plus spectaculaire du voyage.", pos: [47.2850, -2.1700] },
@@ -149,6 +152,9 @@ window.ROADBOOK = {
       j: 7, ville: "Retour à Nantes", theme: "Par l'estuaire et ses œuvres d'art", km: 75,
       pos: [47.3080, -1.9650],
       trace: [[47.3980, -2.3080], [47.36, -2.10], [47.3080, -1.9650], [47.27, -1.75], [47.2436, -1.5601]],
+      photos: [
+        { src: "photos/81-lavau-sur-loire.jpg", legende: "Lavau-sur-Loire et ses prairies de marais", credit: { auteur: "Loïc LLH", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Lavau_sur_Loire_01.JPG" } }
+      ],
       voir: [
         { nom: "Lavau-sur-Loire", txt: "Un village posé au bord du marais de l'estuaire, avec son Observatoire : une passerelle en bois qui serpente vers la Loire.", pos: [47.3080, -1.9650] },
         { nom: "Le parcours Estuaire", txt: "Une trentaine d'œuvres d'art en plein air jalonnent la Loire entre Nantes et Saint-Nazaire. Tu en as déjà croisé deux (le serpent, les anneaux) : cherche les autres sur le chemin !" },
