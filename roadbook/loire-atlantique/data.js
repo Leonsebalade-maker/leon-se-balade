@@ -12,7 +12,7 @@ window.ROADBOOK = {
     {
       j: 1, ville: "Nantes", theme: "Éléphant, château et guinguettes", km: 0,
       pos: [47.2160, -1.5497],
-      trace: [[47.2433, -1.5565], [47.2160, -1.5497], [47.2066, -1.5641]],
+      trace: [[47.2436, -1.5601], [47.2160, -1.5497], [47.2066, -1.5641]],
       voir: [
         { nom: "Les Machines de l'île", txt: "Le Grand Éléphant, la Galerie et le Carrousel des Mondes Marins. Réserve tes billets en ligne en saison : la balade à dos d'éléphant part vite.", pos: [47.2066, -1.5641] },
         { nom: "Château des ducs de Bretagne", txt: "La cour et les remparts sont en accès libre : un tour de chemin de ronde suffit déjà à ton bonheur. Le musée d'histoire est payant.", pos: [47.2160, -1.5497] },
@@ -22,7 +22,7 @@ window.ROADBOOK = {
       pepite: "Le soir, file au bout de l'île de Nantes, sur le quai des Antilles : les anneaux de Buren s'illuminent au-dessus de la Loire. Coucher de soleil gratuit garanti.",
       route: "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
       nuits: [
-        { type: "Camping", nom: "Camping de Nantes (Petit Port)", txt: "Le plus malin pour visiter la ville : tram direct pour le centre en 15 minutes.", pos: [47.2433, -1.5565] },
+        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Le plus malin pour visiter la ville : tram direct pour le centre en 15 minutes.", pos: [47.2436, -1.5601] },
         { type: "Aire", nom: "Aires des communes voisines", txt: "Plusieurs communes de la périphérie (bords de l'Erdre, de la Sèvre) proposent des aires : à repérer selon ta saison.", verif: true },
         { type: "Accueil", nom: "France Passion / vigneron", txt: "Si tu as le guide France Passion, un domaine du vignoble au sud de Nantes t'avance déjà sur l'étape de demain.", verif: true }
       ],
@@ -31,7 +31,7 @@ window.ROADBOOK = {
     {
       j: 2, ville: "Clisson", theme: "Un air d'Italie au pays du Muscadet", km: 35,
       pos: [47.0868, -1.2817],
-      trace: [[47.2433, -1.5565], [47.17, -1.40], [47.0868, -1.2817]],
+      trace: [[47.2436, -1.5601], [47.17, -1.40], [47.0868, -1.2817]],
       voir: [
         { nom: "La cité de Clisson", txt: "Après les guerres de Vendée, la ville a été reconstruite à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
         { nom: "Le château de Clisson", txt: "Une forteresse médiévale en ruines spectaculaires, perchée sur la rivière.", pos: [47.0876, -1.2795] },
@@ -125,7 +125,7 @@ window.ROADBOOK = {
     {
       j: 7, ville: "Retour à Nantes", theme: "Par l'estuaire et ses œuvres d'art", km: 75,
       pos: [47.3080, -1.9650],
-      trace: [[47.3980, -2.3080], [47.36, -2.10], [47.3080, -1.9650], [47.27, -1.75], [47.2433, -1.5565]],
+      trace: [[47.3980, -2.3080], [47.36, -2.10], [47.3080, -1.9650], [47.27, -1.75], [47.2436, -1.5601]],
       voir: [
         { nom: "Lavau-sur-Loire", txt: "Un village posé au bord du marais de l'estuaire, avec son Observatoire : une passerelle en bois qui serpente vers la Loire.", pos: [47.3080, -1.9650] },
         { nom: "Le parcours Estuaire", txt: "Une trentaine d'œuvres d'art en plein air jalonnent la Loire entre Nantes et Saint-Nazaire. Tu en as déjà croisé deux (le serpent, les anneaux) : cherche les autres sur le chemin !" },
@@ -134,7 +134,7 @@ window.ROADBOOK = {
       pepite: "Fais une pause à Couëron pour sa grande tour à plomb, haute de 70 mètres : un vestige industriel unique, au bord du fleuve.",
       route: "Retour par la rive nord. Évite le périphérique nantais entre 7 h 30 et 9 h et entre 17 h et 19 h : les bouchons y sont sévères.",
       nuits: [
-        { type: "Camping", nom: "Camping de Nantes (Petit Port)", txt: "Pour une dernière soirée en ville avant le retour.", pos: [47.2433, -1.5565] }
+        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Pour une dernière soirée en ville avant le retour.", pos: [47.2436, -1.5601] }
       ],
       leon: "Fin de la boucle : 300 km, sept jours et des souvenirs plein la soute. La suite du voyage ? C'est toi qui l'écris."
     }
