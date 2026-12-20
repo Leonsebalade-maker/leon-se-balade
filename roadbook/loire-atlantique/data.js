@@ -13,6 +13,10 @@ window.ROADBOOK = {
       j: 1, ville: "Nantes", theme: "Éléphant, château et guinguettes", km: 0,
       pos: [47.2160, -1.5497],
       trace: [[47.2436, -1.5601], [47.2160, -1.5497], [47.2066, -1.5641]],
+      photos: [
+        { src: "photos/70-nantes-chateau-ducs.jpg", legende: "Le château des ducs de Bretagne et ses douves", credit: { auteur: "John Samuel", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_ducs_de_Bretagne_(Nantes)_11.jpg" } },
+        { src: "photos/71-trentemoult-maisons.jpg", legende: "Les maisons colorées de Trentemoult", credit: { auteur: "Eagertourist", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Trentemoult_(Rez%C3%A9).jpg" } }
+      ],
       voir: [
         { nom: "Les Machines de l'île", txt: "Sur l'île de Nantes, à la place des anciens chantiers navals. Le Grand Éléphant, en bois et en acier, mesure 12 m de haut, pèse plus de 48 tonnes et emmène jusqu'à 52 passagers sur son dos. À côté, la Galerie des Machines et le Carrousel des Mondes Marins, un manège géant de 25 m de haut sur trois étages, peuplé de créatures marines. Réserve tes billets en ligne en saison : la balade à dos d'éléphant part vite.", pos: [47.2066, -1.5641] },
         { nom: "Château des ducs de Bretagne", txt: "La cour et les remparts sont en accès libre : un tour de chemin de ronde suffit déjà à ton bonheur. Le musée d'histoire est payant. C'était la résidence du duc François II, le père d'Anne de Bretagne, née à Nantes en 1477. En 1440, Gilles de Rais, souvent associé à la légende de Barbe-Bleue, y a été enfermé. En 1598, Henri IV s'y serait exclamé : « Ventre Saint-Gris, les ducs de Bretagne n'étaient pas de petits compagnons ! » C'est sans doute ici qu'il a signé l'édit de Nantes. Et le 25 mai 1800, la tour des Espagnols, qui servait de poudrière, a explosé.", pos: [47.2160, -1.5497] },
@@ -35,6 +39,10 @@ window.ROADBOOK = {
       j: 2, ville: "Clisson", theme: "Un air d'Italie au pays du Muscadet", km: 35,
       pos: [47.0868, -1.2817],
       trace: [[47.2436, -1.5601], [47.17, -1.40], [47.0868, -1.2817]],
+      photos: [
+        { src: "photos/72-clisson-chateau-pont.jpg", legende: "Le château de Clisson et le pont de la Vallée, sur la Sèvre nantaise", credit: { auteur: "MOSSOT", licence: "CC BY 3.0", licenceUrl: "https://creativecommons.org/licenses/by/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Clisson_-_Ch%C3%A2teau_et_pont_de_la_Vall%C3%A9e.JPG" } },
+        { src: "photos/73-clisson-pont-vallee.jpg", legende: "Le pont de la Vallée, à Clisson", credit: { auteur: "Duch", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Pont_de_la_Vall%C3%A9e,_Clisson.jpg" } }
+      ],
       voir: [
         { nom: "La cité de Clisson", txt: "Après les guerres de Vendée, la ville a été reconstruite à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
         { nom: "Le château de Clisson", txt: "Une forteresse médiévale en ruines spectaculaires, perchée sur la rivière.", pos: [47.0876, -1.2795] },
@@ -54,6 +62,10 @@ window.ROADBOOK = {
       j: 3, ville: "Pornic", theme: "La Côte de Jade", km: 75,
       pos: [47.1155, -2.1030],
       trace: [[47.0868, -1.2817], [47.10, -1.65], [47.1155, -2.1030], [47.1330, -2.2440]],
+      photos: [
+        { src: "photos/74-pornic-port-chateau.jpg", legende: "Le vieux port de Pornic et son château", credit: { auteur: "Chin844", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Vue_Pornic.jpg" } },
+        { src: "photos/75-prefailles-pointe-saint-gildas.jpg", legende: "La pointe Saint-Gildas, à Préfailles", credit: { auteur: "Kev22", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Pr%C3%A9failles_-_Pointe_Saint-Gildas_01.jpg" } }
+      ],
       voir: [
         { nom: "Le vieux port de Pornic", txt: "Le château, les maisons de pêcheurs et le Curé nantais à goûter : un fromage à croûte lavée né à Pornic.", pos: [47.1155, -2.1030] },
         { nom: "Le sentier des douaniers", txt: "Le GR 8 longe les criques entre Pornic et Préfailles : quelques kilomètres de falaises et de petites plages cachées.", pos: [47.1210, -2.1450] },
@@ -91,6 +103,10 @@ window.ROADBOOK = {
       j: 5, ville: "Guérande", theme: "L'or blanc des marais salants", km: 30,
       pos: [47.3283, -2.4294],
       trace: [[47.2836, -2.3920], [47.3283, -2.4294], [47.3050, -2.4730], [47.2780, -2.4800], [47.2930, -2.5110]],
+      photos: [
+        { src: "photos/76-guerande-remparts.jpg", legende: "Les remparts de Guérande", credit: { auteur: "Adam Bishop", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_city_walls.JPG" } },
+        { src: "photos/77-guerande-marais-salants.jpg", legende: "Les marais salants de Guérande", credit: { auteur: "Romain Bréget", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_-_Marais_salant_-_Vue_g%C3%A9n%C3%A9rale.JPG" } }
+      ],
       voir: [
         { nom: "La cité médiévale de Guérande", txt: "1,4 km de remparts complets, quatre portes fortifiées et la collégiale Saint-Aubin. On en fait le tour à pied par les douves.", pos: [47.3283, -2.4294] },
         { nom: "Les marais salants", txt: "Visite avec un paludier ou à Terre de Sel : tu comprendras pourquoi la fleur de sel se récolte à la main, l'été, en fin de journée.", pos: [47.3050, -2.4730] },
@@ -110,6 +126,10 @@ window.ROADBOOK = {
       j: 6, ville: "La Brière", theme: "Chaumières et marais secret", km: 30,
       pos: [47.3700, -2.3280],
       trace: [[47.2930, -2.5110], [47.3283, -2.4294], [47.3700, -2.3280], [47.3980, -2.3080]],
+      photos: [
+        { src: "photos/78-kerhinet-chaumiere.jpg", legende: "Une chaumière du village de Kerhinet", credit: { auteur: "Sigoise", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Kerhinet_(Saint-Lyphard)_01.jpg" } },
+        { src: "photos/79-briere-marais.jpg", legende: "Le marais de Brière au début du printemps", credit: { auteur: "Marguerite.malicka", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Marais_de_la_Bri%C3%A8re_au_d%C3%A9but_de_printemps.jpg" } }
+      ],
       voir: [
         { nom: "Le village de Kerhinet", txt: "Un hameau de chaumières restauré, au cœur du Parc naturel régional de Brière. On s'y promène librement.", pos: [47.3700, -2.3280] },
         { nom: "Une balade en chaland", txt: "Le chaland, c'est la barque traditionnelle des Briérons. Un batelier vous emmène sur les canaux, au milieu des roseaux et des oiseaux. Le moment le plus doux du voyage.", pos: [47.3850, -2.3000] },
