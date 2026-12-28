@@ -189,6 +189,9 @@ window.ROADBOOK = {
       nuits: [
         { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Pour une dernière soirée en ville avant le retour.", pos: [47.2436, -1.5601] }
       ],
+      adresses: [
+        { type: "Bar-restaurant", nom: "Bistrot Le Paradis", txt: "À Port-Launay, côté Couëron, juste à la cale du bac qui traverse la Loire vers Le Pellerin. Un bar-restaurant vraiment très sympa, les pieds dans l'eau… parfois au sens propre : lors des très grosses crues, il est souvent submergé !", pos: [47.2059, -1.7522] }
+      ],
       teste: "La tour à plomb et la Maison dans la Loire, on les connaît par cœur : on habite tout près !",
       leon: "Fin de la boucle : 300 km, sept jours et des souvenirs plein la soute. La suite du voyage ? C'est toi qui l'écris."
     }
