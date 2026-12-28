@@ -178,11 +178,11 @@ window.ROADBOOK = {
         { src: "photos/81-lavau-sur-loire.jpg", legende: "Lavau-sur-Loire et ses prairies de marais", credit: { auteur: "Loïc LLH", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Lavau_sur_Loire_01.JPG" } }
       ],
       voir: [
-        { nom: "Lavau-sur-Loire", txt: "Un village posé au bord du marais de l'estuaire, avec son Observatoire : une passerelle en bois qui serpente vers la Loire.", pos: [47.3080, -1.9650] },
+        { nom: "Lavau-sur-Loire", txt: "Un village posé au bord du marais de l'estuaire, avec son Observatoire : une passerelle en bois qui serpente vers la Loire. C'est une œuvre de l'artiste japonais Tadashi Kawamata, construite en 2007 pour la biennale Estuaire.", pos: [47.3080, -1.9650] },
         { nom: "Le parcours Estuaire", txt: "Une trentaine d'œuvres d'art en plein air jalonnent la Loire entre Nantes et Saint-Nazaire. Tu en as déjà croisé deux (le serpent, les anneaux) : cherche les autres sur le chemin !" },
-        { nom: "Les bacs de Loire", txt: "Pour changer de rive, les bacs gratuits sont une jolie expérience. Vérifie avant si ton gabarit est accepté." }
+        { nom: "Les bacs de Loire", txt: "Pour changer de rive, les bacs sont une jolie expérience. Vérifie avant si ton gabarit est accepté. Il y en a deux, gratuits depuis 2005 : entre Couëron (Port-Launay) et Le Pellerin, et entre Basse-Indre et Indret. Depuis le XIXᵉ siècle, ils ont été à rames, à chaînes, puis « amphidromes » : ils ont deux avants et n'ont jamais besoin de faire demi-tour." }
       ],
-      pepite: "Fais une pause à Couëron pour sa grande tour à plomb, haute de 70 mètres : un vestige industriel unique, au bord du fleuve.",
+      pepite: "Fais une pause à Couëron pour sa grande tour à plomb, haute de 69 mètres et achevée en 1878 : un vestige industriel unique, au bord du fleuve, classé monument historique. Jusqu'en 1957, on y fabriquait des plombs de chasse : le plomb fondu tombait du sommet à travers une grille et, pendant sa chute, se transformait en gouttelettes parfaitement rondes qui finissaient dans un bac d'eau, au pied de la tour.",
       route: "Retour par la rive nord. Évite le périphérique nantais entre 7 h 30 et 9 h et entre 17 h et 19 h : les bouchons y sont sévères.",
       nuits: [
         { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Pour une dernière soirée en ville avant le retour.", pos: [47.2436, -1.5601] }
