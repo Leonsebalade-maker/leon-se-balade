@@ -86,7 +86,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Pornic", txt: "Pornic dispose d'emplacements pour camping-cars : vérifie les tarifs de la saison.", verif: true },
         { type: "Camping", nom: "Camping en bord de mer", txt: "Nombreux campings entre Pornic et La Plaine-sur-Mer : réserve en été.", verif: true }
       ],
-      teste: "Sur la Côte de Jade, on dort quasiment tout le temps à l'aire des Pinettes, à Préfailles. On y est franchement très bien , le long du sentier côtier et à deux pas de la plage.",
+      teste: "Sur la Côte de Jade, on dort quasiment tout le temps à l'aire des Pinettes, à Préfailles. On y est franchement très bien, le long du sentier côtier et à deux pas de la plage.",
       leon: "Une pêcherie, c'est une cabane avec un grand filet. Un camping-car, c'est une cabane avec quatre roues. Chacun son truc."
     },
     {
