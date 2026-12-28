@@ -88,6 +88,7 @@ window.ROADBOOK_I18N.de = {
     {
       ville: "Saint-Nazaire", theme: "Die Schlange, die Brücke und die Ozeanriesen",
       photos: [
+        { legende: "Auf der Brücke von Saint-Nazaire" },
         { legende: "Der U-Boot-Bunker von Saint-Nazaire, von der anderen Seite des Hafenbeckens aus gesehen" }
       ],
       voir: [
@@ -117,9 +118,13 @@ window.ROADBOOK_I18N.de = {
         { legende: "Ein Platz im Zentrum von Le Croisic" },
         { legende: "Das Rettungsbootshaus der SNSM in Le Croisic" },
         { legende: "Der Hafen von Le Croisic" },
-        { legende: "An einem Hafenbecken in Le Croisic" },
+        { legende: "Unser früheres Wohnmobil an einem Hafenbecken in Le Croisic" },
         { legende: "Felsen und Strand bei Ebbe in La Turballe" },
         { legende: "Der Jachthafen von La Turballe" },
+        { legende: "Die Salzgärten bei Saillé (September 2025)" },
+        { legende: "Die Salzbecken bei Saillé" },
+        { legende: "Ein Steinhaus im Dorf Saillé" },
+        { legende: "Eine rote Tür in Saillé" },
         { legende: "Die Stadtmauer von Guérande" },
         { legende: "Die Salzgärten von Guérande" }
       ],

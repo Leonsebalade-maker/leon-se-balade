@@ -88,6 +88,7 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "Saint-Nazaire", theme: "De slang, de brug en de oceaanstomers",
       photos: [
+        { legende: "Op de brug van Saint-Nazaire" },
         { legende: "De onderzeebootbasis van Saint-Nazaire, gezien vanaf de overkant van het dok" }
       ],
       voir: [
@@ -117,9 +118,13 @@ window.ROADBOOK_I18N.nl = {
         { legende: "Een plein in het centrum van Le Croisic" },
         { legende: "Het reddingsbotenhuis van de SNSM in Le Croisic" },
         { legende: "De haven van Le Croisic" },
-        { legende: "Aan een havenbekken in Le Croisic" },
+        { legende: "Onze vorige camper, aan een havenbekken in Le Croisic" },
         { legende: "Rotsen en strand bij eb, in La Turballe" },
         { legende: "De jachthaven van La Turballe" },
+        { legende: "De zoutpannen bij Saillé (september 2025)" },
+        { legende: "De zoutbekkens bij Saillé" },
+        { legende: "Een stenen huis in het dorp Saillé" },
+        { legende: "Een rode deur in Saillé" },
         { legende: "De stadsmuren van Guérande" },
         { legende: "De zoutpannen van Guérande" }
       ],

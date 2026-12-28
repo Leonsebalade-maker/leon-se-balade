@@ -88,6 +88,7 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "Saint-Nazaire", theme: "The serpent, the bridge and the ocean liners",
       photos: [
+        { legende: "On the Saint-Nazaire bridge" },
         { legende: "The Saint-Nazaire submarine base, seen from across the dock" }
       ],
       voir: [
@@ -117,9 +118,13 @@ window.ROADBOOK_I18N.en = {
         { legende: "A square in the centre of Le Croisic" },
         { legende: "The SNSM lifeboat house in Le Croisic" },
         { legende: "The harbour at Le Croisic" },
-        { legende: "By one of the harbour basins in Le Croisic" },
+        { legende: "Our old motorhome, by one of the harbour basins in Le Croisic" },
         { legende: "Rocks and beach at low tide, in La Turballe" },
         { legende: "The marina at La Turballe" },
+        { legende: "The salt marshes near Saillé (September 2025)" },
+        { legende: "Salt pans in the marshes at Saillé" },
+        { legende: "A stone house in the village of Saillé" },
+        { legende: "A red door in Saillé" },
         { legende: "The ramparts of Guérande" },
         { legende: "The Guérande salt marshes" }
       ],

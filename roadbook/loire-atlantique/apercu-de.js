@@ -109,7 +109,7 @@ window.ROADBOOK_I18N["de"] = {
    "theme": "Die Schlange, die Brücke und die Ozeanriesen",
    "photos": [
     {
-     "legende": "Der U-Boot-Bunker von Saint-Nazaire, von der anderen Seite des Hafenbeckens aus gesehen"
+     "legende": "Auf der Brücke von Saint-Nazaire"
     }
    ]
   },

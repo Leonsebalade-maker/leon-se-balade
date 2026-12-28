@@ -287,14 +287,8 @@ window.ROADBOOK = {
    ],
    "photos": [
     {
-     "src": "photos/80-saint-nazaire-base-sous-marine.jpg",
-     "legende": "La base sous-marine de Saint-Nazaire, vue de l'autre côté du bassin",
-     "credit": {
-      "auteur": "Seb35",
-      "licence": "CC0",
-      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
-      "source": "https://commons.wikimedia.org/wiki/File:Base_sous-marine_de_Saint-Nazaire_vue_d%E2%80%99en_face.jpg"
-     }
+     "src": "photos/94-pont-saint-nazaire.jpg",
+     "legende": "Sur le pont de Saint-Nazaire"
     }
    ],
    "verrou": true

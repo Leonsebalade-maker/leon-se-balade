@@ -88,6 +88,7 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "Saint-Nazaire", theme: "La serpiente, el puente y los transatlánticos",
       photos: [
+        { legende: "En el puente de Saint-Nazaire" },
         { legende: "La base submarina de Saint-Nazaire, vista desde el otro lado de la dársena" }
       ],
       voir: [
@@ -117,9 +118,13 @@ window.ROADBOOK_I18N.es = {
         { legende: "Una plaza del centro de Le Croisic" },
         { legende: "El refugio del bote salvavidas de la SNSM, en Le Croisic" },
         { legende: "El puerto de Le Croisic" },
-        { legende: "Junto a una dársena del puerto de Le Croisic" },
+        { legende: "Nuestra antigua autocaravana, junto a una dársena del puerto de Le Croisic" },
         { legende: "Rocas y playa con marea baja, en La Turballe" },
         { legende: "El puerto deportivo de La Turballe" },
+        { legende: "Las salinas, cerca de Saillé (septiembre de 2025)" },
+        { legende: "Los estanques de las salinas, en Saillé" },
+        { legende: "Una casa de piedra del pueblo de Saillé" },
+        { legende: "Una puerta roja en Saillé" },
         { legende: "Las murallas de Guérande" },
         { legende: "Las salinas de Guérande" }
       ],

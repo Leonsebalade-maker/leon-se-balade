@@ -109,7 +109,7 @@ window.ROADBOOK_I18N["en"] = {
    "theme": "The serpent, the bridge and the ocean liners",
    "photos": [
     {
-     "legende": "The Saint-Nazaire submarine base, seen from across the dock"
+     "legende": "On the Saint-Nazaire bridge"
     }
    ]
   },

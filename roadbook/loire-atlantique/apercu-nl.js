@@ -109,7 +109,7 @@ window.ROADBOOK_I18N["nl"] = {
    "theme": "De slang, de brug en de oceaanstomers",
    "photos": [
     {
-     "legende": "De onderzeebootbasis van Saint-Nazaire, gezien vanaf de overkant van het dok"
+     "legende": "Op de brug van Saint-Nazaire"
     }
    ]
   },

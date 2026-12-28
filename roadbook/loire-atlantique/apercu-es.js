@@ -109,7 +109,7 @@ window.ROADBOOK_I18N["es"] = {
    "theme": "La serpiente, el puente y los transatlánticos",
    "photos": [
     {
-     "legende": "La base submarina de Saint-Nazaire, vista desde el otro lado de la dársena"
+     "legende": "En el puente de Saint-Nazaire"
     }
    ]
   },

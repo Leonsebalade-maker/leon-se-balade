@@ -98,6 +98,7 @@ window.ROADBOOK = {
       pos: [47.2783, -2.2018],
       trace: [[47.1330, -2.2440], [47.2336, -2.1683], [47.2850, -2.1700], [47.2783, -2.2018], [47.2836, -2.3920]],
       photos: [
+        { src: "photos/94-pont-saint-nazaire.jpg", legende: "Sur le pont de Saint-Nazaire" },
         { src: "photos/80-saint-nazaire-base-sous-marine.jpg", legende: "La base sous-marine de Saint-Nazaire, vue de l'autre côté du bassin", credit: { auteur: "Seb35", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Base_sous-marine_de_Saint-Nazaire_vue_d%E2%80%99en_face.jpg" } }
       ],
       voir: [
@@ -129,9 +130,13 @@ window.ROADBOOK = {
         { src: "photos/84-le-croisic-place.jpg", legende: "Une place du centre du Croisic" },
         { src: "photos/85-le-croisic-snsm.jpg", legende: "L'abri du canot de la SNSM, au Croisic" },
         { src: "photos/86-le-croisic-port.jpg", legende: "Le port du Croisic" },
-        { src: "photos/87-le-croisic-bassin.jpg", legende: "Au bord d'un bassin du port du Croisic" },
+        { src: "photos/87-le-croisic-bassin.jpg", legende: "Notre ancien camping-car, au bord d'un bassin du port du Croisic" },
         { src: "photos/88-la-turballe-plage.jpg", legende: "Rochers et plage à marée basse, à La Turballe" },
         { src: "photos/89-la-turballe-port.jpg", legende: "Le port de plaisance de La Turballe" },
+        { src: "photos/90-saille-marais-salants.jpg", legende: "Les marais salants, près de Saillé (septembre 2025)" },
+        { src: "photos/91-saille-oeillets.jpg", legende: "Les œillets des marais salants, à Saillé" },
+        { src: "photos/92-saille-maison.jpg", legende: "Une maison en pierre du village de Saillé" },
+        { src: "photos/93-saille-porte-rouge.jpg", legende: "Une porte rouge à Saillé" },
         { src: "photos/76-guerande-remparts.jpg", legende: "Les remparts de Guérande", credit: { auteur: "Adam Bishop", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_city_walls.JPG" } },
         { src: "photos/77-guerande-marais-salants.jpg", legende: "Les marais salants de Guérande", credit: { auteur: "Romain Bréget", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_-_Marais_salant_-_Vue_g%C3%A9n%C3%A9rale.JPG" } }
       ],
