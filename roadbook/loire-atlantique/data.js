@@ -112,7 +112,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Saint-Nazaire", txt: "Pratique pour visiter la base et le port à pied.", verif: true },
         { type: "Camping", nom: "Camping à Pornichet / La Baule", txt: "Pour profiter de la grande plage le soir. Réserve en été.", verif: true }
       ],
-      teste: "Le Serpent d'océan, on l'a fait : c'est sympa et assez original. Avec un petit rayon de soleil, c'est encore plus chouette.",
+      teste: "Le Serpent d'océan, on l'a fait : c'est sympa et assez original. Avec un petit rayon de soleil, c'est encore plus chouette. La base sous-marine, c'est vraiment à faire : elle a été très bien rénovée et c'est très instructif. Et aux chantiers, on aperçoit parfois des paquebots immenses, d'une hauteur incroyable. On n'est pas fans de ce genre de bateau, mais c'est un spectacle exceptionnel.",
       leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure et personne ne t'entend."
     },
     {
