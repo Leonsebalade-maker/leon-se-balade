@@ -82,9 +82,11 @@ window.ROADBOOK = {
       pepite: "Les pêcheries sur pilotis : ces cabanes perchées au-dessus de l'eau, avec leur grand carrelet, sont le symbole de la côte. Au coucher du soleil, c'est carte postale assurée.",
       route: "En juillet-août, le centre de Pornic et le port sont saturés : arrive avant 10 h ou après 17 h. Évite la corniche de la Noëveillard avec un grand gabarit.",
       nuits: [
-        { type: "Aire", nom: "Aire Camping-Car Park de Préfailles-Pinettes", txt: "Notre aire préférée sur la Côte de Jade, très très bien : le long du GR 8, à 100 m de la plage, et elle a tout (d'après OpenStreetMap : eau, vidange et électricité). Compte entre 15 et 18 € la nuit selon la saison. L'été, elle est souvent complète : mieux vaut réserver à l'avance.", pos: [47.1369, -2.2384] },
-        { type: "Aire", nom: "Aire de Pornic", txt: "Pornic dispose d'emplacements pour camping-cars : vérifie les tarifs de la saison.", verif: true },
-        { type: "Camping", nom: "Camping en bord de mer", txt: "Nombreux campings entre Pornic et La Plaine-sur-Mer : réserve en été.", verif: true }
+        { type: "Aire", nom: "Aire Camping-Car Park de Préfailles-Pinettes", txt: "Notre aire préférée sur la Côte de Jade, très très bien : le long du GR 8, à 100 m de la plage, et elle a tout (d'après OpenStreetMap : eau, vidange et électricité). Compte entre 15 et 18 € la nuit selon la saison. L'été, elle est souvent complète : mieux vaut réserver à l'avance.", pos: [47.1369, -2.2384] }
+      ],
+      adresses: [
+        { type: "Boulangerie", nom: "Boulangerie de la Pointe", txt: "Dans le petit bourg de Préfailles, près de la plage. Téléphone : 02 40 21 60 66 (d'après OpenStreetMap).", pos: [47.1280, -2.2196] },
+        { type: "Bar", nom: "Un bar avec une belle terrasse", txt: "Dans le petit bourg de Préfailles, un bar plutôt sympa avec une belle terrasse. On ne se souvient plus de son nom !" }
       ],
       teste: "Sur la Côte de Jade, on dort quasiment tout le temps à l'aire des Pinettes, à Préfailles. On y est franchement très bien, le long du sentier côtier et à deux pas de la plage.",
       leon: "Une pêcherie, c'est une cabane avec un grand filet. Un camping-car, c'est une cabane avec quatre roues. Chacun son truc."
