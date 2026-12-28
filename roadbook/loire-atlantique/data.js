@@ -166,7 +166,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Saint-Joachim / La Chapelle-des-Marais", txt: "Autres options autour du marais.", verif: true },
         { type: "Camping", nom: "Camping dans le Parc de Brière", txt: "Plusieurs petits campings nature : idéal pour une nuit sous les étoiles.", verif: true }
       ],
-      teste: "On a fait une balade en chaland, au départ d'un petit embarcadère avec un bar, juste à l'entrée de l'île de Fédrun. Franchement super sympa : on a découvert la faune et la flore du marais, c'était très chouette.",
+      teste: "On a fait une balade en chaland, au départ d'un petit embarcadère avec un bar, juste à l'entrée de l'île de Fédrun. Franchement super sympa : on a découvert la faune et la flore du marais, c'était très chouette. Et Kerhinet, c'est magique : on a du mal à s'imaginer un petit village entier de maisons coiffées de chaume avant de le voir. On adore ce coin, qui n'est pas très loin de chez nous. C'est d'ailleurs ici, en Brière, qu'on a fait notre toute première sortie avec notre premier camping-car : forcément, ça reste un endroit à part pour nous.",
       leon: "En Brière, même les maisons ont une coupe de cheveux en paille. Pour le toit du camping-car, on garde les panneaux solaires."
     },
     {
