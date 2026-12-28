@@ -162,7 +162,7 @@ window.ROADBOOK = {
       pepite: "Prévois des jumelles et sors au lever du soleil : hérons, aigrettes et, avec de la chance, la cigogne. La Brière se mérite tôt le matin.",
       route: "Routes de marais étroites, chaussées parfois déformées et bas-côtés mous : n'y roule pas au bord et ne te gare jamais sur l'herbe après la pluie.",
       nuits: [
-        { type: "Camping", nom: "Camping Les Chalands Fleuris, à Saint-André-des-Eaux", txt: "On y a dormi juste avant d'aller visiter Kerhinet. Il faisait très chaud et il y avait une piscine : on s'est fait plaisir ! Et le bar du camping était très sympa, avec des animations.", pos: [47.3210, -2.3051] },
+        { type: "Camping", nom: "Camping Fleur de Brière, à Saint-Lyphard", txt: "Route d'Herbignac (d'après OpenStreetMap : 3 étoiles). On y a dormi le lendemain de notre première nuit à Fédrun, par une journée à 34 °C : après une installation un peu compliquée, plongeon direct dans la piscine pour se rafraîchir ! Puis le dîner, une petite bière à la terrasse du bar du camping et une bonne nuit.", pos: [47.3967, -2.3004] },
         { type: "Parking", nom: "Parking de l'île de Fédrun", txt: "Notre toute première nuit en camping-car, en juillet 2019 : on est arrivés vers 22 h 30 sur le parking de l'île, où un autre camping-car était déjà posé. Idéal pour faire le tour de l'île à vélo le lendemain matin. Ça date un peu : vérifie que le stationnement de nuit y est toujours autorisé.", verif: true }
       ],
       adresses: [
