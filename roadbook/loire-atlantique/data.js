@@ -144,7 +144,7 @@ window.ROADBOOK = {
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "À Guérande, boulevard de Dinkelsbühl. Une excellente table et un service parfait. Téléphone : 02 40 11 76 12 (d'après OpenStreetMap).", pos: [47.3275, -2.4280] }
       ],
-      teste: "Notre sel et notre fleur de sel, on les achète directement dans les marais : on se balade, on voit une cabane de paludier et hop, on s'arrête. On n'a jamais été déçus ! Et pensez aux sachets de sel parfumé, parfaits pour assaisonner la viande, le poisson et bien plus encore.",
+      teste: "Notre sel et notre fleur de sel, on les achète directement dans les marais : on se balade, on voit une cabane de paludier et hop, on s'arrête. On n'a jamais été déçus ! Et pense aux sachets de sel parfumé, parfaits pour assaisonner la viande, le poisson et bien plus encore.",
       leon: "Paludier, c'est un métier qui se fait au râteau et au soleil. Ton camping-car, lui, ramènera aussi du sel… sur ses bas de caisse. Un petit rinçage au retour !"
     },
     {
