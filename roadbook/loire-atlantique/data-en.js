@@ -125,8 +125,7 @@ window.ROADBOOK_I18N.en = {
         { legende: "Salt pans in the marshes at Saillé" },
         { legende: "A stone house in the village of Saillé" },
         { legende: "A red door in Saillé" },
-        { legende: "The ramparts of Guérande" },
-        { legende: "The Guérande salt marshes" }
+        { legende: "The ramparts of Guérande" }
       ],
       voir: [
         { nom: "The medieval town of Guérande", txt: "1.4 km of complete ramparts, four fortified gates and the collegiate church of Saint-Aubin. You can walk all the way round along the moat. It was here, on 12 April 1365, that the Treaty of Guérande was signed, ending the War of the Breton Succession between John of Montfort and Charles of Blois. At the end of the 15th century, Anne of Brittany and her court took refuge here for almost a month to escape the plague in Nantes." },
@@ -137,7 +136,8 @@ window.ROADBOOK_I18N.en = {
       pepite: "Buy your salt right by the marsh, from the salt workers' little huts: it's cheaper than in the shops and you're buying straight from the producer.",
       route: "You can't drive into the walled town with a motorhome: park in the car parks outside the ramparts. The little roads between the salt pans are narrow with no verges: take care when passing.",
       nuits: [
-        { type: "Aire", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, about 1 km from the centre (according to OpenStreetMap: water and electricity). We've had great times here: it's perfect for visiting the town on foot and heading off on bike rides. One tip: it runs alongside a road, so park inside the area and not along the road." }
+        { type: "Aire", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, about 1 km from the centre (according to OpenStreetMap: water and electricity). We've had great times here: it's perfect for visiting the town on foot and heading off on bike rides. One tip: it runs alongside a road, so park inside the area and not along the road." },
+        { type: "Car park", nom: "Harbour car park, in Le Croisic", txt: "We slept here, by one of the harbour basins, with our old motorhome (that's it in the photo!): ideal for strolling along the quays and through the lanes on foot. Check that overnight parking is still allowed." }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "In Guérande, boulevard de Dinkelsbühl. Excellent food and perfect service. Phone: 02 40 11 76 12 (according to OpenStreetMap)." }
@@ -150,11 +150,15 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "Facing the flat-bottomed boats, on the Île de Fédrun (July 2019)" },
         { legende: "A canal on the Île de Fédrun, seen from the boat" },
-        { legende: "A thatched cottage in the village of Kerhinet" },
+        { legende: "A thatched cottage with red shutters, in Kerhinet (September 2025)" },
+        { legende: "A thatched cottage with blue shutters, in Kerhinet" },
+        { legende: "A lane in the village of Kerhinet" },
+        { legende: "The thatched cottages of Kerhinet, seen from the meadow" },
+        { legende: "The hedgerow path (chemin du bocage), in Kerhinet" },
         { legende: "The Brière marsh in early spring" }
       ],
       voir: [
-        { nom: "The village of Kerhinet", txt: "A restored hamlet of thatched cottages, in the heart of the Brière Regional Nature Park. You can wander around freely. With some 3,000 thatched roofs, the Brière is the region of France with the most thatched cottages per square kilometre." },
+        { nom: "The village of Kerhinet", txt: "A restored hamlet of thatched cottages, in the heart of the Brière Regional Nature Park. You can wander around freely. With some 3,000 thatched roofs, the Brière is the region of France with the most thatched cottages per square kilometre. Kerhinet has some twenty thatched cottages, restored by the Park in the 1970s to preserve and pass on the rural heritage. Follow the tour along the hedgerow path (chemin du bocage): information panels all along the way make it fun and informative." },
         { nom: "A trip in a chaland", txt: "The chaland is the traditional flat-bottomed boat of the Brière people. A boatman takes you along the canals, among the reeds and the birds. The gentlest moment of the trip. The great marsh, the Grande Brière Mottière, belongs to no one in particular: since a letter from Duke Francis II of Brittany dated 8 August 1461, its 6,700 hectares have been the shared, “undivided” property of the inhabitants of 21 municipalities. In return for maintaining the canals, they won the right to hunt, fish and dig peat." },
         { nom: "The Saint-Lyphard bell tower", txt: "The viewpoint at the top of the bell tower overlooks the whole marsh: at last you understand what the Brière looks like." },
         { nom: "The Île de Fédrun", txt: "An island in the middle of the marsh, ringed by a single road, with its thatched cottages and canals." }
@@ -163,13 +167,14 @@ window.ROADBOOK_I18N.en = {
       route: "Narrow marsh roads, sometimes uneven surfaces and soft verges: don't drive on the edge and never park on the grass after rain.",
       nuits: [
         { type: "Campsite", nom: "Camping Fleur de Brière, in Saint-Lyphard", txt: "Route d'Herbignac (according to OpenStreetMap: 3 stars). We stayed here the day after our first night on Fédrun, on a 34 °C day: after a slightly tricky set-up, straight into the pool to cool off! Then dinner, a little beer on the campsite bar's terrace and a good night's sleep." },
-        { type: "Car park", nom: "Île de Fédrun car park", txt: "Our very first night in a motorhome, in July 2019: we arrived around 10:30 pm at the island's car park, where another motorhome was already parked. Ideal for cycling round the island the next morning. It was a while ago: check that overnight parking is still allowed." }
+        { type: "Car park", nom: "Île de Fédrun car park", txt: "Our very first night in a motorhome, in July 2019: we arrived around 10:30 pm at the island's car park, where another motorhome was already parked. Ideal for cycling round the island the next morning. It was a while ago: check that overnight parking is still allowed." },
+        { type: "Car park", nom: "Kerhinet car park", txt: "We slept here in September 2025, in peace and quiet, right next to the village of thatched cottages: ideal for visiting early in the morning or late in the day. Check that overnight parking is still allowed." }
       ],
       adresses: [
         { type: "Crêperie", nom: "Chez Chantal et Jacky", txt: "On the Île de Fédrun, voie des Martins. A crêperie-restaurant in a really lovely spot, which also runs boat trips: that's who we went out with." },
         { type: "Brasserie", nom: "La Loge Briéronne", txt: "A brasserie in a thatched cottage, in the heart of the marshes, with boat hire: 68, route de la Chaussée-Neuve, in Saint-André-des-Eaux. It's very good, but last time it was full: remember to book on 02 51 10 60 89. Also check its opening days before you go." }
       ],
-      teste: "We did our boat trip with the crêperie Chez Chantal et Jacky, on the Île de Fédrun: an hour on the canals with a dozen other passengers and a guide full of humour. Really great fun: we discovered the wildlife and plants of the marsh. That morning, we'd cycled round the island and carried on, with disconcerting ease, as far as the village of Saint-Joachim: it's all flat! And Kerhinet is magical: it's hard to imagine a whole little village of thatched houses until you see it. We love this area, which isn't far from home. In fact, it was here in the Brière that we made our very first outing with our first motorhome, in July 2019, with a first night on the Île de Fédrun car park: of course, it will always be a special place for us.",
+      teste: "We did our boat trip with the crêperie Chez Chantal et Jacky, on the Île de Fédrun: an hour on the canals with a dozen other passengers and a guide full of humour. Really great fun: we discovered the wildlife and plants of the marsh. That morning, we'd cycled round the island and carried on, with disconcerting ease, as far as the village of Saint-Joachim: it's all flat! And Kerhinet is magical: it's hard to imagine a whole little village of thatched houses until you see it. We love this area, which isn't far from home. In fact, it was here in the Brière that we made our very first outing with our first motorhome, in July 2019, with a first night on the Île de Fédrun car park: of course, it will always be a special place for us. We came back in September 2025: we followed the hedgerow path in Kerhinet, in a peaceful atmosphere, treated ourselves to crêpes and a beer, and slept right there.",
       leon: "In the Brière, even the houses have straw haircuts. For the motorhome roof, we'll stick to solar panels."
     },
     {

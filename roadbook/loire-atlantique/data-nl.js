@@ -125,8 +125,7 @@ window.ROADBOOK_I18N.nl = {
         { legende: "De zoutbekkens bij Saillé" },
         { legende: "Een stenen huis in het dorp Saillé" },
         { legende: "Een rode deur in Saillé" },
-        { legende: "De stadsmuren van Guérande" },
-        { legende: "De zoutpannen van Guérande" }
+        { legende: "De stadsmuren van Guérande" }
       ],
       voir: [
         { nom: "Het middeleeuwse stadje Guérande", txt: "1,4 km volledige stadsmuren, vier versterkte poorten en de collegiale kerk Saint-Aubin. Je loopt er te voet omheen langs de grachten. Hier werd op 12 april 1365 het Verdrag van Guérande getekend, dat een einde maakte aan de Bretonse Successieoorlog tussen Jan van Montfort en Karel van Blois. Eind 15e eeuw vluchtten Anna van Bretagne en haar hof hier bijna een maand naartoe, weg van de pest die Nantes teisterde." },
@@ -137,7 +136,8 @@ window.ROADBOOK_I18N.nl = {
       pepite: "Koop je zout rechtstreeks aan de rand van de zoutpan, in de hutjes van de zoutboeren: goedkoper dan in de winkel en je koopt het bij de producent zelf.",
       route: "Met de camper rijd je de ommuurde stad niet in: parkeer op de parkings buiten de muren. De weggetjes tussen de zoutbekkens zijn smal en zonder berm: voorzichtig bij het kruisen.",
       nuits: [
-        { type: "Camperplaats", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, op ongeveer 1 km van het centrum (volgens OpenStreetMap: water en elektriciteit). We hebben er heel fijne momenten beleefd: perfect om het stadje te voet te bezoeken en fietstochten te maken. Eén tip: hij ligt langs een weg, dus parkeer goed op de camperplaats en niet langs de weg." }
+        { type: "Camperplaats", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, op ongeveer 1 km van het centrum (volgens OpenStreetMap: water en elektriciteit). We hebben er heel fijne momenten beleefd: perfect om het stadje te voet te bezoeken en fietstochten te maken. Eén tip: hij ligt langs een weg, dus parkeer goed op de camperplaats en niet langs de weg." },
+        { type: "Parkeerterrein", nom: "Parkeerterrein aan de haven, in Le Croisic", txt: "We sliepen hier, aan een havenbekken, met onze vorige camper (dat is hem op de foto!): ideaal om te voet over de kades en door de steegjes te slenteren. Check of overnachten er nog mag." }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "In Guérande, boulevard de Dinkelsbühl. Uitstekend eten en perfecte bediening. Telefoon: 02 40 11 76 12 (volgens OpenStreetMap)." }
@@ -150,11 +150,15 @@ window.ROADBOOK_I18N.nl = {
       photos: [
         { legende: "Tegenover de platte boten, op het Île de Fédrun (juli 2019)" },
         { legende: "Een kanaal op het Île de Fédrun, gezien vanuit de boot" },
-        { legende: "Een huisje met rieten dak in het dorp Kerhinet" },
+        { legende: "Een huisje met rieten dak en rode luiken, in Kerhinet (september 2025)" },
+        { legende: "Een huisje met rieten dak en blauwe luiken, in Kerhinet" },
+        { legende: "Een steegje in het dorp Kerhinet" },
+        { legende: "De rietgedekte huisjes van Kerhinet, gezien vanaf de wei" },
+        { legende: "Het heggenpad (chemin du bocage), in Kerhinet" },
         { legende: "Het moeras van de Brière in het vroege voorjaar" }
       ],
       voir: [
-        { nom: "Het dorp Kerhinet", txt: "Een gerestaureerd gehucht met rieten daken, in het hart van het Regionaal Natuurpark Brière. Je wandelt er vrij rond. Met zo'n 3000 rieten daken is de Brière de streek van Frankrijk met de meeste rietgedekte huisjes per vierkante kilometer." },
+        { nom: "Het dorp Kerhinet", txt: "Een gerestaureerd gehucht met rieten daken, in het hart van het Regionaal Natuurpark Brière. Je wandelt er vrij rond. Met zo'n 3000 rieten daken is de Brière de streek van Frankrijk met de meeste rietgedekte huisjes per vierkante kilometer. Kerhinet telt een twintigtal rietgedekte huisjes, in de jaren 1970 door het Park gerestaureerd om het landelijke erfgoed te bewaren en door te geven. Volg de wandeling langs het heggenpad (chemin du bocage): overal staan informatieborden die het bezoek leuk en leerzaam maken." },
         { nom: "Een tocht met een chaland", txt: "De chaland is de traditionele platte boot van de Briérons. Een schipper neemt je mee door de kanalen, tussen het riet en de vogels. Het zachtste moment van de reis. Het grote moeras, de Grande Brière Mottière, is van niemand in het bijzonder: sinds een brief van hertog Frans II van Bretagne van 8 augustus 1461 zijn de 6700 hectare gemeenschappelijk, ‘onverdeeld’ bezit van de inwoners van 21 gemeenten. In ruil voor het onderhoud van de kanalen kregen ze het recht om te jagen, te vissen en turf te steken." },
         { nom: "De klokkentoren van Saint-Lyphard", txt: "Het uitkijkpunt boven in de klokkentoren kijkt uit over het hele moeras: eindelijk snap je hoe de Brière eruitziet." },
         { nom: "Het Île de Fédrun", txt: "Een eiland midden in het moeras, omringd door één enkele weg, met zijn rietgedekte huisjes en kanalen." }
@@ -163,13 +167,14 @@ window.ROADBOOK_I18N.nl = {
       route: "Smalle moeraswegen, soms oneffen wegdek en zachte bermen: rij niet op de rand en parkeer na regen nooit op het gras.",
       nuits: [
         { type: "Camping", nom: "Camping Fleur de Brière, in Saint-Lyphard", txt: "Route d'Herbignac (volgens OpenStreetMap: 3 sterren). We sliepen hier de dag na onze eerste nacht op Fédrun, op een dag van 34 °C: na een wat lastige installatie meteen het zwembad in om af te koelen! Daarna het avondeten, een biertje op het terras van de campingbar en een goede nachtrust." },
-        { type: "Parkeerterrein", nom: "Parkeerterrein van het Île de Fédrun", txt: "Onze allereerste nacht in een camper, in juli 2019: we kwamen rond 22.30 uur aan op het parkeerterrein van het eiland, waar al een andere camper stond. Ideaal om de volgende ochtend rond het eiland te fietsen. Het is al een tijdje geleden: check of overnachten er nog mag." }
+        { type: "Parkeerterrein", nom: "Parkeerterrein van het Île de Fédrun", txt: "Onze allereerste nacht in een camper, in juli 2019: we kwamen rond 22.30 uur aan op het parkeerterrein van het eiland, waar al een andere camper stond. Ideaal om de volgende ochtend rond het eiland te fietsen. Het is al een tijdje geleden: check of overnachten er nog mag." },
+        { type: "Parkeerterrein", nom: "Parkeerterrein van Kerhinet", txt: "We sliepen hier in september 2025, in alle rust, vlak naast het dorp met de rietgedekte huisjes: ideaal om het vroeg in de ochtend of aan het eind van de dag te bezoeken. Check of overnachten er nog mag." }
       ],
       adresses: [
         { type: "Crêperie", nom: "Chez Chantal et Jacky", txt: "Op het Île de Fédrun, voie des Martins. Een crêperie-restaurant op een heel gezellige plek, die ook boottochten organiseert: met hen hebben we de onze gedaan." },
         { type: "Brasserie", nom: "La Loge Briéronne", txt: "Een brasserie in een huisje met rieten dak, midden in het moeras, met bootverhuur: 68, route de la Chaussée-Neuve, in Saint-André-des-Eaux. Heel goed, maar de laatste keer zat het vol: reserveer op 02 51 10 60 89. Kijk ook de openingsdagen na voor je gaat." }
       ],
-      teste: "Onze boottocht deden we met de crêperie Chez Chantal et Jacky, op het Île de Fédrun: een uur op de kanalen met een tiental andere passagiers en een gids vol humor. Echt superleuk: we ontdekten de fauna en flora van het moeras. 's Ochtends waren we rond het eiland gefietst en met verbluffend gemak doorgereden tot het dorp Saint-Joachim: alles is vlak! En Kerhinet is magisch: je kunt je een heel dorpje met rietgedekte huisjes moeilijk voorstellen tot je het ziet. We zijn dol op deze streek, niet ver van huis. Hier in de Brière maakten we trouwens ons allereerste uitstapje met onze eerste camper, in juli 2019, met een eerste nacht op het parkeerterrein van het Île de Fédrun: natuurlijk blijft dit voor ons een heel bijzondere plek.",
+      teste: "Onze boottocht deden we met de crêperie Chez Chantal et Jacky, op het Île de Fédrun: een uur op de kanalen met een tiental andere passagiers en een gids vol humor. Echt superleuk: we ontdekten de fauna en flora van het moeras. 's Ochtends waren we rond het eiland gefietst en met verbluffend gemak doorgereden tot het dorp Saint-Joachim: alles is vlak! En Kerhinet is magisch: je kunt je een heel dorpje met rietgedekte huisjes moeilijk voorstellen tot je het ziet. We zijn dol op deze streek, niet ver van huis. Hier in de Brière maakten we trouwens ons allereerste uitstapje met onze eerste camper, in juli 2019, met een eerste nacht op het parkeerterrein van het Île de Fédrun: natuurlijk blijft dit voor ons een heel bijzondere plek. In september 2025 kwamen we terug: we volgden het heggenpad in Kerhinet, in een rustige sfeer, trakteerden onszelf op crêpes en een biertje, en sliepen ter plaatse.",
       leon: "In de Brière hebben zelfs de huizen een strokapsel. Voor het dak van de camper houden we het bij zonnepanelen."
     },
     {

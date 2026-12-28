@@ -125,8 +125,7 @@ window.ROADBOOK_I18N.es = {
         { legende: "Los estanques de las salinas, en Saillé" },
         { legende: "Una casa de piedra del pueblo de Saillé" },
         { legende: "Una puerta roja en Saillé" },
-        { legende: "Las murallas de Guérande" },
-        { legende: "Las salinas de Guérande" }
+        { legende: "Las murallas de Guérande" }
       ],
       voir: [
         { nom: "La ciudad medieval de Guérande", txt: "1,4 km de murallas completas, cuatro puertas fortificadas y la colegiata de Saint-Aubin. Se le da la vuelta a pie por el foso. Aquí, el 12 de abril de 1365, se firmó el tratado de Guérande, que puso fin a la guerra de Sucesión de Bretaña entre Juan de Montfort y Carlos de Blois. A finales del siglo XV, Ana de Bretaña y su corte se refugiaron aquí casi un mes para huir de la peste que azotaba Nantes." },
@@ -137,7 +136,8 @@ window.ROADBOOK_I18N.es = {
       pepite: "Compra la sal directamente junto a las salinas, en las casetas de los salineros: es más barata que en tienda y te la vende el propio productor.",
       route: "No se entra en la ciudad amurallada en autocaravana: aparca en los aparcamientos de fuera de las murallas. Las carreteritas entre los estanques son estrechas y sin arcén: prudencia al cruzarse.",
       nuits: [
-        { type: "Área", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, a 1 km del centro aproximadamente (según OpenStreetMap: agua y electricidad). Hemos pasado muy buenos momentos aquí: es perfecta para visitar la ciudad a pie y salir de paseo en bici. Un consejo: está junto a una carretera, así que aparca dentro del área y no a lo largo de la carretera." }
+        { type: "Área", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, a 1 km del centro aproximadamente (según OpenStreetMap: agua y electricidad). Hemos pasado muy buenos momentos aquí: es perfecta para visitar la ciudad a pie y salir de paseo en bici. Un consejo: está junto a una carretera, así que aparca dentro del área y no a lo largo de la carretera." },
+        { type: "Aparcamiento", nom: "Aparcamiento del puerto, en Le Croisic", txt: "Dormimos aquí, junto a una dársena del puerto, con nuestra antigua autocaravana (¡es la de la foto!): ideal para pasear a pie por los muelles y las callejuelas. Comprueba que sigue estando permitido pasar la noche." }
       ],
       adresses: [
         { type: "Restaurante", nom: "Entre Nous", txt: "En Guérande, boulevard de Dinkelsbühl. Una mesa excelente y un servicio perfecto. Teléfono: 02 40 11 76 12 (según OpenStreetMap)." }
@@ -150,11 +150,15 @@ window.ROADBOOK_I18N.es = {
       photos: [
         { legende: "Frente a las barcas, en la isla de Fédrun (julio de 2019)" },
         { legende: "Un canal de la isla de Fédrun, visto desde la barca" },
-        { legende: "Una casa de techo de paja en el pueblo de Kerhinet" },
+        { legende: "Una casa de paja con contraventanas rojas, en Kerhinet (septiembre de 2025)" },
+        { legende: "Una casa de paja con contraventanas azules, en Kerhinet" },
+        { legende: "Una callejuela del pueblo de Kerhinet" },
+        { legende: "Las casas de paja de Kerhinet, vistas desde el prado" },
+        { legende: "El camino del bocage, en Kerhinet" },
         { legende: "La marisma de la Brière a principios de primavera" }
       ],
       voir: [
-        { nom: "El pueblo de Kerhinet", txt: "Una aldea de casas con techo de paja restaurada, en el corazón del Parque Natural Regional de la Brière. Se pasea libremente. Con unos 3000 techos de paja, la Brière es la región de Francia con más casas de paja por kilómetro cuadrado." },
+        { nom: "El pueblo de Kerhinet", txt: "Una aldea de casas con techo de paja restaurada, en el corazón del Parque Natural Regional de la Brière. Se pasea libremente. Con unos 3000 techos de paja, la Brière es la región de Francia con más casas de paja por kilómetro cuadrado. Kerhinet tiene una veintena de casas de paja, restauradas por el Parque en los años 1970 para conservar y transmitir el patrimonio rural. Sigue la visita por el camino del bocage: los paneles informativos repartidos por todas partes la hacen amena e instructiva." },
         { nom: "Un paseo en chaland", txt: "El chaland es la barca tradicional de los habitantes de la Brière. Un barquero te lleva por los canales, entre juncos y pájaros. El momento más dulce del viaje. La gran marisma, la Grande Brière Mottière, no es de nadie en particular: desde una carta del duque Francisco II de Bretaña del 8 de agosto de 1461, sus 6700 hectáreas son propiedad común, «indivisa», de los habitantes de 21 municipios. A cambio de mantener los canales, ganaron el derecho a cazar, pescar y extraer turba." },
         { nom: "El campanario de Saint-Lyphard", txt: "El mirador en lo alto del campanario ofrece una vista de toda la marisma: por fin entiendes cómo es la Brière." },
         { nom: "La isla de Fédrun", txt: "Una isla en medio de la marisma, rodeada por una sola carretera, con sus casas de paja y sus canales." }
@@ -163,13 +167,14 @@ window.ROADBOOK_I18N.es = {
       route: "Carreteras de marisma estrechas, firme a veces irregular y arcenes blandos: no circules por el borde y no aparques nunca en la hierba después de llover.",
       nuits: [
         { type: "Camping", nom: "Camping Fleur de Brière, en Saint-Lyphard", txt: "Route d'Herbignac (según OpenStreetMap: 3 estrellas). Dormimos aquí el día siguiente a nuestra primera noche en Fédrun, un día a 34 °C: después de una instalación algo complicada, ¡directos a la piscina para refrescarnos! Luego la cena, una cervecita en la terraza del bar del camping y una buena noche." },
-        { type: "Aparcamiento", nom: "Aparcamiento de la isla de Fédrun", txt: "Nuestra primerísima noche en autocaravana, en julio de 2019: llegamos hacia las 22:30 al aparcamiento de la isla, donde ya había otra autocaravana. Ideal para dar la vuelta a la isla en bici a la mañana siguiente. Ha pasado un tiempo: comprueba que sigue estando permitido pasar la noche." }
+        { type: "Aparcamiento", nom: "Aparcamiento de la isla de Fédrun", txt: "Nuestra primerísima noche en autocaravana, en julio de 2019: llegamos hacia las 22:30 al aparcamiento de la isla, donde ya había otra autocaravana. Ideal para dar la vuelta a la isla en bici a la mañana siguiente. Ha pasado un tiempo: comprueba que sigue estando permitido pasar la noche." },
+        { type: "Aparcamiento", nom: "Aparcamiento de Kerhinet", txt: "Dormimos aquí en septiembre de 2025, tranquilos, justo al lado del pueblo de casas de paja: ideal para visitarlo temprano por la mañana o al final del día. Comprueba que sigue estando permitido pasar la noche." }
       ],
       adresses: [
         { type: "Crepería", nom: "Chez Chantal et Jacky", txt: "En la isla de Fédrun, voie des Martins. Una crepería-restaurante en un sitio muy agradable, que también organiza paseos en barca: con ellos hicimos el nuestro." },
         { type: "Brasería", nom: "La Loge Briéronne", txt: "Una brasería en una casa de paja, en el corazón de la marisma, con alquiler de barcas: 68, route de la Chaussée-Neuve, en Saint-André-des-Eaux. Está muy buena, pero la última vez estaba completa: acuérdate de reservar en el 02 51 10 60 89. Comprueba también qué días abre antes de ir." }
       ],
-      teste: "Nuestro paseo en barca lo hicimos con la crepería Chez Chantal et Jacky, en la isla de Fédrun: una hora por los canales con una decena de pasajeros y un guía con mucho humor. De verdad muy chulo: descubrimos la fauna y la flora de la marisma. Por la mañana, habíamos dado la vuelta a la isla en bici y seguido, con una facilidad desconcertante, hasta el pueblo de Saint-Joachim: ¡todo es llano! Y Kerhinet es mágico: cuesta imaginar un pueblecito entero de casas con techo de paja antes de verlo. Nos encanta esta zona, que no está muy lejos de casa. De hecho, fue aquí, en la Brière, donde hicimos nuestra primerísima salida con nuestra primera autocaravana, en julio de 2019, con una primera noche en el aparcamiento de la isla de Fédrun: claro, sigue siendo un lugar especial para nosotros.",
+      teste: "Nuestro paseo en barca lo hicimos con la crepería Chez Chantal et Jacky, en la isla de Fédrun: una hora por los canales con una decena de pasajeros y un guía con mucho humor. De verdad muy chulo: descubrimos la fauna y la flora de la marisma. Por la mañana, habíamos dado la vuelta a la isla en bici y seguido, con una facilidad desconcertante, hasta el pueblo de Saint-Joachim: ¡todo es llano! Y Kerhinet es mágico: cuesta imaginar un pueblecito entero de casas con techo de paja antes de verlo. Nos encanta esta zona, que no está muy lejos de casa. De hecho, fue aquí, en la Brière, donde hicimos nuestra primerísima salida con nuestra primera autocaravana, en julio de 2019, con una primera noche en el aparcamiento de la isla de Fédrun: claro, sigue siendo un lugar especial para nosotros. Volvimos en septiembre de 2025: seguimos el camino del bocage en Kerhinet, en un ambiente tranquilo, nos dimos el gusto de unas crepes y una cerveza, y dormimos allí mismo.",
       leon: "En la Brière, hasta las casas llevan un corte de pelo de paja. Para el techo de la autocaravana, nos quedamos con las placas solares."
     },
     {

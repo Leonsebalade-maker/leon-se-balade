@@ -125,8 +125,7 @@ window.ROADBOOK_I18N.de = {
         { legende: "Die Salzbecken bei Saillé" },
         { legende: "Ein Steinhaus im Dorf Saillé" },
         { legende: "Eine rote Tür in Saillé" },
-        { legende: "Die Stadtmauer von Guérande" },
-        { legende: "Die Salzgärten von Guérande" }
+        { legende: "Die Stadtmauer von Guérande" }
       ],
       voir: [
         { nom: "Die mittelalterliche Stadt Guérande", txt: "1,4 km vollständig erhaltene Stadtmauer, vier befestigte Tore und die Stiftskirche Saint-Aubin. Man umrundet sie zu Fuß entlang der Gräben. Hier wurde am 12. April 1365 der Vertrag von Guérande unterzeichnet, der den Bretonischen Erbfolgekrieg zwischen Johann von Montfort und Karl von Blois beendete. Ende des 15. Jahrhunderts flüchteten sich Anne de Bretagne und ihr Hof fast einen Monat lang hierher vor der Pest, die in Nantes wütete." },
@@ -137,7 +136,8 @@ window.ROADBOOK_I18N.de = {
       pepite: "Kauf dein Salz direkt am Salzgarten, in den kleinen Hütten der Salzbauern: billiger als im Laden, und du kaufst direkt beim Erzeuger.",
       route: "In die ummauerte Altstadt fährt man nicht mit dem Wohnmobil: Park auf den Parkplätzen außerhalb der Mauern. Die Sträßchen zwischen den Salzbecken sind eng und ohne Bankett: Vorsicht beim Begegnen.",
       nuits: [
-        { type: "Stellplatz", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, etwa 1 km vom Zentrum (laut OpenStreetMap: Wasser und Strom). Wir hatten hier tolle Zeiten: perfekt, um die Altstadt zu Fuß zu besuchen und zu Radtouren aufzubrechen. Ein Tipp: Der Platz liegt an einer Straße, also park richtig auf dem Stellplatz und nicht an der Straße." }
+        { type: "Stellplatz", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, etwa 1 km vom Zentrum (laut OpenStreetMap: Wasser und Strom). Wir hatten hier tolle Zeiten: perfekt, um die Altstadt zu Fuß zu besuchen und zu Radtouren aufzubrechen. Ein Tipp: Der Platz liegt an einer Straße, also park richtig auf dem Stellplatz und nicht an der Straße." },
+        { type: "Parkplatz", nom: "Hafenparkplatz in Le Croisic", txt: "Wir haben hier an einem Hafenbecken geschlafen, mit unserem früheren Wohnmobil (das ist es auf dem Foto!): ideal, um zu Fuß über die Kais und durch die Gassen zu bummeln. Prüf, ob Übernachten dort noch erlaubt ist." }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "In Guérande, Boulevard de Dinkelsbühl. Ausgezeichnete Küche und perfekter Service. Telefon: 02 40 11 76 12 (laut OpenStreetMap)." }
@@ -150,11 +150,15 @@ window.ROADBOOK_I18N.de = {
       photos: [
         { legende: "Vor den Kähnen, auf der Île de Fédrun (Juli 2019)" },
         { legende: "Ein Kanal der Île de Fédrun, vom Kahn aus gesehen" },
-        { legende: "Ein Reetdachhaus im Dorf Kerhinet" },
+        { legende: "Ein Reetdachhaus mit roten Fensterläden in Kerhinet (September 2025)" },
+        { legende: "Ein Reetdachhaus mit blauen Fensterläden in Kerhinet" },
+        { legende: "Eine Gasse im Dorf Kerhinet" },
+        { legende: "Die Reetdachhäuser von Kerhinet, von der Wiese aus gesehen" },
+        { legende: "Der Heckenweg (Chemin du bocage) in Kerhinet" },
         { legende: "Das Moor der Brière im Vorfrühling" }
       ],
       voir: [
-        { nom: "Das Dorf Kerhinet", txt: "Ein restaurierter Weiler aus Reetdachhäusern im Herzen des Regionalen Naturparks Brière. Man spaziert frei herum. Mit rund 3000 Reetdächern ist die Brière die Region Frankreichs mit den meisten Reetdachhäusern pro Quadratkilometer." },
+        { nom: "Das Dorf Kerhinet", txt: "Ein restaurierter Weiler aus Reetdachhäusern im Herzen des Regionalen Naturparks Brière. Man spaziert frei herum. Mit rund 3000 Reetdächern ist die Brière die Region Frankreichs mit den meisten Reetdachhäusern pro Quadratkilometer. Kerhinet zählt rund zwanzig Reetdachhäuser, die der Park in den 1970er-Jahren restauriert hat, um das ländliche Erbe zu bewahren und weiterzugeben. Folge dem Rundgang über den Heckenweg (Chemin du bocage): Überall stehen Infotafeln, die den Besuch spielerisch und lehrreich machen." },
         { nom: "Eine Fahrt im Chaland", txt: "Der Chaland ist der traditionelle flache Kahn der Briéronen. Ein Bootsmann fährt dich durch die Kanäle, zwischen Schilf und Vögeln. Der sanfteste Moment der Reise. Das große Moor, die Grande Brière Mottière, gehört niemandem im Besonderen: Seit einem Brief von Herzog Franz II. der Bretagne vom 8. August 1461 sind seine 6700 Hektar gemeinsames, „ungeteiltes“ Eigentum der Bewohner von 21 Gemeinden. Im Gegenzug für die Pflege der Kanäle erhielten sie das Recht zu jagen, zu fischen und Torf zu stechen." },
         { nom: "Der Kirchturm von Saint-Lyphard", txt: "Die Aussichtsplattform oben im Kirchturm überblickt das ganze Moor: Endlich versteht man, wie die Brière aussieht." },
         { nom: "Die Île de Fédrun", txt: "Eine Insel mitten im Moor, umrundet von einer einzigen Straße, mit ihren Reetdachhäusern und Kanälen." }
@@ -163,13 +167,14 @@ window.ROADBOOK_I18N.de = {
       route: "Enge Moorstraßen, teils unebene Fahrbahn und weiche Bankette: Fahr nicht am Rand und park nach Regen nie auf dem Gras.",
       nuits: [
         { type: "Campingplatz", nom: "Camping Fleur de Brière, in Saint-Lyphard", txt: "Route d'Herbignac (laut OpenStreetMap: 3 Sterne). Wir haben hier am Tag nach unserer ersten Nacht auf Fédrun geschlafen, bei 34 °C: Nach einem etwas komplizierten Einrichten ging es direkt in den Pool zum Abkühlen! Dann Abendessen, ein kleines Bier auf der Terrasse der Campingbar und eine gute Nacht." },
-        { type: "Parkplatz", nom: "Parkplatz der Île de Fédrun", txt: "Unsere allererste Nacht im Wohnmobil, im Juli 2019: Wir kamen gegen 22:30 Uhr auf dem Parkplatz der Insel an, wo schon ein anderes Wohnmobil stand. Ideal, um am nächsten Morgen mit dem Rad um die Insel zu fahren. Das ist schon eine Weile her: Prüf, ob Übernachten dort noch erlaubt ist." }
+        { type: "Parkplatz", nom: "Parkplatz der Île de Fédrun", txt: "Unsere allererste Nacht im Wohnmobil, im Juli 2019: Wir kamen gegen 22:30 Uhr auf dem Parkplatz der Insel an, wo schon ein anderes Wohnmobil stand. Ideal, um am nächsten Morgen mit dem Rad um die Insel zu fahren. Das ist schon eine Weile her: Prüf, ob Übernachten dort noch erlaubt ist." },
+        { type: "Parkplatz", nom: "Parkplatz von Kerhinet", txt: "Wir haben hier im September 2025 geschlafen, in aller Ruhe, direkt neben dem Dorf mit den Reetdachhäusern: ideal, um es früh am Morgen oder am späten Nachmittag zu besuchen. Prüf, ob Übernachten dort noch erlaubt ist." }
       ],
       adresses: [
         { type: "Crêperie", nom: "Chez Chantal et Jacky", txt: "Auf der Île de Fédrun, Voie des Martins. Eine Crêperie mit Restaurant an einem sehr schönen Ort, die auch Kahnfahrten anbietet: Mit ihnen haben wir unsere gemacht." },
         { type: "Brasserie", nom: "La Loge Briéronne", txt: "Eine Brasserie in einem Reetdachhaus, mitten im Moor, mit Bootsverleih: 68, Route de la Chaussée-Neuve, in Saint-André-des-Eaux. Sehr gut, aber beim letzten Mal war sie voll: Reservier unter 02 51 10 60 89. Prüf auch die Öffnungstage, bevor du hinfährst." }
       ],
-      teste: "Unsere Kahnfahrt haben wir mit der Crêperie Chez Chantal et Jacky auf der Île de Fédrun gemacht: eine Stunde auf den Kanälen mit etwa zehn anderen Passagieren und einem Führer voller Humor. Wirklich super: Wir haben die Tier- und Pflanzenwelt des Moors entdeckt. Am Morgen waren wir mit dem Rad um die Insel gefahren und mit verblüffender Leichtigkeit bis ins Dorf Saint-Joachim weiter: Alles ist flach! Und Kerhinet ist magisch: Man kann sich ein ganzes kleines Dorf mit Reetdachhäusern kaum vorstellen, bevor man es sieht. Wir lieben diese Gegend, nicht weit von zu Hause. Hier in der Brière haben wir übrigens unseren allerersten Ausflug mit unserem ersten Wohnmobil gemacht, im Juli 2019, mit einer ersten Nacht auf dem Parkplatz der Île de Fédrun: Natürlich bleibt das für uns ein ganz besonderer Ort.",
+      teste: "Unsere Kahnfahrt haben wir mit der Crêperie Chez Chantal et Jacky auf der Île de Fédrun gemacht: eine Stunde auf den Kanälen mit etwa zehn anderen Passagieren und einem Führer voller Humor. Wirklich super: Wir haben die Tier- und Pflanzenwelt des Moors entdeckt. Am Morgen waren wir mit dem Rad um die Insel gefahren und mit verblüffender Leichtigkeit bis ins Dorf Saint-Joachim weiter: Alles ist flach! Und Kerhinet ist magisch: Man kann sich ein ganzes kleines Dorf mit Reetdachhäusern kaum vorstellen, bevor man es sieht. Wir lieben diese Gegend, nicht weit von zu Hause. Hier in der Brière haben wir übrigens unseren allerersten Ausflug mit unserem ersten Wohnmobil gemacht, im Juli 2019, mit einer ersten Nacht auf dem Parkplatz der Île de Fédrun: Natürlich bleibt das für uns ein ganz besonderer Ort. Im September 2025 sind wir wiedergekommen: Wir sind in Kerhinet in friedlicher Stimmung dem Heckenweg gefolgt, haben uns Crêpes und ein Bier gegönnt und direkt vor Ort geschlafen.",
       leon: "In der Brière haben sogar die Häuser eine Strohfrisur. Beim Wohnmobildach bleiben wir lieber bei den Solarzellen."
     },
     {
