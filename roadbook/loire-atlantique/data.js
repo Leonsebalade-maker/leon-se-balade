@@ -165,7 +165,7 @@ window.ROADBOOK = {
         { type: "Camping", nom: "Camping Les Chalands Fleuris, à Saint-André-des-Eaux", txt: "On y a dormi juste avant d'aller visiter Kerhinet. Il faisait très chaud et il y avait une piscine : on s'est fait plaisir ! Et le bar du camping était très sympa, avec des animations.", pos: [47.3210, -2.3051] }
       ],
       adresses: [
-        { type: "Brasserie", nom: "La Loge Briéronne", txt: "Une brasserie dans une chaumière, au cœur des marais, du côté de Saint-André-des-Eaux, avec location de barques. Elle est très bonne, mais la dernière fois, elle était complète : pense à réserver. Adresse exacte à vérifier." }
+        { type: "Brasserie", nom: "La Loge Briéronne", txt: "Une brasserie dans une chaumière, au cœur des marais, avec location de barques : 68, route de la Chaussée-Neuve, à Saint-André-des-Eaux. Elle est très bonne, mais la dernière fois, elle était complète : pense à réserver au 02 51 10 60 89. Vérifie aussi ses jours d'ouverture avant d'y aller." }
       ],
       teste: "On a fait une balade en chaland, au départ d'un petit embarcadère avec un bar, juste à l'entrée de l'île de Fédrun. Franchement super sympa : on a découvert la faune et la flore du marais, c'était très chouette. Et Kerhinet, c'est magique : on a du mal à s'imaginer un petit village entier de maisons coiffées de chaume avant de le voir. On adore ce coin, qui n'est pas très loin de chez nous. C'est d'ailleurs ici, en Brière, qu'on a fait notre toute première sortie avec notre premier camping-car : forcément, ça reste un endroit à part pour nous.",
       leon: "En Brière, même les maisons ont une coupe de cheveux en paille. Pour le toit du camping-car, on garde les panneaux solaires."
