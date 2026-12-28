@@ -1,5 +1,5 @@
 // Garde le roadbook disponible hors connexion (dans le marais, le réseau fait la sieste).
-const VERSION = "rb44-v76";
+const VERSION = "rb44-v77";
 const PROTEGES = ["data.js"];
 const SHELL = ["./", "index.html", "../commun/app.css", "../commun/app.js", "../commun/acces.js", "apercu.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "icons/favicon.ico", "icons/favicon.svg", "/Logo.PNG"];
