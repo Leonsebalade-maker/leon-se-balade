@@ -162,9 +162,7 @@ window.ROADBOOK = {
       pepite: "Prévois des jumelles et sors au lever du soleil : hérons, aigrettes et, avec de la chance, la cigogne. La Brière se mérite tôt le matin.",
       route: "Routes de marais étroites, chaussées parfois déformées et bas-côtés mous : n'y roule pas au bord et ne te gare jamais sur l'herbe après la pluie.",
       nuits: [
-        { type: "Aire", nom: "Aire de Saint-Lyphard", txt: "Au calme, au bord du marais.", pos: [47.3980, -2.3080], verif: true },
-        { type: "Aire", nom: "Aire de Saint-Joachim / La Chapelle-des-Marais", txt: "Autres options autour du marais.", verif: true },
-        { type: "Camping", nom: "Camping dans le Parc de Brière", txt: "Plusieurs petits campings nature : idéal pour une nuit sous les étoiles.", verif: true }
+        { type: "Camping", nom: "Camping Les Chalands Fleuris, à Saint-André-des-Eaux", txt: "On y a dormi juste avant d'aller visiter Kerhinet. Il faisait très chaud et il y avait une piscine : on s'est fait plaisir ! Et le bar du camping était très sympa, avec des animations.", pos: [47.3210, -2.3051] }
       ],
       teste: "On a fait une balade en chaland, au départ d'un petit embarcadère avec un bar, juste à l'entrée de l'île de Fédrun. Franchement super sympa : on a découvert la faune et la flore du marais, c'était très chouette. Et Kerhinet, c'est magique : on a du mal à s'imaginer un petit village entier de maisons coiffées de chaume avant de le voir. On adore ce coin, qui n'est pas très loin de chez nous. C'est d'ailleurs ici, en Brière, qu'on a fait notre toute première sortie avec notre premier camping-car : forcément, ça reste un endroit à part pour nous.",
       leon: "En Brière, même les maisons ont une coupe de cheveux en paille. Pour le toit du camping-car, on garde les panneaux solaires."
