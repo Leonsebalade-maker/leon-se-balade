@@ -112,6 +112,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Saint-Nazaire", txt: "Pratique pour visiter la base et le port à pied.", verif: true },
         { type: "Camping", nom: "Camping à Pornichet / La Baule", txt: "Pour profiter de la grande plage le soir. Réserve en été.", verif: true }
       ],
+      teste: "Le Serpent d'océan, on l'a fait : c'est sympa et assez original. Avec un petit rayon de soleil, c'est encore plus chouette.",
       leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure et personne ne t'entend."
     },
     {
