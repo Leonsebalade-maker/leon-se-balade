@@ -184,11 +184,12 @@ window.ROADBOOK = {
         { nom: "Le parcours Estuaire", txt: "Une trentaine d'œuvres d'art en plein air jalonnent la Loire entre Nantes et Saint-Nazaire. Tu en as déjà croisé deux (le serpent, les anneaux) : cherche les autres sur le chemin !" },
         { nom: "Les bacs de Loire", txt: "Pour changer de rive, les bacs sont une jolie expérience. Vérifie avant si ton gabarit est accepté. Il y en a deux, gratuits depuis 2005 : entre Couëron (Port-Launay) et Le Pellerin, et entre Basse-Indre et Indret. Depuis le XIXᵉ siècle, ils ont été à rames, à chaînes, puis « amphidromes » : ils ont deux avants et n'ont jamais besoin de faire demi-tour." }
       ],
-      pepite: "Fais une pause à Couëron pour sa grande tour à plomb, haute de 69 mètres et achevée en 1878 : un vestige industriel unique, au bord du fleuve, classé monument historique. Jusqu'en 1957, on y fabriquait des plombs de chasse : le plomb fondu tombait du sommet à travers une grille et, pendant sa chute, se transformait en gouttelettes parfaitement rondes qui finissaient dans un bac d'eau, au pied de la tour.",
+      pepite: "Fais une pause à Couëron pour sa grande tour à plomb, haute de 69 mètres et achevée en 1878 : un vestige industriel unique, au bord du fleuve, classé monument historique. Jusqu'en 1957, on y fabriquait des plombs de chasse : le plomb fondu tombait du sommet à travers une grille et, pendant sa chute, se transformait en gouttelettes parfaitement rondes qui finissaient dans un bac d'eau, au pied de la tour. Pas loin, au bord de l'eau, guette la Maison dans la Loire, une petite maison qui semble s'enfoncer dans le fleuve : une œuvre du parcours Estuaire, inspirée d'une auberge de Lavau-sur-Loire. Et pour l'histoire, c'est à Couëron qu'est mort en 1488 le duc François II, le père d'Anne de Bretagne croisé au jour 1, et que le célèbre peintre des oiseaux Jean-Jacques Audubon a passé une partie de son enfance : le marais qui porte son nom est une jolie balade nature.",
       route: "Retour par la rive nord. Évite le périphérique nantais entre 7 h 30 et 9 h et entre 17 h et 19 h : les bouchons y sont sévères.",
       nuits: [
         { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Pour une dernière soirée en ville avant le retour.", pos: [47.2436, -1.5601] }
       ],
+      teste: "La tour à plomb et la Maison dans la Loire, on les connaît par cœur : on habite tout près !",
       leon: "Fin de la boucle : 300 km, sept jours et des souvenirs plein la soute. La suite du voyage ? C'est toi qui l'écris."
     }
   ],
