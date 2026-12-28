@@ -49,18 +49,18 @@ window.ROADBOOK = {
         { src: "photos/73-clisson-pont-vallee.jpg", legende: "Le pont de la Vallée, à Clisson", credit: { auteur: "Duch", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Pont_de_la_Vall%C3%A9e,_Clisson.jpg" } }
       ],
       voir: [
-        { nom: "La cité de Clisson", txt: "Après les guerres de Vendée, la ville a été reconstruite à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
-        { nom: "Le château de Clisson", txt: "Une forteresse médiévale en ruines spectaculaires, perchée sur la rivière.", pos: [47.0876, -1.2795] },
-        { nom: "Le domaine de la Garenne Lemot", txt: "Un parc romantique avec villa et temple antique, gratuit, idéal pour la balade de l'après-midi.", pos: [47.0835, -1.2760] },
+        { nom: "La cité de Clisson", txt: "Le 24 janvier 1794, pendant les guerres de Vendée, les colonnes infernales détruisent complètement la ville, qui reste déserte pendant deux ans. En 1798, deux frères nantais revenus d'Italie, Pierre et François Cacault, tombent sous le charme de la vallée ; avec le sculpteur Lemot, ils la font renaître à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
+        { nom: "Le château de Clisson", txt: "Une forteresse médiévale en ruines spectaculaires, perchée sur la rivière. C'est là qu'est né en 1336 Olivier de Clisson, connétable de France, surnommé « le Boucher » pour sa cruauté au combat et « l'Éborgné d'Auray ». Sa mère, Jeanne de Belleville, serait devenue pirate pour venger son mari, décapité sur ordre du roi : la légende l'a surnommée la « Lionne sanglante ».", pos: [47.0876, -1.2795] },
+        { nom: "Le domaine de la Garenne Lemot", txt: "Un parc romantique avec villa et temple antique, gratuit, idéal pour la balade de l'après-midi. Il a été aménagé par François-Frédéric Lemot, le sculpteur de la statue équestre d'Henri IV du Pont-Neuf, à Paris. Le temple de Vesta, la plus grande fabrique du parc, a été construit de 1819 à 1822.", pos: [47.0835, -1.2760] },
         { nom: "Le site du Hellfest", txt: "Le Champ-Louet, où se tient chaque année en juin le Hellfest, le grand festival de musique metal (450 000 festivaliers sur 7 jours en 2022). Le site se visite toute l'année, sauf pendant le montage, le festival et le démontage : un très grand parc, très sympa pour les enfants comme pour les adultes. On y voit la statue géante de Lemmy Kilmister, le chanteur de Motörhead : 12 m de métal, qui renferme une partie de ses cendres.", pos: [47.0968, -1.2676] },
         { nom: "Une cave du Muscadet", txt: "Le vignoble commence aux portes de Clisson : dégustation chez un vigneron (le « Clisson », cru communal du Muscadet, vaut le détour). Avec modération : il faut un conducteur pour la suite !" }
       ],
-      pepite: "Le pont de la Vallée et les halles en bois du XVᵉ siècle : passe-y tôt le matin, quand la lumière glisse sur la Sèvre.",
+      pepite: "Le pont de la Vallée et les halles en bois du XIVᵉ siècle, parmi les plus vieilles de France (marché le vendredi) : passe-y tôt le matin, quand la lumière glisse sur la Sèvre.",
       route: "Le centre historique est pentu et très étroit : on n'y entre pas en camping-car. Gare-toi en périphérie et termine à pied.",
       nuits: [
         { type: "Aire", nom: "Aire de Clisson", txt: "Une aire municipale existe à proximité du centre : vérifie l'emplacement et les services avant de partir.", pos: [47.0905, -1.2840], verif: true },
         { type: "Accueil", nom: "Chez un vigneron (France Passion)", txt: "Plusieurs domaines du Muscadet accueillent les camping-cars : la nuit au milieu des vignes, avec dégustation.", verif: true },
-        { type: "Camping", nom: "Camping municipal", txt: "Option tranquille au bord de la rivière.", verif: true }
+        { type: "Camping", nom: "Camping du Moulin", txt: "Le camping de Clisson, au nord de la ville. D'après OpenStreetMap : 3 étoiles, eau potable et électricité. Téléphone : 02 40 54 44 48.", pos: [47.0958, -1.2839], verif: true }
       ],
       adresses: [
         { type: "Bar-restaurant", nom: "Hell City", txt: "Le bar-restaurant du site du Hellfest, au bord du grand parc. Horaires à vérifier avant d'y aller.", pos: [47.0968, -1.2676] }
