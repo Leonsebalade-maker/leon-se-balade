@@ -13,7 +13,7 @@ window.ROADBOOK_I18N["nl"] = {
    "theme": "Olifant, kasteel en terrasjes aan het water",
    "photos": [
     {
-     "legende": "Het kasteel van de hertogen van Bretagne en zijn slotgracht"
+     "legende": "Het kasteel van de hertogen van Bretagne, in Nantes"
     },
     {
      "legende": "De kleurrijke huizen van Trentemoult"

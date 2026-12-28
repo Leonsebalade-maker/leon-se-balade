@@ -15,7 +15,7 @@ window.ROADBOOK = {
       pos: [47.2160, -1.5497],
       trace: [[47.2436, -1.5601], [47.2160, -1.5497], [47.2066, -1.5641]],
       photos: [
-        { src: "photos/70-nantes-chateau-ducs.jpg", legende: "Le château des ducs de Bretagne et ses douves", credit: { auteur: "John Samuel", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_ducs_de_Bretagne_(Nantes)_11.jpg" } },
+        { src: "photos/100-nantes-chateau-ducs.jpg", legende: "Le château des ducs de Bretagne, à Nantes" },
         { src: "photos/71-trentemoult-maisons.jpg", legende: "Les maisons colorées de Trentemoult", credit: { auteur: "Eagertourist", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Trentemoult_(Rez%C3%A9).jpg" } }
       ],
       voir: [

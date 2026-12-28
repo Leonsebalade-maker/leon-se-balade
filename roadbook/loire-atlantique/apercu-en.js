@@ -13,7 +13,7 @@ window.ROADBOOK_I18N["en"] = {
    "theme": "Elephant, castle and riverside cafés",
    "photos": [
     {
-     "legende": "The castle of the Dukes of Brittany and its moat"
+     "legende": "The castle of the Dukes of Brittany, in Nantes"
     },
     {
      "legende": "The colourful houses of Trentemoult"

@@ -11,7 +11,7 @@ window.ROADBOOK_I18N.de = {
     {
       ville: "Nantes", theme: "Elefant, Schloss und Ausflugslokale",
       photos: [
-        { legende: "Das Schloss der Herzöge der Bretagne und sein Graben" },
+        { legende: "Das Schloss der Herzöge der Bretagne in Nantes" },
         { legende: "Die bunten Häuser von Trentemoult" }
       ],
       voir: [

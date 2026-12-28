@@ -11,7 +11,7 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "Nantes", theme: "Elefante, castillo y merenderos junto al río",
       photos: [
-        { legende: "El castillo de los duques de Bretaña y su foso" },
+        { legende: "El castillo de los duques de Bretaña, en Nantes" },
         { legende: "Las casas de colores de Trentemoult" }
       ],
       voir: [
