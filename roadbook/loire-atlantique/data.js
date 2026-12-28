@@ -197,7 +197,7 @@ window.ROADBOOK = {
     }
   ],
   avantDepart: [
-    "Les nuits marquées « à vérifier » : contrôle les tarifs et les ouvertures sur Park4Night ou CamperContact, ça change souvent.",
+    "Les nuits marquées « à vérifier » : contrôle les tarifs et les ouvertures avant de partir (site de la commune ou de l'aire), ça change souvent.",
     "Juillet-août : la côte (Pornic, La Baule, Le Croisic) est très fréquentée. Juin et septembre sont parfaits.",
     "Marées : consulte l'horaire pour le Serpent d'océan (marée basse) et pour les pêcheries (marée haute, plus jolie).",
     "Pense aux jumelles pour la Brière et à une glacière pour le sel, le Muscadet et le Curé nantais !"
