@@ -137,14 +137,12 @@ window.ROADBOOK = {
       pepite: "Achète ton sel directement au bord du marais, dans les petites cabanes des paludiers : c'est moins cher qu'en boutique et c'est le producteur qui te le vend.",
       route: "On n'entre pas dans la cité intra-muros en camping-car : gare-toi sur les parkings à l'extérieur des remparts. Les petites routes entre les œillets sont étroites et sans accotement : prudence aux croisements.",
       nuits: [
-        { type: "Aire", nom: "Aire de Guérande", txt: "Plusieurs emplacements autour de la cité : vérifie celui ouvert aux camping-cars.", verif: true },
-        { type: "Aire", nom: "Aire du Croisic", txt: "Pour la côte sauvage au lever du jour.", verif: true },
-        { type: "Accueil", nom: "Chez un paludier (France Passion)", txt: "Quelques producteurs de sel accueillent les camping-cars : une nuit au milieu des marais, inoubliable.", verif: true }
+        { type: "Parking", nom: "Parking de l'Étier, entre La Baule et Le Pouliguen", txt: "On n'a pas de nuit testée autour de Guérande, alors on te renvoie à notre spot de la veille : il n'est qu'à quelques kilomètres des marais salants. Un simple parking, sans aucun service.", pos: [47.2814, -2.4256] }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "À Guérande, boulevard de Dinkelsbühl. Une excellente table et un service parfait. Téléphone : 02 40 11 76 12 (d'après OpenStreetMap).", pos: [47.3275, -2.4280] }
       ],
-      teste: "Notre sel et notre fleur de sel, on les achète directement dans les marais : on se balade, on voit une cabane de paludier et hop, on s'arrête. On n'a jamais été déçus ! Et pense aux sachets de sel parfumé, parfaits pour assaisonner la viande, le poisson et bien plus encore.",
+      teste: "Notre sel et notre fleur de sel, on les achète directement dans les marais : on se balade, on voit une cabane de paludier et hop, on s'arrête. On n'a jamais été déçus ! Et pense aux sachets de sel parfumé, parfaits pour assaisonner la viande, le poisson, le barbecue et bien plus encore.",
       leon: "Paludier, c'est un métier qui se fait au râteau et au soleil. Ton camping-car, lui, ramènera aussi du sel… sur ses bas de caisse. Un petit rinçage au retour !"
     },
     {
