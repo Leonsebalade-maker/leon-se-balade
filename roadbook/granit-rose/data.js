@@ -22,7 +22,7 @@ window.ROADBOOK = {
       ],
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
-      leon: "Le coucher de soleil sur la plage de Saint-Guirec, fin décembre ? Splendide, mais il se mérite : bonnet, écharpe et bottes obligatoires. Le granit rose, lui, ne craint pas le froid !",
+      leon: "Le coucher de soleil sur la plage de Saint-Guirec, fin décembre ? Il se mérite : bonnet, écharpe et bottes obligatoires. Le granit rose, lui, ne craint pas le froid !",
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Ploumanac'h", txt: "Notre nuit sur place, au Ranolien, à deux pas de la plage de Saint-Guirec et du sentier des douaniers. D'après OpenStreetMap : aire du réseau Camping-Car Park, ouverte 24 h/24 avec réservation possible, eau, vidange et électricité, wifi gratuit, pas de toilettes ni de douche, camping-cars jusqu'à 9 m, environ 19 € la nuit. Infos et réservation : www.campingcarpark.com.", pos: [48.8276, -3.4780], verif: true }
       ]
