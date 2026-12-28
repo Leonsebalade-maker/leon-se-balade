@@ -137,7 +137,7 @@ window.ROADBOOK = {
       pepite: "Achète ton sel directement au bord du marais, dans les petites cabanes des paludiers : c'est moins cher qu'en boutique et c'est le producteur qui te le vend.",
       route: "On n'entre pas dans la cité intra-muros en camping-car : gare-toi sur les parkings à l'extérieur des remparts. Les petites routes entre les œillets sont étroites et sans accotement : prudence aux croisements.",
       nuits: [
-        { type: "Parking", nom: "Parking de l'Étier, entre La Baule et Le Pouliguen", txt: "On n'a pas de nuit testée autour de Guérande, alors on te renvoie à notre spot de la veille : il n'est qu'à quelques kilomètres des marais salants. Un simple parking, sans aucun service.", pos: [47.2814, -2.4256] }
+        { type: "Aire", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, à environ 1 km du centre (d'après OpenStreetMap : eau et électricité). On y a passé de très bons moments : elle est parfaite pour visiter la cité à pied et partir en balade à vélo. Seul conseil : elle longe une route, alors gare-toi bien dans l'aire et pas le long de la route.", pos: [47.3339, -2.4209] }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "À Guérande, boulevard de Dinkelsbühl. Une excellente table et un service parfait. Téléphone : 02 40 11 76 12 (d'après OpenStreetMap).", pos: [47.3275, -2.4280] }
