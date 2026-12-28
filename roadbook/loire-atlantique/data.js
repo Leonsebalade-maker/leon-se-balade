@@ -112,7 +112,7 @@ window.ROADBOOK = {
         { type: "Parking", nom: "Parking de l'Étier, entre La Baule et Le Pouliguen", txt: "Au bord du port de plaisance, côté La Baule, le long du chemin de l'Étier. Un simple parking, sans aucun service, mais on est proche de tout. On en a profité pour faire pas mal de vélo et de balades tout autour : vraiment nickel.", pos: [47.2814, -2.4256] }
       ],
       adresses: [
-        { type: "Restaurant", nom: "Le 16", txt: "Face à la mer, boulevard de Verdun, à Saint-Nazaire. Téléphone : 02 40 15 41 89 (d'après OpenStreetMap).", pos: [47.2714, -2.2065] },
+        { type: "Restaurant", nom: "Le 16", txt: "Un très bon restaurant, de la cuisine traditionnelle revisitée face à la mer, boulevard de Verdun. Le chef, Jean-Daniel Houssais, y travaille surtout les produits de la mer, et la terrasse offre une belle vue sur l'estuaire. Téléphone : 02 40 15 41 89 (d'après OpenStreetMap).", pos: [47.2714, -2.2065] },
         { type: "Restaurant", nom: "Gamin", txt: "Au port, 1, avenue René-Coty, à Saint-Nazaire. Excellent ! Téléphone : 02 40 22 20 03 (d'après OpenStreetMap).", pos: [47.2726, -2.2026] },
         { type: "Brasserie", nom: "Le Petit Goinfre", txt: "Une brasserie, 3, passage Henri-Gautier, à Saint-Nazaire. Téléphone : 02 40 22 09 91 (d'après OpenStreetMap).", pos: [47.2743, -2.2068] },
         { type: "Bar", nom: "Le Levrette Café", txt: "10, place du Commando, à Saint-Nazaire, à deux pas du front de mer. Téléphone : 02 40 66 01 10 (d'après OpenStreetMap).", pos: [47.2716, -2.2050] }
