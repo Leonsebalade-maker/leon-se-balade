@@ -52,6 +52,7 @@ window.ROADBOOK = {
         { nom: "La cité de Clisson", txt: "Après les guerres de Vendée, la ville a été reconstruite à l'italienne : toits de tuiles, campaniles, ponts sur la Sèvre et la Moine. On se croirait en Toscane.", pos: [47.0868, -1.2817] },
         { nom: "Le château de Clisson", txt: "Une forteresse médiévale en ruines spectaculaires, perchée sur la rivière.", pos: [47.0876, -1.2795] },
         { nom: "Le domaine de la Garenne Lemot", txt: "Un parc romantique avec villa et temple antique, gratuit, idéal pour la balade de l'après-midi.", pos: [47.0835, -1.2760] },
+        { nom: "Le site du Hellfest", txt: "Le Champ-Louet, où se tient chaque année en juin le Hellfest, le grand festival de musique metal (450 000 festivaliers sur 7 jours en 2022). Le site se visite toute l'année, sauf pendant le montage, le festival et le démontage : un très grand parc, très sympa pour les enfants comme pour les adultes. On y voit la statue géante de Lemmy Kilmister, le chanteur de Motörhead : 12 m de métal, qui renferme une partie de ses cendres.", pos: [47.0968, -1.2676] },
         { nom: "Une cave du Muscadet", txt: "Le vignoble commence aux portes de Clisson : dégustation chez un vigneron (le « Clisson », cru communal du Muscadet, vaut le détour). Avec modération : il faut un conducteur pour la suite !" }
       ],
       pepite: "Le pont de la Vallée et les halles en bois du XVᵉ siècle : passe-y tôt le matin, quand la lumière glisse sur la Sèvre.",
@@ -60,6 +61,9 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de Clisson", txt: "Une aire municipale existe à proximité du centre : vérifie l'emplacement et les services avant de partir.", pos: [47.0905, -1.2840], verif: true },
         { type: "Accueil", nom: "Chez un vigneron (France Passion)", txt: "Plusieurs domaines du Muscadet accueillent les camping-cars : la nuit au milieu des vignes, avec dégustation.", verif: true },
         { type: "Camping", nom: "Camping municipal", txt: "Option tranquille au bord de la rivière.", verif: true }
+      ],
+      adresses: [
+        { type: "Bar-restaurant", nom: "Hell City", txt: "Le bar-restaurant du site du Hellfest, au bord du grand parc. Horaires à vérifier avant d'y aller.", pos: [47.0968, -1.2676] }
       ],
       leon: "Une soute de camping-car, c'est parfait pour ramener quelques bouteilles. Enfin… quelques. Pense quand même à garder de la place pour les courses."
     },
