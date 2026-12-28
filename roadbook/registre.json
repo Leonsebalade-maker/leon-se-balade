@@ -21,7 +21,7 @@
       "duree": "7 jours",
       "km": 300,
       "cree": "2026-12-11",
-      "modifie": "2026-12-20",
+      "modifie": "2026-12-28",
       "dossier": "roadbook/loire-atlantique",
       "url": "https://leonsebalade.com/roadbook/loire-atlantique/",
       "icone": "roadbook/loire-atlantique/icons/icone.svg",
@@ -59,6 +59,35 @@
       "image": "roadbook/saint-malo-mont/photos/21-vue-aleth-intra-muros.jpg",
       "statut": "en préparation",
       "note": "Référence 35A conservée par choix, bien que le circuit passe aussi par les Côtes-d'Armor (22) et la Manche (50)."
+    },
+    {
+      "ref": "22A",
+      "code": "22",
+      "lettre": "A",
+      "serie": "22",
+      "categorie": "departement",
+      "titre": "La Côte de Granit rose, de Perros-Guirec à Locquirec",
+      "departements": [
+        "22",
+        "29"
+      ],
+      "regions": [
+        "BZH"
+      ],
+      "pays": [
+        "FR"
+      ],
+      "description": "Les rochers roses de Ploumanac'h et de Trégastel, le sentier des douaniers, Lannion et le Trégor, jusqu'à la presqu'île de Locquirec.",
+      "duree": "1 jours",
+      "km": null,
+      "cree": "2026-12-28",
+      "modifie": "2026-12-28",
+      "dossier": "roadbook/granit-rose",
+      "url": "https://leonsebalade.com/roadbook/granit-rose/",
+      "icone": "roadbook/granit-rose/icons/icone.svg",
+      "image": null,
+      "statut": "en préparation",
+      "note": "Référence 22A choisie par Pat, bien que le circuit se termine dans le Finistère (29), à Locquirec."
     }
   ]
 }

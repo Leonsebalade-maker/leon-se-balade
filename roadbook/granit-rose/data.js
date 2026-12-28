@@ -1,0 +1,31 @@
+/* © 2026 Léon se balade (leonsebalade.com) – tous droits réservés. Reproduction ou revente interdites. */
+/* Contenu du roadbook. Champs facultatifs par jour : photos [{ src, legende, credit }], adresses [{ type, nom, txt, pos }], teste (vécu « Testé par Léon »), leon (clin d'œil).
+   Les nuits marquées "verif:true" sont à revérifier (tarifs, horaires, accès) avant publication.
+   Brouillon : le circuit (4 ou 5 jours) se construit jour par jour, au fil du voyage. */
+window.ROADBOOK = {
+  id: "rb22",
+  court: "Côte de Granit rose",
+  titre: "La Côte de Granit rose",
+  sousTitre: "De Perros-Guirec à Locquirec",
+  gabarit: "Pensé pour les vans et les camping-cars jusqu'à 7,50 m",
+  totalKm: 0,
+  intro: "Les rochers roses de Ploumanac'h et de Trégastel, le sentier des douaniers, Lannion et le Trégor, jusqu'à la presqu'île de Locquirec. (Texte provisoire, à reprendre une fois le circuit bouclé.)",
+  jours: [
+    {
+      j: 1, ville: "Perros-Guirec", theme: "Ploumanac'h et le sentier des douaniers", km: 0,
+      pos: [48.8147, -3.4432],
+      trace: [[48.8171, -3.4553], [48.8323, -3.4872], [48.8375, -3.4833]],
+      voir: [
+        { nom: "Le sentier des douaniers", txt: "Le GR 34 relie la plage de Trestraou à Ploumanac'h au milieu des chaos de granit rose. (À compléter avec notre vécu.)", pos: [48.8171, -3.4553] },
+        { nom: "Le phare de Mean Ruz", txt: "Le phare de granit rose posé au milieu des rochers de Ploumanac'h. (À compléter.)", pos: [48.8375, -3.4833] },
+        { nom: "L'oratoire de Saint-Guirec", txt: "Le petit oratoire posé sur la plage de Saint-Guirec, à Ploumanac'h. (À compléter.)", pos: [48.8323, -3.4872] }
+      ],
+      pepite: "À compléter avec notre vécu.",
+      route: "À compléter avec notre vécu.",
+      nuits: []
+    }
+  ],
+  avantDepart: [
+    "Prévois de bonnes chaussures : le GR 34, le sentier des douaniers, longe toute la côte."
+  ]
+};

@@ -1,0 +1,28 @@
+// Garde le roadbook disponible hors connexion (entre deux chaos de granit, le réseau se cache aussi).
+const VERSION = "rb22-v1";
+const SHELL = ["./", "index.html", "data.js", "../commun/app.css", "../commun/app.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
+  "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "icons/favicon.ico", "icons/favicon.svg", "/Logo.PNG"];
+self.addEventListener("install", e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", e => {
+  e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("rb22-") && n !== VERSION && n !== "rb22-tiles").map(n => caches.delete(n)))).then(() => self.clients.claim()));
+});
+self.addEventListener("fetch", e => {
+  const url = new URL(e.request.url);
+  if (e.request.method !== "GET") return;
+  if (url.hostname === "tile.openstreetmap.org") {
+    // Fonds de carte : on garde ceux déjà vus pour un usage hors connexion
+    e.respondWith(caches.open("rb22-tiles").then(async c => {
+      const hit = await c.match(e.request);
+      if (hit) return hit;
+      try { const r = await fetch(e.request); if (r.ok) c.put(e.request, r.clone()); return r; } catch (_) { return hit || Response.error(); }
+    }));
+    return;
+  }
+  if (url.origin === location.origin) {
+    // Réseau d'abord (pour les mises à jour), cache si pas de réseau
+    e.respondWith(fetch(e.request).then(r => { const cp = r.clone(); caches.open(VERSION).then(c => c.put(e.request, cp)); return r; })
+      .catch(() => caches.match(e.request, { ignoreSearch: true })));
+  }
+});
