@@ -150,6 +150,8 @@ window.ROADBOOK = {
       pos: [47.3700, -2.3280],
       trace: [[47.2930, -2.5110], [47.3283, -2.4294], [47.3700, -2.3280], [47.3980, -2.3080]],
       photos: [
+        { src: "photos/82-fedrun-parasol-chalands.jpg", legende: "Face aux chalands, sur l'île de Fédrun (juillet 2019)" },
+        { src: "photos/83-fedrun-canal.jpg", legende: "Un canal de l'île de Fédrun, vu du chaland" },
         { src: "photos/78-kerhinet-chaumiere.jpg", legende: "Une chaumière du village de Kerhinet", credit: { auteur: "Sigoise", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Kerhinet_(Saint-Lyphard)_01.jpg" } },
         { src: "photos/79-briere-marais.jpg", legende: "Le marais de Brière au début du printemps", credit: { auteur: "Marguerite.malicka", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Marais_de_la_Bri%C3%A8re_au_d%C3%A9but_de_printemps.jpg" } }
       ],
