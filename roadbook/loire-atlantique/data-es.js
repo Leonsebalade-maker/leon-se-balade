@@ -78,6 +78,7 @@ window.ROADBOOK_I18N.es = {
         { type: "Área", nom: "Aire Camping-Car Park de Préfailles-Pinettes", txt: "Nuestra área favorita en la Costa de Jade, muy, muy buena: junto al GR 8, a 100 m de la playa, y lo tiene todo (según OpenStreetMap: agua, vaciado y electricidad). Cuenta entre 15 y 18 € la noche según la temporada. En verano suele estar completa: mejor reservar con antelación." }
       ],
       adresses: [
+        { type: "Heladería", nom: "La Fraiseraie", txt: "LA heladería de Pornic, con muchísima fama por la zona: ¡imprescindible! Place du Petit-Nice, cerca del puerto viejo. Teléfono: 02 40 82 41 61 (según OpenStreetMap). También hay una tienda en la rue de Strasbourg." },
         { type: "Crepería", nom: "Crêperie Bleue", txt: "En el pequeño centro del pueblo de Préfailles, rue Joseph-Laraison, una crepería bastante maja." },
         { type: "Panadería", nom: "Boulangerie de la Pointe", txt: "En el pequeño centro del pueblo de Préfailles, cerca de la playa. Teléfono: 02 40 21 60 66 (según OpenStreetMap)." },
         { type: "Bar", nom: "Un bar con una terraza bonita", txt: "En el pequeño centro del pueblo de Préfailles, un bar bastante majo con una terraza bonita. ¡Ya no nos acordamos de su nombre!" }

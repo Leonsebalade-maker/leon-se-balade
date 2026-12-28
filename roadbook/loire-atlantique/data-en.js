@@ -78,6 +78,7 @@ window.ROADBOOK_I18N.en = {
         { type: "Aire", nom: "Aire Camping-Car Park de Préfailles-Pinettes", txt: "Our favourite motorhome area on the Jade Coast, really, really good: along the GR 8, 100 m from the beach, and it has everything (according to OpenStreetMap: water, waste disposal and electricity). Allow 15 to 18 € a night depending on the season. In summer it's often full: best to book ahead." }
       ],
       adresses: [
+        { type: "Ice cream parlour", nom: "La Fraiseraie", txt: "THE ice cream parlour in Pornic, with a huge reputation around here: not to be missed! Place du Petit-Nice, near the old harbour. Phone: 02 40 82 41 61 (according to OpenStreetMap). There is also a shop on rue de Strasbourg." },
         { type: "Crêperie", nom: "Crêperie Bleue", txt: "In the little village centre of Préfailles, rue Joseph-Laraison, a rather nice crêperie." },
         { type: "Bakery", nom: "Boulangerie de la Pointe", txt: "In the little village centre of Préfailles, near the beach. Phone: 02 40 21 60 66 (according to OpenStreetMap)." },
         { type: "Bar", nom: "A bar with a lovely terrace", txt: "In the little village centre of Préfailles, a rather nice bar with a lovely terrace. We can't remember its name!" }

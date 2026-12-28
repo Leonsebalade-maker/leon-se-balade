@@ -78,6 +78,7 @@ window.ROADBOOK_I18N.de = {
         { type: "Stellplatz", nom: "Aire Camping-Car Park de Préfailles-Pinettes", txt: "Unser Lieblingsstellplatz an der Jadeküste, richtig, richtig gut: am GR 8, 100 m vom Strand, und er hat alles (laut OpenStreetMap: Wasser, Entsorgung und Strom). Rechne je nach Saison mit 15 bis 18 € pro Nacht. Im Sommer oft voll: besser vorher reservieren." }
       ],
       adresses: [
+        { type: "Eisdiele", nom: "La Fraiseraie", txt: "DIE Eisdiele von Pornic, in der ganzen Gegend berühmt: ein Muss! Place du Petit-Nice, nahe am alten Hafen. Telefon: 02 40 82 41 61 (laut OpenStreetMap). Es gibt auch einen Laden in der Rue de Strasbourg." },
         { type: "Crêperie", nom: "Crêperie Bleue", txt: "Im kleinen Ortskern von Préfailles, Rue Joseph-Laraison, eine ziemlich nette Crêperie." },
         { type: "Bäckerei", nom: "Boulangerie de la Pointe", txt: "Im kleinen Ortskern von Préfailles, nahe am Strand. Telefon: 02 40 21 60 66 (laut OpenStreetMap)." },
         { type: "Bar", nom: "Eine Bar mit schöner Terrasse", txt: "Im kleinen Ortskern von Préfailles, eine ziemlich nette Bar mit schöner Terrasse. Ihren Namen haben wir vergessen!" }

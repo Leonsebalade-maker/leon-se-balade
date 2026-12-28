@@ -78,6 +78,7 @@ window.ROADBOOK_I18N.nl = {
         { type: "Camperplaats", nom: "Aire Camping-Car Park de Préfailles-Pinettes", txt: "Onze favoriete camperplaats aan de Jadekust, echt heel goed: langs de GR 8, op 100 m van het strand, en er is alles (volgens OpenStreetMap: water, lozing en elektriciteit). Reken op 15 tot 18 € per nacht, afhankelijk van het seizoen. In de zomer vaak vol: beter vooraf reserveren." }
       ],
       adresses: [
+        { type: "IJssalon", nom: "La Fraiseraie", txt: "DE ijssalon van Pornic, met een enorme naam in de streek: niet te missen! Place du Petit-Nice, vlak bij de oude haven. Telefoon: 02 40 82 41 61 (volgens OpenStreetMap). Er is ook een winkel in de rue de Strasbourg." },
         { type: "Crêperie", nom: "Crêperie Bleue", txt: "In het kleine dorpscentrum van Préfailles, rue Joseph-Laraison, een best leuke crêperie." },
         { type: "Bakkerij", nom: "Boulangerie de la Pointe", txt: "In het kleine dorpscentrum van Préfailles, vlak bij het strand. Telefoon: 02 40 21 60 66 (volgens OpenStreetMap)." },
         { type: "Bar", nom: "Een bar met een mooi terras", txt: "In het kleine dorpscentrum van Préfailles, een best leuke bar met een mooi terras. We weten de naam niet meer!" }

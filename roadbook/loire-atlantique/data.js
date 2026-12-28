@@ -86,6 +86,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire Camping-Car Park de Préfailles-Pinettes", txt: "Notre aire préférée sur la Côte de Jade, très très bien : le long du GR 8, à 100 m de la plage, et elle a tout (d'après OpenStreetMap : eau, vidange et électricité). Compte entre 15 et 18 € la nuit selon la saison. L'été, elle est souvent complète : mieux vaut réserver à l'avance.", pos: [47.1369, -2.2384] }
       ],
       adresses: [
+        { type: "Glacier", nom: "La Fraiseraie", txt: "LE glacier de Pornic, avec une très grosse renommée dans le coin : un incontournable ! Place du Petit-Nice, près du vieux port. Téléphone : 02 40 82 41 61 (d'après OpenStreetMap). Il y a aussi une boutique rue de Strasbourg.", pos: [47.1146, -2.1048] },
         { type: "Crêperie", nom: "Crêperie Bleue", txt: "Dans le petit bourg de Préfailles, rue Joseph-Laraison, une crêperie plutôt sympa.", pos: [47.1278, -2.2201] },
         { type: "Boulangerie", nom: "Boulangerie de la Pointe", txt: "Dans le petit bourg de Préfailles, près de la plage. Téléphone : 02 40 21 60 66 (d'après OpenStreetMap).", pos: [47.1280, -2.2196] },
         { type: "Bar", nom: "Un bar avec une belle terrasse", txt: "Dans le petit bourg de Préfailles, un bar plutôt sympa avec une belle terrasse. On ne se souvient plus de son nom !" }
