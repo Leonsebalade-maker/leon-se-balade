@@ -58,8 +58,7 @@ window.ROADBOOK = {
       pepite: "Le pont de la Vallée et les halles en bois du XIVᵉ siècle, parmi les plus vieilles de France (marché le vendredi) : passe-y tôt le matin, quand la lumière glisse sur la Sèvre.",
       route: "Le centre historique est pentu et très étroit : on n'y entre pas en camping-car. Gare-toi en périphérie et termine à pied.",
       nuits: [
-        { type: "Aire", nom: "Aire de Clisson", txt: "Une aire municipale existe à proximité du centre : vérifie l'emplacement et les services avant de partir.", pos: [47.0905, -1.2840], verif: true },
-        { type: "Accueil", nom: "Chez un vigneron (France Passion)", txt: "Plusieurs domaines du Muscadet accueillent les camping-cars : la nuit au milieu des vignes, avec dégustation.", verif: true },
+        { type: "Accueil", nom: "Domaine de l'Aiguillette", txt: "Chez un vigneron, pas loin de Clisson, à Mouzillon. L'accueil est super agréable et sympathique. Un espace en cailloux est aménagé pour les camping-cars, avec vue sur les vignes, et parfois même une douche et des WC pendant les horaires d'ouverture. Le petit plus : on peut y faire des dégustations et acheter son vin.", pos: [47.1257, -1.2945] },
         { type: "Camping", nom: "Camping du Moulin", txt: "Le camping de Clisson, au nord de la ville. D'après OpenStreetMap : 3 étoiles, eau potable et électricité. Téléphone : 02 40 54 44 48.", pos: [47.0958, -1.2839], verif: true }
       ],
       adresses: [
