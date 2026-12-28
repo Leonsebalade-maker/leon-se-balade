@@ -1,7 +1,7 @@
 // Garde le roadbook disponible hors connexion (dans le marais, le réseau fait la sieste).
-const VERSION = "rb44-v77";
-const PROTEGES = ["data.js"];
-const SHELL = ["./", "index.html", "../commun/app.css", "../commun/app.js", "../commun/acces.js", "apercu.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
+const VERSION = "rb44-v78";
+const PROTEGES = ["data.js", "data-en.js", "data-es.js", "data-de.js", "data-nl.js"];
+const SHELL = ["./", "index.html", "../commun/app.css", "../commun/app.js", "../commun/acces.js", "apercu.js", "apercu-en.js", "apercu-es.js", "apercu-de.js", "apercu-nl.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "icons/favicon.ico", "icons/favicon.svg", "/Logo.PNG"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))

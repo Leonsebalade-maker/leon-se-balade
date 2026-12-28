@@ -7,6 +7,7 @@ window.ROADBOOK = {
   sousTitre: "De Nantes à la Brière, par l'océan",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
   totalKm: 300,
+  langues: ["fr", "en", "es", "de", "nl"],
   intro: "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
   jours: [
     {
@@ -125,6 +126,12 @@ window.ROADBOOK = {
       pos: [47.3283, -2.4294],
       trace: [[47.2836, -2.3920], [47.3283, -2.4294], [47.3050, -2.4730], [47.2780, -2.4800], [47.2930, -2.5110]],
       photos: [
+        { src: "photos/84-le-croisic-place.jpg", legende: "Une place du centre du Croisic" },
+        { src: "photos/85-le-croisic-snsm.jpg", legende: "L'abri du canot de la SNSM, au Croisic" },
+        { src: "photos/86-le-croisic-port.jpg", legende: "Le port du Croisic" },
+        { src: "photos/87-le-croisic-bassin.jpg", legende: "Au bord d'un bassin du port du Croisic" },
+        { src: "photos/88-la-turballe-plage.jpg", legende: "Rochers et plage à marée basse, à La Turballe" },
+        { src: "photos/89-la-turballe-port.jpg", legende: "Le port de plaisance de La Turballe" },
         { src: "photos/76-guerande-remparts.jpg", legende: "Les remparts de Guérande", credit: { auteur: "Adam Bishop", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_city_walls.JPG" } },
         { src: "photos/77-guerande-marais-salants.jpg", legende: "Les marais salants de Guérande", credit: { auteur: "Romain Bréget", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_-_Marais_salant_-_Vue_g%C3%A9n%C3%A9rale.JPG" } }
       ],

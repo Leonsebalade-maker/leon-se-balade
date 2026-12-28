@@ -7,6 +7,13 @@ window.ROADBOOK = {
  "sousTitre": "De Nantes à la Brière, par l'océan",
  "gabarit": "Pensé pour les camping-cars jusqu'à 7,50 m",
  "totalKm": 300,
+ "langues": [
+  "fr",
+  "en",
+  "es",
+  "de",
+  "nl"
+ ],
  "intro": "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
  "jours": [
   {
@@ -325,14 +332,8 @@ window.ROADBOOK = {
    ],
    "photos": [
     {
-     "src": "photos/76-guerande-remparts.jpg",
-     "legende": "Les remparts de Guérande",
-     "credit": {
-      "auteur": "Adam Bishop",
-      "licence": "CC BY-SA 3.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr",
-      "source": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_city_walls.JPG"
-     }
+     "src": "photos/84-le-croisic-place.jpg",
+     "legende": "Une place du centre du Croisic"
     }
    ],
    "verrou": true
