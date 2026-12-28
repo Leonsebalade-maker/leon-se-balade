@@ -142,7 +142,7 @@ window.ROADBOOK = {
         { type: "Accueil", nom: "Chez un paludier (France Passion)", txt: "Quelques producteurs de sel accueillent les camping-cars : une nuit au milieu des marais, inoubliable.", verif: true }
       ],
       adresses: [
-        { type: "Restaurant", nom: "Entre Nous", txt: "À Guérande, boulevard de Dinkelsbühl, juste au nord des remparts. Une excellente table et un service parfait. Téléphone : 02 40 11 76 12 (d'après OpenStreetMap).", pos: [47.3275, -2.4280] }
+        { type: "Restaurant", nom: "Entre Nous", txt: "À Guérande, boulevard de Dinkelsbühl, le boulevard qui fait le tour des remparts. Une excellente table et un service parfait. Téléphone : 02 40 11 76 12 (d'après OpenStreetMap).", pos: [47.3275, -2.4280] }
       ],
       leon: "Paludier, c'est un métier qui se fait au râteau et au soleil. Ton camping-car, lui, ramènera aussi du sel… sur ses bas de caisse. Un petit rinçage au retour !"
     },
