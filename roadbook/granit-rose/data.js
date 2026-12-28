@@ -14,7 +14,7 @@ window.ROADBOOK = {
     {
       j: 1, ville: "Perros-Guirec", theme: "Ploumanac'h et le sentier des douaniers", km: 0,
       pos: [48.8147, -3.4432],
-      trace: [[48.8171, -3.4553], [48.8323, -3.4872], [48.8375, -3.4833]],
+      trace: [[48.8171, -3.4553], [48.8276, -3.4780], [48.8323, -3.4872], [48.8375, -3.4833]],
       voir: [
         { nom: "Le sentier des douaniers", txt: "Le GR 34 relie la plage de Trestraou à Ploumanac'h au milieu des chaos de granit rose. (À compléter avec notre vécu.)", pos: [48.8171, -3.4553] },
         { nom: "Le phare de Mean Ruz", txt: "Le phare de granit rose posé au milieu des rochers de Ploumanac'h. (À compléter.)", pos: [48.8375, -3.4833] },
@@ -22,7 +22,9 @@ window.ROADBOOK = {
       ],
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
-      nuits: []
+      nuits: [
+        { type: "Aire", nom: "Aire Camping-Car Park de Ploumanac'h", txt: "Notre nuit sur place, au Ranolien, à deux pas de la plage de Saint-Guirec et du sentier des douaniers. D'après OpenStreetMap : aire du réseau Camping-Car Park, ouverte 24 h/24 avec réservation possible, eau, vidange et électricité, wifi gratuit, pas de toilettes ni de douche, camping-cars jusqu'à 9 m, environ 19 € la nuit. Infos et réservation : www.campingcarpark.com.", pos: [48.8276, -3.4780], verif: true }
+      ]
     }
   ],
   avantDepart: [
