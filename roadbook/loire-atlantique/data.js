@@ -154,8 +154,8 @@ window.ROADBOOK = {
         { src: "photos/79-briere-marais.jpg", legende: "Le marais de Brière au début du printemps", credit: { auteur: "Marguerite.malicka", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Marais_de_la_Bri%C3%A8re_au_d%C3%A9but_de_printemps.jpg" } }
       ],
       voir: [
-        { nom: "Le village de Kerhinet", txt: "Un hameau de chaumières restauré, au cœur du Parc naturel régional de Brière. On s'y promène librement.", pos: [47.3700, -2.3280] },
-        { nom: "Une balade en chaland", txt: "Le chaland, c'est la barque traditionnelle des Briérons. Un batelier vous emmène sur les canaux, au milieu des roseaux et des oiseaux. Le moment le plus doux du voyage.", pos: [47.3850, -2.3000] },
+        { nom: "Le village de Kerhinet", txt: "Un hameau de chaumières restauré, au cœur du Parc naturel régional de Brière. On s'y promène librement. Avec ses quelque 3 000 toits de chaume, la Brière est la région de France où les chaumières sont les plus nombreuses au kilomètre carré.", pos: [47.3700, -2.3280] },
+        { nom: "Une balade en chaland", txt: "Le chaland, c'est la barque traditionnelle des Briérons. Un batelier t'emmène sur les canaux, au milieu des roseaux et des oiseaux. Le moment le plus doux du voyage. Le grand marais, la Grande Brière mottière, n'appartient à personne en particulier : depuis une lettre du duc de Bretagne François II du 8 août 1461, ses 6 700 hectares sont la propriété commune, « indivise », des habitants de 21 communes. En échange de l'entretien des canaux, ils y ont gagné le droit de chasser, de pêcher et d'exploiter la tourbe.", pos: [47.3850, -2.3000] },
         { nom: "Le clocher de Saint-Lyphard", txt: "Le belvédère au sommet du clocher offre une vue sur tout le marais : on comprend enfin à quoi ressemble la Brière.", pos: [47.3980, -2.3080] },
         { nom: "L'île de Fédrun", txt: "Une île au milieu du marais, ceinturée par une seule route, avec ses chaumières et ses canaux.", pos: [47.3540, -2.2250] }
       ],
