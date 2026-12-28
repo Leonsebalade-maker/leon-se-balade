@@ -3,7 +3,7 @@
    variables d'environnement Cloudflare (voir roadbook/REFERENCES.md, section 9). */
 
 // Roadbooks protégés : dossier -> référence. Ajouter aussi leurs fichiers data*.js dans /_routes.json.
-export const PROTEGES = { "saint-malo-mont": "35A" };
+export const PROTEGES = { "saint-malo-mont": "35A", "loire-atlantique": "44A" };
 
 // Adresses de production : la clé de test n'y est jamais acceptée.
 const PRODUCTION = ["leonsebalade.com", "www.leonsebalade.com", "leon-se-balade.pages.dev"];

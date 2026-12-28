@@ -6,7 +6,8 @@
     "/roadbook/saint-malo-mont/data-en.js",
     "/roadbook/saint-malo-mont/data-es.js",
     "/roadbook/saint-malo-mont/data-de.js",
-    "/roadbook/saint-malo-mont/data-nl.js"
+    "/roadbook/saint-malo-mont/data-nl.js",
+    "/roadbook/loire-atlantique/data.js"
   ],
   "exclude": []
 }

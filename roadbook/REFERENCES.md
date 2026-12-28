@@ -138,6 +138,7 @@ Pour protéger un roadbook :
 À régler une fois dans Cloudflare (Pages › leon-se-balade › Paramètres › Variables, environnement Production, type « Secret ») avant la mise en vente :
 - `LSB_SECRET` : une longue phrase aléatoire, à ne jamais changer (sinon tous les acheteurs devront réactiver) ;
 - `LSB_PRODUIT_35A` : le numéro du produit Lemon Squeezy du roadbook 35A.
+- `LSB_PRODUIT_44A` : le numéro du produit Lemon Squeezy du roadbook 44A (protégé avec aperçu, jour 1 offert ; clé de test `TEST-44A`).
 Sans ces variables, en production, la vente reste « pas encore ouverte » et le contenu protégé est refusé à tout le monde.
 
 ### Jour offert (aperçu gratuit)
