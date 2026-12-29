@@ -63,7 +63,7 @@ window.ROADBOOK_I18N.nl = {
       adresses: [
         { type: "Bar-restaurant", nom: "Hell City", txt: "Een unieke plek op het legendarische Hellfest-terrein: een brewpub (hij brouwt zijn eigen bier) en restaurant in rocksfeer, bij de ingang van het Hellfest-terrein, 1 rue du Champ-Louet. Elke dag open vanaf 12 uur, met een terras. Sinds juli 2025 is er ook een speeltuin voor kinderen en een kraampje met churros, wafels en crêpes. Telefoon: 02 21 81 21 70. Kijk de openingstijden na voor je gaat (volgens het toeristenbureau van de Vignoble Nantais)." }
       ],
-      teste: "We hebben Clisson bezocht en het is charmant: het historische centrum, de bruggen, de steegjes en de houten markthal. Echt een heel mooi stadje. Je kunt er ook kanoën op de Sèvre (verhuur en openingstijden nog te controleren). En om te overnachten voldoet de camperplaats bij de Leclerc prima.",
+      teste: "We hebben Clisson bezocht en het is charmant: het historische centrum, de bruggen, de steegjes en de houten markthal. Echt een heel mooi stadje, waar je ook kunstschilders tegenkomt. Je kunt er ook kanoën op de Sèvre (verhuur en openingstijden nog te controleren). En om te overnachten voldoet de camperplaats bij de Leclerc prima.",
       leon: "Een bergruimte van een camper is perfect om een paar flessen mee te nemen. Nou ja… een paar. Hou toch wat plaats over voor de boodschappen."
     },
     {
