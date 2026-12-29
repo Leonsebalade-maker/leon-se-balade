@@ -19,6 +19,9 @@ window.ROADBOOK_I18N["es"] = {
      "legende": "El Passage Pommeraye y sus escaleras esculpidas"
     },
     {
+     "legende": "El Gran Elefante de las Machines de l'île"
+    },
+    {
      "legende": "Las casas de colores de Trentemoult"
     }
    ],

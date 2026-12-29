@@ -19,6 +19,9 @@ window.ROADBOOK_I18N["nl"] = {
      "legende": "De Passage Pommeraye en haar gebeeldhouwde trappen"
     },
     {
+     "legende": "De Grote Olifant van de Machines de l'île"
+    },
+    {
      "legende": "De kleurrijke huizen van Trentemoult"
     }
    ],

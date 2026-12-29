@@ -13,6 +13,7 @@ window.ROADBOOK_I18N.en = {
       photos: [
         { legende: "The castle of the Dukes of Brittany, in Nantes" },
         { legende: "The Passage Pommeraye and its carved staircases" },
+        { legende: "The Great Elephant of the Machines de l'île" },
         { legende: "The colourful houses of Trentemoult" }
       ],
       voir: [

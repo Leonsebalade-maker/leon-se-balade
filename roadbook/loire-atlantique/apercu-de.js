@@ -19,6 +19,9 @@ window.ROADBOOK_I18N["de"] = {
      "legende": "Die Passage Pommeraye und ihre verzierten Treppen"
     },
     {
+     "legende": "Der Große Elefant der Machines de l'île"
+    },
+    {
      "legende": "Die bunten Häuser von Trentemoult"
     }
    ],

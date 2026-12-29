@@ -13,6 +13,7 @@ window.ROADBOOK_I18N.es = {
       photos: [
         { legende: "El castillo de los duques de Bretaña, en Nantes" },
         { legende: "El Passage Pommeraye y sus escaleras esculpidas" },
+        { legende: "El Gran Elefante de las Machines de l'île" },
         { legende: "Las casas de colores de Trentemoult" }
       ],
       voir: [

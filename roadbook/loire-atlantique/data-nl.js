@@ -13,6 +13,7 @@ window.ROADBOOK_I18N.nl = {
       photos: [
         { legende: "Het kasteel van de hertogen van Bretagne, in Nantes" },
         { legende: "De Passage Pommeraye en haar gebeeldhouwde trappen" },
+        { legende: "De Grote Olifant van de Machines de l'île" },
         { legende: "De kleurrijke huizen van Trentemoult" }
       ],
       voir: [
