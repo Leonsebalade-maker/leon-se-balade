@@ -25,7 +25,7 @@ window.ROADBOOK = {
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
       adresses: [
-        { type: "Crêperie", nom: "Le Cabestan", txt: "Rue Saint-Guirec, à deux pas de la plage et de l'oratoire : notre pause crêpe après le sentier des douaniers. (Avis à compléter.)", pos: [48.8320, -3.4850] }
+        { type: "Crêperie", nom: "Le Cabestan", txt: "Rue Saint-Guirec, à deux pas de la plage et de l'oratoire : notre pause crêpe après le sentier des douaniers, ouverte même fin décembre. Notre choix : la crêpe gourmande pommes, caramel au beurre salé, chantilly, amandes et glace vanille. (Avis à compléter.)", pos: [48.8320, -3.4850] }
       ],
       leon: "Fin décembre, la nuit tombe tôt : arrivés à Ploumanac'h en fin d'après-midi, on n'a vu ni le coucher de soleil ni le soleil d'ailleurs. En hiver, arrive en début d'après-midi et prévois bonnet, écharpe et bottes. Le granit rose, lui, ne craint pas le froid !",
       nuits: [
