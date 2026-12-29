@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["en"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "On the Île de Nantes, on the site of the former shipyards. The Great Elephant, made of wood and steel, stands 12 m tall, weighs more than 48 tonnes and carries up to 52 passengers on its back. Next door, the Machine Gallery and the Carousel of Marine Worlds, a giant 25 m high merry-go-round on three floors, full of sea creatures. Book your tickets online in season: the elephant rides sell out fast."
+     "txt": "On the Île de Nantes, on the site of the former shipyards. The Great Elephant, made of wood and steel, stands 12 m tall, weighs more than 48 tonnes and carries up to 52 passengers on its back. Next door, the Machine Gallery and the Carousel of Marine Worlds, a giant 25 m high merry-go-round on three floors, full of sea creatures. Allow about €12 for a ride on the Carousel (price to be checked, it changes with the seasons). Book your tickets online in season: the elephant rides sell out fast."
     },
     {
      "nom": "Castle of the Dukes of Brittany",

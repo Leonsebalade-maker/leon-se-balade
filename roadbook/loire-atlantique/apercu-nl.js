@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["nl"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "Op het Île de Nantes, op de plek van de oude scheepswerven. De Grote Olifant, van hout en staal, is 12 m hoog, weegt meer dan 48 ton en neemt tot 52 passagiers mee op zijn rug. Ernaast de Galerij van de Machines en de Carrousel van de Zeewerelden, een reuzendraaimolen van 25 m hoog op drie verdiepingen, vol zeewezens. Boek je tickets in het seizoen online: de ritjes op de olifant zijn snel uitverkocht."
+     "txt": "Op het Île de Nantes, op de plek van de oude scheepswerven. De Grote Olifant, van hout en staal, is 12 m hoog, weegt meer dan 48 ton en neemt tot 52 passagiers mee op zijn rug. Ernaast de Galerij van de Machines en de Carrousel van de Zeewerelden, een reuzendraaimolen van 25 m hoog op drie verdiepingen, vol zeewezens. Reken op ongeveer € 12 voor een rondje in de Carrousel (prijs nog te controleren, hij verandert per seizoen). Boek je tickets in het seizoen online: de ritjes op de olifant zijn snel uitverkocht."
     },
     {
      "nom": "Kasteel van de hertogen van Bretagne",

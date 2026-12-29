@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["es"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "En la isla de Nantes, donde estaban los antiguos astilleros. El Gran Elefante, de madera y acero, mide 12 m de alto, pesa más de 48 toneladas y lleva hasta 52 pasajeros a lomos. Al lado, la Galería de las Máquinas y el Carrusel de los Mundos Marinos, un tiovivo gigante de 25 m de alto en tres pisos, poblado de criaturas marinas. Reserva las entradas en línea en temporada: el paseo a lomos del elefante se agota rápido."
+     "txt": "En la isla de Nantes, donde estaban los antiguos astilleros. El Gran Elefante, de madera y acero, mide 12 m de alto, pesa más de 48 toneladas y lleva hasta 52 pasajeros a lomos. Al lado, la Galería de las Máquinas y el Carrusel de los Mundos Marinos, un tiovivo gigante de 25 m de alto en tres pisos, poblado de criaturas marinas. Cuenta unos 12 € la vuelta en el Carrusel (precio por comprobar, cambia según la temporada). Reserva las entradas en línea en temporada: el paseo a lomos del elefante se agota rápido."
     },
     {
      "nom": "Castillo de los duques de Bretaña",
