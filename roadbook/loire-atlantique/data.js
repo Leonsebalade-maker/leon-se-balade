@@ -69,6 +69,7 @@ window.ROADBOOK = {
       adresses: [
         { type: "Bar-restaurant", nom: "Hell City", txt: "Un endroit unique, sur le site mythique du Hellfest : un brewpub (il brasse sa propre bière) et restaurant à l'esprit rock, à l'entrée du site du Hellfest, 1 rue du Champ-Louet. Ouvert 7 jours sur 7 à partir de midi, avec une terrasse. Depuis juillet 2025, il y a aussi une aire de jeux pour les enfants et un petit bar à churros, gaufres et crêpes. Téléphone : 02 21 81 21 70. Horaires à vérifier avant d'y aller (d'après l'office de tourisme du vignoble nantais).", pos: [47.0968, -1.2676] }
       ],
+      teste: "On a visité Clisson et c'est charmant : le centre historique, les ponts, les petites ruelles et la halle en bois. Franchement, c'est une très jolie ville. On peut aussi y faire du canoë sur la Sèvre (loueurs et horaires à vérifier). Et pour dormir, l'aire du Leclerc fait très bien l'affaire.",
       leon: "Une soute de camping-car, c'est parfait pour ramener quelques bouteilles. Enfin… quelques. Pense quand même à garder de la place pour les courses."
     },
     {

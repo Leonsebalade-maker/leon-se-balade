@@ -63,6 +63,7 @@ window.ROADBOOK_I18N.en = {
       adresses: [
         { type: "Bar-restaurant", nom: "Hell City", txt: "A unique place on the legendary Hellfest site: a rock-themed brewpub (it brews its own beer) and restaurant at the entrance to the Hellfest site, 1 rue du Champ-Louet. Open 7 days a week from noon, with a terrace. Since July 2025 there's also a children's playground and a little stand selling churros, waffles and crêpes. Phone: 02 21 81 21 70. Check the opening hours before you go (according to the Vignoble Nantais tourist office)." }
       ],
+      teste: "We visited Clisson and it's charming: the historic centre, the bridges, the little lanes and the wooden market hall. Honestly, it's a really pretty town. You can also go canoeing on the Sèvre (rental and opening times to be checked). And for the night, the Leclerc aire does the job nicely.",
       leon: "A motorhome locker is perfect for bringing back a few bottles. Well… a few. Do keep some room for the groceries."
     },
     {
