@@ -1,5 +1,5 @@
 // Garde le roadbook disponible hors connexion (entre deux chaos de granit, le réseau se cache aussi).
-const VERSION = "rb22-v21";
+const VERSION = "rb22-v22";
 const SHELL = ["./", "index.html", "data.js", "../commun/app.css", "../commun/app.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
   "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "icons/favicon.ico", "icons/favicon.svg", "photos/01-phare-mean-ruz.jpg", "photos/02-phare-mean-ruz-mer.jpg", "photos/03-rocher-sentier-douaniers.jpg", "photos/04-rocher-visage-sentier.jpg", "photos/05-plaque-chapeau-napoleon.jpg", "photos/06-oratoire-saint-guirec.jpg", "photos/07-plage-saint-guirec.jpg", "photos/08-chateau-costaeres.jpg", "photos/09-port-ploumanach.jpg", "photos/10-parc-des-sculptures.jpg", "photos/11-chapelle-du-diable.jpg", "/Logo.PNG"];
 self.addEventListener("install", e => {

@@ -8,7 +8,7 @@ window.ROADBOOK = {
   titre: "La Côte de Granit rose",
   sousTitre: "De Perros-Guirec à Locquirec",
   gabarit: "Pensé pour les vans et les camping-cars jusqu'à 7,50 m",
-  totalKm: 0,
+  totalKm: 3,
   intro: "Les rochers roses de Ploumanac'h et de Trégastel, le sentier des douaniers, Lannion et le Trégor, jusqu'à la presqu'île de Locquirec. (Texte provisoire, à reprendre une fois le circuit bouclé.)",
   jours: [
     {
