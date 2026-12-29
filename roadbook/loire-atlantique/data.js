@@ -63,7 +63,8 @@ window.ROADBOOK = {
       route: "Le centre historique est pentu et très étroit : on n'y entre pas en camping-car. Gare-toi en périphérie et termine à pied.",
       nuits: [
         { type: "Accueil", nom: "Domaine de l'Aiguillette", txt: "Chez un vigneron, pas loin de Clisson, à Mouzillon. L'accueil est super agréable et sympathique. Un espace en cailloux est aménagé pour les camping-cars, avec vue sur les vignes, et il y aurait même une douche et des WC pendant les horaires d'ouverture (ça, on ne l'a pas testé). Le petit plus : on peut y faire des dégustations et acheter son vin.", pos: [47.1257, -1.2945] },
-        { type: "Camping", nom: "Camping du Moulin", txt: "On ne l'a pas testé, mais il paraît qu'il est très chouette et vraiment sympa : une super base pour visiter Clisson à pied, au nord de la ville. D'après OpenStreetMap : 3 étoiles, eau potable et électricité. Téléphone : 02 40 54 44 48.", pos: [47.0958, -1.2839], verif: true }
+        { type: "Camping", nom: "Camping du Moulin", txt: "On ne l'a pas testé, mais il paraît qu'il est très chouette et vraiment sympa : une super base pour visiter Clisson à pied, au nord de la ville. D'après OpenStreetMap : 3 étoiles, eau potable et électricité. Téléphone : 02 40 54 44 48.", pos: [47.0958, -1.2839], verif: true },
+        { type: "Aire", nom: "Aire de service du Leclerc de Clisson", txt: "Sur le parking de la station Leclerc, 9 bis rue des Malifestes, à environ 600 m du site du Hellfest. Pratique pour faire le plein, les vidanges et les courses. Services, tarifs et possibilité d'y passer la nuit à vérifier.", pos: [47.0991, -1.2797], verif: true }
       ],
       adresses: [
         { type: "Bar-restaurant", nom: "Hell City", txt: "Le bar-restaurant du site du Hellfest, au bord du grand parc. Horaires à vérifier avant d'y aller.", pos: [47.0968, -1.2676] }

@@ -57,7 +57,8 @@ window.ROADBOOK_I18N.en = {
       route: "The historic centre is steep and very narrow: don't drive in with a motorhome. Park on the outskirts and finish on foot.",
       nuits: [
         { type: "Host", nom: "Domaine de l'Aiguillette", txt: "At a winegrower's, not far from Clisson, in Mouzillon. A really warm and friendly welcome. A gravel area is set aside for motorhomes, with a view of the vines, and there are said to be a shower and toilets during opening hours (we haven't tried those). The bonus: you can taste the wines and buy some." },
-        { type: "Campsite", nom: "Camping du Moulin", txt: "We haven't tried it, but we hear it's lovely and really friendly: a great base for exploring Clisson on foot, north of the town. According to OpenStreetMap: 3 stars, drinking water and electricity. Phone: 02 40 54 44 48." }
+        { type: "Campsite", nom: "Camping du Moulin", txt: "We haven't tried it, but we hear it's lovely and really friendly: a great base for exploring Clisson on foot, north of the town. According to OpenStreetMap: 3 stars, drinking water and electricity. Phone: 02 40 54 44 48." },
+        { type: "Aire", nom: "Aire de service du Leclerc de Clisson", txt: "On the car park of the Leclerc petrol station, 9 bis rue des Malifestes, about 600 m from the Hellfest site. Handy for filling up, emptying the tanks and doing the shopping. Services, prices and whether you can stay the night to be checked." }
       ],
       adresses: [
         { type: "Bar-restaurant", nom: "Hell City", txt: "The bar-restaurant of the Hellfest site, at the edge of the big park. Check the opening hours before you go." }
