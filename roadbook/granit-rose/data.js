@@ -45,6 +45,17 @@ window.ROADBOOK = {
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Ploumanac'h", txt: "Notre nuit sur place, au Ranolien, à deux pas de la plage de Saint-Guirec et du sentier des douaniers. D'après OpenStreetMap : aire du réseau Camping-Car Park, ouverte 24 h/24 avec réservation possible, eau, vidange et électricité, wifi gratuit, pas de toilettes ni de douche, camping-cars jusqu'à 9 m, environ 19 € la nuit. Infos et réservation : www.campingcarpark.com.", pos: [48.8276, -3.4780], verif: true }
       ]
+    },
+    {
+      j: 2, ville: "Trégastel", theme: "À compléter", km: 3,
+      pos: [48.8239, -3.4999],
+      trace: [[48.8276, -3.4780], [48.8239, -3.4999]],
+      voir: [],
+      pepite: "À compléter avec notre vécu.",
+      route: "À compléter avec notre vécu.",
+      nuits: [
+        { type: "Aire", nom: "Aire de camping-car de Trégastel", txt: "Notre nuit à Trégastel, juste en face du Super U et de Jardiland, avec la mer juste derrière. Fin décembre, on a payé 10 € les 24 h avec la vidange et l'eau, ou 4,50 € pour une simple halte de 2 h avec vidange et eau. D'après OpenStreetMap : environ 40 places, pas d'électricité ni de toilettes. Pratique pour les courses, le supermarché est en face.", pos: [48.8239, -3.4999], verif: true }
+      ]
     }
   ],
   avantDepart: [
