@@ -49,12 +49,16 @@ window.ROADBOOK = {
     {
       j: 2, ville: "Trégastel", theme: "À compléter", km: 3,
       pos: [48.8239, -3.4999],
-      trace: [[48.8276, -3.4780], [48.8239, -3.4999]],
+      trace: [[48.8276, -3.4780], [48.8239, -3.4999], [48.8276, -3.4780]],
       voir: [],
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
+      adresses: [
+        { type: "Aire de jour", nom: "Aire de camping-car de Trégastel", txt: "Juste en face du Super U et de Jardiland, avec la mer juste derrière : le parking idéal pour la balade sur les rochers et pour faire les courses. Fin décembre, on a payé 10 € les 24 h avec la vidange et l'eau, ou 4,50 € pour une simple halte de 2 h avec vidange et eau. ⚠️ Pas d'électricité : en hiver, on n'y a pas dormi. D'après OpenStreetMap : environ 40 places, pas de toilettes.", pos: [48.8239, -3.4999] }
+      ],
+      teste: "Arrivés à l'aire de Trégastel, on a fait marche arrière : pas d'électricité et, fin décembre, la nuit aurait été fraîche. Retour à l'aire de Ploumanac'h pour dormir, puis Trégastel le lendemain matin pour la balade, le parking étant déjà payé pour 24 h. En hiver, choisis une aire avec électricité.",
       nuits: [
-        { type: "Aire", nom: "Aire de camping-car de Trégastel", txt: "Notre nuit à Trégastel, juste en face du Super U et de Jardiland, avec la mer juste derrière. Fin décembre, on a payé 10 € les 24 h avec la vidange et l'eau, ou 4,50 € pour une simple halte de 2 h avec vidange et eau. D'après OpenStreetMap : environ 40 places, pas d'électricité ni de toilettes. Pratique pour les courses, le supermarché est en face.", pos: [48.8239, -3.4999], verif: true }
+        { type: "Aire", nom: "Aire Camping-Car Park de Ploumanac'h", txt: "À environ 3 km de Trégastel, l'aire de la veille, avec l'électricité. Voir le jour 1 pour les détails.", pos: [48.8276, -3.4780], verif: true }
       ]
     }
   ],
