@@ -61,7 +61,7 @@ window.ROADBOOK_I18N.nl = {
         { type: "Camperplaats", nom: "Aire de service du Leclerc de Clisson", txt: "Op de parkeerplaats van het Leclerc-tankstation, 9 bis rue des Malifestes, op zo'n 600 m van het Hellfest-terrein. Handig om te tanken, te lozen en boodschappen te doen. Voorzieningen, prijzen en of je er mag overnachten nog te controleren." }
       ],
       adresses: [
-        { type: "Bar-restaurant", nom: "Hell City", txt: "Het bar-restaurant van het Hellfest-terrein, aan de rand van het grote park. Kijk de openingstijden na voor je gaat." }
+        { type: "Bar-restaurant", nom: "Hell City", txt: "Een brewpub (hij brouwt zijn eigen bier) en restaurant in rocksfeer, bij de ingang van het Hellfest-terrein, 1 rue du Champ-Louet. Elke dag open vanaf 12 uur, met een terras. Sinds juli 2025 is er ook een speeltuin voor kinderen en een kraampje met churros, wafels en crêpes. Telefoon: 02 21 81 21 70. Kijk de openingstijden na voor je gaat (volgens het toeristenbureau van de Vignoble Nantais)." }
       ],
       leon: "Een bergruimte van een camper is perfect om een paar flessen mee te nemen. Nou ja… een paar. Hou toch wat plaats over voor de boodschappen."
     },

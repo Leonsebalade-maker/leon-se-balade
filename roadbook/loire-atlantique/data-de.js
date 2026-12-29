@@ -61,7 +61,7 @@ window.ROADBOOK_I18N.de = {
         { type: "Stellplatz", nom: "Aire de service du Leclerc de Clisson", txt: "Auf dem Parkplatz der Leclerc-Tankstelle, 9 bis rue des Malifestes, etwa 600 m vom Hellfest-Gelände entfernt. Praktisch zum Tanken, Entsorgen und Einkaufen. Angebot, Preise und ob man dort übernachten darf, bitte prüfen." }
       ],
       adresses: [
-        { type: "Bar-Restaurant", nom: "Hell City", txt: "Die Bar mit Restaurant auf dem Hellfest-Gelände, am Rand des großen Parks. Öffnungszeiten vorher prüfen." }
+        { type: "Bar-Restaurant", nom: "Hell City", txt: "Ein Brewpub (er braut sein eigenes Bier) mit Restaurant im Rock-Stil, am Eingang des Hellfest-Geländes, 1 rue du Champ-Louet. Täglich ab Mittag geöffnet, mit Terrasse. Seit Juli 2025 gibt es auch einen Kinderspielplatz und einen kleinen Stand mit Churros, Waffeln und Crêpes. Telefon: 02 21 81 21 70. Öffnungszeiten vorher prüfen (laut Tourismusbüro des Vignoble Nantais)." }
       ],
       leon: "Der Stauraum eines Wohnmobils ist perfekt, um ein paar Flaschen mitzunehmen. Na ja… ein paar. Lass trotzdem Platz für die Einkäufe."
     },

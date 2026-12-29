@@ -67,7 +67,7 @@ window.ROADBOOK = {
         { type: "Aire", nom: "Aire de service du Leclerc de Clisson", txt: "Sur le parking de la station Leclerc, 9 bis rue des Malifestes, à environ 600 m du site du Hellfest. Pratique pour faire le plein, les vidanges et les courses. Services, tarifs et possibilité d'y passer la nuit à vérifier.", pos: [47.0991, -1.2797], verif: true }
       ],
       adresses: [
-        { type: "Bar-restaurant", nom: "Hell City", txt: "Le bar-restaurant du site du Hellfest, au bord du grand parc. Horaires à vérifier avant d'y aller.", pos: [47.0968, -1.2676] }
+        { type: "Bar-restaurant", nom: "Hell City", txt: "Un brewpub (il brasse sa propre bière) et restaurant à l'esprit rock, à l'entrée du site du Hellfest, 1 rue du Champ-Louet. Ouvert 7 jours sur 7 à partir de midi, avec une terrasse. Depuis juillet 2025, il y a aussi une aire de jeux pour les enfants et un petit bar à churros, gaufres et crêpes. Téléphone : 02 21 81 21 70. Horaires à vérifier avant d'y aller (d'après l'office de tourisme du vignoble nantais).", pos: [47.0968, -1.2676] }
       ],
       leon: "Une soute de camping-car, c'est parfait pour ramener quelques bouteilles. Enfin… quelques. Pense quand même à garder de la place pour les courses."
     },

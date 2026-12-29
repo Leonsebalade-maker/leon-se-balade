@@ -61,7 +61,7 @@ window.ROADBOOK_I18N.en = {
         { type: "Aire", nom: "Aire de service du Leclerc de Clisson", txt: "On the car park of the Leclerc petrol station, 9 bis rue des Malifestes, about 600 m from the Hellfest site. Handy for filling up, emptying the tanks and doing the shopping. Services, prices and whether you can stay the night to be checked." }
       ],
       adresses: [
-        { type: "Bar-restaurant", nom: "Hell City", txt: "The bar-restaurant of the Hellfest site, at the edge of the big park. Check the opening hours before you go." }
+        { type: "Bar-restaurant", nom: "Hell City", txt: "A rock-themed brewpub (it brews its own beer) and restaurant at the entrance to the Hellfest site, 1 rue du Champ-Louet. Open 7 days a week from noon, with a terrace. Since July 2025 there's also a children's playground and a little stand selling churros, waffles and crêpes. Phone: 02 21 81 21 70. Check the opening hours before you go (according to the Vignoble Nantais tourist office)." }
       ],
       leon: "A motorhome locker is perfect for bringing back a few bottles. Well… a few. Do keep some room for the groceries."
     },
