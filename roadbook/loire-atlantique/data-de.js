@@ -63,7 +63,7 @@ window.ROADBOOK_I18N.de = {
       adresses: [
         { type: "Bar-Restaurant", nom: "Hell City", txt: "Ein einzigartiger Ort auf dem legendären Hellfest-Gelände: ein Brewpub (er braut sein eigenes Bier) mit Restaurant im Rock-Stil, am Eingang des Hellfest-Geländes, 1 rue du Champ-Louet. Täglich ab Mittag geöffnet, mit Terrasse. Seit Juli 2025 gibt es auch einen Kinderspielplatz und einen kleinen Stand mit Churros, Waffeln und Crêpes. Telefon: 02 21 81 21 70. Öffnungszeiten vorher prüfen (laut Tourismusbüro des Vignoble Nantais)." }
       ],
-      teste: "Wir haben Clisson besichtigt und es ist reizend: die Altstadt, die Brücken, die kleinen Gassen und die hölzerne Markthalle. Ehrlich, ein wirklich hübsches Städtchen, in dem man auch Malern begegnet. Man kann dort auch Kanu fahren auf der Sèvre (Verleih und Zeiten bitte prüfen). Und zum Übernachten ist der Stellplatz am Leclerc völlig in Ordnung.",
+      teste: "Wir haben Clisson besichtigt und es ist reizend: die Altstadt, die Brücken, die kleinen Gassen und die hölzerne Markthalle. Ehrlich, ein wirklich hübsches Städtchen, mit Malern obendrein: Wir haben in mehrere Ateliers geschaut, wissen aber die Namen nicht mehr! Man kann dort auch Kanu fahren auf der Sèvre (Verleih und Zeiten bitte prüfen). Und zum Übernachten ist der Stellplatz am Leclerc völlig in Ordnung.",
       leon: "Der Stauraum eines Wohnmobils ist perfekt, um ein paar Flaschen mitzunehmen. Na ja… ein paar. Lass trotzdem Platz für die Einkäufe."
     },
     {
