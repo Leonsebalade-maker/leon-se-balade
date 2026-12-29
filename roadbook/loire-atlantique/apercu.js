@@ -65,6 +65,16 @@ window.ROADBOOK = {
      }
     },
     {
+     "src": "photos/103-nantes-carrousel-mondes-marins.jpg",
+     "legende": "Le Carrousel des Mondes Marins, sur l'île de Nantes",
+     "credit": {
+      "auteur": "Fab5669",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+      "source": "https://commons.wikimedia.org/wiki/File:Nantes_-_carrousel_des_mondes_marins_(03).JPG"
+     }
+    },
+    {
      "src": "photos/71-trentemoult-maisons.jpg",
      "legende": "Les maisons colorées de Trentemoult",
      "credit": {

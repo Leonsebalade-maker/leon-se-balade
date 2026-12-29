@@ -22,6 +22,9 @@ window.ROADBOOK_I18N["nl"] = {
      "legende": "De Grote Olifant van de Machines de l'île"
     },
     {
+     "legende": "De Carrousel des Mondes Marins, op het Île de Nantes"
+    },
+    {
      "legende": "De kleurrijke huizen van Trentemoult"
     }
    ],

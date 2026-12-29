@@ -22,6 +22,9 @@ window.ROADBOOK_I18N["es"] = {
      "legende": "El Gran Elefante de las Machines de l'île"
     },
     {
+     "legende": "El Carrousel des Mondes Marins, en la isla de Nantes"
+    },
+    {
      "legende": "Las casas de colores de Trentemoult"
     }
    ],
