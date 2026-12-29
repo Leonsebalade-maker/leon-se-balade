@@ -24,6 +24,9 @@ window.ROADBOOK = {
       ],
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
+      adresses: [
+        { type: "Crêperie", nom: "Le Cabestan", txt: "Rue Saint-Guirec, à deux pas de la plage et de l'oratoire : notre pause crêpe après le sentier des douaniers. (Avis à compléter.)", pos: [48.8320, -3.4850] }
+      ],
       leon: "Fin décembre, la nuit tombe tôt : arrivés à Ploumanac'h en fin d'après-midi, on n'a vu ni le coucher de soleil ni le soleil d'ailleurs. En hiver, arrive en début d'après-midi et prévois bonnet, écharpe et bottes. Le granit rose, lui, ne craint pas le froid !",
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Ploumanac'h", txt: "Notre nuit sur place, au Ranolien, à deux pas de la plage de Saint-Guirec et du sentier des douaniers. D'après OpenStreetMap : aire du réseau Camping-Car Park, ouverte 24 h/24 avec réservation possible, eau, vidange et électricité, wifi gratuit, pas de toilettes ni de douche, camping-cars jusqu'à 9 m, environ 19 € la nuit. Infos et réservation : www.campingcarpark.com.", pos: [48.8276, -3.4780], verif: true }
