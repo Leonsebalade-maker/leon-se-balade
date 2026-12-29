@@ -16,6 +16,9 @@ window.ROADBOOK_I18N["es"] = {
      "legende": "El castillo de los duques de Bretaña, en Nantes"
     },
     {
+     "legende": "El Passage Pommeraye y sus escaleras esculpidas"
+    },
+    {
      "legende": "Las casas de colores de Trentemoult"
     }
    ],

@@ -45,6 +45,16 @@ window.ROADBOOK = {
      "legende": "Le château des ducs de Bretagne, à Nantes"
     },
     {
+     "src": "photos/101-nantes-passage-pommeraye.jpg",
+     "legende": "Le passage Pommeraye et ses escaliers sculptés",
+     "credit": {
+      "auteur": "Velvet",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr",
+      "source": "https://commons.wikimedia.org/wiki/File:Nantes_passage_pommeraye.JPG"
+     }
+    },
+    {
      "src": "photos/71-trentemoult-maisons.jpg",
      "legende": "Les maisons colorées de Trentemoult",
      "credit": {

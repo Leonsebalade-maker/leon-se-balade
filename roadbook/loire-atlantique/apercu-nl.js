@@ -16,6 +16,9 @@ window.ROADBOOK_I18N["nl"] = {
      "legende": "Het kasteel van de hertogen van Bretagne, in Nantes"
     },
     {
+     "legende": "De Passage Pommeraye en haar gebeeldhouwde trappen"
+    },
+    {
      "legende": "De kleurrijke huizen van Trentemoult"
     }
    ],

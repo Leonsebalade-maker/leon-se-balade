@@ -12,6 +12,7 @@ window.ROADBOOK_I18N.de = {
       ville: "Nantes", theme: "Elefant, Schloss und Ausflugslokale",
       photos: [
         { legende: "Das Schloss der Herzöge der Bretagne in Nantes" },
+        { legende: "Die Passage Pommeraye und ihre verzierten Treppen" },
         { legende: "Die bunten Häuser von Trentemoult" }
       ],
       voir: [

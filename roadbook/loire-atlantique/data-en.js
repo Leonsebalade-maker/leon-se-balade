@@ -12,6 +12,7 @@ window.ROADBOOK_I18N.en = {
       ville: "Nantes", theme: "Elephant, castle and riverside cafés",
       photos: [
         { legende: "The castle of the Dukes of Brittany, in Nantes" },
+        { legende: "The Passage Pommeraye and its carved staircases" },
         { legende: "The colourful houses of Trentemoult" }
       ],
       voir: [
