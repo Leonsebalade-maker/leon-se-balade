@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["de"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "Auf der Île de Nantes, an der Stelle der alten Werften. Der Große Elefant aus Holz und Stahl ist 12 m hoch, wiegt über 48 Tonnen und trägt bis zu 52 Passagiere auf seinem Rücken. Daneben die Galerie der Maschinen und das Karussell der Meereswelten, ein riesiges, 25 m hohes Karussell auf drei Etagen voller Meeresgeschöpfe. Rechne mit etwa 12 € für eine Runde auf dem Karussell (Preis bitte prüfen, er ändert sich je nach Saison). Kauf deine Tickets in der Saison online: Die Ritte auf dem Elefanten sind schnell ausgebucht."
+     "txt": "Auf der Île de Nantes, an der Stelle der alten Werften. Der Große Elefant aus Holz und Stahl ist 12 m hoch, wiegt über 48 Tonnen und trägt bis zu 52 Passagiere auf seinem Rücken. Daneben die Galerie der Maschinen und das Karussell der Meereswelten, ein riesiges, 25 m hohes Karussell auf drei Etagen voller Meeresgeschöpfe. Rechne mit etwa 12 € für eine Runde auf dem Karussell (Preis bitte prüfen, er ändert sich je nach Saison). Für den Ritt auf dem Elefanten (etwa 30 Minuten an Bord) reservierst du am besten mehrere Wochen im Voraus, mindestens aber 48 Stunden vorher: Ein paar Plätze werden manchmal am selben Tag verkauft, aber darauf ist kein Verlass. Es gibt drei Einstiegsstellen, 5 bis 10 Minuten zu Fuß voneinander entfernt: Schau genau, welche auf deinem Ticket steht, und sei früh da (Angaben bitte auf der Website der Machines prüfen)."
     },
     {
      "nom": "Schloss der Herzöge der Bretagne",

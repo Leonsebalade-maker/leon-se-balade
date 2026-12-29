@@ -88,7 +88,7 @@ window.ROADBOOK = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "Sur l'île de Nantes, à la place des anciens chantiers navals. Le Grand Éléphant, en bois et en acier, mesure 12 m de haut, pèse plus de 48 tonnes et emmène jusqu'à 52 passagers sur son dos. À côté, la Galerie des Machines et le Carrousel des Mondes Marins, un manège géant de 25 m de haut sur trois étages, peuplé de créatures marines. Compte environ 12 € le tour de Carrousel (tarif à vérifier, il change selon les saisons). Réserve tes billets en ligne en saison : la balade à dos d'éléphant part vite.",
+     "txt": "Sur l'île de Nantes, à la place des anciens chantiers navals. Le Grand Éléphant, en bois et en acier, mesure 12 m de haut, pèse plus de 48 tonnes et emmène jusqu'à 52 passagers sur son dos. À côté, la Galerie des Machines et le Carrousel des Mondes Marins, un manège géant de 25 m de haut sur trois étages, peuplé de créatures marines. Compte environ 12 € le tour de Carrousel (tarif à vérifier, il change selon les saisons). Pour la balade à dos d'éléphant (environ 30 minutes à bord), réserve plusieurs semaines à l'avance, ou au moins 48 heures avant : quelques places sont parfois vendues le jour même, mais c'est loin d'être garanti. Il y a trois points d'embarquement, à 5 à 10 minutes à pied les uns des autres : regarde bien lequel est indiqué sur ton billet et arrive en avance (infos à vérifier sur le site des Machines).",
      "pos": [
       47.2066,
       -1.5641
