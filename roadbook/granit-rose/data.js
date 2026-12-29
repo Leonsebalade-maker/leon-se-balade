@@ -16,7 +16,7 @@ window.ROADBOOK = {
       pos: [48.8147, -3.4432],
       trace: [[48.8171, -3.4553], [48.8250, -3.4794], [48.8276, -3.4780], [48.8323, -3.4872], [48.8375, -3.4833]],
       photos: [
-        { src: "photos/12-baie-perros-guirec.jpg", legende: "La baie de Perros-Guirec, un matin de décembre" },
+        { src: "photos/12-baie-perros-guirec.jpg", legende: "La baie de Perros-Guirec, un après-midi de décembre" },
         { src: "photos/01-phare-mean-ruz.jpg", legende: "Le phare de Mean Ruz, sur son socle de granit rose" },
         { src: "photos/02-phare-mean-ruz-mer.jpg", legende: "Le phare et les chaos de granit, depuis le sentier des douaniers" },
         { src: "photos/11-chapelle-du-diable.jpg", legende: "La chapelle du Diable et ses gargouilles cornues, dans la lande" },
