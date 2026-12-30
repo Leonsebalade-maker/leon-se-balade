@@ -33,13 +33,13 @@ window.ROADBOOK = {
         { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "On habite à côté, alors on dort chez nous, mais c'est le camping qu'on recommande : un bar-restaurant avec une super terrasse, la patinoire du Petit Port presque en face, le quartier des facs tout autour et le tram juste à côté pour rejoindre le centre-ville en peu de temps. Téléphone : 02 40 74 47 94 (d'après OpenStreetMap).", pos: [47.2436, -1.5601] }
       ],
       adresses: [
+        { type: "Quartier", nom: "Le Bouffay", txt: "Le vieux Nantes, à deux pas du château : on peut s'y perdre ! Des crêperies et plein de petits restaurants très sympas.", pos: [47.2149, -1.5535] },
+        { type: "Bar-restaurant", nom: "Le Lieu unique", txt: "Dans l'ancienne biscuiterie LU, celle du Petit Beurre, devenue un lieu de culture : un bar, un restaurant, des concerts et des expositions. Téléphone : 02 40 12 14 34 (d'après OpenStreetMap).", pos: [47.2153, -1.5456] },
         { type: "Restaurant", nom: "La Civelle", txt: "Au bord de la Loire, à Trentemoult : une adresse très chouette. Téléphone : 02 40 75 46 60 (d'après OpenStreetMap).", pos: [47.1949, -1.5830] },
         { type: "Guinguette", nom: "La Cantine du Voyage", txt: "Un restaurant éphémère : l'été, une grande cantine en plein air s'installe à côté du Hangar à Bananes, au bout de l'île de Nantes, tout près des anneaux de Buren. Ouverte seulement à la belle saison : horaires à vérifier.", pos: [47.2018, -1.5724] },
         { type: "Bar-restaurant", nom: "Le Berlin 1989", txt: "Un bar-restaurant très sympa, tout près du camping du Petit Port. Téléphone : 02 28 30 95 20 (d'après OpenStreetMap).", pos: [47.2411, -1.5574] },
         { type: "Bar", nom: "La Maison", txt: "Un bar sympa en centre-ville, rue Lebrun. Téléphone : 02 40 37 04 12 (d'après OpenStreetMap).", pos: [47.2203, -1.5496] },
-        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "Un bar sympa sur un ancien bateau-lavoir, amarré au bord de l'Erdre.", pos: [47.2313, -1.5495] },
-        { type: "Bar-restaurant", nom: "Le Lieu unique", txt: "Dans l'ancienne biscuiterie LU, celle du Petit Beurre, devenue un lieu de culture : un bar, un restaurant, des concerts et des expositions. Téléphone : 02 40 12 14 34 (d'après OpenStreetMap).", pos: [47.2153, -1.5456] },
-        { type: "Quartier", nom: "Le Bouffay", txt: "Le vieux Nantes, à deux pas du château : on peut s'y perdre ! Des crêperies et plein de petits restaurants très sympas.", pos: [47.2149, -1.5535] }
+        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "Un bar sympa sur un ancien bateau-lavoir, amarré au bord de l'Erdre.", pos: [47.2313, -1.5495] }
       ],
       teste: "Le Grand Éléphant est incroyable, on adore ! Et le Carrousel des Mondes Marins est fou, tellement grand. C'est assez cher, mais fabuleux.",
       leon: "Un éléphant de 12 mètres qui se promène dans la rue… Pour une fois, ton camping-car ne sera pas le plus gros du quartier !"

@@ -29,13 +29,13 @@ window.ROADBOOK_I18N.nl = {
         { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "We wonen hiernaast, dus we slapen thuis, maar dit is de camping die we aanraden: een bar-restaurant met een geweldig terras, de ijsbaan van Petit Port bijna tegenover, de universiteitswijk eromheen en de tram er vlak naast om snel in het centrum te zijn. Telefoon: 02 40 74 47 94 (volgens OpenStreetMap)." }
       ],
       adresses: [
+        { type: "Wijk", nom: "Le Bouffay", txt: "Het oude Nantes, op een steenworp van het kasteel: je kunt er verdwalen! Crêperieën en veel heel gezellige restaurantjes." },
+        { type: "Bar-restaurant", nom: "Le Lieu unique", txt: "In de voormalige koekjesfabriek LU, die van de Petit Beurre, nu een cultuurcentrum: een bar, een restaurant, concerten en tentoonstellingen. Telefoon: 02 40 12 14 34 (volgens OpenStreetMap)." },
         { type: "Restaurant", nom: "La Civelle", txt: "Aan de oever van de Loire, in Trentemoult: een heel leuk adres. Telefoon: 02 40 75 46 60 (volgens OpenStreetMap)." },
         { type: "Openluchtcafé", nom: "La Cantine du Voyage", txt: "Een pop-uprestaurant: 's zomers strijkt een grote openluchtkantine neer naast de Hangar à Bananes, op de punt van het Île de Nantes, vlak bij de ringen van Buren. Alleen open in het mooie seizoen: openingstijden nakijken." },
         { type: "Bar-restaurant", nom: "Le Berlin 1989", txt: "Een heel gezellig bar-restaurant, vlak bij de camping van Petit Port. Telefoon: 02 28 30 95 20 (volgens OpenStreetMap)." },
         { type: "Bar", nom: "La Maison", txt: "Een gezellige bar in het centrum, rue Lebrun. Telefoon: 02 40 37 04 12 (volgens OpenStreetMap)." },
-        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "Een gezellige bar op een oude wasboot, aangemeerd aan de oever van de Erdre." },
-        { type: "Bar-restaurant", nom: "Le Lieu unique", txt: "In de voormalige koekjesfabriek LU, die van de Petit Beurre, nu een cultuurcentrum: een bar, een restaurant, concerten en tentoonstellingen. Telefoon: 02 40 12 14 34 (volgens OpenStreetMap)." },
-        { type: "Wijk", nom: "Le Bouffay", txt: "Het oude Nantes, op een steenworp van het kasteel: je kunt er verdwalen! Crêperieën en veel heel gezellige restaurantjes." }
+        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "Een gezellige bar op een oude wasboot, aangemeerd aan de oever van de Erdre." }
       ],
       teste: "De Grote Olifant is ongelooflijk, we zijn er dol op! En de Carrousel van de Zeewerelden is waanzinnig, zo groot. Vrij duur, maar fantastisch.",
       leon: "Een olifant van 12 meter die door de straat wandelt… Voor één keer is je camper niet de grootste van de buurt!"

@@ -57,6 +57,16 @@ window.ROADBOOK_I18N["nl"] = {
    ],
    "adresses": [
     {
+     "type": "Wijk",
+     "nom": "Le Bouffay",
+     "txt": "Het oude Nantes, op een steenworp van het kasteel: je kunt er verdwalen! Crêperieën en veel heel gezellige restaurantjes."
+    },
+    {
+     "type": "Bar-restaurant",
+     "nom": "Le Lieu unique",
+     "txt": "In de voormalige koekjesfabriek LU, die van de Petit Beurre, nu een cultuurcentrum: een bar, een restaurant, concerten en tentoonstellingen. Telefoon: 02 40 12 14 34 (volgens OpenStreetMap)."
+    },
+    {
      "type": "Restaurant",
      "nom": "La Civelle",
      "txt": "Aan de oever van de Loire, in Trentemoult: een heel leuk adres. Telefoon: 02 40 75 46 60 (volgens OpenStreetMap)."
@@ -80,16 +90,6 @@ window.ROADBOOK_I18N["nl"] = {
      "type": "Bar",
      "nom": "Le Bateau-Lavoir",
      "txt": "Een gezellige bar op een oude wasboot, aangemeerd aan de oever van de Erdre."
-    },
-    {
-     "type": "Bar-restaurant",
-     "nom": "Le Lieu unique",
-     "txt": "In de voormalige koekjesfabriek LU, die van de Petit Beurre, nu een cultuurcentrum: een bar, een restaurant, concerten en tentoonstellingen. Telefoon: 02 40 12 14 34 (volgens OpenStreetMap)."
-    },
-    {
-     "type": "Wijk",
-     "nom": "Le Bouffay",
-     "txt": "Het oude Nantes, op een steenworp van het kasteel: je kunt er verdwalen! Crêperieën en veel heel gezellige restaurantjes."
     }
    ],
    "teste": "De Grote Olifant is ongelooflijk, we zijn er dol op! En de Carrousel van de Zeewerelden is waanzinnig, zo groot. Vrij duur, maar fantastisch.",

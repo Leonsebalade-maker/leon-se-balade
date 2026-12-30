@@ -57,6 +57,16 @@ window.ROADBOOK_I18N["en"] = {
    ],
    "adresses": [
     {
+     "type": "Neighbourhood",
+     "nom": "Le Bouffay",
+     "txt": "Old Nantes, a stone's throw from the castle: you can get lost in it! Crêperies and lots of very friendly little restaurants."
+    },
+    {
+     "type": "Bar-restaurant",
+     "nom": "Le Lieu unique",
+     "txt": "In the former LU biscuit factory, home of the Petit Beurre, now an arts centre: a bar, a restaurant, concerts and exhibitions. Phone: 02 40 12 14 34 (according to OpenStreetMap)."
+    },
+    {
      "type": "Restaurant",
      "nom": "La Civelle",
      "txt": "On the banks of the Loire, in Trentemoult: a really lovely place. Phone: 02 40 75 46 60 (according to OpenStreetMap)."
@@ -80,16 +90,6 @@ window.ROADBOOK_I18N["en"] = {
      "type": "Bar",
      "nom": "Le Bateau-Lavoir",
      "txt": "A friendly bar on an old washhouse boat, moored on the banks of the Erdre."
-    },
-    {
-     "type": "Bar-restaurant",
-     "nom": "Le Lieu unique",
-     "txt": "In the former LU biscuit factory, home of the Petit Beurre, now an arts centre: a bar, a restaurant, concerts and exhibitions. Phone: 02 40 12 14 34 (according to OpenStreetMap)."
-    },
-    {
-     "type": "Neighbourhood",
-     "nom": "Le Bouffay",
-     "txt": "Old Nantes, a stone's throw from the castle: you can get lost in it! Crêperies and lots of very friendly little restaurants."
     }
    ],
    "teste": "The Great Elephant is incredible, we love it! And the Carousel of Marine Worlds is crazy, so big. It's quite expensive, but fabulous.",

@@ -57,6 +57,16 @@ window.ROADBOOK_I18N["de"] = {
    ],
    "adresses": [
     {
+     "type": "Viertel",
+     "nom": "Le Bouffay",
+     "txt": "Das alte Nantes, nur ein paar Schritte vom Schloss: Hier kann man sich verlaufen! Crêperien und jede Menge kleine, sehr nette Restaurants."
+    },
+    {
+     "type": "Bar-Restaurant",
+     "nom": "Le Lieu unique",
+     "txt": "In der ehemaligen LU-Keksfabrik, der Heimat des Petit Beurre, heute ein Kulturzentrum: Bar, Restaurant, Konzerte und Ausstellungen. Telefon: 02 40 12 14 34 (laut OpenStreetMap)."
+    },
+    {
      "type": "Restaurant",
      "nom": "La Civelle",
      "txt": "Am Ufer der Loire, in Trentemoult: eine richtig schöne Adresse. Telefon: 02 40 75 46 60 (laut OpenStreetMap)."
@@ -80,16 +90,6 @@ window.ROADBOOK_I18N["de"] = {
      "type": "Bar",
      "nom": "Le Bateau-Lavoir",
      "txt": "Eine nette Bar auf einem alten Waschboot, vertäut am Ufer der Erdre."
-    },
-    {
-     "type": "Bar-Restaurant",
-     "nom": "Le Lieu unique",
-     "txt": "In der ehemaligen LU-Keksfabrik, der Heimat des Petit Beurre, heute ein Kulturzentrum: Bar, Restaurant, Konzerte und Ausstellungen. Telefon: 02 40 12 14 34 (laut OpenStreetMap)."
-    },
-    {
-     "type": "Viertel",
-     "nom": "Le Bouffay",
-     "txt": "Das alte Nantes, nur ein paar Schritte vom Schloss: Hier kann man sich verlaufen! Crêperien und jede Menge kleine, sehr nette Restaurants."
     }
    ],
    "teste": "Der Große Elefant ist unglaublich, wir lieben ihn! Und das Karussell der Meereswelten ist verrückt, so riesig. Ziemlich teuer, aber fabelhaft.",

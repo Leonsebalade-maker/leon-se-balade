@@ -29,13 +29,13 @@ window.ROADBOOK_I18N.es = {
         { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Vivimos al lado, así que dormimos en casa, pero es el camping que recomendamos: un bar-restaurante con una terraza estupenda, la pista de hielo del Petit Port casi enfrente, el barrio universitario alrededor y el tranvía justo al lado para llegar al centro en poco tiempo. Teléfono: 02 40 74 47 94 (según OpenStreetMap)." }
       ],
       adresses: [
+        { type: "Barrio", nom: "Le Bouffay", txt: "El Nantes antiguo, a dos pasos del castillo: ¡te puedes perder en él! Creperías y un montón de restaurantitos muy majos." },
+        { type: "Bar-restaurante", nom: "Le Lieu unique", txt: "En la antigua fábrica de galletas LU, la del Petit Beurre, convertida en un espacio cultural: un bar, un restaurante, conciertos y exposiciones. Teléfono: 02 40 12 14 34 (según OpenStreetMap)." },
         { type: "Restaurante", nom: "La Civelle", txt: "A orillas del Loira, en Trentemoult: un sitio muy chulo. Teléfono: 02 40 75 46 60 (según OpenStreetMap)." },
         { type: "Merendero", nom: "La Cantine du Voyage", txt: "Un restaurante efímero: en verano, un gran comedor al aire libre se instala junto al Hangar à Bananes, en la punta de la isla de Nantes, muy cerca de los anillos de Buren. Abierto solo en la temporada buena: horarios por comprobar." },
         { type: "Bar-restaurante", nom: "Le Berlin 1989", txt: "Un bar-restaurante muy majo, muy cerca del camping del Petit Port. Teléfono: 02 28 30 95 20 (según OpenStreetMap)." },
         { type: "Bar", nom: "La Maison", txt: "Un bar simpático en el centro, rue Lebrun. Teléfono: 02 40 37 04 12 (según OpenStreetMap)." },
-        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "Un bar simpático en un antiguo barco-lavadero, amarrado a orillas del Erdre." },
-        { type: "Bar-restaurante", nom: "Le Lieu unique", txt: "En la antigua fábrica de galletas LU, la del Petit Beurre, convertida en un espacio cultural: un bar, un restaurante, conciertos y exposiciones. Teléfono: 02 40 12 14 34 (según OpenStreetMap)." },
-        { type: "Barrio", nom: "Le Bouffay", txt: "El Nantes antiguo, a dos pasos del castillo: ¡te puedes perder en él! Creperías y un montón de restaurantitos muy majos." }
+        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "Un bar simpático en un antiguo barco-lavadero, amarrado a orillas del Erdre." }
       ],
       teste: "El Gran Elefante es increíble, ¡nos encanta! Y el Carrusel de los Mundos Marinos es una locura, enorme. Es bastante caro, pero fabuloso.",
       leon: "Un elefante de 12 metros paseando por la calle… ¡Por una vez, tu autocaravana no será lo más grande del barrio!"

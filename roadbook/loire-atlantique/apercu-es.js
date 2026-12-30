@@ -57,6 +57,16 @@ window.ROADBOOK_I18N["es"] = {
    ],
    "adresses": [
     {
+     "type": "Barrio",
+     "nom": "Le Bouffay",
+     "txt": "El Nantes antiguo, a dos pasos del castillo: ¡te puedes perder en él! Creperías y un montón de restaurantitos muy majos."
+    },
+    {
+     "type": "Bar-restaurante",
+     "nom": "Le Lieu unique",
+     "txt": "En la antigua fábrica de galletas LU, la del Petit Beurre, convertida en un espacio cultural: un bar, un restaurante, conciertos y exposiciones. Teléfono: 02 40 12 14 34 (según OpenStreetMap)."
+    },
+    {
      "type": "Restaurante",
      "nom": "La Civelle",
      "txt": "A orillas del Loira, en Trentemoult: un sitio muy chulo. Teléfono: 02 40 75 46 60 (según OpenStreetMap)."
@@ -80,16 +90,6 @@ window.ROADBOOK_I18N["es"] = {
      "type": "Bar",
      "nom": "Le Bateau-Lavoir",
      "txt": "Un bar simpático en un antiguo barco-lavadero, amarrado a orillas del Erdre."
-    },
-    {
-     "type": "Bar-restaurante",
-     "nom": "Le Lieu unique",
-     "txt": "En la antigua fábrica de galletas LU, la del Petit Beurre, convertida en un espacio cultural: un bar, un restaurante, conciertos y exposiciones. Teléfono: 02 40 12 14 34 (según OpenStreetMap)."
-    },
-    {
-     "type": "Barrio",
-     "nom": "Le Bouffay",
-     "txt": "El Nantes antiguo, a dos pasos del castillo: ¡te puedes perder en él! Creperías y un montón de restaurantitos muy majos."
     }
    ],
    "teste": "El Gran Elefante es increíble, ¡nos encanta! Y el Carrusel de los Mundos Marinos es una locura, enorme. Es bastante caro, pero fabuloso.",

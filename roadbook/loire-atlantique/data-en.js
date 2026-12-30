@@ -29,13 +29,13 @@ window.ROADBOOK_I18N.en = {
         { type: "Campsite", nom: "Nantes Camping (Petit Port)", txt: "We live nearby, so we sleep at home, but this is the campsite we recommend: a bar-restaurant with a great terrace, the Petit Port ice rink almost opposite, the university district all around and the tram right next door to get to the city centre in no time. Phone: 02 40 74 47 94 (according to OpenStreetMap)." }
       ],
       adresses: [
+        { type: "Neighbourhood", nom: "Le Bouffay", txt: "Old Nantes, a stone's throw from the castle: you can get lost in it! Crêperies and lots of very friendly little restaurants." },
+        { type: "Bar-restaurant", nom: "Le Lieu unique", txt: "In the former LU biscuit factory, home of the Petit Beurre, now an arts centre: a bar, a restaurant, concerts and exhibitions. Phone: 02 40 12 14 34 (according to OpenStreetMap)." },
         { type: "Restaurant", nom: "La Civelle", txt: "On the banks of the Loire, in Trentemoult: a really lovely place. Phone: 02 40 75 46 60 (according to OpenStreetMap)." },
         { type: "Open-air café", nom: "La Cantine du Voyage", txt: "A pop-up restaurant: in summer, a big open-air canteen sets up next to the Hangar à Bananes, at the tip of the Île de Nantes, right by Buren's rings. Only open in the warm season: check the opening hours." },
         { type: "Bar-restaurant", nom: "Le Berlin 1989", txt: "A very friendly bar-restaurant, right next to the Petit Port campsite. Phone: 02 28 30 95 20 (according to OpenStreetMap)." },
         { type: "Bar", nom: "La Maison", txt: "A friendly bar in the city centre, rue Lebrun. Phone: 02 40 37 04 12 (according to OpenStreetMap)." },
-        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "A friendly bar on an old washhouse boat, moored on the banks of the Erdre." },
-        { type: "Bar-restaurant", nom: "Le Lieu unique", txt: "In the former LU biscuit factory, home of the Petit Beurre, now an arts centre: a bar, a restaurant, concerts and exhibitions. Phone: 02 40 12 14 34 (according to OpenStreetMap)." },
-        { type: "Neighbourhood", nom: "Le Bouffay", txt: "Old Nantes, a stone's throw from the castle: you can get lost in it! Crêperies and lots of very friendly little restaurants." }
+        { type: "Bar", nom: "Le Bateau-Lavoir", txt: "A friendly bar on an old washhouse boat, moored on the banks of the Erdre." }
       ],
       teste: "The Great Elephant is incredible, we love it! And the Carousel of Marine Worlds is crazy, so big. It's quite expensive, but fabulous.",
       leon: "A 12-metre elephant strolling down the street… For once, your motorhome won't be the biggest thing in the neighbourhood!"

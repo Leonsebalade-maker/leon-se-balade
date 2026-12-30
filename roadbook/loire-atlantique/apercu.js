@@ -134,6 +134,24 @@ window.ROADBOOK = {
    ],
    "adresses": [
     {
+     "type": "Quartier",
+     "nom": "Le Bouffay",
+     "txt": "Le vieux Nantes, à deux pas du château : on peut s'y perdre ! Des crêperies et plein de petits restaurants très sympas.",
+     "pos": [
+      47.2149,
+      -1.5535
+     ]
+    },
+    {
+     "type": "Bar-restaurant",
+     "nom": "Le Lieu unique",
+     "txt": "Dans l'ancienne biscuiterie LU, celle du Petit Beurre, devenue un lieu de culture : un bar, un restaurant, des concerts et des expositions. Téléphone : 02 40 12 14 34 (d'après OpenStreetMap).",
+     "pos": [
+      47.2153,
+      -1.5456
+     ]
+    },
+    {
      "type": "Restaurant",
      "nom": "La Civelle",
      "txt": "Au bord de la Loire, à Trentemoult : une adresse très chouette. Téléphone : 02 40 75 46 60 (d'après OpenStreetMap).",
@@ -176,24 +194,6 @@ window.ROADBOOK = {
      "pos": [
       47.2313,
       -1.5495
-     ]
-    },
-    {
-     "type": "Bar-restaurant",
-     "nom": "Le Lieu unique",
-     "txt": "Dans l'ancienne biscuiterie LU, celle du Petit Beurre, devenue un lieu de culture : un bar, un restaurant, des concerts et des expositions. Téléphone : 02 40 12 14 34 (d'après OpenStreetMap).",
-     "pos": [
-      47.2153,
-      -1.5456
-     ]
-    },
-    {
-     "type": "Quartier",
-     "nom": "Le Bouffay",
-     "txt": "Le vieux Nantes, à deux pas du château : on peut s'y perdre ! Des crêperies et plein de petits restaurants très sympas.",
-     "pos": [
-      47.2149,
-      -1.5535
      ]
     }
    ],
