@@ -236,7 +236,13 @@ window.ROADBOOK = {
         { nom: "Le château d'Oudon", txt: "Le château et sa grande tour médiévale dominent le village (horaires de visite à vérifier).", pos: [47.3455, -1.2891] },
         { nom: "Champtoceaux et le Champalud", txt: "À Oudon, repasse la Loire et monte à Champtoceaux, jusqu'au Champalud : un magnifique panorama sur la Loire. Le lendemain, Clisson n'est qu'à une quarantaine de kilomètres, par les routes du vignoble : tu retrouves le jour 2.", pos: [47.3387, -1.2657] }
       ],
-      route: "La levée de la Divatte est une route un peu étroite, mais ça passe très bien en camping-car, pas de souci. Ensuite, on traverse la Loire à Mauves et on file par la rive nord jusqu'à Oudon, puis on la retraverse pour monter à Champtoceaux."
+      route: "La levée de la Divatte est une route un peu étroite, mais ça passe très bien en camping-car, pas de souci. Ensuite, on traverse la Loire à Mauves et on file par la rive nord jusqu'à Oudon, puis on la retraverse pour monter à Champtoceaux.",
+      adresses: [
+        { type: "Restaurant", nom: "Le Grand Bistrot de la Forge", txt: "Au cœur de Champtoceaux, rue des Remparts, près de l'église (adresse à vérifier). On y a mangé : très bon et très classe !", pos: [47.3371, -1.2677] }
+      ],
+      nuits: [
+        { type: "Aire", nom: "Aire de camping-car du Champalud", txt: "À Champtoceaux, au Champalud, tout près du panorama sur la Loire. Services et tarifs à vérifier.", pos: [47.3382, -1.2654], verif: true }
+      ]
     }
   ],
   avantDepart: [

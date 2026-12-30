@@ -218,7 +218,13 @@ window.ROADBOOK_I18N.nl = {
         { nom: "Het kasteel van Oudon", txt: "Het kasteel en zijn grote middeleeuwse toren torenen boven het dorp uit (bezoektijden nog te controleren)." },
         { nom: "Champtoceaux en Le Champalud", txt: "Steek in Oudon de Loire weer over en rijd omhoog naar Champtoceaux, tot Le Champalud: een prachtig panorama over de Loire. De volgende dag ligt Clisson maar zo'n veertig kilometer verderop, over de wijnweggetjes: je bent terug bij dag 2." }
       ],
-      route: "De weg over de dijk van de Divatte is wat smal, maar met een camper kom je er zonder probleem door. Daarna steek je de Loire over bij Mauves en rijd je over de noordoever tot Oudon, om haar dan weer over te steken en omhoog te rijden naar Champtoceaux."
+      route: "De weg over de dijk van de Divatte is wat smal, maar met een camper kom je er zonder probleem door. Daarna steek je de Loire over bij Mauves en rijd je over de noordoever tot Oudon, om haar dan weer over te steken en omhoog te rijden naar Champtoceaux.",
+      adresses: [
+        { type: "Restaurant", nom: "Le Grand Bistrot de la Forge", txt: "In het hart van Champtoceaux, rue des Remparts, vlak bij de kerk (adres nog te controleren). We hebben er gegeten: heel lekker en heel chic!" }
+      ],
+      nuits: [
+        { type: "Camperplaats", nom: "Aire de camping-car du Champalud", txt: "In Champtoceaux, bij Le Champalud, vlak bij het panorama over de Loire. Voorzieningen en tarieven nog te controleren." }
+      ]
     }
   ],
   avantDepart: [
