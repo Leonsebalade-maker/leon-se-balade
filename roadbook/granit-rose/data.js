@@ -8,7 +8,7 @@ window.ROADBOOK = {
   titre: "La Côte de Granit rose",
   sousTitre: "De Perros-Guirec à Locquirec",
   gabarit: "Pensé pour les vans et les camping-cars jusqu'à 7,50 m",
-  totalKm: 3,
+  totalKm: 16,
   intro: "Les rochers roses de Ploumanac'h et de Trégastel, le sentier des douaniers, Lannion et le Trégor, jusqu'à la presqu'île de Locquirec. (Texte provisoire, à reprendre une fois le circuit bouclé.)",
   jours: [
     {
@@ -80,6 +80,17 @@ window.ROADBOOK = {
       teste: "Arrivés à l'aire de Trégastel, on a fait marche arrière : pas d'électricité et, fin décembre, la nuit aurait été fraîche. Retour à l'aire de Ploumanac'h pour dormir, puis Trégastel le lendemain matin pour la balade, le parking étant déjà payé pour 24 h. En hiver, choisis une aire avec électricité.",
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Ploumanac'h", txt: "À environ 3 km de Trégastel, l'aire de la veille, avec l'électricité. Voir le jour 1 pour les détails.", pos: [48.8276, -3.4780], verif: true }
+      ]
+    },
+    {
+      j: 3, ville: "Lannion", theme: "À compléter", km: 13,
+      pos: [48.7322, -3.4588],
+      trace: [[48.8276, -3.4780], [48.7322, -3.4588]],
+      voir: [],
+      pepite: "À compléter avec notre vécu.",
+      route: "À compléter avec notre vécu.",
+      nuits: [
+        { type: "Parking", nom: "Parking camping-cars le long du Léguer", txt: "Sur la rive gauche du Léguer, à Lannion. Franchement, pas super : s'il n'y avait pas eu d'autres camping-cars, on n'y serait pas restés. Mais il a le mérite d'exister ! (Emplacement exact et services à préciser.)", verif: true }
       ]
     }
   ],
