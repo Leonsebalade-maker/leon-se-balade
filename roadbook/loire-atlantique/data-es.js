@@ -3,8 +3,8 @@
 window.ROADBOOK_I18N = window.ROADBOOK_I18N || {};
 window.ROADBOOK_I18N.es = {
   court: "Loira Atlántico",
-  titre: "El Loira Atlántico en 7 días",
-  sousTitre: "De Nantes a la Brière, pasando por el océano",
+  titre: "De Nantes al océano en 7 días",
+  sousTitre: "Una ruta circular por el Loira Atlántico, pasando por Clisson, la Côte de Jade, La Baule, Guérande y la Brière",
   gabarit: "Pensado para autocaravanas de hasta 7,50 m",
   intro: "Una ruta circular desde Nantes: los viñedos del Muscadet, la Costa de Jade, el estuario y sus gigantes de acero, las salinas de Guérande y el silencio de la Brière. Etapas cortas (nunca más de 80 km), para tener tiempo de vivir en vez de conducir.",
   jours: [

@@ -3,8 +3,8 @@
 window.ROADBOOK_I18N = window.ROADBOOK_I18N || {};
 window.ROADBOOK_I18N.de = {
   court: "Loire-Atlantique",
-  titre: "Die Loire-Atlantique in 7 Tagen",
-  sousTitre: "Von Nantes bis in die Brière, über den Ozean",
+  titre: "Von Nantes zum Ozean in 7 Tagen",
+  sousTitre: "Eine Rundreise durch die Loire-Atlantique, über Clisson, die Côte de Jade, La Baule, Guérande und die Brière",
   gabarit: "Gedacht für Wohnmobile bis 7,50 m",
   intro: "Eine Rundreise ab Nantes: die Muscadet-Weinberge, die Jadeküste, die Mündung und ihre Stahlriesen, die Salzgärten von Guérande und die Stille der Brière. Kurze Etappen (nie mehr als 80 km), damit Zeit zum Leben bleibt statt nur zum Fahren.",
   jours: [

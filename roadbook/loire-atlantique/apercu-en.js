@@ -3,8 +3,8 @@
 window.ROADBOOK_I18N = window.ROADBOOK_I18N || {};
 window.ROADBOOK_I18N["en"] = {
  "court": "Loire-Atlantique",
- "titre": "Loire-Atlantique in 7 days",
- "sousTitre": "From Nantes to the Brière, by way of the ocean",
+ "titre": "From Nantes to the ocean in 7 days",
+ "sousTitre": "A loop through Loire-Atlantique, via Clisson, the Côte de Jade, La Baule, Guérande and the Brière",
  "gabarit": "Designed for motorhomes up to 7.50 m",
  "intro": "A loop starting from Nantes: the Muscadet vineyards, the Jade Coast, the estuary and its steel giants, the Guérande salt marshes and the silence of the Brière. Short stages (never more than 80 km), so you have time to live rather than drive.",
  "jours": [

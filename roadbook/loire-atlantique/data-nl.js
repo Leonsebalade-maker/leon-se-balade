@@ -3,8 +3,8 @@
 window.ROADBOOK_I18N = window.ROADBOOK_I18N || {};
 window.ROADBOOK_I18N.nl = {
   court: "Loire-Atlantique",
-  titre: "De Loire-Atlantique in 7 dagen",
-  sousTitre: "Van Nantes naar de Brière, langs de oceaan",
+  titre: "Van Nantes naar de oceaan in 7 dagen",
+  sousTitre: "Een rondreis door de Loire-Atlantique, via Clisson, de Côte de Jade, La Baule, Guérande en de Brière",
   gabarit: "Bedoeld voor campers tot 7,50 m",
   intro: "Een rondrit vanuit Nantes: de Muscadet-wijngaarden, de Jadekust, de monding en haar stalen reuzen, de zoutpannen van Guérande en de stilte van de Brière. Korte etappes (nooit meer dan 80 km), zodat je tijd hebt om te leven in plaats van te rijden.",
   jours: [

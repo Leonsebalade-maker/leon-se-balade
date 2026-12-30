@@ -3,8 +3,8 @@
 window.ROADBOOK = {
  "id": "rb44",
  "court": "Loire-Atlantique",
- "titre": "La Loire-Atlantique en 7 jours",
- "sousTitre": "De Nantes à la Brière, par l'océan",
+ "titre": "De Nantes à l'océan en 7 jours",
+ "sousTitre": "Une boucle en Loire-Atlantique, par Clisson, la Côte de Jade, La Baule, Guérande et la Brière",
  "gabarit": "Pensé pour les camping-cars jusqu'à 7,50 m",
  "totalKm": 315,
  "langues": [
