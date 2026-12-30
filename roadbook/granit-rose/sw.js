@@ -1,7 +1,7 @@
 // Garde le roadbook disponible hors connexion (entre deux chaos de granit, le réseau se cache aussi).
-const VERSION = "rb22-v29";
+const VERSION = "rb22-v30";
 const SHELL = ["./", "index.html", "data.js", "../commun/app.css", "../commun/app.js", "../commun/lib/leaflet.js", "../commun/lib/leaflet.css", "../commun/lib/images/marker-icon.png",
-  "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "icons/favicon.ico", "icons/favicon.svg", "photos/01-phare-mean-ruz.jpg", "photos/02-phare-mean-ruz-mer.jpg", "photos/03-rocher-sentier-douaniers.jpg", "photos/04-rocher-visage-sentier.jpg", "photos/05-plaque-chapeau-napoleon.jpg", "photos/06-oratoire-saint-guirec.jpg", "photos/07-plage-saint-guirec.jpg", "photos/08-chateau-costaeres.jpg", "photos/09-port-ploumanach.jpg", "photos/10-parc-des-sculptures.jpg", "photos/11-chapelle-du-diable.jpg", "photos/12-baie-perros-guirec.jpg", "/Logo.PNG"];
+  "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png", "icons/favicon.ico", "icons/favicon.svg", "photos/01-phare-mean-ruz.jpg", "photos/02-phare-mean-ruz-mer.jpg", "photos/03-rocher-sentier-douaniers.jpg", "photos/04-rocher-visage-sentier.jpg", "photos/05-plaque-chapeau-napoleon.jpg", "photos/06-oratoire-saint-guirec.jpg", "photos/07-plage-saint-guirec.jpg", "photos/08-chateau-costaeres.jpg", "photos/09-port-ploumanach.jpg", "photos/10-parc-des-sculptures.jpg", "photos/11-chapelle-du-diable.jpg", "photos/12-baie-perros-guirec.jpg", "photos/20-tregastel-sentier-bord-de-mer.jpg", "photos/21-tregastel-plage-costaeres.jpg", "photos/22-tregastel-costaeres-mean-ruz.jpg", "photos/23-tregastel-sentier-pins.jpg", "photos/24-tregastel-rocher-profil.jpg", "photos/25-tregastel-chaos-lande.jpg", "/Logo.PNG"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });

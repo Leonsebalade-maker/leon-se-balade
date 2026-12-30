@@ -51,6 +51,14 @@ window.ROADBOOK = {
       j: 2, ville: "Trégastel", theme: "Le sentier des douaniers et ses plages", km: 3,
       pos: [48.8239, -3.4999],
       trace: [[48.8276, -3.4780], [48.8239, -3.4999], [48.8289, -3.4958], [48.8276, -3.5032]],
+      photos: [
+        { src: "photos/20-tregastel-sentier-bord-de-mer.jpg", legende: "Le sentier des douaniers de Trégastel, au ras de l'eau" },
+        { src: "photos/21-tregastel-plage-costaeres.jpg", legende: "Le château de Costaérès, vu depuis la plage" },
+        { src: "photos/22-tregastel-costaeres-mean-ruz.jpg", legende: "Au loin, le château de Costaérès et le phare de Mean Ruz" },
+        { src: "photos/23-tregastel-sentier-pins.jpg", legende: "Pins et granit rose le long du sentier" },
+        { src: "photos/24-tregastel-rocher-profil.jpg", legende: "Un rocher au drôle de profil, sous les pins" },
+        { src: "photos/25-tregastel-chaos-lande.jpg", legende: "Chaos de granit dans la lande" }
+      ],
       voir: [
         { nom: "Le sentier des douaniers de Trégastel", txt: "On laisse le camping-car sur l'aire en face du Super U et on part à pied le long de la mer, entre rochers de granit rose et petites plages. Notre balade a duré 45 minutes, sous un petit crachin breton. Malgré la météo, beaucoup de monde sur le chemin en cette fin décembre ! Le chemin est facile. ⚠️ Une partie passe par la plage : à marée haute, impossible d'y passer, mais une déviation est prévue.", pos: [48.8289, -3.4958] },
         { nom: "La plage de Ty-Nevouis", txt: "Une petite plage tout près de l'aire, sur le sentier des douaniers. (À compléter.)", pos: [48.8276, -3.5032] }
