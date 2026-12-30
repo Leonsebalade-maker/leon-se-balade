@@ -148,7 +148,8 @@ window.ROADBOOK_I18N.en = {
       route: "You can't drive into the walled town with a motorhome: park in the car parks outside the ramparts. The little roads between the salt pans are narrow with no verges: take care when passing.",
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, about 1 km from the centre (according to OpenStreetMap: water and electricity). We've had great times here: it's perfect for visiting the town on foot and heading off on bike rides. One tip: it runs alongside a road, so park inside the area and not along the road." },
-        { type: "Car park", nom: "Harbour car park, in Le Croisic", txt: "We slept here, by one of the harbour basins, with our old motorhome (that's it in the photo!): ideal for strolling along the quays and through the lanes on foot. Check that overnight parking is still allowed." }
+        { type: "Car park", nom: "Harbour car park, in Le Croisic", txt: "We slept here, by one of the harbour basins, with our old motorhome (that's it in the photo!): ideal for strolling along the quays and through the lanes on foot. Check that overnight parking is still allowed." },
+        { type: "Aire", nom: "Le Croisic motorhome aire", txt: "Rue de Kerdavid, in Le Croisic. Services, prices and exact location to be checked." }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "In Guérande, boulevard de Dinkelsbühl. Excellent food and perfect service. Phone: 02 40 11 76 12 (according to OpenStreetMap)." }

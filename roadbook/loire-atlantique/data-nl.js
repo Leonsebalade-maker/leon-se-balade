@@ -148,7 +148,8 @@ window.ROADBOOK_I18N.nl = {
       route: "Met de camper rijd je de ommuurde stad niet in: parkeer op de parkings buiten de muren. De weggetjes tussen de zoutbekkens zijn smal en zonder berm: voorzichtig bij het kruisen.",
       nuits: [
         { type: "Camperplaats", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, op ongeveer 1 km van het centrum (volgens OpenStreetMap: water en elektriciteit). We hebben er heel fijne momenten beleefd: perfect om het stadje te voet te bezoeken en fietstochten te maken. Eén tip: hij ligt langs een weg, dus parkeer goed op de camperplaats en niet langs de weg." },
-        { type: "Parkeerterrein", nom: "Parkeerterrein aan de haven, in Le Croisic", txt: "We sliepen hier, aan een havenbekken, met onze vorige camper (dat is hem op de foto!): ideaal om te voet over de kades en door de steegjes te slenteren. Check of overnachten er nog mag." }
+        { type: "Parkeerterrein", nom: "Parkeerterrein aan de haven, in Le Croisic", txt: "We sliepen hier, aan een havenbekken, met onze vorige camper (dat is hem op de foto!): ideaal om te voet over de kades en door de steegjes te slenteren. Check of overnachten er nog mag." },
+        { type: "Camperplaats", nom: "Camperplaats van Le Croisic", txt: "Rue de Kerdavid, in Le Croisic. Voorzieningen, tarieven en precieze ligging nog te controleren." }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "In Guérande, boulevard de Dinkelsbühl. Uitstekend eten en perfecte bediening. Telefoon: 02 40 11 76 12 (volgens OpenStreetMap)." }

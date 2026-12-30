@@ -148,7 +148,8 @@ window.ROADBOOK_I18N.de = {
       route: "In die ummauerte Altstadt fährt man nicht mit dem Wohnmobil: Park auf den Parkplätzen außerhalb der Mauern. Die Sträßchen zwischen den Salzbecken sind eng und ohne Bankett: Vorsicht beim Begegnen.",
       nuits: [
         { type: "Stellplatz", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, etwa 1 km vom Zentrum (laut OpenStreetMap: Wasser und Strom). Wir hatten hier tolle Zeiten: perfekt, um die Altstadt zu Fuß zu besuchen und zu Radtouren aufzubrechen. Ein Tipp: Der Platz liegt an einer Straße, also park richtig auf dem Stellplatz und nicht an der Straße." },
-        { type: "Parkplatz", nom: "Hafenparkplatz in Le Croisic", txt: "Wir haben hier an einem Hafenbecken geschlafen, mit unserem früheren Wohnmobil (das ist es auf dem Foto!): ideal, um zu Fuß über die Kais und durch die Gassen zu bummeln. Prüf, ob Übernachten dort noch erlaubt ist." }
+        { type: "Parkplatz", nom: "Hafenparkplatz in Le Croisic", txt: "Wir haben hier an einem Hafenbecken geschlafen, mit unserem früheren Wohnmobil (das ist es auf dem Foto!): ideal, um zu Fuß über die Kais und durch die Gassen zu bummeln. Prüf, ob Übernachten dort noch erlaubt ist." },
+        { type: "Stellplatz", nom: "Wohnmobilstellplatz Le Croisic", txt: "Rue de Kerdavid, in Le Croisic. Ausstattung, Preise und genaue Lage bitte prüfen." }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "In Guérande, Boulevard de Dinkelsbühl. Ausgezeichnete Küche und perfekter Service. Telefon: 02 40 11 76 12 (laut OpenStreetMap)." }
