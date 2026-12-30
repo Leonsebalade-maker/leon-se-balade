@@ -62,7 +62,8 @@ window.ROADBOOK = {
         { src: "photos/27-tregastel-plage-coz-pors.jpg", legende: "La plage de Coz-Pors et ses chaos de granit" },
         { src: "photos/28-tregastel-coz-pors-cale.jpg", legende: "La cale de Coz-Pors, face aux rochers" },
         { src: "photos/29-tregastel-coz-pors-rochers.jpg", legende: "Des blocs de granit posés sur le sable, à Coz-Pors" },
-        { src: "photos/30-tregastel-coz-pors-ilot.jpg", legende: "Un îlot de granit, face à la plage de Coz-Pors" }
+        { src: "photos/30-tregastel-coz-pors-ilot.jpg", legende: "Un îlot de granit, face à la plage de Coz-Pors" },
+        { src: "photos/31-tregastel-tas-de-crepes.jpg", legende: "Le Tas de crêpes, à Coz-Pors (à vérifier)" }
       ],
       voir: [
         { nom: "Le sentier des douaniers de Trégastel", txt: "On laisse le camping-car sur l'aire en face du Super U et on part à pied le long de la mer, entre rochers de granit rose et petites plages. Notre balade a duré 45 minutes, sous un petit crachin breton. Malgré la météo, beaucoup de monde sur le chemin en cette fin décembre ! Le chemin est facile. ⚠️ Une partie passe par la plage : à marée haute, impossible d'y passer, mais une déviation est prévue.", pos: [48.8289, -3.4958] },
