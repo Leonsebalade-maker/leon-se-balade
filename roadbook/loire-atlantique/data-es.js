@@ -213,7 +213,7 @@ window.ROADBOOK_I18N.es = {
     {
       ville: "Las orillas del Loira, hasta Champtoceaux", theme: "El dique de la Divatte y las laderas del Loira",
       voir: [
-        { nom: "El dique de la Divatte", txt: "Al salir de Nantes, toma el dique de la Divatte (levée de la Divatte), en la orilla sur: es el tramo donde la carretera bordea de verdad el Loira, encaramada en su dique. Sigue así hasta el puente de Mauves. A lo largo de la Divatte, varios restaurantes son famosos por sus ancas de rana y su beurre blanc (una salsa de mantequilla típica de Nantes), sobre todo Chez Clémence y Le Mon Rêve." },
+        { nom: "El dique de la Divatte", txt: "Al salir de Nantes, toma el dique de la Divatte (levée de la Divatte), en la orilla sur: es el tramo donde la carretera bordea de verdad el Loira, encaramada en su dique. Sigue así hasta el puente de Mauves. A lo largo de la Divatte, varios restaurantes son famosos por sus ancas de rana y su beurre blanc (una salsa de mantequilla típica de Nantes), sobre todo Le Clémence y Le Mon Rêve." },
         { nom: "Mauves-sur-Loire", txt: "Cruza el Loira por el puente de Mauves: el pueblo está encaramado en su peñón rocoso, sobre el río. Después sigue por la orilla norte hasta Oudon." },
         { nom: "El castillo de Oudon", txt: "El castillo y su gran torre medieval dominan el pueblo (horarios de visita por comprobar)." },
         { nom: "Champtoceaux y Le Champalud", txt: "En Oudon, vuelve a cruzar el Loira y sube a Champtoceaux, hasta Le Champalud: un magnífico panorama sobre el Loira. Al día siguiente, Clisson está a solo unos cuarenta kilómetros, por las carreteras del viñedo: vuelves al día 2." }

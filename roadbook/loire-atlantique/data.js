@@ -231,7 +231,7 @@ window.ROADBOOK = {
       pos: [47.3387, -1.2657],
       trace: [[47.2184, -1.5536], [47.2582, -1.4253], [47.2677, -1.4109], [47.2925, -1.3810], [47.2954, -1.3936], [47.3455, -1.2891], [47.3387, -1.2657]],
       voir: [
-        { nom: "La levée de la Divatte", txt: "En sortant de Nantes, prends la levée de la Divatte, sur la rive sud : c'est la partie où la route longe vraiment la Loire, perchée sur sa digue. File comme ça jusqu'au pont de Mauves. Tout le long de la Divatte, des restaurants sont réputés pour leurs cuisses de grenouille et leur beurre blanc, notamment Chez Clémence et le Mon Rêve.", pos: [47.2582, -1.4253] },
+        { nom: "La levée de la Divatte", txt: "En sortant de Nantes, prends la levée de la Divatte, sur la rive sud : c'est la partie où la route longe vraiment la Loire, perchée sur sa digue. File comme ça jusqu'au pont de Mauves. Tout le long de la Divatte, des restaurants sont réputés pour leurs cuisses de grenouille et leur beurre blanc, notamment le Clémence et le Mon Rêve.", pos: [47.2582, -1.4253] },
         { nom: "Mauves-sur-Loire", txt: "Traverse la Loire au pont de Mauves : le village est perché sur son piton rocheux, au-dessus du fleuve. Continue ensuite par la rive nord jusqu'à Oudon.", pos: [47.2925, -1.381] },
         { nom: "Le château d'Oudon", txt: "Le château et sa grande tour médiévale dominent le village (horaires de visite à vérifier).", pos: [47.3455, -1.2891] },
         { nom: "Champtoceaux et le Champalud", txt: "À Oudon, repasse la Loire et monte à Champtoceaux, jusqu'au Champalud : un magnifique panorama sur la Loire. Le lendemain, Clisson n'est qu'à une quarantaine de kilomètres, par les routes du vignoble : tu retrouves le jour 2.", pos: [47.3387, -1.2657] }

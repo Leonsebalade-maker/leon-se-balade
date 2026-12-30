@@ -213,7 +213,7 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "The banks of the Loire, as far as Champtoceaux", theme: "The Divatte embankment and the Loire hillsides",
       voir: [
-        { nom: "The Divatte embankment", txt: "Leaving Nantes, take the Divatte embankment (levée de la Divatte), on the south bank: this is the stretch where the road really runs alongside the Loire, perched on its dyke. Carry on like this as far as the Mauves bridge. All along the Divatte, restaurants are renowned for their frogs' legs and their beurre blanc (a butter sauce from the Nantes area), notably Chez Clémence and Le Mon Rêve." },
+        { nom: "The Divatte embankment", txt: "Leaving Nantes, take the Divatte embankment (levée de la Divatte), on the south bank: this is the stretch where the road really runs alongside the Loire, perched on its dyke. Carry on like this as far as the Mauves bridge. All along the Divatte, restaurants are renowned for their frogs' legs and their beurre blanc (a butter sauce from the Nantes area), notably Le Clémence and Le Mon Rêve." },
         { nom: "Mauves-sur-Loire", txt: "Cross the Loire at the Mauves bridge: the village is perched on its rocky spur above the river. Then carry on along the north bank to Oudon." },
         { nom: "Oudon castle", txt: "The castle and its great medieval tower loom over the village (visiting hours to be checked)." },
         { nom: "Champtoceaux and Le Champalud", txt: "At Oudon, cross back over the Loire and head up to Champtoceaux, to Le Champalud: a magnificent panorama over the Loire. The next day, Clisson is only about forty kilometres away, through the vineyard roads: you're back on day 2." }
