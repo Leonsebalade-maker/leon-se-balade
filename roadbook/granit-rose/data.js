@@ -86,9 +86,13 @@ window.ROADBOOK = {
       j: 3, ville: "Lannion", theme: "À compléter", km: 22,
       pos: [48.7322, -3.4588],
       trace: [[48.8329, -3.5139], [48.8134, -3.5397], [48.8011, -3.5755], [48.7695, -3.5627], [48.7314, -3.4663]],
+      photos: [
+        { src: "photos/40-lannion-leguer.jpg", legende: "Le Léguer à marée basse, au cœur de Lannion" }
+      ],
       voir: [],
       pepite: "À compléter avec notre vécu.",
       route: "De Trégastel à Lannion, on a pris le chemin des écoliers : la route qui longe la côte par l'Île-Grande et Trébeurden, avant de redescendre vers Lannion. On ne s'y est pas arrêtés cette fois.",
+      leon: "Première tentative pour rejoindre la vieille ville de Lannion : à mi-chemin, il s'est mis à tomber des cordes. Demi-tour ! En Bretagne, garde toujours un ciré à portée de main… et un plan B au chaud dans le camping-car.",
       nuits: [
         { type: "Aire (en saison)", nom: "Aire Onlypark de Lannion (Roud ar Roc'h)", txt: "Pour dormir en saison : au bord du Léguer, juste à côté du camping Les Deux Rives. Ouverte du printemps à l'automne : fin décembre, son site annonçait une réouverture le 5 mai 2027 (dates à vérifier chaque année). D'après le site officiel : 9 € les 24 h (de midi à midi), 13 € en juillet-août, hors électricité et taxe de séjour (0,66 € par personne et par nuit). Vidange et remplissage par jeton à 2,50 € les 20 minutes, réservés aux campeurs de l'aire. Bornes électriques 10 A, jeton à 2,50 € les 4 h. Pas de sanitaires. Animaux admis, tenus en laisse. Infos : www.onlypark.fr/aire-camping-car-lannion/", pos: [48.7239, -3.4493], verif: true },
         { type: "Parking (en hiver)", nom: "Parking camping-cars le long du Léguer", txt: "Notre nuit fin décembre, quand l'aire est fermée. Sur la rive gauche du Léguer, à Lannion. Franchement, pas super : s'il n'y avait pas eu d'autres camping-cars, on n'y serait pas restés. Mais il a le mérite d'exister ! Adresse d'après OpenStreetMap : 11 rue des Acacias, au niveau du magasin France Pare-Brise. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité. Fais le plein d'eau et les vidanges avant d'arriver.", pos: [48.7314, -3.4663], verif: true }
