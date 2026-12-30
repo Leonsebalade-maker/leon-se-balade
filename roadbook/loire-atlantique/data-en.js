@@ -213,12 +213,12 @@ window.ROADBOOK_I18N.en = {
     {
       ville: "The banks of the Loire, as far as Champtoceaux", theme: "The Divatte embankment and the Loire hillsides",
       voir: [
-        { nom: "The Divatte embankment", txt: "Leaving Nantes, take the Divatte embankment (levée de la Divatte), on the south bank: this is the stretch where the road really runs alongside the Loire, perched on its dyke. Carry on like this until you're level with Mauves." },
-        { nom: "Mauves-sur-Loire, on the other bank", txt: "As you drive, look across the river: Mauves-sur-Loire, perched on its rocky spur above the Loire." },
-        { nom: "La Varenne and Les Grenettes", txt: "Carry on along the embankment to the village of La Varenne (now part of the commune of Orée-d'Anjou, in Maine-et-Loire). From there, take the little road down to Les Grenettes: it shows you the Loire's “boires”, side channels of the river where the water seems to sleep." },
-        { nom: "Oudon castle", txt: "Level with Oudon, cross the Loire to see the castle and its great medieval tower, which looms over the village (visiting hours to be checked). Then cross back over the river by the same bridge." },
-        { nom: "Champtoceaux and Le Champalud", txt: "Then head up to Champtoceaux, to Le Champalud: the view over the Loire from up there is magnificent. The next day, Clisson is only about forty kilometres away, through the vineyard roads: you're back on day 2." }
-      ]
+        { nom: "The Divatte embankment", txt: "Leaving Nantes, take the Divatte embankment (levée de la Divatte), on the south bank: this is the stretch where the road really runs alongside the Loire, perched on its dyke. Carry on like this as far as the Mauves bridge." },
+        { nom: "Mauves-sur-Loire", txt: "Cross the Loire at the Mauves bridge: the village is perched on its rocky spur above the river. Then carry on along the north bank to Oudon." },
+        { nom: "Oudon castle", txt: "The castle and its great medieval tower loom over the village (visiting hours to be checked)." },
+        { nom: "Champtoceaux and Le Champalud", txt: "At Oudon, cross back over the Loire and head up to Champtoceaux, to Le Champalud: a magnificent panorama over the Loire. The next day, Clisson is only about forty kilometres away, through the vineyard roads: you're back on day 2." }
+      ],
+      route: "The Divatte embankment is an easy drive in a motorhome. Then cross the Loire at Mauves and follow the north bank to Oudon, before crossing back to head up to Champtoceaux."
     }
   ],
   avantDepart: [

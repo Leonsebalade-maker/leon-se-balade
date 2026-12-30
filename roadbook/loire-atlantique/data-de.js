@@ -213,12 +213,12 @@ window.ROADBOOK_I18N.de = {
     {
       ville: "Die Ufer der Loire, bis Champtoceaux", theme: "Der Deich der Divatte und die Hänge der Loire",
       voir: [
-        { nom: "Der Deich der Divatte", txt: "Nimm beim Verlassen von Nantes den Deich der Divatte (Levée de la Divatte) am Südufer: Hier verläuft die Straße wirklich direkt an der Loire, hoch oben auf ihrem Damm. Fahr so weiter bis auf Höhe von Mauves." },
-        { nom: "Mauves-sur-Loire, am anderen Ufer", txt: "Schau während der Fahrt ans andere Ufer: Mauves-sur-Loire, hoch auf seinem Felssporn über der Loire." },
-        { nom: "La Varenne und Les Grenettes", txt: "Fahr auf dem Deich weiter bis zum Dorf La Varenne (heute Teil der Gemeinde Orée-d'Anjou, im Département Maine-et-Loire). Nimm von dort das Sträßchen hinunter nach Les Grenettes: Es zeigt dir die „Boires“ der Loire, Nebenarme des Flusses, in denen das Wasser zu schlafen scheint." },
-        { nom: "Das Schloss von Oudon", txt: "Auf Höhe von Oudon überquerst du die Loire, um das Schloss mit seinem großen mittelalterlichen Turm zu sehen, der über dem Dorf thront (Besuchszeiten bitte prüfen). Dann fährst du über dieselbe Brücke zurück." },
-        { nom: "Champtoceaux und Le Champalud", txt: "Fahr dann hinauf nach Champtoceaux, bis Le Champalud: Der Blick hoch über der Loire ist herrlich. Am nächsten Tag ist Clisson nur rund vierzig Kilometer entfernt, über die Weinbergstraßen: Du bist wieder bei Tag 2." }
-      ]
+        { nom: "Der Deich der Divatte", txt: "Nimm beim Verlassen von Nantes den Deich der Divatte (Levée de la Divatte) am Südufer: Hier verläuft die Straße wirklich direkt an der Loire, hoch oben auf ihrem Damm. Fahr so weiter bis zur Brücke von Mauves." },
+        { nom: "Mauves-sur-Loire", txt: "Überquere die Loire an der Brücke von Mauves: Das Dorf thront auf seinem Felssporn über dem Fluss. Fahr dann am Nordufer weiter bis Oudon." },
+        { nom: "Das Schloss von Oudon", txt: "Das Schloss und sein großer mittelalterlicher Turm thronen über dem Dorf (Besuchszeiten bitte prüfen)." },
+        { nom: "Champtoceaux und Le Champalud", txt: "Überquere in Oudon wieder die Loire und fahr hinauf nach Champtoceaux, bis Le Champalud: ein herrliches Panorama über die Loire. Am nächsten Tag ist Clisson nur rund vierzig Kilometer entfernt, über die Weinbergstraßen: Du bist wieder bei Tag 2." }
+      ],
+      route: "Der Deich der Divatte ist mit dem Wohnmobil gut zu fahren. Danach überquerst du die Loire in Mauves und fährst am Nordufer bis Oudon, bevor du sie wieder überquerst, um nach Champtoceaux hinaufzufahren."
     }
   ],
   avantDepart: [

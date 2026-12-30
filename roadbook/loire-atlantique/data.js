@@ -229,14 +229,14 @@ window.ROADBOOK = {
     {
       id: "bords-de-loire", jour: 1, ville: "Les bords de Loire, jusqu'à Champtoceaux", theme: "La levée de la Divatte et les coteaux de la Loire", km: 40,
       pos: [47.3387, -1.2657],
-      trace: [[47.2184, -1.5536], [47.2582, -1.4253], [47.2677, -1.4109], [47.3125, -1.3216], [47.3149, -1.3270], [47.3455, -1.2891], [47.3387, -1.2657]],
+      trace: [[47.2184, -1.5536], [47.2582, -1.4253], [47.2677, -1.4109], [47.2925, -1.3810], [47.2954, -1.3936], [47.3455, -1.2891], [47.3387, -1.2657]],
       voir: [
-        { nom: "La levée de la Divatte", txt: "En sortant de Nantes, prends la levée de la Divatte, sur la rive sud : c'est la partie où la route longe vraiment la Loire, perchée sur sa digue. File comme ça jusqu'à hauteur de Mauves.", pos: [47.2582, -1.4253] },
-        { nom: "Mauves-sur-Loire, sur l'autre rive", txt: "En roulant, regarde de l'autre côté du fleuve : Mauves-sur-Loire, perchée sur son piton rocheux au-dessus de la Loire.", pos: [47.2954, -1.3936] },
-        { nom: "La Varenne et les Grenettes", txt: "Continue sur la levée jusqu'au village de La Varenne (aujourd'hui dans la commune d'Orée-d'Anjou, en Maine-et-Loire). De là, prends la petite route qui descend aux Grenettes : elle te montre les boires de la Loire, ces bras secondaires du fleuve où l'eau semble dormir.", pos: [47.3149, -1.3270] },
-        { nom: "Le château d'Oudon", txt: "À hauteur d'Oudon, traverse la Loire pour aller voir le château et sa grande tour médiévale, qui domine le village (horaires de visite à vérifier). Puis repasse le fleuve par le même pont.", pos: [47.3455, -1.2891] },
-        { nom: "Champtoceaux et le Champalud", txt: "Monte ensuite à Champtoceaux, jusqu'au Champalud : la vue en surplomb de la Loire est magnifique. Le lendemain, Clisson n'est qu'à une quarantaine de kilomètres, par les routes du vignoble : tu retrouves le jour 2.", pos: [47.3387, -1.2657] }
-      ]
+        { nom: "La levée de la Divatte", txt: "En sortant de Nantes, prends la levée de la Divatte, sur la rive sud : c'est la partie où la route longe vraiment la Loire, perchée sur sa digue. File comme ça jusqu'au pont de Mauves.", pos: [47.2582, -1.4253] },
+        { nom: "Mauves-sur-Loire", txt: "Traverse la Loire au pont de Mauves : le village est perché sur son piton rocheux, au-dessus du fleuve. Continue ensuite par la rive nord jusqu'à Oudon.", pos: [47.2925, -1.381] },
+        { nom: "Le château d'Oudon", txt: "Le château et sa grande tour médiévale dominent le village (horaires de visite à vérifier).", pos: [47.3455, -1.2891] },
+        { nom: "Champtoceaux et le Champalud", txt: "À Oudon, repasse la Loire et monte à Champtoceaux, jusqu'au Champalud : un magnifique panorama sur la Loire. Le lendemain, Clisson n'est qu'à une quarantaine de kilomètres, par les routes du vignoble : tu retrouves le jour 2.", pos: [47.3387, -1.2657] }
+      ],
+      route: "La levée de la Divatte se fait très bien en camping-car. Ensuite, on traverse la Loire à Mauves et on file par la rive nord jusqu'à Oudon, puis on la retraverse pour monter à Champtoceaux."
     }
   ],
   avantDepart: [
