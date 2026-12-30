@@ -57,7 +57,7 @@ window.ROADBOOK_I18N.es = {
       route: "El centro histórico es empinado y muy estrecho: no se entra en autocaravana. Aparca en las afueras y termina a pie.",
       nuits: [
         { type: "Acogida", nom: "Domaine de l'Aiguillette", txt: "En casa de un viticultor, no lejos de Clisson, en Mouzillon. La acogida es muy agradable y simpática. Hay una zona de grava preparada para las autocaravanas, con vistas a las viñas, y al parecer incluso ducha y aseos en horario de apertura (eso no lo hemos probado). El plus: se pueden hacer catas y comprar vino." },
-        { type: "Camping", nom: "Camping du Moulin", txt: "No lo hemos probado, pero dicen que es muy chulo y muy agradable: una base estupenda para visitar Clisson a pie, al norte de la ciudad. Según OpenStreetMap: 3 estrellas, agua potable y electricidad. Abierto del 17 de abril al 20 de septiembre (fechas por comprobar cada año). Teléfono: 02 40 54 44 48." },
+        { type: "Camping", nom: "Camping du Moulin", txt: "No lo hemos probado, pero dicen que es muy chulo y muy agradable: una base estupenda para visitar Clisson a pie, al norte de la ciudad. Según OpenStreetMap: 3 estrellas, agua potable y electricidad. Abierto más o menos desde las vacaciones de primavera hasta finales de septiembre (fechas exactas por comprobar cada año). Teléfono: 02 40 54 44 48." },
         { type: "Área", nom: "Aire de service du Leclerc de Clisson", txt: "En el aparcamiento de la gasolinera Leclerc, 9 bis rue des Malifestes, a unos 600 m del recinto del Hellfest. Práctica para repostar, vaciar los depósitos y hacer la compra. Está bien adaptada a las autocaravanas y se puede dormir allí, la hemos probado. Precios por comprobar." }
       ],
       adresses: [

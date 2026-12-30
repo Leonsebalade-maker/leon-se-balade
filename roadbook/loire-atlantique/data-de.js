@@ -57,7 +57,7 @@ window.ROADBOOK_I18N.de = {
       route: "Das historische Zentrum ist steil und sehr eng: Mit dem Wohnmobil fährt man nicht hinein. Park am Stadtrand und geh den Rest zu Fuß.",
       nuits: [
         { type: "Gastgeber", nom: "Domaine de l'Aiguillette", txt: "Bei einem Winzer, nicht weit von Clisson, in Mouzillon. Der Empfang ist super angenehm und herzlich. Für Wohnmobile gibt es einen geschotterten Platz mit Blick auf die Reben, und während der Öffnungszeiten soll es sogar Dusche und WC geben (das haben wir nicht getestet). Das Extra: Man kann Weine probieren und kaufen." },
-        { type: "Campingplatz", nom: "Camping du Moulin", txt: "Wir haben ihn nicht getestet, aber er soll richtig schön und sehr nett sein: eine tolle Basis, um Clisson zu Fuß zu erkunden, im Norden der Stadt. Laut OpenStreetMap: 3 Sterne, Trinkwasser und Strom. Geöffnet vom 17. April bis 20. September (Daten jedes Jahr prüfen). Telefon: 02 40 54 44 48." },
+        { type: "Campingplatz", nom: "Camping du Moulin", txt: "Wir haben ihn nicht getestet, aber er soll richtig schön und sehr nett sein: eine tolle Basis, um Clisson zu Fuß zu erkunden, im Norden der Stadt. Laut OpenStreetMap: 3 Sterne, Trinkwasser und Strom. Geöffnet ungefähr von den Frühjahrsferien bis Ende September (genaue Daten jedes Jahr prüfen). Telefon: 02 40 54 44 48." },
         { type: "Stellplatz", nom: "Aire de service du Leclerc de Clisson", txt: "Auf dem Parkplatz der Leclerc-Tankstelle, 9 bis rue des Malifestes, etwa 600 m vom Hellfest-Gelände entfernt. Praktisch zum Tanken, Entsorgen und Einkaufen. Sie ist gut auf Wohnmobile ausgelegt und man kann dort übernachten, wir haben sie getestet. Preise bitte prüfen." }
       ],
       adresses: [

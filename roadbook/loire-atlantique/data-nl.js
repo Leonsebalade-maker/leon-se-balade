@@ -57,7 +57,7 @@ window.ROADBOOK_I18N.nl = {
       route: "Het historische centrum is steil en heel smal: met de camper rijd je er niet in. Parkeer aan de rand en ga te voet verder.",
       nuits: [
         { type: "Gastadres", nom: "Domaine de l'Aiguillette", txt: "Bij een wijnboer, niet ver van Clisson, in Mouzillon. Een superprettig en hartelijk onthaal. Er is een grindterrein voor campers, met uitzicht op de wijnranken, en tijdens de openingsuren zouden er zelfs een douche en wc zijn (dat hebben we niet getest). Het extraatje: je kunt er wijn proeven en kopen." },
-        { type: "Camping", nom: "Camping du Moulin", txt: "We hebben hem niet getest, maar hij schijnt heel leuk en echt gezellig te zijn: een prima uitvalsbasis om Clisson te voet te bezoeken, ten noorden van de stad. Volgens OpenStreetMap: 3 sterren, drinkwater en elektriciteit. Open van 17 april tot 20 september (data elk jaar controleren). Telefoon: 02 40 54 44 48." },
+        { type: "Camping", nom: "Camping du Moulin", txt: "We hebben hem niet getest, maar hij schijnt heel leuk en echt gezellig te zijn: een prima uitvalsbasis om Clisson te voet te bezoeken, ten noorden van de stad. Volgens OpenStreetMap: 3 sterren, drinkwater en elektriciteit. Open ongeveer van de voorjaarsvakantie tot eind september (precieze data elk jaar controleren). Telefoon: 02 40 54 44 48." },
         { type: "Camperplaats", nom: "Aire de service du Leclerc de Clisson", txt: "Op de parkeerplaats van het Leclerc-tankstation, 9 bis rue des Malifestes, op zo'n 600 m van het Hellfest-terrein. Handig om te tanken, te lozen en boodschappen te doen. Ze is goed geschikt voor campers en je kunt er overnachten, we hebben haar getest. Prijzen nog te controleren." }
       ],
       adresses: [
