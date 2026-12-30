@@ -64,7 +64,7 @@ window.ROADBOOK = {
         { nom: "La plage de Ty-Nevouis", txt: "Une petite plage tout près de l'aire, sur le sentier des douaniers. (À compléter.)", pos: [48.8276, -3.5032] }
       ],
       pepite: "À compléter avec notre vécu.",
-      route: "À compléter avec notre vécu.",
+      route: "Accès très simple : l'aire de Trégastel est à 2 ou 3 km de celle de Ploumanac'h. En venant de Ploumanac'h, elle est sur la route principale, sur la droite, juste en face du Super U et de Jardiland, le long des tennis et au bord de la mer.",
       adresses: [
         { type: "Aire de jour", nom: "Aire de camping-car de Trégastel", txt: "Juste en face du Super U et de Jardiland, avec la mer juste derrière : le parking idéal pour la balade sur les rochers et pour faire les courses. Fin décembre, on a payé 10 € les 24 h avec la vidange et l'eau, ou 4,50 € pour une simple halte de 2 h avec vidange et eau. ⚠️ Pas d'électricité : en hiver, on n'y a pas dormi. D'après OpenStreetMap : environ 40 places, pas de toilettes.", pos: [48.8239, -3.4999] }
       ],
