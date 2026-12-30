@@ -5,8 +5,8 @@ window.ROADBOOK_I18N["de"] = {
  "court": "Loire-Atlantique",
  "titre": "Die Loire-Atlantique in 7 Tagen",
  "sousTitre": "Von Nantes bis in die Brière, über den Ozean",
- "gabarit": "Gedacht für Wohnmobile bis 7,50 m",
- "intro": "Eine Rundreise ab Nantes: die Muscadet-Weinberge, die Jadeküste, die Mündung und ihre Stahlriesen, die Salzgärten von Guérande und die Stille der Brière. Kurze Etappen (nie mehr als 80 km), damit Zeit zum Leben bleibt statt nur zum Fahren.",
+ "gabarit": "Gedacht für Wohnmobile bis 7,50 m",
+ "intro": "Eine Rundreise ab Nantes: die Muscadet-Weinberge, die Jadeküste, die Mündung und ihre Stahlriesen, die Salzgärten von Guérande und die Stille der Brière. Kurze Etappen (nie mehr als 80 km), damit Zeit zum Leben bleibt statt nur zum Fahren.",
  "jours": [
   {
    "ville": "Nantes",
@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["de"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "Auf der Île de Nantes, an der Stelle der alten Werften. Der Große Elefant aus Holz und Stahl ist 12 m hoch, wiegt über 48 Tonnen und trägt bis zu 52 Passagiere auf seinem Rücken. Daneben die Galerie der Maschinen und das Karussell der Meereswelten, ein riesiges, 25 m hohes Karussell auf drei Etagen voller Meeresgeschöpfe. Für den Ritt auf dem Elefanten (etwa 30 Minuten an Bord, rund 12 € pro Erwachsenem) reservierst du am besten im Voraus, vor allem im Sommer. Aber keine Panik: Je nach freien Plätzen gibt es auch am selben Tag Tickets vor Ort. Es gibt drei Einstiegsstellen, 5 bis 10 Minuten zu Fuß voneinander entfernt: Schau genau, welche auf deinem Ticket steht, und sei früh da (Angaben bitte auf der Website der Machines prüfen). Eine Runde auf dem Karussell kostet ebenfalls rund 12 € pro Erwachsenem. Die Preise ändern sich je nach Saison: Prüfe sie vor deinem Besuch."
+     "txt": "Auf der Île de Nantes, an der Stelle der alten Werften. Der Große Elefant aus Holz und Stahl ist 12 m hoch, wiegt über 48 Tonnen und trägt bis zu 52 Passagiere auf seinem Rücken. Daneben die Galerie der Maschinen und das Karussell der Meereswelten, ein riesiges, 25 m hohes Karussell auf drei Etagen voller Meeresgeschöpfe. Für den Ritt auf dem Elefanten (etwa 30 Minuten an Bord, rund 12 € pro Erwachsenem) reservierst du am besten im Voraus, vor allem im Sommer. Aber keine Panik: Je nach freien Plätzen gibt es auch am selben Tag Tickets vor Ort. Es gibt drei Einstiegsstellen, 5 bis 10 Minuten zu Fuß voneinander entfernt: Schau genau, welche auf deinem Ticket steht, und sei früh da (Angaben bitte auf der Website der Machines prüfen). Eine Runde auf dem Karussell kostet ebenfalls rund 12 € pro Erwachsenem. Die Preise ändern sich je nach Saison: Prüfe sie vor deinem Besuch."
     },
     {
      "nom": "Schloss der Herzöge der Bretagne",
@@ -47,7 +47,7 @@ window.ROADBOOK_I18N["de"] = {
     }
    ],
    "pepite": "Fahr abends an die Spitze der Île de Nantes, zum Quai des Antilles: Die Ringe von Buren leuchten über der Loire. Sonnenuntergang gratis, garantiert.",
-   "route": "Versuch nicht, im Zentrum zu parken: enge Straßen, Tiefgaragen nur bis 1,90 m. Lass dein Wohnmobil auf dem Campingplatz und nimm die Straßenbahn (Linie 2, Haltestelle ganz in der Nähe).",
+   "route": "Versuch nicht, im Zentrum zu parken: enge Straßen, Tiefgaragen nur bis 1,90 m. Lass dein Wohnmobil auf dem Campingplatz und nimm die Straßenbahn (Linie 2, Haltestelle ganz in der Nähe).",
    "nuits": [
     {
      "type": "Campingplatz",

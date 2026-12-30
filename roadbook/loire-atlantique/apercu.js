@@ -5,7 +5,7 @@ window.ROADBOOK = {
  "court": "Loire-Atlantique",
  "titre": "La Loire-Atlantique en 7 jours",
  "sousTitre": "De Nantes à la Brière, par l'océan",
- "gabarit": "Pensé pour les camping-cars jusqu'à 7,50 m",
+ "gabarit": "Pensé pour les camping-cars jusqu'à 7,50 m",
  "totalKm": 315,
  "langues": [
   "fr",
@@ -14,7 +14,7 @@ window.ROADBOOK = {
   "de",
   "nl"
  ],
- "intro": "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
+ "intro": "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
  "jours": [
   {
    "j": 1,
@@ -88,7 +88,7 @@ window.ROADBOOK = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "Sur l'île de Nantes, à la place des anciens chantiers navals. Le Grand Éléphant, en bois et en acier, mesure 12 m de haut, pèse plus de 48 tonnes et emmène jusqu'à 52 passagers sur son dos. À côté, la Galerie des Machines et le Carrousel des Mondes Marins, un manège géant de 25 m de haut sur trois étages, peuplé de créatures marines. Pour la balade à dos d'éléphant (environ 30 minutes à bord, autour de 12 € par adulte), le mieux est de réserver à l'avance, surtout en été. Mais pas de panique : on trouve aussi des billets sur place, le jour même, selon les places restantes. Il y a trois points d'embarquement, à 5 à 10 minutes à pied les uns des autres : regarde bien lequel est indiqué sur ton billet et arrive en avance (infos à vérifier sur le site des Machines). Le tour de Carrousel est aussi autour de 12 € par adulte. Les tarifs changent selon les saisons : vérifie-les avant d'y aller.",
+     "txt": "Sur l'île de Nantes, à la place des anciens chantiers navals. Le Grand Éléphant, en bois et en acier, mesure 12 m de haut, pèse plus de 48 tonnes et emmène jusqu'à 52 passagers sur son dos. À côté, la Galerie des Machines et le Carrousel des Mondes Marins, un manège géant de 25 m de haut sur trois étages, peuplé de créatures marines. Pour la balade à dos d'éléphant (environ 30 minutes à bord, autour de 12 € par adulte), le mieux est de réserver à l'avance, surtout en été. Mais pas de panique : on trouve aussi des billets sur place, le jour même, selon les places restantes. Il y a trois points d'embarquement, à 5 à 10 minutes à pied les uns des autres : regarde bien lequel est indiqué sur ton billet et arrive en avance (infos à vérifier sur le site des Machines). Le tour de Carrousel est aussi autour de 12 € par adulte. Les tarifs changent selon les saisons : vérifie-les avant d'y aller.",
      "pos": [
       47.2066,
       -1.5641
@@ -120,7 +120,7 @@ window.ROADBOOK = {
     }
    ],
    "pepite": "Le soir, file au bout de l'île de Nantes, sur le quai des Antilles : les anneaux de Buren s'illuminent au-dessus de la Loire. Coucher de soleil gratuit garanti.",
-   "route": "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
+   "route": "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
    "nuits": [
     {
      "type": "Camping",

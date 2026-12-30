@@ -5,8 +5,8 @@ window.ROADBOOK_I18N["es"] = {
  "court": "Loira Atlántico",
  "titre": "El Loira Atlántico en 7 días",
  "sousTitre": "De Nantes a la Brière, pasando por el océano",
- "gabarit": "Pensado para autocaravanas de hasta 7,50 m",
- "intro": "Una ruta circular desde Nantes: los viñedos del Muscadet, la Costa de Jade, el estuario y sus gigantes de acero, las salinas de Guérande y el silencio de la Brière. Etapas cortas (nunca más de 80 km), para tener tiempo de vivir en vez de conducir.",
+ "gabarit": "Pensado para autocaravanas de hasta 7,50 m",
+ "intro": "Una ruta circular desde Nantes: los viñedos del Muscadet, la Costa de Jade, el estuario y sus gigantes de acero, las salinas de Guérande y el silencio de la Brière. Etapas cortas (nunca más de 80 km), para tener tiempo de vivir en vez de conducir.",
  "jours": [
   {
    "ville": "Nantes",
@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["es"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "En la isla de Nantes, donde estaban los antiguos astilleros. El Gran Elefante, de madera y acero, mide 12 m de alto, pesa más de 48 toneladas y lleva hasta 52 pasajeros a lomos. Al lado, la Galería de las Máquinas y el Carrusel de los Mundos Marinos, un tiovivo gigante de 25 m de alto en tres pisos, poblado de criaturas marinas. Para el paseo a lomos del elefante (unos 30 minutos a bordo, unos 12 € por adulto), lo mejor es reservar con antelación, sobre todo en verano. Pero tranquilo: también hay entradas a la venta allí mismo, el mismo día, según las plazas que queden. Hay tres puntos de embarque, a 5-10 minutos a pie unos de otros: mira bien cuál indica tu entrada y llega con antelación (información por comprobar en la web de las Machines). La vuelta en el Carrusel también cuesta unos 12 € por adulto. Los precios cambian según la temporada: compruébalos antes de ir."
+     "txt": "En la isla de Nantes, donde estaban los antiguos astilleros. El Gran Elefante, de madera y acero, mide 12 m de alto, pesa más de 48 toneladas y lleva hasta 52 pasajeros a lomos. Al lado, la Galería de las Máquinas y el Carrusel de los Mundos Marinos, un tiovivo gigante de 25 m de alto en tres pisos, poblado de criaturas marinas. Para el paseo a lomos del elefante (unos 30 minutos a bordo, unos 12 € por adulto), lo mejor es reservar con antelación, sobre todo en verano. Pero tranquilo: también hay entradas a la venta allí mismo, el mismo día, según las plazas que queden. Hay tres puntos de embarque, a 5-10 minutos a pie unos de otros: mira bien cuál indica tu entrada y llega con antelación (información por comprobar en la web de las Machines). La vuelta en el Carrusel también cuesta unos 12 € por adulto. Los precios cambian según la temporada: compruébalos antes de ir."
     },
     {
      "nom": "Castillo de los duques de Bretaña",
@@ -47,7 +47,7 @@ window.ROADBOOK_I18N["es"] = {
     }
    ],
    "pepite": "Al atardecer, ve hasta la punta de la isla de Nantes, al quai des Antilles: los anillos de Buren se iluminan sobre el Loira. Puesta de sol gratis garantizada.",
-   "route": "No intentes aparcar en el centro: calles estrechas y aparcamientos subterráneos limitados a 1,90 m. Deja la autocaravana en el camping y coge el tranvía (línea 2, parada al lado).",
+   "route": "No intentes aparcar en el centro: calles estrechas y aparcamientos subterráneos limitados a 1,90 m. Deja la autocaravana en el camping y coge el tranvía (línea 2, parada al lado).",
    "nuits": [
     {
      "type": "Camping",

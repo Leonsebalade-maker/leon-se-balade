@@ -5,8 +5,8 @@ window.ROADBOOK_I18N["nl"] = {
  "court": "Loire-Atlantique",
  "titre": "De Loire-Atlantique in 7 dagen",
  "sousTitre": "Van Nantes naar de Brière, langs de oceaan",
- "gabarit": "Bedoeld voor campers tot 7,50 m",
- "intro": "Een rondrit vanuit Nantes: de Muscadet-wijngaarden, de Jadekust, de monding en haar stalen reuzen, de zoutpannen van Guérande en de stilte van de Brière. Korte etappes (nooit meer dan 80 km), zodat je tijd hebt om te leven in plaats van te rijden.",
+ "gabarit": "Bedoeld voor campers tot 7,50 m",
+ "intro": "Een rondrit vanuit Nantes: de Muscadet-wijngaarden, de Jadekust, de monding en haar stalen reuzen, de zoutpannen van Guérande en de stilte van de Brière. Korte etappes (nooit meer dan 80 km), zodat je tijd hebt om te leven in plaats van te rijden.",
  "jours": [
   {
    "ville": "Nantes",
@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["nl"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "Op het Île de Nantes, op de plek van de oude scheepswerven. De Grote Olifant, van hout en staal, is 12 m hoog, weegt meer dan 48 ton en neemt tot 52 passagiers mee op zijn rug. Ernaast de Galerij van de Machines en de Carrousel van de Zeewerelden, een reuzendraaimolen van 25 m hoog op drie verdiepingen, vol zeewezens. Voor de rit op de olifant (ongeveer 30 minuten aan boord, rond € 12 per volwassene) boek je het best vooraf, zeker in de zomer. Maar geen paniek: je kunt ook op de dag zelf ter plaatse tickets kopen, afhankelijk van de vrije plaatsen. Er zijn drie instapplaatsen, 5 tot 10 minuten lopen van elkaar: kijk goed welke op je ticket staat en wees op tijd (info nog te controleren op de website van de Machines). Een rondje in de Carrousel kost ook rond € 12 per volwassene. De prijzen veranderen per seizoen: controleer ze voor je gaat."
+     "txt": "Op het Île de Nantes, op de plek van de oude scheepswerven. De Grote Olifant, van hout en staal, is 12 m hoog, weegt meer dan 48 ton en neemt tot 52 passagiers mee op zijn rug. Ernaast de Galerij van de Machines en de Carrousel van de Zeewerelden, een reuzendraaimolen van 25 m hoog op drie verdiepingen, vol zeewezens. Voor de rit op de olifant (ongeveer 30 minuten aan boord, rond € 12 per volwassene) boek je het best vooraf, zeker in de zomer. Maar geen paniek: je kunt ook op de dag zelf ter plaatse tickets kopen, afhankelijk van de vrije plaatsen. Er zijn drie instapplaatsen, 5 tot 10 minuten lopen van elkaar: kijk goed welke op je ticket staat en wees op tijd (info nog te controleren op de website van de Machines). Een rondje in de Carrousel kost ook rond € 12 per volwassene. De prijzen veranderen per seizoen: controleer ze voor je gaat."
     },
     {
      "nom": "Kasteel van de hertogen van Bretagne",
@@ -47,7 +47,7 @@ window.ROADBOOK_I18N["nl"] = {
     }
    ],
    "pepite": "Ga 's avonds naar de punt van het Île de Nantes, op de quai des Antilles: de ringen van Buren lichten op boven de Loire. Gratis zonsondergang gegarandeerd.",
-   "route": "Probeer niet in het centrum te parkeren: smalle straten en ondergrondse parkeergarages tot 1,90 m. Laat je camper op de camping staan en neem de tram (lijn 2, halte vlakbij).",
+   "route": "Probeer niet in het centrum te parkeren: smalle straten en ondergrondse parkeergarages tot 1,90 m. Laat je camper op de camping staan en neem de tram (lijn 2, halte vlakbij).",
    "nuits": [
     {
      "type": "Camping",

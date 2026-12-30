@@ -5,8 +5,8 @@ window.ROADBOOK_I18N["en"] = {
  "court": "Loire-Atlantique",
  "titre": "Loire-Atlantique in 7 days",
  "sousTitre": "From Nantes to the Brière, by way of the ocean",
- "gabarit": "Designed for motorhomes up to 7.50 m",
- "intro": "A loop starting from Nantes: the Muscadet vineyards, the Jade Coast, the estuary and its steel giants, the Guérande salt marshes and the silence of the Brière. Short stages (never more than 80 km), so you have time to live rather than drive.",
+ "gabarit": "Designed for motorhomes up to 7.50 m",
+ "intro": "A loop starting from Nantes: the Muscadet vineyards, the Jade Coast, the estuary and its steel giants, the Guérande salt marshes and the silence of the Brière. Short stages (never more than 80 km), so you have time to live rather than drive.",
  "jours": [
   {
    "ville": "Nantes",
@@ -31,7 +31,7 @@ window.ROADBOOK_I18N["en"] = {
    "voir": [
     {
      "nom": "Les Machines de l'île",
-     "txt": "On the Île de Nantes, on the site of the former shipyards. The Great Elephant, made of wood and steel, stands 12 m tall, weighs more than 48 tonnes and carries up to 52 passengers on its back. Next door, the Machine Gallery and the Carousel of Marine Worlds, a giant 25 m high merry-go-round on three floors, full of sea creatures. For the elephant ride (about 30 minutes on board, around €12 per adult), it's best to book ahead, especially in summer. But don't panic: you can also buy tickets on the spot, on the day, depending on the seats left. There are three boarding points, 5 to 10 minutes' walk apart: check which one is on your ticket and arrive early (details to be checked on the Machines website). A ride on the Carousel is also around €12 per adult. Prices change with the seasons: check them before you go."
+     "txt": "On the Île de Nantes, on the site of the former shipyards. The Great Elephant, made of wood and steel, stands 12 m tall, weighs more than 48 tonnes and carries up to 52 passengers on its back. Next door, the Machine Gallery and the Carousel of Marine Worlds, a giant 25 m high merry-go-round on three floors, full of sea creatures. For the elephant ride (about 30 minutes on board, around €12 per adult), it's best to book ahead, especially in summer. But don't panic: you can also buy tickets on the spot, on the day, depending on the seats left. There are three boarding points, 5 to 10 minutes' walk apart: check which one is on your ticket and arrive early (details to be checked on the Machines website). A ride on the Carousel is also around €12 per adult. Prices change with the seasons: check them before you go."
     },
     {
      "nom": "Castle of the Dukes of Brittany",
@@ -47,7 +47,7 @@ window.ROADBOOK_I18N["en"] = {
     }
    ],
    "pepite": "In the evening, head to the tip of the Île de Nantes, on the quai des Antilles: Buren's rings light up above the Loire. Free sunset guaranteed.",
-   "route": "Don't try to park in the centre: narrow streets and underground car parks limited to 1.90 m. Leave your motorhome at the campsite and take the tram (line 2, stop just nearby).",
+   "route": "Don't try to park in the centre: narrow streets and underground car parks limited to 1.90 m. Leave your motorhome at the campsite and take the tram (line 2, stop just nearby).",
    "nuits": [
     {
      "type": "Campsite",
