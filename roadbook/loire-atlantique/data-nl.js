@@ -209,6 +209,18 @@ window.ROADBOOK_I18N.nl = {
       leon: "Einde van de rondrit: 300 km, zeven dagen en een bergruimte vol herinneringen. Het vervolg van de reis? Dat schrijf jij."
     }
   ],
+  variantes: [
+    {
+      ville: "De oevers van de Loire, tot Champtoceaux", theme: "De dijk van de Divatte en de hellingen van de Loire",
+      voir: [
+        { nom: "De dijk van de Divatte", txt: "Neem bij het verlaten van Nantes de dijk van de Divatte (levée de la Divatte), op de zuidoever: hier loopt de weg echt langs de Loire, hoog op zijn dijk. Rijd zo door tot ter hoogte van Mauves." },
+        { nom: "Mauves-sur-Loire, op de andere oever", txt: "Kijk tijdens het rijden naar de overkant van de rivier: Mauves-sur-Loire, hoog op zijn rotspunt boven de Loire." },
+        { nom: "La Varenne en Les Grenettes", txt: "Rijd verder over de dijk tot het dorp La Varenne (nu onderdeel van de gemeente Orée-d'Anjou, in Maine-et-Loire). Neem daar het weggetje naar beneden, naar Les Grenettes: het laat je de ‘boires’ van de Loire zien, zijarmen van de rivier waar het water lijkt te slapen." },
+        { nom: "Het kasteel van Oudon", txt: "Steek ter hoogte van Oudon de Loire over om het kasteel te bekijken, met zijn grote middeleeuwse toren die boven het dorp uittorent (bezoektijden nog te controleren). Rijd daarna over dezelfde brug terug." },
+        { nom: "Champtoceaux en Le Champalud", txt: "Rijd daarna omhoog naar Champtoceaux, tot Le Champalud: het uitzicht hoog boven de Loire is prachtig. De volgende dag ligt Clisson maar zo'n veertig kilometer verderop, over de wijnweggetjes: je bent terug bij dag 2." }
+      ]
+    }
+  ],
   avantDepart: [
     "Overnachtingen met ‘na te kijken’: controleer prijzen en openingen voor vertrek (website van de gemeente of de camperplaats), ze veranderen vaak.",
     "Juli en augustus: de kust (Pornic, La Baule, Le Croisic) is erg druk. Juni en september zijn perfect.",

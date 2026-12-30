@@ -150,6 +150,13 @@ window.ROADBOOK_I18N["nl"] = {
    ]
   }
  ],
+ "variantes": [
+  {
+   "ville": "De oevers van de Loire, tot Champtoceaux",
+   "theme": "De dijk van de Divatte en de hellingen van de Loire",
+   "photos": []
+  }
+ ],
  "avantDepart": [
   "Overnachtingen met ‘na te kijken’: controleer prijzen en openingen voor vertrek (website van de gemeente of de camperplaats), ze veranderen vaak.",
   "Juli en augustus: de kust (Pornic, La Baule, Le Croisic) is erg druk. Juni en september zijn perfect.",

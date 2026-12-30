@@ -209,6 +209,18 @@ window.ROADBOOK_I18N.en = {
       leon: "End of the loop: 300 km, seven days and a locker full of memories. What's next on the trip? That's for you to write."
     }
   ],
+  variantes: [
+    {
+      ville: "The banks of the Loire, as far as Champtoceaux", theme: "The Divatte embankment and the Loire hillsides",
+      voir: [
+        { nom: "The Divatte embankment", txt: "Leaving Nantes, take the Divatte embankment (levée de la Divatte), on the south bank: this is the stretch where the road really runs alongside the Loire, perched on its dyke. Carry on like this until you're level with Mauves." },
+        { nom: "Mauves-sur-Loire, on the other bank", txt: "As you drive, look across the river: Mauves-sur-Loire, perched on its rocky spur above the Loire." },
+        { nom: "La Varenne and Les Grenettes", txt: "Carry on along the embankment to the village of La Varenne (now part of the commune of Orée-d'Anjou, in Maine-et-Loire). From there, take the little road down to Les Grenettes: it shows you the Loire's “boires”, side channels of the river where the water seems to sleep." },
+        { nom: "Oudon castle", txt: "Level with Oudon, cross the Loire to see the castle and its great medieval tower, which looms over the village (visiting hours to be checked). Then cross back over the river by the same bridge." },
+        { nom: "Champtoceaux and Le Champalud", txt: "Then head up to Champtoceaux, to Le Champalud: the view over the Loire from up there is magnificent. The next day, Clisson is only about forty kilometres away, through the vineyard roads: you're back on day 2." }
+      ]
+    }
+  ],
   avantDepart: [
     "Nights marked “to be checked”: check prices and opening times before you leave (the town's or the area's website), they change often.",
     "July and August: the coast (Pornic, La Baule, Le Croisic) is very busy. June and September are perfect.",

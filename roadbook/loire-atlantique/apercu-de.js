@@ -150,6 +150,13 @@ window.ROADBOOK_I18N["de"] = {
    ]
   }
  ],
+ "variantes": [
+  {
+   "ville": "Die Ufer der Loire, bis Champtoceaux",
+   "theme": "Der Deich der Divatte und die Hänge der Loire",
+   "photos": []
+  }
+ ],
  "avantDepart": [
   "Nächte mit dem Hinweis „zu prüfen“: Prüf Preise und Öffnungszeiten vor der Abfahrt (Website der Gemeinde oder des Stellplatzes), sie ändern sich oft.",
   "Juli und August: Die Küste (Pornic, La Baule, Le Croisic) ist sehr voll. Juni und September sind perfekt.",

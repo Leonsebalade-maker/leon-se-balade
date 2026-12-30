@@ -5,6 +5,7 @@
   const LANGS = { fr: "FR", en: "EN", es: "ES", de: "DE", nl: "NL" };
   const UI = {
     fr: {
+      varTitle: "Variante", varTxt: "Un jour de plus, ou envie de sortir des sentiers battus{N}? Essaie cette variante{N}:", varOf: "Variante du jour {j}", varBack: "Retour au jour {j}",
       back: "Retour au sommaire", net: "État de la connexion", map: "Carte de l'itinéraire", lang: "Langue",
       eyebrow: "Roadbook Léon se balade · {n} jours", start: "📅 Date de départ",
       hintNone: "Indique ta date de départ{N}: le roadbook t'ouvrira directement le bon jour.",
@@ -22,6 +23,7 @@
       lockTitle: "Ce jour fait partie du roadbook complet", lockTxt: "Débloque les {n} jours pour découvrir les spots, la pépite, nos bonnes adresses et où dormir.", lockBuy: "Débloquer les {n} jours · {prix}", lockKey: "J'ai déjà une clé"
     },
     en: {
+      varTitle: "Alternative route", varTxt: "One more day, or fancy going off the beaten track? Try this alternative:", varOf: "Alternative for day {j}", varBack: "Back to day {j}",
       back: "Back to contents", net: "Connection status", map: "Route map", lang: "Language",
       eyebrow: "Léon se balade roadbook · {n} days", start: "📅 Departure date",
       hintNone: "Enter your departure date: the roadbook will open straight on the right day.",
@@ -39,6 +41,7 @@
       lockTitle: "This day is part of the full roadbook", lockTxt: "Unlock all {n} days to discover the sights, the hidden gem, our favourite places and where to sleep.", lockBuy: "Unlock all {n} days · {prix}", lockKey: "I already have a key"
     },
     es: {
+      varTitle: "Variante", varTxt: "¿Un día más o ganas de salirte de lo habitual? Prueba esta variante:", varOf: "Variante del día {j}", varBack: "Volver al día {j}",
       back: "Volver al índice", net: "Estado de la conexión", map: "Mapa del itinerario", lang: "Idioma",
       eyebrow: "Roadbook Léon se balade · {n} días", start: "📅 Fecha de salida",
       hintNone: "Indica tu fecha de salida: el roadbook se abrirá directamente en el día que toca.",
@@ -56,6 +59,7 @@
       lockTitle: "Este día forma parte del roadbook completo", lockTxt: "Desbloquea los {n} días para descubrir los lugares, la joya, nuestras direcciones favoritas y dónde dormir.", lockBuy: "Desbloquear los {n} días · {prix}", lockKey: "Ya tengo una clave"
     },
     de: {
+      varTitle: "Variante", varTxt: "Einen Tag mehr oder Lust abseits der üblichen Wege? Probier diese Variante:", varOf: "Variante zu Tag {j}", varBack: "Zurück zu Tag {j}",
       back: "Zurück zur Übersicht", net: "Verbindungsstatus", map: "Karte der Route", lang: "Sprache",
       eyebrow: "Roadbook Léon se balade · {n} Tage", start: "📅 Abreisedatum",
       hintNone: "Gib dein Abreisedatum ein: Das Roadbook öffnet sich dann direkt am richtigen Tag.",
@@ -73,6 +77,7 @@
       lockTitle: "Dieser Tag gehört zum vollständigen Roadbook", lockTxt: "Schalte alle {n} Tage frei: Sehenswertes, Geheimtipp, unsere Lieblingsadressen und Übernachtungsplätze.", lockBuy: "Alle {n} Tage freischalten · {prix}", lockKey: "Ich habe schon einen Schlüssel"
     },
     nl: {
+      varTitle: "Variant", varTxt: "Een dag extra, of zin om van de gebaande paden af te gaan? Probeer deze variant:", varOf: "Variant van dag {j}", varBack: "Terug naar dag {j}",
       back: "Terug naar het overzicht", net: "Verbindingsstatus", map: "Kaart van de route", lang: "Taal",
       eyebrow: "Roadbook Léon se balade · {n} dagen", start: "📅 Vertrekdatum",
       hintNone: "Vul je vertrekdatum in: het roadbook opent dan meteen op de juiste dag.",
@@ -200,9 +205,14 @@ function todayIndex() {
     setTimeout(() => homeMap.invalidateSize(), 50);
   }
 
-  function renderDay(n) {
-    const j = R.jours.find(x => x.j === n);
+  function renderDay(n, vid) {
+    // Une variante (R.variantes) s'affiche comme un jour, rattachée au jour j.jour.
+    const V = vid !== undefined ? (R.variantes || []).find(x => x.id === vid) : null;
+    if (vid !== undefined && !V) { location.hash = "#/"; return; }
+    if (V) n = V.jour;
+    const j = V || R.jours.find(x => x.j === n);
     if (!j) { location.hash = "#/"; return; }
+    const variantes = V ? [] : (R.variantes || []).filter(x => x.jour === n);
     const t = todayIndex();
     const prev = R.jours.find(x => x.j === n - 1), next = R.jours.find(x => x.j === n + 1);
     const A = window.ROADBOOK_ACCES || {};
@@ -217,7 +227,7 @@ function todayIndex() {
       <section class="day-hero">
         <div id="dayMap" class="map"></div>
         <div class="hero-text">
-          <p class="eyebrow">${tr("dayOf", { j: j.j, n: R.jours.length })}${j.j === t ? " · " + T.today : ""}</p>
+          <p class="eyebrow">${V ? "🔀 " + tr("varOf", { j: n }) : tr("dayOf", { j: j.j, n: R.jours.length }) + (j.j === t ? " · " + T.today : "")}</p>
           <h1>${esc(j.ville)}</h1>
           <p class="theme">${esc(j.theme)}</p>
           <p class="meta">${j.km ? tr("kmRoute", { km: j.km }) : T.onSite}</p>
@@ -234,11 +244,11 @@ function todayIndex() {
         </article>`).join("")}
       </div>
 
-      <h2 class="section-title">${T.pepite}</h2>
-      <div class="note pepite"><p>💎 ${rich(j.pepite)}</p></div>
+      ${j.pepite ? `<h2 class="section-title">${T.pepite}</h2>
+      <div class="note pepite"><p>💎 ${rich(j.pepite)}</p></div>` : ""}
 
-      <h2 class="section-title">${T.route}</h2>
-      <div class="note route"><p>🚐 ${rich(j.route)}</p></div>
+      ${j.route ? `<h2 class="section-title">${T.route}</h2>
+      <div class="note route"><p>🚐 ${rich(j.route)}</p></div>` : ""}
 
       ${j.adresses ? `<h2 class="section-title">${T.adresses}</h2>
       <p class="independant">${esc(T.independant)}</p>
@@ -251,7 +261,7 @@ function todayIndex() {
         </article>`).join("")}
       </div>` : ""}
 
-      <h2 class="section-title">${T.nuits}</h2>
+      ${(j.nuits || []).length ? `<h2 class="section-title">${T.nuits}</h2>
       <div class="spots">${j.nuits.map(nu => `
         <article class="spot nuit">
           <span class="type">${esc(nu.type)}</span>
@@ -259,19 +269,25 @@ function todayIndex() {
           <p>${rich(nu.txt)}</p>
           <div>${nu.verif ? `<span class="verif">${T.verif}</span> ` : ""}${nu.pos ? `<a class="go" href="${gmaps(nu.pos)}" target="_blank" rel="noopener">${T.go}</a>` : ""}</div>
         </article>`).join("")}
-      </div>
+      </div>` : ""}
 
       ${j.teste ? `<div class="teste"><p><strong>🚐 ${T.teste}</strong>${rich(j.teste)}</p></div>` : ""}
 
       ${j.leon ? `<div class="leon"><span>😉</span><p><strong>${T.leon}</strong>${esc(j.leon)}</p></div>` : ""}
 
-      <button class="done-btn ${store.done[n] ? "is-done" : ""}" id="doneBtn">${store.done[n] ? T.done : tr("todo")}</button>`}
+      ${V ? "" : `<button class="done-btn ${store.done[n] ? "is-done" : ""}" id="doneBtn">${store.done[n] ? T.done : tr("todo")}</button>`}`}
 
-      <nav class="nav-days">
+      ${variantes.map(v => `<a class="card variante-lien" href="#/variante/${esc(v.id)}">
+        <span class="eyebrow">🔀 ${esc(T.varTitle)}</span>
+        <p>${tr("varTxt")}</p>
+        <strong>${esc(v.ville)} ›</strong><small>${esc(v.theme)}${v.km ? " · " + v.km + " km" : ""}${v.verrou ? " · 🔒" : ""}</small>
+      </a>`).join("")}
+
+      ${V ? `<nav class="nav-days"><a href="#/jour/${n}">‹ ${esc(tr("varBack", { j: n }))}</a><a href="#/">${T.sommaire}</a></nav>` : `<nav class="nav-days">
         <a href="#/jour/${prev ? prev.j : ""}" class="${prev ? "" : "empty"}">‹ ${T.abbr}${prev ? prev.j : ""}</a>
         <a href="#/">${T.sommaire}</a>
         <a href="#/jour/${next ? next.j : ""}" class="${next ? "" : "empty"}">${T.abbr}${next ? next.j : ""} ›</a>
-      </nav>`;
+      </nav>`}`;
 
     document.querySelectorAll("#day .day-photos-wrap").forEach(w => {
       const g = w.querySelector(".day-photos"), prev = w.querySelector(".ph-prev"), next = w.querySelector(".ph-next");
@@ -294,14 +310,15 @@ function todayIndex() {
   }
 
   function route() {
-    const m = location.hash.match(/^#\/jour\/(\d+)/);
-    const isDay = !!m;
+    const m = location.hash.match(/^#\/jour\/(\d+)/), mv = location.hash.match(/^#\/variante\/([\w-]+)/);
+    const isDay = !!(m || mv);
     $("home").hidden = isDay;
     $("day").hidden = !isDay;
     $("back").hidden = !isDay;
-    const jr = isDay && R.jours.find(x => x.j === +m[1]);
-    $("topTitle").textContent = isDay ? `${T.day} ${m[1]} · ${jr ? jr.ville : R.court}` : R.court;
-    if (isDay) renderDay(+m[1]); else renderHome();
+    const vr = mv && (R.variantes || []).find(x => x.id === mv[1]);
+    const jr = m && R.jours.find(x => x.j === +m[1]);
+    $("topTitle").textContent = mv ? `🔀 ${vr ? vr.ville : R.court}` : m ? `${T.day} ${m[1]} · ${jr ? jr.ville : R.court}` : R.court;
+    if (mv) renderDay(0, mv[1]); else if (m) renderDay(+m[1]); else renderHome();
     window.scrollTo(0, 0);
   }
 
@@ -315,7 +332,7 @@ function todayIndex() {
     $("footText").insertAdjacentHTML("beforebegin", `<p id="footContact" class="contact">${esc(T.contact)} <a href="mailto:${mail}">${mail}</a></p>`);
   }
   // Dès qu'une photo empruntée est créditée, la mention devient « Sauf mention contraire… »
-  if (R.jours.some(j => (j.photos || []).some(p => p.credit)) && $("footText")) $("footText").innerHTML = $("footText").innerHTML.replace(T.photosOwn, T.photosMix);
+  if (R.jours.concat(R.variantes || []).some(j => (j.photos || []).some(p => p.credit)) && $("footText")) $("footText").innerHTML = $("footText").innerHTML.replace(T.photosOwn, T.photosMix);
   $("back").setAttribute("aria-label", T.back); $("net").title = T.net; $("map").setAttribute("aria-label", T.map);
   const sel = $("lang");
   if (sel && dispo.length > 1) {

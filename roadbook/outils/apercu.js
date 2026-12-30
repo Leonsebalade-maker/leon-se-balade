@@ -13,7 +13,10 @@ const entete = "/* © 2026 Léon se balade (leonsebalade.com) – tous droits r�
 
 const R = charger("data.js").ROADBOOK;
 const vitrine = j => ({ j: j.j, ville: j.ville, theme: j.theme, km: j.km, pos: j.pos, trace: j.trace, photos: (j.photos || []).slice(0, 1), verrou: true });
+// Les variantes (R.variantes) restent réservées au roadbook complet : seulement leur vitrine.
+const vitrineV = v => ({ id: v.id, jour: v.jour, ville: v.ville, theme: v.theme, km: v.km, pos: v.pos, trace: v.trace, photos: (v.photos || []).slice(0, 1), verrou: true });
 const A = { ...R, apercu: true, jours: R.jours.map(j => offerts.includes(j.j) ? j : vitrine(j)) };
+if (R.variantes) A.variantes = R.variantes.map(vitrineV);
 fs.writeFileSync(path.join(dir, "apercu.js"), entete + "window.ROADBOOK = " + JSON.stringify(A, null, 1) + ";\n");
 let n = 1;
 
@@ -24,7 +27,8 @@ for (const l of (R.langues || []).filter(x => x !== "fr")) {
   const jours = (T.jours || []).map((j, i) => offerts.includes(R.jours[i].j) ? j
     : { ville: j.ville, theme: j.theme, photos: (j.photos || []).slice(0, 1) });
   fs.writeFileSync(path.join(dir, `apercu-${l}.js`), entete +
-    `window.ROADBOOK_I18N = window.ROADBOOK_I18N || {};\nwindow.ROADBOOK_I18N[${JSON.stringify(l)}] = ` + JSON.stringify({ ...T, jours }, null, 1) + ";\n");
+    `window.ROADBOOK_I18N = window.ROADBOOK_I18N || {};\nwindow.ROADBOOK_I18N[${JSON.stringify(l)}] = ` + JSON.stringify({ ...T, jours,
+      ...(T.variantes ? { variantes: T.variantes.map(v => ({ ville: v.ville, theme: v.theme, photos: (v.photos || []).slice(0, 1) })) } : {}) }, null, 1) + ";\n");
   n++;
 }
 console.log(`Aperçu fabriqué (${n} fichier(s)) : jour(s) offert(s) ${offerts.join(", ")}.`);

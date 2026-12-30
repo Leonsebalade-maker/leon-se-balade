@@ -150,6 +150,13 @@ window.ROADBOOK_I18N["en"] = {
    ]
   }
  ],
+ "variantes": [
+  {
+   "ville": "The banks of the Loire, as far as Champtoceaux",
+   "theme": "The Divatte embankment and the Loire hillsides",
+   "photos": []
+  }
+ ],
  "avantDepart": [
   "Nights marked “to be checked”: check prices and opening times before you leave (the town's or the area's website), they change often.",
   "July and August: the coast (Pornic, La Baule, Le Croisic) is very busy. June and September are perfect.",

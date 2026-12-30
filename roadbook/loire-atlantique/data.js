@@ -225,6 +225,20 @@ window.ROADBOOK = {
       leon: "Fin de la boucle : 300 km, sept jours et des souvenirs plein la soute. La suite du voyage ? C'est toi qui l'écris."
     }
   ],
+  variantes: [
+    {
+      id: "bords-de-loire", jour: 1, ville: "Les bords de Loire, jusqu'à Champtoceaux", theme: "La levée de la Divatte et les coteaux de la Loire", km: 40,
+      pos: [47.3387, -1.2657],
+      trace: [[47.2184, -1.5536], [47.2582, -1.4253], [47.2677, -1.4109], [47.3125, -1.3216], [47.3149, -1.3270], [47.3455, -1.2891], [47.3387, -1.2657]],
+      voir: [
+        { nom: "La levée de la Divatte", txt: "En sortant de Nantes, prends la levée de la Divatte, sur la rive sud : c'est la partie où la route longe vraiment la Loire, perchée sur sa digue. File comme ça jusqu'à hauteur de Mauves.", pos: [47.2582, -1.4253] },
+        { nom: "Mauves-sur-Loire, sur l'autre rive", txt: "En roulant, regarde de l'autre côté du fleuve : Mauves-sur-Loire, perchée sur son piton rocheux au-dessus de la Loire.", pos: [47.2954, -1.3936] },
+        { nom: "La Varenne et les Grenettes", txt: "Continue sur la levée jusqu'au village de La Varenne (aujourd'hui dans la commune d'Orée-d'Anjou, en Maine-et-Loire). De là, prends la petite route qui descend aux Grenettes : elle te montre les boires de la Loire, ces bras secondaires du fleuve où l'eau semble dormir.", pos: [47.3149, -1.3270] },
+        { nom: "Le château d'Oudon", txt: "À hauteur d'Oudon, traverse la Loire pour aller voir le château et sa grande tour médiévale, qui domine le village (horaires de visite à vérifier). Puis repasse le fleuve par le même pont.", pos: [47.3455, -1.2891] },
+        { nom: "Champtoceaux et le Champalud", txt: "Monte ensuite à Champtoceaux, jusqu'au Champalud : la vue en surplomb de la Loire est magnifique. Le lendemain, Clisson n'est qu'à une quarantaine de kilomètres, par les routes du vignoble : tu retrouves le jour 2.", pos: [47.3387, -1.2657] }
+      ]
+    }
+  ],
   avantDepart: [
     "Les nuits marquées « à vérifier » : contrôle les tarifs et les ouvertures avant de partir (site de la commune ou de l'aire), ça change souvent.",
     "Juillet-août : la côte (Pornic, La Baule, Le Croisic) est très fréquentée. Juin et septembre sont parfaits.",

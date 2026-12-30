@@ -209,6 +209,18 @@ window.ROADBOOK_I18N.es = {
       leon: "Fin de la ruta: 300 km, siete días y el maletero lleno de recuerdos. ¿La continuación del viaje? La escribes tú."
     }
   ],
+  variantes: [
+    {
+      ville: "Las orillas del Loira, hasta Champtoceaux", theme: "El dique de la Divatte y las laderas del Loira",
+      voir: [
+        { nom: "El dique de la Divatte", txt: "Al salir de Nantes, toma el dique de la Divatte (levée de la Divatte), en la orilla sur: es el tramo donde la carretera bordea de verdad el Loira, encaramada en su dique. Sigue así hasta la altura de Mauves." },
+        { nom: "Mauves-sur-Loire, en la otra orilla", txt: "Mientras conduces, mira al otro lado del río: Mauves-sur-Loire, encaramada en su peñón rocoso sobre el Loira." },
+        { nom: "La Varenne y Les Grenettes", txt: "Sigue por el dique hasta el pueblo de La Varenne (hoy en el municipio de Orée-d'Anjou, en Maine-et-Loire). Desde allí, toma la carreterita que baja a Les Grenettes: te muestra las «boires» del Loira, brazos secundarios del río donde el agua parece dormir." },
+        { nom: "El castillo de Oudon", txt: "A la altura de Oudon, cruza el Loira para ver el castillo y su gran torre medieval, que domina el pueblo (horarios de visita por comprobar). Luego vuelve a cruzar el río por el mismo puente." },
+        { nom: "Champtoceaux y Le Champalud", txt: "Sube después a Champtoceaux, hasta Le Champalud: la vista sobre el Loira desde lo alto es magnífica. Al día siguiente, Clisson está a solo unos cuarenta kilómetros, por las carreteras del viñedo: vuelves al día 2." }
+      ]
+    }
+  ],
   avantDepart: [
     "Las noches marcadas «por comprobar»: comprueba precios y aperturas antes de salir (web del municipio o del área), cambian a menudo.",
     "Julio y agosto: la costa (Pornic, La Baule, Le Croisic) está muy concurrida. Junio y septiembre son perfectos.",

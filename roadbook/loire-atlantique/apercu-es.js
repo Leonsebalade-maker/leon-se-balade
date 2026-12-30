@@ -150,6 +150,13 @@ window.ROADBOOK_I18N["es"] = {
    ]
   }
  ],
+ "variantes": [
+  {
+   "ville": "Las orillas del Loira, hasta Champtoceaux",
+   "theme": "El dique de la Divatte y las laderas del Loira",
+   "photos": []
+  }
+ ],
  "avantDepart": [
   "Las noches marcadas «por comprobar»: comprueba precios y aperturas antes de salir (web del municipio o del área), cambian a menudo.",
   "Julio y agosto: la costa (Pornic, La Baule, Le Croisic) está muy concurrida. Junio y septiembre son perfectos.",

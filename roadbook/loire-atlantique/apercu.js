@@ -441,6 +441,51 @@ window.ROADBOOK = {
    "verrou": true
   }
  ],
+ "variantes": [
+  {
+   "id": "bords-de-loire",
+   "jour": 1,
+   "ville": "Les bords de Loire, jusqu'à Champtoceaux",
+   "theme": "La levée de la Divatte et les coteaux de la Loire",
+   "km": 40,
+   "pos": [
+    47.3387,
+    -1.2657
+   ],
+   "trace": [
+    [
+     47.2184,
+     -1.5536
+    ],
+    [
+     47.2582,
+     -1.4253
+    ],
+    [
+     47.2677,
+     -1.4109
+    ],
+    [
+     47.3125,
+     -1.3216
+    ],
+    [
+     47.3149,
+     -1.327
+    ],
+    [
+     47.3455,
+     -1.2891
+    ],
+    [
+     47.3387,
+     -1.2657
+    ]
+   ],
+   "photos": [],
+   "verrou": true
+  }
+ ],
  "avantDepart": [
   "Les nuits marquées « à vérifier » : contrôle les tarifs et les ouvertures avant de partir (site de la commune ou de l'aire), ça change souvent.",
   "Juillet-août : la côte (Pornic, La Baule, Le Croisic) est très fréquentée. Juin et septembre sont parfaits.",
