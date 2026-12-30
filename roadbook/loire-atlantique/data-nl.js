@@ -213,7 +213,7 @@ window.ROADBOOK_I18N.nl = {
     {
       ville: "De oevers van de Loire, tot Champtoceaux", theme: "De dijk van de Divatte en de hellingen van de Loire",
       voir: [
-        { nom: "De dijk van de Divatte", txt: "Neem bij het verlaten van Nantes de dijk van de Divatte (levée de la Divatte), op de zuidoever: hier loopt de weg echt langs de Loire, hoog op zijn dijk. Rijd zo door tot de brug van Mauves. Langs de hele Divatte staan restaurants bekend om hun kikkerbilletjes en hun beurre blanc (een botersaus uit de streek van Nantes), zoals Le Clémence." },
+        { nom: "De dijk van de Divatte", txt: "Neem bij het verlaten van Nantes de dijk van de Divatte (levée de la Divatte), op de zuidoever: hier loopt de weg echt langs de Loire, hoog op zijn dijk. Rijd zo door tot de brug van Mauves. Langs de hele Divatte staan restaurants bekend om hun kikkerbilletjes en hun beurre blanc (een botersaus uit de streek van Nantes), zoals Le Clémence: een gerenommeerd adres, waar de inwoners van Nantes vroeger vaak op zondagmiddag kwamen lunchen." },
         { nom: "Mauves-sur-Loire", txt: "Steek de Loire over bij de brug van Mauves: het dorp ligt hoog op zijn rotspunt boven de rivier. Rijd daarna over de noordoever verder tot Oudon." },
         { nom: "Het kasteel van Oudon", txt: "Het kasteel en zijn grote middeleeuwse toren torenen boven het dorp uit (bezoektijden nog te controleren)." },
         { nom: "Champtoceaux en Le Champalud", txt: "Steek in Oudon de Loire weer over en rijd omhoog naar Champtoceaux, tot Le Champalud: een prachtig panorama over de Loire. De volgende dag ligt Clisson maar zo'n veertig kilometer verderop, over de wijnweggetjes: je bent terug bij dag 2." }
