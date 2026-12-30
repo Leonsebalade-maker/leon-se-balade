@@ -148,8 +148,7 @@ window.ROADBOOK_I18N.es = {
       route: "No se entra en la ciudad amurallada en autocaravana: aparca en los aparcamientos de fuera de las murallas. Las carreteritas entre los estanques son estrechas y sin arcén: prudencia al cruzarse.",
       nuits: [
         { type: "Área", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, a 1 km del centro aproximadamente (según OpenStreetMap: agua y electricidad). Hemos pasado muy buenos momentos aquí: es perfecta para visitar la ciudad a pie y salir de paseo en bici. Un consejo: está junto a una carretera, así que aparca dentro del área y no a lo largo de la carretera." },
-        { type: "Aparcamiento", nom: "Aparcamiento del puerto, en Le Croisic", txt: "Dormimos aquí, junto a una dársena del puerto, con nuestra antigua autocaravana (¡es la de la foto!): ideal para pasear a pie por los muelles y las callejuelas. Comprueba que sigue estando permitido pasar la noche." },
-        { type: "Aparcamiento", nom: "Aparcamiento de Saillé", txt: "Nuestra primerísima noche en autocaravana, en julio de 2019: llegamos a Saillé hacia las 22:30, en el corazón de las salinas, donde ya había otra autocaravana. Ha pasado un tiempo: comprueba que sigue estando permitido pasar la noche." }
+        { type: "Aparcamiento", nom: "Aparcamiento del puerto, en Le Croisic", txt: "Dormimos aquí, junto a una dársena del puerto, con nuestra antigua autocaravana (¡es la de la foto!): ideal para pasear a pie por los muelles y las callejuelas. Comprueba que sigue estando permitido pasar la noche." }
       ],
       adresses: [
         { type: "Restaurante", nom: "Entre Nous", txt: "En Guérande, boulevard de Dinkelsbühl. Una mesa excelente y un servicio perfecto. Teléfono: 02 40 11 76 12 (según OpenStreetMap)." }

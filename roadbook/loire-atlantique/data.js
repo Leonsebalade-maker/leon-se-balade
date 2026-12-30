@@ -160,8 +160,7 @@ window.ROADBOOK = {
       route: "On n'entre pas dans la cité intra-muros en camping-car : gare-toi sur les parkings à l'extérieur des remparts. Les petites routes entre les œillets sont étroites et sans accotement : prudence aux croisements.",
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Guérande", txt: "Avenue Gustave-Flaubert, à environ 1 km du centre (d'après OpenStreetMap : eau et électricité). On y a passé de très bons moments : elle est parfaite pour visiter la cité à pied et partir en balade à vélo. Seul conseil : elle longe une route, alors gare-toi bien dans l'aire et pas le long de la route.", pos: [47.3339, -2.4209] },
-        { type: "Parking", nom: "Parking du port, au Croisic", txt: "On y a dormi, au bord d'un bassin du port, avec notre ancien camping-car (c'est lui sur la photo !) : idéal pour flâner sur les quais et dans les ruelles à pied. Vérifie que le stationnement de nuit y est toujours autorisé.", verif: true },
-        { type: "Parking", nom: "Parking de Saillé", txt: "Notre toute première nuit en camping-car, en juillet 2019 : on est arrivés vers 22 h 30 à Saillé, au cœur des marais salants, où un autre camping-car était déjà posé. Ça date un peu : vérifie que le stationnement de nuit y est toujours autorisé.", verif: true }
+        { type: "Parking", nom: "Parking du port, au Croisic", txt: "On y a dormi, au bord d'un bassin du port, avec notre ancien camping-car (c'est lui sur la photo !) : idéal pour flâner sur les quais et dans les ruelles à pied. Vérifie que le stationnement de nuit y est toujours autorisé.", verif: true }
       ],
       adresses: [
         { type: "Restaurant", nom: "Entre Nous", txt: "À Guérande, boulevard de Dinkelsbühl. Une excellente table et un service parfait. Téléphone : 02 40 11 76 12 (d'après OpenStreetMap).", pos: [47.3275, -2.4280] }
