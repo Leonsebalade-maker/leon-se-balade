@@ -5,7 +5,8 @@
   const LANGS = { fr: "FR", en: "EN", es: "ES", de: "DE", nl: "NL" };
   const UI = {
     fr: {
-      varTitle: "Variante", varTxt: "Un jour de plus, ou envie de sortir des sentiers battus{N}? Essaie cette variante{N}:", varOf: "Variante du jour {j}", varBack: "Retour au jour {j}",
+      varHint: "Variante possible ›",
+      varTitle: "Variante", varTxt: "Un jour de plus ou envie de sortir des sentiers battus{N}? Essaie cette variante{N}:", varOf: "Variante du jour {j}", varBack: "Retour au jour {j}",
       back: "Retour au sommaire", net: "État de la connexion", map: "Carte de l'itinéraire", lang: "Langue",
       eyebrow: "Roadbook Léon se balade · {n} jours", start: "📅 Date de départ",
       hintNone: "Indique ta date de départ{N}: le roadbook t'ouvrira directement le bon jour.",
@@ -23,6 +24,7 @@
       lockTitle: "Ce jour fait partie du roadbook complet", lockTxt: "Débloque les {n} jours pour découvrir les spots, la pépite, nos bonnes adresses et où dormir.", lockBuy: "Débloquer les {n} jours · {prix}", lockKey: "J'ai déjà une clé"
     },
     en: {
+      varHint: "Alternative route available ›",
       varTitle: "Alternative route", varTxt: "One more day, or fancy going off the beaten track? Try this alternative:", varOf: "Alternative for day {j}", varBack: "Back to day {j}",
       back: "Back to contents", net: "Connection status", map: "Route map", lang: "Language",
       eyebrow: "Léon se balade roadbook · {n} days", start: "📅 Departure date",
@@ -41,6 +43,7 @@
       lockTitle: "This day is part of the full roadbook", lockTxt: "Unlock all {n} days to discover the sights, the hidden gem, our favourite places and where to sleep.", lockBuy: "Unlock all {n} days · {prix}", lockKey: "I already have a key"
     },
     es: {
+      varHint: "Variante posible ›",
       varTitle: "Variante", varTxt: "¿Un día más o ganas de salirte de lo habitual? Prueba esta variante:", varOf: "Variante del día {j}", varBack: "Volver al día {j}",
       back: "Volver al índice", net: "Estado de la conexión", map: "Mapa del itinerario", lang: "Idioma",
       eyebrow: "Roadbook Léon se balade · {n} días", start: "📅 Fecha de salida",
@@ -59,6 +62,7 @@
       lockTitle: "Este día forma parte del roadbook completo", lockTxt: "Desbloquea los {n} días para descubrir los lugares, la joya, nuestras direcciones favoritas y dónde dormir.", lockBuy: "Desbloquear los {n} días · {prix}", lockKey: "Ya tengo una clave"
     },
     de: {
+      varHint: "Variante möglich ›",
       varTitle: "Variante", varTxt: "Einen Tag mehr oder Lust abseits der üblichen Wege? Probier diese Variante:", varOf: "Variante zu Tag {j}", varBack: "Zurück zu Tag {j}",
       back: "Zurück zur Übersicht", net: "Verbindungsstatus", map: "Karte der Route", lang: "Sprache",
       eyebrow: "Roadbook Léon se balade · {n} Tage", start: "📅 Abreisedatum",
@@ -77,6 +81,7 @@
       lockTitle: "Dieser Tag gehört zum vollständigen Roadbook", lockTxt: "Schalte alle {n} Tage frei: Sehenswertes, Geheimtipp, unsere Lieblingsadressen und Übernachtungsplätze.", lockBuy: "Alle {n} Tage freischalten · {prix}", lockKey: "Ich habe schon einen Schlüssel"
     },
     nl: {
+      varHint: "Variant mogelijk ›",
       varTitle: "Variant", varTxt: "Een dag extra, of zin om van de gebaande paden af te gaan? Probeer deze variant:", varOf: "Variant van dag {j}", varBack: "Terug naar dag {j}",
       back: "Terug naar het overzicht", net: "Verbindingsstatus", map: "Kaart van de route", lang: "Taal",
       eyebrow: "Roadbook Léon se balade · {n} dagen", start: "📅 Vertrekdatum",
@@ -231,6 +236,7 @@ function todayIndex() {
           <h1>${esc(j.ville)}</h1>
           <p class="theme">${esc(j.theme)}</p>
           <p class="meta">${j.km ? tr("kmRoute", { km: j.km }) : T.onSite}</p>
+          ${variantes.length ? `<button type="button" class="var-hint" id="varHint">🔀 ${esc(T.varHint)}</button>` : ""}
         </div>
       </section>
       ${photosHtml(j)}
@@ -277,10 +283,10 @@ function todayIndex() {
 
       ${V ? "" : `<button class="done-btn ${store.done[n] ? "is-done" : ""}" id="doneBtn">${store.done[n] ? T.done : tr("todo")}</button>`}`}
 
-      ${variantes.map(v => `<a class="card variante-lien" href="#/variante/${esc(v.id)}">
+      ${variantes.map((v, i) => `<a class="card variante-lien"${i ? "" : ' id="varCard"'} href="#/variante/${esc(v.id)}">
         <span class="eyebrow">🔀 ${esc(T.varTitle)}</span>
         <p>${tr("varTxt")}</p>
-        <strong>${esc(v.ville)} ›</strong><small>${esc(v.theme)}${v.km ? " · " + v.km + " km" : ""}${v.verrou ? " · 🔒" : ""}</small>
+        <strong>${esc(v.ville)} ›</strong><small>${esc(v.theme)}${v.km ? " · " + v.km + "\u00a0km" : ""}${v.verrou ? " · 🔒" : ""}</small>
       </a>`).join("")}
 
       ${V ? `<nav class="nav-days"><a href="#/jour/${n}">‹ ${esc(tr("varBack", { j: n }))}</a><a href="#/">${T.sommaire}</a></nav>` : `<nav class="nav-days">
@@ -297,6 +303,7 @@ function todayIndex() {
       next.onclick = () => g.scrollBy({ left: pas(), behavior: "smooth" });
       g.addEventListener("scroll", maj, { passive: true }); maj();
     });
+    if ($("varHint")) $("varHint").onclick = () => $("varCard").scrollIntoView({ behavior: "smooth", block: "center" });
     if ($("doneBtn")) $("doneBtn").onclick = () => { store.done[n] = !store.done[n]; save(); renderDay(n); };
 
     if (dayMap) dayMap.remove();
