@@ -89,6 +89,9 @@ window.ROADBOOK = {
       voir: [],
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
+      adresses: [
+        { type: "Aire en saison", nom: "Aire Onlypark de Lannion (Roud ar Roc'h)", txt: "Au bord du Léguer, juste à côté du camping Les Deux Rives. ⚠️ Fermée en hiver : fin décembre, son site annonçait une réouverture le 5 mai 2027. D'après le site officiel : 9 € les 24 h (de midi à midi), 13 € en juillet-août, hors électricité et taxe de séjour (0,66 € par personne et par nuit). Vidange et remplissage par jeton à 2,50 € les 20 minutes, réservés aux campeurs de l'aire. Bornes électriques 10 A, jeton à 2,50 € les 4 h. Pas de sanitaires. Animaux admis, tenus en laisse. Infos : www.onlypark.fr/aire-camping-car-lannion/", pos: [48.7239, -3.4493] }
+      ],
       nuits: [
         { type: "Parking", nom: "Parking camping-cars le long du Léguer", txt: "Sur la rive gauche du Léguer, à Lannion. Franchement, pas super : s'il n'y avait pas eu d'autres camping-cars, on n'y serait pas restés. Mais il a le mérite d'exister ! Adresse d'après OpenStreetMap : 11 rue des Acacias, au niveau du magasin France Pare-Brise. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité. Fais le plein d'eau et les vidanges avant d'arriver.", pos: [48.7314, -3.4663], verif: true }
       ]
