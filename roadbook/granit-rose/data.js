@@ -52,7 +52,7 @@ window.ROADBOOK = {
       pos: [48.8239, -3.4999],
       trace: [[48.8276, -3.4780], [48.8239, -3.4999], [48.8289, -3.4958], [48.8276, -3.5032]],
       voir: [
-        { nom: "Le sentier des douaniers de Trégastel", txt: "On laisse le camping-car sur l'aire en face du Super U et on part à pied le long de la mer, entre rochers de granit rose et petites plages. (À compléter avec notre vécu.)", pos: [48.8289, -3.4958] },
+        { nom: "Le sentier des douaniers de Trégastel", txt: "On laisse le camping-car sur l'aire en face du Super U et on part à pied le long de la mer, entre rochers de granit rose et petites plages. Notre balade a duré 45 minutes.", pos: [48.8289, -3.4958] },
         { nom: "La plage de Ty-Nevouis", txt: "Une petite plage tout près de l'aire, sur le sentier des douaniers. (À compléter.)", pos: [48.8276, -3.5032] }
       ],
       pepite: "À compléter avec notre vécu.",
