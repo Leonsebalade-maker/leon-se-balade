@@ -5,6 +5,7 @@
   const LANGS = { fr: "FR", en: "EN", es: "ES", de: "DE", nl: "NL" };
   const UI = {
     fr: {
+      varTease: "Un jour de plus{N}?",
       varHint: "Variante possible ›",
       varTitle: "Variante", varTxt: "Un jour de plus ou envie de sortir des sentiers battus{N}? Essaie cette variante{N}:", varOf: "Variante du jour {j}", varBack: "Retour au jour {j}",
       back: "Retour au sommaire", net: "État de la connexion", map: "Carte de l'itinéraire", lang: "Langue",
@@ -24,6 +25,7 @@
       lockTitle: "Ce jour fait partie du roadbook complet", lockTxt: "Débloque les {n} jours pour découvrir les spots, la pépite, nos bonnes adresses et où dormir.", lockBuy: "Débloquer les {n} jours · {prix}", lockKey: "J'ai déjà une clé"
     },
     en: {
+      varTease: "One more day?",
       varHint: "Alternative route available ›",
       varTitle: "Alternative route", varTxt: "One more day, or fancy going off the beaten track? Try this alternative:", varOf: "Alternative for day {j}", varBack: "Back to day {j}",
       back: "Back to contents", net: "Connection status", map: "Route map", lang: "Language",
@@ -43,6 +45,7 @@
       lockTitle: "This day is part of the full roadbook", lockTxt: "Unlock all {n} days to discover the sights, the hidden gem, our favourite places and where to sleep.", lockBuy: "Unlock all {n} days · {prix}", lockKey: "I already have a key"
     },
     es: {
+      varTease: "¿Un día más?",
       varHint: "Variante posible ›",
       varTitle: "Variante", varTxt: "¿Un día más o ganas de salirte de lo habitual? Prueba esta variante:", varOf: "Variante del día {j}", varBack: "Volver al día {j}",
       back: "Volver al índice", net: "Estado de la conexión", map: "Mapa del itinerario", lang: "Idioma",
@@ -62,6 +65,7 @@
       lockTitle: "Este día forma parte del roadbook completo", lockTxt: "Desbloquea los {n} días para descubrir los lugares, la joya, nuestras direcciones favoritas y dónde dormir.", lockBuy: "Desbloquear los {n} días · {prix}", lockKey: "Ya tengo una clave"
     },
     de: {
+      varTease: "Einen Tag mehr?",
       varHint: "Variante möglich ›",
       varTitle: "Variante", varTxt: "Einen Tag mehr oder Lust abseits der üblichen Wege? Probier diese Variante:", varOf: "Variante zu Tag {j}", varBack: "Zurück zu Tag {j}",
       back: "Zurück zur Übersicht", net: "Verbindungsstatus", map: "Karte der Route", lang: "Sprache",
@@ -81,6 +85,7 @@
       lockTitle: "Dieser Tag gehört zum vollständigen Roadbook", lockTxt: "Schalte alle {n} Tage frei: Sehenswertes, Geheimtipp, unsere Lieblingsadressen und Übernachtungsplätze.", lockBuy: "Alle {n} Tage freischalten · {prix}", lockKey: "Ich habe schon einen Schlüssel"
     },
     nl: {
+      varTease: "Een dag extra?",
       varHint: "Variant mogelijk ›",
       varTitle: "Variant", varTxt: "Een dag extra, of zin om van de gebaande paden af te gaan? Probeer deze variant:", varOf: "Variant van dag {j}", varBack: "Terug naar dag {j}",
       back: "Terug naar het overzicht", net: "Verbindingsstatus", map: "Kaart van de route", lang: "Taal",
@@ -236,7 +241,7 @@ function todayIndex() {
           <h1>${esc(j.ville)}</h1>
           <p class="theme">${esc(j.theme)}</p>
           <p class="meta">${j.km ? tr("kmRoute", { km: j.km }) : T.onSite}</p>
-          ${variantes.length ? `<button type="button" class="var-hint" id="varHint">🔀 ${esc(T.varHint)}</button>` : ""}
+          ${variantes.length ? `<p class="var-tease">${tr("varTease")}</p><button type="button" class="var-hint" id="varHint">🔀 ${esc(T.varHint)}</button>` : ""}
         </div>
       </section>
       ${photosHtml(j)}
