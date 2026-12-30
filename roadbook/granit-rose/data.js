@@ -50,20 +50,26 @@ window.ROADBOOK = {
     {
       j: 2, ville: "Trégastel", theme: "Le sentier des douaniers et ses plages", km: 3,
       pos: [48.8239, -3.4999],
-      trace: [[48.8276, -3.4780], [48.8239, -3.4999], [48.8289, -3.4958], [48.8276, -3.5032]],
+      trace: [[48.8276, -3.4780], [48.8239, -3.4999], [48.8289, -3.4958], [48.8276, -3.5032], [48.8329, -3.5139]],
       photos: [
         { src: "photos/20-tregastel-sentier-bord-de-mer.jpg", legende: "Le sentier des douaniers de Trégastel, au ras de l'eau" },
         { src: "photos/21-tregastel-plage-costaeres.jpg", legende: "Le château de Costaérès, vu depuis la plage" },
         { src: "photos/22-tregastel-costaeres-mean-ruz.jpg", legende: "Au loin, le château de Costaérès et le phare de Mean Ruz" },
         { src: "photos/23-tregastel-sentier-pins.jpg", legende: "Pins et granit rose le long du sentier" },
         { src: "photos/24-tregastel-rocher-profil.jpg", legende: "Un rocher au drôle de profil, sous les pins" },
-        { src: "photos/25-tregastel-chaos-lande.jpg", legende: "Le chaos de Ty Néouis" }
+        { src: "photos/25-tregastel-chaos-lande.jpg", legende: "Le chaos de Ty Néouis" },
+        { src: "photos/26-tregastel-aquarium-pere-eternel.jpg", legende: "L'aquarium marin sous les rochers, et le Père Éternel tout en haut" },
+        { src: "photos/27-tregastel-plage-coz-pors.jpg", legende: "La plage de Coz-Pors et ses chaos de granit" },
+        { src: "photos/28-tregastel-coz-pors-cale.jpg", legende: "La cale de Coz-Pors, face aux rochers" },
+        { src: "photos/29-tregastel-coz-pors-rochers.jpg", legende: "Des blocs de granit posés sur le sable, à Coz-Pors" },
+        { src: "photos/30-tregastel-coz-pors-ilot.jpg", legende: "Un îlot de granit, face à la plage de Coz-Pors" }
       ],
       voir: [
         { nom: "Le sentier des douaniers de Trégastel", txt: "On laisse le camping-car sur l'aire en face du Super U et on part à pied le long de la mer, entre rochers de granit rose et petites plages. Notre balade a duré 45 minutes, sous un petit crachin breton. Malgré la météo, beaucoup de monde sur le chemin en cette fin décembre ! Le chemin est facile. ⚠️ Une partie passe par la plage : à marée haute, impossible d'y passer, mais une déviation est prévue.", pos: [48.8289, -3.4958] },
         { nom: "La plage et le chaos de Ty Néouis", txt: "Une petite plage tout près de l'aire, sur le sentier des douaniers, juste en face de l'île Renote. Juste à côté, le chaos de Ty Néouis : un coin couvert de rochers de granit rose, sous les pins.", pos: [48.8276, -3.5032] },
         { nom: "Le roi Gradlon et les rochers aux drôles de noms", txt: "À Trégastel, les chaos de granit ont tous un surnom : le Dé, les Tortues, le Tas de crêpes, la Tête de mort, la Sorcière, le Tire-bouchon… et le Roi Gradlon, vers la Grève Blanche. Le savais-tu ? Gradlon est le roi de la légende d'Ys, la cité engloutie par la mer. Un rocher de Trégastel porte encore sa couronne ! (Pas encore testé par nous.)", pos: [48.8306, -3.5230] },
-        { nom: "L'aquarium marin, sous les rochers", txt: "À Coz-Pors, l'aquarium se niche sous un amas de plusieurs milliers de tonnes de granit rose, surmonté de la statue du Père Éternel. L'anecdote : avant les poissons, ce trou dans les rochers a tout connu ! Une chapelle, celle de Coz Ilis, jusque vers 1877, puis la maison troglodyte de familles de marins-pêcheurs, un dépôt de munitions pendant la guerre et un musée préhistorique. L'aquarium y est installé depuis 1967. On ne l'a pas visité. Infos et horaires : www.aquarium-tregastel.com ou 02 96 23 48 58 (d'après OpenStreetMap).", pos: [48.8329, -3.5139] }
+        { nom: "L'aquarium marin, sous les rochers", txt: "À Coz-Pors, l'aquarium se niche sous un amas de plusieurs milliers de tonnes de granit rose, surmonté de la statue du Père Éternel. L'anecdote : avant les poissons, ce trou dans les rochers a tout connu ! Une chapelle, celle de Coz Ilis, jusque vers 1877, puis la maison troglodyte de familles de marins-pêcheurs, un dépôt de munitions pendant la guerre et un musée préhistorique. L'aquarium y est installé depuis 1967. On ne l'a pas visité. Infos et horaires : www.aquarium-tregastel.com ou 02 96 23 48 58 (d'après OpenStreetMap).", pos: [48.8329, -3.5139] },
+        { nom: "La plage de Coz-Pors", txt: "La grande plage de Trégastel, juste au pied de l'aquarium, encadrée de chaos de granit rose. Fin décembre, presque déserte. (À compléter avec notre vécu.)", pos: [48.8338, -3.5159] }
       ],
       pepite: "À compléter avec notre vécu.",
       route: "Accès très simple : l'aire de Trégastel est à 2 ou 3 km de celle de Ploumanac'h. En venant de Ploumanac'h, elle est sur la route principale, sur la droite, juste en face du Super U et de Jardiland, le long des tennis et au bord de la mer.",
