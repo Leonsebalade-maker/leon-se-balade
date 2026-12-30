@@ -223,7 +223,7 @@ window.ROADBOOK_I18N.es = {
         { type: "Restaurante", nom: "Le Grand Bistrot de la Forge", txt: "En el corazón de Champtoceaux, rue des Remparts, cerca de la iglesia (dirección por comprobar). Comimos allí: ¡muy bueno y con mucha clase!" }
       ],
       nuits: [
-        { type: "Área", nom: "Aire de camping-car du Champalud", txt: "En Champtoceaux, en Le Champalud, muy cerca del panorama sobre el Loira. Servicios y tarifas por comprobar." }
+        { type: "Área", nom: "Aire de camping-car du Champalud", txt: "En Champtoceaux, en Le Champalud, muy cerca del panorama sobre el Loira. Aparcamiento gratuito. Vaciado, agua, electricidad y wifi: unos 5 € las 24 horas por el agua y la electricidad (tarifas por comprobar)." }
       ]
     }
   ],

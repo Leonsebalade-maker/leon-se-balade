@@ -241,7 +241,7 @@ window.ROADBOOK = {
         { type: "Restaurant", nom: "Le Grand Bistrot de la Forge", txt: "Au cœur de Champtoceaux, rue des Remparts, près de l'église (adresse à vérifier). On y a mangé : très bon et très classe !", pos: [47.3371, -1.2677] }
       ],
       nuits: [
-        { type: "Aire", nom: "Aire de camping-car du Champalud", txt: "À Champtoceaux, au Champalud, tout près du panorama sur la Loire. Services et tarifs à vérifier.", pos: [47.3382, -1.2654], verif: true }
+        { type: "Aire", nom: "Aire de camping-car du Champalud", txt: "À Champtoceaux, au Champalud, tout près du panorama sur la Loire. Stationnement gratuit. Vidange, eau, électricité et wifi : environ 5 € les 24 h pour l'eau et l'électricité (tarifs à vérifier).", pos: [47.3382, -1.2654], verif: true }
       ]
     }
   ],
