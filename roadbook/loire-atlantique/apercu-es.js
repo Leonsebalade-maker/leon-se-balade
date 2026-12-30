@@ -52,7 +52,7 @@ window.ROADBOOK_I18N["es"] = {
     {
      "type": "Camping",
      "nom": "Nantes Camping (Petit Port)",
-     "txt": "Vivimos al lado, así que dormimos en casa, pero es el camping que recomendamos: un bar-restaurante con una terraza estupenda, la pista de hielo del Petit Port casi enfrente, el barrio universitario alrededor y el tranvía justo al lado para llegar al centro en poco tiempo. Teléfono: 02 40 74 47 94 (según OpenStreetMap)."
+     "txt": "Vivimos al lado, así que dormimos en casa, pero es el camping que recomendamos: un bar-restaurante con una terraza estupenda, la pista de hielo y la piscina del Petit Port casi enfrente, el barrio universitario alrededor y el tranvía justo al lado para llegar al centro en poco tiempo. Teléfono: 02 40 74 47 94 (según OpenStreetMap)."
     }
    ],
    "adresses": [

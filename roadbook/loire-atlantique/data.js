@@ -30,7 +30,7 @@ window.ROADBOOK = {
       pepite: "Le soir, file au bout de l'île de Nantes, sur le quai des Antilles : les anneaux de Buren s'illuminent au-dessus de la Loire. Coucher de soleil gratuit garanti.",
       route: "Ne cherche pas à te garer dans le centre : rues étroites, parkings souterrains limités à 1,90 m. Laisse ton camping-car au camping et prends le tram (ligne 2, arrêt à deux pas).",
       nuits: [
-        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "On habite à côté, alors on dort chez nous, mais c'est le camping qu'on recommande : un bar-restaurant avec une super terrasse, la patinoire du Petit Port presque en face, le quartier des facs tout autour et le tram juste à côté pour rejoindre le centre-ville en peu de temps. Téléphone : 02 40 74 47 94 (d'après OpenStreetMap).", pos: [47.2436, -1.5601] }
+        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "On habite à côté, alors on dort chez nous, mais c'est le camping qu'on recommande : un bar-restaurant avec une super terrasse, la patinoire et la piscine du Petit Port presque en face, le quartier des facs tout autour et le tram juste à côté pour rejoindre le centre-ville en peu de temps. Téléphone : 02 40 74 47 94 (d'après OpenStreetMap).", pos: [47.2436, -1.5601] }
       ],
       adresses: [
         { type: "Quartier", nom: "Le Bouffay", txt: "Le vieux Nantes, à deux pas du château : on peut s'y perdre ! Des crêperies et plein de petits restaurants très sympas.", pos: [47.2149, -1.5535] },

@@ -125,7 +125,7 @@ window.ROADBOOK = {
     {
      "type": "Camping",
      "nom": "Nantes Camping (Petit Port)",
-     "txt": "On habite à côté, alors on dort chez nous, mais c'est le camping qu'on recommande : un bar-restaurant avec une super terrasse, la patinoire du Petit Port presque en face, le quartier des facs tout autour et le tram juste à côté pour rejoindre le centre-ville en peu de temps. Téléphone : 02 40 74 47 94 (d'après OpenStreetMap).",
+     "txt": "On habite à côté, alors on dort chez nous, mais c'est le camping qu'on recommande : un bar-restaurant avec une super terrasse, la patinoire et la piscine du Petit Port presque en face, le quartier des facs tout autour et le tram juste à côté pour rejoindre le centre-ville en peu de temps. Téléphone : 02 40 74 47 94 (d'après OpenStreetMap).",
      "pos": [
       47.2436,
       -1.5601

@@ -26,7 +26,7 @@ window.ROADBOOK_I18N.nl = {
       pepite: "Ga 's avonds naar de punt van het Île de Nantes, op de quai des Antilles: de ringen van Buren lichten op boven de Loire. Gratis zonsondergang gegarandeerd.",
       route: "Probeer niet in het centrum te parkeren: smalle straten en ondergrondse parkeergarages tot 1,90 m. Laat je camper op de camping staan en neem de tram (lijn 2, halte vlakbij).",
       nuits: [
-        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "We wonen hiernaast, dus we slapen thuis, maar dit is de camping die we aanraden: een bar-restaurant met een geweldig terras, de ijsbaan van Petit Port bijna tegenover, de universiteitswijk eromheen en de tram er vlak naast om snel in het centrum te zijn. Telefoon: 02 40 74 47 94 (volgens OpenStreetMap)." }
+        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "We wonen hiernaast, dus we slapen thuis, maar dit is de camping die we aanraden: een bar-restaurant met een geweldig terras, de ijsbaan en het zwembad van Petit Port bijna tegenover, de universiteitswijk eromheen en de tram er vlak naast om snel in het centrum te zijn. Telefoon: 02 40 74 47 94 (volgens OpenStreetMap)." }
       ],
       adresses: [
         { type: "Wijk", nom: "Le Bouffay", txt: "Het oude Nantes, op een steenworp van het kasteel: je kunt er verdwalen! Crêperieën en veel heel gezellige restaurantjes." },

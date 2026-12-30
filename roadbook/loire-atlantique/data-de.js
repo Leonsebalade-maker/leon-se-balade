@@ -26,7 +26,7 @@ window.ROADBOOK_I18N.de = {
       pepite: "Fahr abends an die Spitze der Île de Nantes, zum Quai des Antilles: Die Ringe von Buren leuchten über der Loire. Sonnenuntergang gratis, garantiert.",
       route: "Versuch nicht, im Zentrum zu parken: enge Straßen, Tiefgaragen nur bis 1,90 m. Lass dein Wohnmobil auf dem Campingplatz und nimm die Straßenbahn (Linie 2, Haltestelle ganz in der Nähe).",
       nuits: [
-        { type: "Campingplatz", nom: "Nantes Camping (Petit Port)", txt: "Wir wohnen gleich nebenan, also schlafen wir zu Hause, aber diesen Campingplatz empfehlen wir: eine Bar mit Restaurant und toller Terrasse, die Eisbahn des Petit Port fast gegenüber, das Uni-Viertel ringsum und die Straßenbahn direkt nebenan, um schnell ins Stadtzentrum zu kommen. Telefon: 02 40 74 47 94 (laut OpenStreetMap)." }
+        { type: "Campingplatz", nom: "Nantes Camping (Petit Port)", txt: "Wir wohnen gleich nebenan, also schlafen wir zu Hause, aber diesen Campingplatz empfehlen wir: eine Bar mit Restaurant und toller Terrasse, die Eisbahn und das Schwimmbad des Petit Port fast gegenüber, das Uni-Viertel ringsum und die Straßenbahn direkt nebenan, um schnell ins Stadtzentrum zu kommen. Telefon: 02 40 74 47 94 (laut OpenStreetMap)." }
       ],
       adresses: [
         { type: "Viertel", nom: "Le Bouffay", txt: "Das alte Nantes, nur ein paar Schritte vom Schloss: Hier kann man sich verlaufen! Crêperien und jede Menge kleine, sehr nette Restaurants." },

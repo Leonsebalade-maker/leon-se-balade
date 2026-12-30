@@ -52,7 +52,7 @@ window.ROADBOOK_I18N["nl"] = {
     {
      "type": "Camping",
      "nom": "Nantes Camping (Petit Port)",
-     "txt": "We wonen hiernaast, dus we slapen thuis, maar dit is de camping die we aanraden: een bar-restaurant met een geweldig terras, de ijsbaan van Petit Port bijna tegenover, de universiteitswijk eromheen en de tram er vlak naast om snel in het centrum te zijn. Telefoon: 02 40 74 47 94 (volgens OpenStreetMap)."
+     "txt": "We wonen hiernaast, dus we slapen thuis, maar dit is de camping die we aanraden: een bar-restaurant met een geweldig terras, de ijsbaan en het zwembad van Petit Port bijna tegenover, de universiteitswijk eromheen en de tram er vlak naast om snel in het centrum te zijn. Telefoon: 02 40 74 47 94 (volgens OpenStreetMap)."
     }
    ],
    "adresses": [

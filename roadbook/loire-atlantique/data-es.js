@@ -26,7 +26,7 @@ window.ROADBOOK_I18N.es = {
       pepite: "Al atardecer, ve hasta la punta de la isla de Nantes, al quai des Antilles: los anillos de Buren se iluminan sobre el Loira. Puesta de sol gratis garantizada.",
       route: "No intentes aparcar en el centro: calles estrechas y aparcamientos subterráneos limitados a 1,90 m. Deja la autocaravana en el camping y coge el tranvía (línea 2, parada al lado).",
       nuits: [
-        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Vivimos al lado, así que dormimos en casa, pero es el camping que recomendamos: un bar-restaurante con una terraza estupenda, la pista de hielo del Petit Port casi enfrente, el barrio universitario alrededor y el tranvía justo al lado para llegar al centro en poco tiempo. Teléfono: 02 40 74 47 94 (según OpenStreetMap)." }
+        { type: "Camping", nom: "Nantes Camping (Petit Port)", txt: "Vivimos al lado, así que dormimos en casa, pero es el camping que recomendamos: un bar-restaurante con una terraza estupenda, la pista de hielo y la piscina del Petit Port casi enfrente, el barrio universitario alrededor y el tranvía justo al lado para llegar al centro en poco tiempo. Teléfono: 02 40 74 47 94 (según OpenStreetMap)." }
       ],
       adresses: [
         { type: "Barrio", nom: "Le Bouffay", txt: "El Nantes antiguo, a dos pasos del castillo: ¡te puedes perder en él! Creperías y un montón de restaurantitos muy majos." },

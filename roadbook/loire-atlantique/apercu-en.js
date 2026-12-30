@@ -52,7 +52,7 @@ window.ROADBOOK_I18N["en"] = {
     {
      "type": "Campsite",
      "nom": "Nantes Camping (Petit Port)",
-     "txt": "We live nearby, so we sleep at home, but this is the campsite we recommend: a bar-restaurant with a great terrace, the Petit Port ice rink almost opposite, the university district all around and the tram right next door to get to the city centre in no time. Phone: 02 40 74 47 94 (according to OpenStreetMap)."
+     "txt": "We live nearby, so we sleep at home, but this is the campsite we recommend: a bar-restaurant with a great terrace, the Petit Port ice rink and swimming pool almost opposite, the university district all around and the tram right next door to get to the city centre in no time. Phone: 02 40 74 47 94 (according to OpenStreetMap)."
     }
    ],
    "adresses": [

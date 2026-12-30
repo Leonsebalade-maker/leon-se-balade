@@ -52,7 +52,7 @@ window.ROADBOOK_I18N["de"] = {
     {
      "type": "Campingplatz",
      "nom": "Nantes Camping (Petit Port)",
-     "txt": "Wir wohnen gleich nebenan, also schlafen wir zu Hause, aber diesen Campingplatz empfehlen wir: eine Bar mit Restaurant und toller Terrasse, die Eisbahn des Petit Port fast gegenüber, das Uni-Viertel ringsum und die Straßenbahn direkt nebenan, um schnell ins Stadtzentrum zu kommen. Telefon: 02 40 74 47 94 (laut OpenStreetMap)."
+     "txt": "Wir wohnen gleich nebenan, also schlafen wir zu Hause, aber diesen Campingplatz empfehlen wir: eine Bar mit Restaurant und toller Terrasse, die Eisbahn und das Schwimmbad des Petit Port fast gegenüber, das Uni-Viertel ringsum und die Straßenbahn direkt nebenan, um schnell ins Stadtzentrum zu kommen. Telefon: 02 40 74 47 94 (laut OpenStreetMap)."
     }
    ],
    "adresses": [

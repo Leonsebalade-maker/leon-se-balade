@@ -26,7 +26,7 @@ window.ROADBOOK_I18N.en = {
       pepite: "In the evening, head to the tip of the Île de Nantes, on the quai des Antilles: Buren's rings light up above the Loire. Free sunset guaranteed.",
       route: "Don't try to park in the centre: narrow streets and underground car parks limited to 1.90 m. Leave your motorhome at the campsite and take the tram (line 2, stop just nearby).",
       nuits: [
-        { type: "Campsite", nom: "Nantes Camping (Petit Port)", txt: "We live nearby, so we sleep at home, but this is the campsite we recommend: a bar-restaurant with a great terrace, the Petit Port ice rink almost opposite, the university district all around and the tram right next door to get to the city centre in no time. Phone: 02 40 74 47 94 (according to OpenStreetMap)." }
+        { type: "Campsite", nom: "Nantes Camping (Petit Port)", txt: "We live nearby, so we sleep at home, but this is the campsite we recommend: a bar-restaurant with a great terrace, the Petit Port ice rink and swimming pool almost opposite, the university district all around and the tram right next door to get to the city centre in no time. Phone: 02 40 74 47 94 (according to OpenStreetMap)." }
       ],
       adresses: [
         { type: "Neighbourhood", nom: "Le Bouffay", txt: "Old Nantes, a stone's throw from the castle: you can get lost in it! Crêperies and lots of very friendly little restaurants." },
