@@ -220,7 +220,7 @@ window.ROADBOOK_I18N.nl = {
       ],
       route: "De weg over de dijk van de Divatte is wat smal, maar met een camper kom je er zonder probleem door. Daarna steek je de Loire over bij Mauves en rijd je over de noordoever tot Oudon, om haar dan weer over te steken en omhoog te rijden naar Champtoceaux.",
       adresses: [
-        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "In het hart van Champtoceaux, rue des Remparts, vlak bij de kerk. We hebben er gegeten: heel lekker en heel chic!" }
+        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "In het hart van Champtoceaux, place des Piliers, vlak bij de kerk. We hebben er gegeten: heel lekker en heel chic!" }
       ],
       nuits: [
         { type: "Camperplaats", nom: "Aire de camping-car du Champalud", txt: "In Champtoceaux, bij Le Champalud, vlak bij het panorama over de Loire. Gratis parkeren. Lozen, water, stroom en wifi: ongeveer € 5 per 24 uur voor water en stroom (tarieven nog te controleren)." }

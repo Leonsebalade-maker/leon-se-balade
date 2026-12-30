@@ -220,7 +220,7 @@ window.ROADBOOK_I18N.de = {
       ],
       route: "Die Straße auf dem Deich der Divatte ist etwas schmal, aber mit dem Wohnmobil kommt man problemlos durch. Danach überquerst du die Loire in Mauves und fährst am Nordufer bis Oudon, bevor du sie wieder überquerst, um nach Champtoceaux hinaufzufahren.",
       adresses: [
-        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "Mitten in Champtoceaux, Rue des Remparts, nahe der Kirche. Wir haben dort gegessen: sehr gut und sehr edel!" }
+        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "Mitten in Champtoceaux, Place des Piliers, nahe der Kirche. Wir haben dort gegessen: sehr gut und sehr edel!" }
       ],
       nuits: [
         { type: "Stellplatz", nom: "Aire de camping-car du Champalud", txt: "In Champtoceaux, bei Le Champalud, ganz nah am Panorama über die Loire. Kostenloses Parken. Entsorgung, Wasser, Strom und WLAN: etwa 5 € für 24 Stunden für Wasser und Strom (Preise bitte prüfen)." }

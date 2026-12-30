@@ -238,7 +238,7 @@ window.ROADBOOK = {
       ],
       route: "La levée de la Divatte est une route un peu étroite, mais ça passe très bien en camping-car, pas de souci. Ensuite, on traverse la Loire à Mauves et on file par la rive nord jusqu'à Oudon, puis on la retraverse pour monter à Champtoceaux.",
       adresses: [
-        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "Au cœur de Champtoceaux, rue des Remparts, près de l'église. On y a mangé : très bon et très classe !", pos: [47.3371, -1.2677] }
+        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "Au cœur de Champtoceaux, place des Piliers, près de l'église. On y a mangé : très bon et très classe !", pos: [47.3374, -1.2678] }
       ],
       nuits: [
         { type: "Aire", nom: "Aire de camping-car du Champalud", txt: "À Champtoceaux, au Champalud, tout près du panorama sur la Loire. Stationnement gratuit. Vidange, eau, électricité et wifi : environ 5 € les 24 h pour l'eau et l'électricité (tarifs à vérifier).", pos: [47.3382, -1.2654], verif: true }

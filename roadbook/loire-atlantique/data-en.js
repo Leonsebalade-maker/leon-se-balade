@@ -220,7 +220,7 @@ window.ROADBOOK_I18N.en = {
       ],
       route: "The Divatte embankment is a slightly narrow road, but it's no problem at all in a motorhome. Then cross the Loire at Mauves and follow the north bank to Oudon, before crossing back to head up to Champtoceaux.",
       adresses: [
-        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "In the heart of Champtoceaux, rue des Remparts, near the church. We ate there: very good and very classy!" }
+        { type: "Restaurant", nom: "Le Bistrot de la Forge", txt: "In the heart of Champtoceaux, place des Piliers, near the church. We ate there: very good and very classy!" }
       ],
       nuits: [
         { type: "Aire", nom: "Aire de camping-car du Champalud", txt: "In Champtoceaux, at Le Champalud, right by the panorama over the Loire. Free parking. Waste disposal, water, electricity and wifi: about € 5 for 24 hours for water and electricity (prices to be checked)." }
