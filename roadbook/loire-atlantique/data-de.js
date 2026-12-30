@@ -218,7 +218,7 @@ window.ROADBOOK_I18N.de = {
         { nom: "Das Schloss von Oudon", txt: "Das Schloss und sein großer mittelalterlicher Turm thronen über dem Dorf (Besuchszeiten bitte prüfen)." },
         { nom: "Champtoceaux und Le Champalud", txt: "Überquere in Oudon wieder die Loire und fahr hinauf nach Champtoceaux, bis Le Champalud: ein herrliches Panorama über die Loire. Am nächsten Tag ist Clisson nur rund vierzig Kilometer entfernt, über die Weinbergstraßen: Du bist wieder bei Tag 2." }
       ],
-      route: "Der Deich der Divatte ist mit dem Wohnmobil gut zu fahren. Danach überquerst du die Loire in Mauves und fährst am Nordufer bis Oudon, bevor du sie wieder überquerst, um nach Champtoceaux hinaufzufahren."
+      route: "Die Straße auf dem Deich der Divatte ist etwas schmal, aber mit dem Wohnmobil kommt man problemlos durch. Danach überquerst du die Loire in Mauves und fährst am Nordufer bis Oudon, bevor du sie wieder überquerst, um nach Champtoceaux hinaufzufahren."
     }
   ],
   avantDepart: [

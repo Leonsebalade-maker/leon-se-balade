@@ -218,7 +218,7 @@ window.ROADBOOK_I18N.en = {
         { nom: "Oudon castle", txt: "The castle and its great medieval tower loom over the village (visiting hours to be checked)." },
         { nom: "Champtoceaux and Le Champalud", txt: "At Oudon, cross back over the Loire and head up to Champtoceaux, to Le Champalud: a magnificent panorama over the Loire. The next day, Clisson is only about forty kilometres away, through the vineyard roads: you're back on day 2." }
       ],
-      route: "The Divatte embankment is an easy drive in a motorhome. Then cross the Loire at Mauves and follow the north bank to Oudon, before crossing back to head up to Champtoceaux."
+      route: "The Divatte embankment is a slightly narrow road, but it's no problem at all in a motorhome. Then cross the Loire at Mauves and follow the north bank to Oudon, before crossing back to head up to Champtoceaux."
     }
   ],
   avantDepart: [

@@ -218,7 +218,7 @@ window.ROADBOOK_I18N.es = {
         { nom: "El castillo de Oudon", txt: "El castillo y su gran torre medieval dominan el pueblo (horarios de visita por comprobar)." },
         { nom: "Champtoceaux y Le Champalud", txt: "En Oudon, vuelve a cruzar el Loira y sube a Champtoceaux, hasta Le Champalud: un magnífico panorama sobre el Loira. Al día siguiente, Clisson está a solo unos cuarenta kilómetros, por las carreteras del viñedo: vuelves al día 2." }
       ],
-      route: "El dique de la Divatte se hace muy bien en autocaravana. Después se cruza el Loira en Mauves y se sigue por la orilla norte hasta Oudon, antes de volver a cruzarlo para subir a Champtoceaux."
+      route: "El dique de la Divatte es una carretera algo estrecha, pero en autocaravana se pasa sin ningún problema. Después se cruza el Loira en Mauves y se sigue por la orilla norte hasta Oudon, antes de volver a cruzarlo para subir a Champtoceaux."
     }
   ],
   avantDepart: [
