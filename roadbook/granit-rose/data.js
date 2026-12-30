@@ -60,7 +60,7 @@ window.ROADBOOK = {
         { src: "photos/25-tregastel-chaos-lande.jpg", legende: "Le chaos de Ty Néouis" },
         { src: "photos/26-tregastel-aquarium-pere-eternel.jpg", legende: "L'aquarium marin sous les rochers, et le Père Éternel tout en haut" },
         { src: "photos/27-tregastel-plage-coz-pors.jpg", legende: "La plage de Coz-Pors et ses chaos de granit" },
-        { src: "photos/28-tregastel-coz-pors-cale.jpg", legende: "La cale de Coz-Pors, face aux rochers" },
+        { src: "photos/28-tregastel-coz-pors-cale.jpg", legende: "La cale de Coz-Pors et, au loin à droite, le Dé en équilibre sur son îlot" },
         { src: "photos/29-tregastel-coz-pors-rochers.jpg", legende: "Des blocs de granit posés sur le sable, à Coz-Pors" },
         { src: "photos/30-tregastel-coz-pors-ilot.jpg", legende: "Un îlot de granit, face à la plage de Coz-Pors" },
         { src: "photos/31-tregastel-tas-de-crepes.jpg", legende: "Le Tas de crêpes, à Coz-Pors (à vérifier)" }
