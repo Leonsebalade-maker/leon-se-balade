@@ -192,7 +192,7 @@ window.ROADBOOK = {
       route: "Routes de marais étroites, chaussées parfois déformées et bas-côtés mous : n'y roule pas au bord et ne te gare jamais sur l'herbe après la pluie.",
       nuits: [
         { type: "Camping", nom: "Camping Fleur de Brière, à Saint-Lyphard", txt: "Route d'Herbignac (d'après OpenStreetMap : 3 étoiles). On y a dormi le lendemain de notre première nuit sur l'île de Fédrun, par une journée à 34 °C : après une installation un peu compliquée, plongeon direct dans la piscine pour se rafraîchir ! Puis le dîner, une petite bière à la terrasse du bar du camping et une bonne nuit.", pos: [47.3967, -2.3004] },
-        { type: "Parking", nom: "Parking de Kerhinet", txt: "On y a dormi en septembre 2025, au calme, juste à côté du village de chaumières : idéal pour le visiter tôt le matin ou en fin de journée. Vérifie que le stationnement de nuit y est toujours autorisé.", verif: true }
+        { type: "Parking", nom: "Parking de Kerhinet", txt: "On y a dormi en septembre 2025, au calme, juste à côté du village de chaumières : idéal pour le visiter tôt le matin ou en fin de journée. Vérifie que le stationnement de nuit y est toujours autorisé.", verif: true, pos: [47.3633, -2.3509] }
       ],
       adresses: [
         { type: "Crêperie", nom: "Chez Chantal et Jacky", txt: "Sur l'île de Fédrun, voie des Martins. Une crêperie-restaurant dans un lieu très sympathique, qui organise aussi des promenades en chaland : c'est avec eux qu'on a fait la nôtre.", pos: [47.3757, -2.2077] },
