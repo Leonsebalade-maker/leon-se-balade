@@ -224,7 +224,8 @@ window.ROADBOOK_I18N.de = {
       ],
       nuits: [
         { type: "Stellplatz", nom: "Aire de camping-car du Champalud", txt: "In Champtoceaux, bei Le Champalud, ganz nah am Panorama über die Loire. Kostenloses Parken. Entsorgung, Wasser, Strom und WLAN: etwa 5 € für 24 Stunden für Wasser und Strom (Preise bitte prüfen)." }
-      ]
+      ],
+      teste: "Wir haben auf dem Stellplatz am Champalud übernachtet, nur ein paar Schritte vom Panorama über die Loire, und im Bistrot de la Forge zu Abend gegessen: sehr gut und sehr edel. Eine schöne Etappe, ganz nah bei Nantes!"
     }
   ],
   avantDepart: [

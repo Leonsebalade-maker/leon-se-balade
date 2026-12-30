@@ -224,7 +224,8 @@ window.ROADBOOK_I18N.es = {
       ],
       nuits: [
         { type: "Área", nom: "Aire de camping-car du Champalud", txt: "En Champtoceaux, en Le Champalud, muy cerca del panorama sobre el Loira. Aparcamiento gratuito. Vaciado, agua, electricidad y wifi: unos 5 € las 24 horas por el agua y la electricidad (tarifas por comprobar)." }
-      ]
+      ],
+      teste: "Dormimos en el área del Champalud, a dos pasos del panorama sobre el Loira, y cenamos en Le Bistrot de la Forge: muy bueno y con mucha clase. ¡Una etapa preciosa, muy cerca de Nantes!"
     }
   ],
   avantDepart: [

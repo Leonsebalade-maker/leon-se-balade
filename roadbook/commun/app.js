@@ -237,11 +237,11 @@ function todayIndex() {
       <section class="day-hero">
         <div id="dayMap" class="map"></div>
         <div class="hero-text">
+          ${variantes.length ? `<div class="var-box"><p class="var-tease">${tr("varTease")}</p><button type="button" class="var-hint" id="varHint">🔀 ${esc(T.varHint)}</button></div>` : ""}
           <p class="eyebrow">${V ? "🔀 " + tr("varOf", { j: n }) : tr("dayOf", { j: j.j, n: R.jours.length }) + (j.j === t ? " · " + T.today : "")}</p>
           <h1>${esc(j.ville)}</h1>
           <p class="theme">${esc(j.theme)}</p>
           <p class="meta">${j.km ? tr("kmRoute", { km: j.km }) : T.onSite}</p>
-          ${variantes.length ? `<p class="var-tease">${tr("varTease")}</p><button type="button" class="var-hint" id="varHint">🔀 ${esc(T.varHint)}</button>` : ""}
         </div>
       </section>
       ${photosHtml(j)}

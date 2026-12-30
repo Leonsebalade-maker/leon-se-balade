@@ -224,7 +224,8 @@ window.ROADBOOK_I18N.nl = {
       ],
       nuits: [
         { type: "Camperplaats", nom: "Aire de camping-car du Champalud", txt: "In Champtoceaux, bij Le Champalud, vlak bij het panorama over de Loire. Gratis parkeren. Lozen, water, stroom en wifi: ongeveer € 5 per 24 uur voor water en stroom (tarieven nog te controleren)." }
-      ]
+      ],
+      teste: "We hebben op de camperplaats van Le Champalud geslapen, op een steenworp van het panorama over de Loire, en gegeten in Le Bistrot de la Forge: heel lekker en heel chic. Een mooie etappe, vlak bij Nantes!"
     }
   ],
   avantDepart: [

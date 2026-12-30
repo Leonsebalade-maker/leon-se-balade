@@ -224,7 +224,8 @@ window.ROADBOOK_I18N.en = {
       ],
       nuits: [
         { type: "Aire", nom: "Aire de camping-car du Champalud", txt: "In Champtoceaux, at Le Champalud, right by the panorama over the Loire. Free parking. Waste disposal, water, electricity and wifi: about € 5 for 24 hours for water and electricity (prices to be checked)." }
-      ]
+      ],
+      teste: "We slept at the Champalud aire, a stone's throw from the panorama over the Loire, and had dinner at Le Bistrot de la Forge: very good and very classy. A lovely stop, so close to Nantes!"
     }
   ],
   avantDepart: [
