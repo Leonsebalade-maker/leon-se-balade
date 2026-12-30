@@ -104,14 +104,14 @@ window.ROADBOOK_I18N.es = {
         { nom: "Los astilleros", txt: "Desde la ciudad se ve a menudo un transatlántico gigante en construcción. Hay visitas guiadas a los astilleros: reserva con antelación. Aquí nacieron los transatlánticos Normandie y France, el Queen Mary 2, el mayor del mundo cuando se entregó en 2003, y el Wonder of the Seas." },
         { nom: "La Baule", txt: "Una playa inmensa: una bahía de arena de 9 km, de Pornichet a Le Pouliguen. Pasea por el paseo marítimo y después piérdete por las calles sombreadas del Bois d'Amour, con sus villas Belle Époque. En verano hay mucha gente: ven mejor al final del día." }
       ],
-      pepite: "Le Petit Maroc: el viejo barrio de pescadores, al pie de la base, con su faro y sus cafés. Al atardecer, ve al paseo marítimo de La Baule y su bahía de 9 km, «la más bonita de Europa» según los de La Baule (son un poco chovinistas).",
+      pepite: "En Saint-Nazaire, el Petit Maroc: el viejo barrio de pescadores, al pie de la base, con su faro y sus cafés. Al atardecer, ve al paseo marítimo de La Baule y su bahía de 9 km, «la más bonita de Europa» según los de La Baule (son un poco chovinistas).",
       route: "⚠️ Con viento fuerte, el puente de Saint-Nazaire puede ser difícil, o incluso restringido, para vehículos altos: consulta el tiempo y el tráfico antes de cruzar. ¡Las dos manos en el volante!",
       nuits: [
         { type: "Aparcamiento", nom: "Aparcamiento del quai du Commerce, en Saint-Nazaire", txt: "9, quai du Commerce. Hemos dormido aquí varias veces, sin problema: se puede aparcar de día y dormir de noche. No es muy bucólico, estás de lleno en los muelles del puerto, con los hangares y las grúas un poco más allá, pero es ideal para visitar la base submarina y el Petit Maroc a pie. Sin servicios." },
         { type: "Aparcamiento", nom: "Parking de l'Étier, entre La Baule y Le Pouliguen", txt: "Junto al puerto deportivo, del lado de La Baule, a lo largo del chemin de l'Étier. Un simple aparcamiento, sin ningún servicio, pero todo queda cerca. Aprovechamos para hacer bastante bici y paseos por los alrededores: perfecto." }
       ],
       adresses: [
-        { type: "Restaurante", nom: "Le 16", txt: "Un restaurante muy bueno, cocina tradicional renovada frente al mar, boulevard de Verdun. El chef, Jean-Daniel Houssais, trabaja sobre todo productos del mar, y la terraza tiene una bonita vista del estuario. Teléfono: 02 40 15 41 89 (según OpenStreetMap)." },
+        { type: "Restaurante", nom: "Le 16", txt: "En Saint-Nazaire, boulevard de Verdun: un restaurante muy bueno, cocina tradicional renovada frente al mar. El chef, Jean-Daniel Houssais, trabaja sobre todo productos del mar, y la terraza tiene una bonita vista del estuario. Teléfono: 02 40 15 41 89 (según OpenStreetMap)." },
         { type: "Restaurante", nom: "Gamin", txt: "En el puerto, 1, avenue René-Coty, en Saint-Nazaire. ¡Excelente! Teléfono: 02 40 22 20 03 (según OpenStreetMap)." },
         { type: "Brasería", nom: "Le Petit Goinfre", txt: "Una brasería, 3, passage Henri-Gautier, en Saint-Nazaire. Teléfono: 02 40 22 09 91 (según OpenStreetMap)." },
         { type: "Bar", nom: "Le Levrette Café", txt: "10, place du Commando, en Saint-Nazaire, a dos pasos del paseo marítimo. Teléfono: 02 40 66 01 10 (según OpenStreetMap)." }
