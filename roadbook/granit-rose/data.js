@@ -90,7 +90,7 @@ window.ROADBOOK = {
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
       nuits: [
-        { type: "Parking", nom: "Parking camping-cars le long du Léguer", txt: "Sur la rive gauche du Léguer, à Lannion. Franchement, pas super : s'il n'y avait pas eu d'autres camping-cars, on n'y serait pas restés. Mais il a le mérite d'exister ! Adresse d'après OpenStreetMap : 11 rue des Acacias, au niveau du magasin France Pare-Brise. (Tarif et services à préciser.)", pos: [48.7314, -3.4663], verif: true }
+        { type: "Parking", nom: "Parking camping-cars le long du Léguer", txt: "Sur la rive gauche du Léguer, à Lannion. Franchement, pas super : s'il n'y avait pas eu d'autres camping-cars, on n'y serait pas restés. Mais il a le mérite d'exister ! Adresse d'après OpenStreetMap : 11 rue des Acacias, au niveau du magasin France Pare-Brise. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité. Fais le plein d'eau et les vidanges avant d'arriver.", pos: [48.7314, -3.4663], verif: true }
       ]
     }
   ],
