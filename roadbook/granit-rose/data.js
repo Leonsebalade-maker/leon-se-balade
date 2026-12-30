@@ -61,7 +61,8 @@ window.ROADBOOK = {
       ],
       voir: [
         { nom: "Le sentier des douaniers de Trégastel", txt: "On laisse le camping-car sur l'aire en face du Super U et on part à pied le long de la mer, entre rochers de granit rose et petites plages. Notre balade a duré 45 minutes, sous un petit crachin breton. Malgré la météo, beaucoup de monde sur le chemin en cette fin décembre ! Le chemin est facile. ⚠️ Une partie passe par la plage : à marée haute, impossible d'y passer, mais une déviation est prévue.", pos: [48.8289, -3.4958] },
-        { nom: "La plage et le chaos de Ty Néouis", txt: "Une petite plage tout près de l'aire, sur le sentier des douaniers, juste en face de l'île Renote. Juste à côté, le chaos de Ty Néouis : un coin couvert de rochers de granit rose, sous les pins.", pos: [48.8276, -3.5032] }
+        { nom: "La plage et le chaos de Ty Néouis", txt: "Une petite plage tout près de l'aire, sur le sentier des douaniers, juste en face de l'île Renote. Juste à côté, le chaos de Ty Néouis : un coin couvert de rochers de granit rose, sous les pins.", pos: [48.8276, -3.5032] },
+        { nom: "Le roi Gradlon et les rochers aux drôles de noms", txt: "À Trégastel, les chaos de granit ont tous un surnom : le Dé, les Tortues, le Tas de crêpes, la Tête de mort, la Sorcière, le Tire-bouchon… et le Roi Gradlon, vers la Grève Blanche. Le savais-tu ? Gradlon est le roi de la légende d'Ys, la cité engloutie par la mer. Un rocher de Trégastel porte encore sa couronne ! (Pas encore testé par nous.)", pos: [48.8306, -3.5230] }
       ],
       pepite: "À compléter avec notre vécu.",
       route: "Accès très simple : l'aire de Trégastel est à 2 ou 3 km de celle de Ploumanac'h. En venant de Ploumanac'h, elle est sur la route principale, sur la droite, juste en face du Super U et de Jardiland, le long des tennis et au bord de la mer.",
