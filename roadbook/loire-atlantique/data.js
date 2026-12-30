@@ -243,7 +243,7 @@ window.ROADBOOK = {
       nuits: [
         { type: "Aire", nom: "Aire de camping-car du Champalud", txt: "À Champtoceaux, au Champalud, tout près du panorama sur la Loire. Stationnement gratuit. Vidange, eau, électricité et wifi : environ 5 € les 24 h pour l'eau et l'électricité (tarifs à vérifier).", pos: [47.3382, -1.2654] }
       ],
-      teste: "On a dormi à l'aire du Champalud, à deux pas du panorama sur la Loire, et on a dîné au Bistrot de la Forge : très bon et très classe. Une belle étape, tout près de Nantes !"
+      teste: "On a dormi à l'aire du Champalud, à deux pas du panorama sur la Loire, et on a mangé au Bistrot de la Forge : très bon et très classe. Une belle étape, tout près de Nantes !"
     }
   ],
   avantDepart: [
