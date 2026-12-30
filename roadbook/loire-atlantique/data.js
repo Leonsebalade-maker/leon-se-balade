@@ -6,7 +6,7 @@ window.ROADBOOK = {
   titre: "La Loire-Atlantique en 7 jours",
   sousTitre: "De Nantes à la Brière, par l'océan",
   gabarit: "Pensé pour les camping-cars jusqu'à 7,50 m",
-  totalKm: 300,
+  totalKm: 315,
   langues: ["fr", "en", "es", "de", "nl"],
   intro: "Une boucle au départ de Nantes : le vignoble du Muscadet, la Côte de Jade, l'estuaire et ses géants d'acier, les marais salants de Guérande et le silence de la Brière. Des étapes courtes (jamais plus de 80 km), pour avoir le temps de vivre plutôt que de rouler.",
   jours: [
@@ -111,7 +111,8 @@ window.ROADBOOK = {
         { nom: "Le Serpent d'océan", txt: "À Saint-Brevin, un squelette de serpent géant de 130 m qui sort de la mer (œuvre de Huang Yong Ping). À marée basse, on peut marcher le long de ses vertèbres.", pos: [47.2336, -2.1683] },
         { nom: "Le pont de Saint-Nazaire", txt: "3,3 km au-dessus de l'estuaire, gratuit : la traversée la plus spectaculaire du voyage. Inauguré le 18 octobre 1975, il a été pendant près de 50 ans le plus long pont de France : 3 356 m en tout, et 61 m de tirant d'air pour laisser passer les navires.", pos: [47.2850, -2.1700] },
         { nom: "La base sous-marine", txt: "Le toit-terrasse est en accès libre : vue sur le port et les chantiers. À l'intérieur, Escal'Atlantic raconte les grands paquebots (payant). Construite par les Allemands à partir de 1941 pour abriter leurs sous-marins des bombardements, elle mesure 300 m de long et 18 m de haut, avec un toit épais d'environ 8 m : un bloc de 460 000 m³ de béton, pratiquement indestructible. Dans la nuit du 28 mars 1942, lors de l'opération Chariot, des commandos britanniques ont lancé un vieux destroyer bourré d'explosifs, le HMS Campbeltown, contre la porte de la forme Joubert, la seule cale de la façade atlantique capable d'accueillir le grand cuirassé allemand Tirpitz. Le bateau a explosé quelques heures plus tard : la cale est restée hors d'usage jusqu'à la fin de la guerre.", pos: [47.2783, -2.2018] },
-        { nom: "Les chantiers navals", txt: "On voit souvent un paquebot géant en construction depuis la ville. Des visites guidées des chantiers existent : réserve à l'avance. C'est ici que sont nés les paquebots Normandie et France, le Queen Mary 2, le plus grand paquebot du monde à sa livraison en 2003, et le Wonder of the Seas." }
+        { nom: "Les chantiers navals", txt: "On voit souvent un paquebot géant en construction depuis la ville. Des visites guidées des chantiers existent : réserve à l'avance. C'est ici que sont nés les paquebots Normandie et France, le Queen Mary 2, le plus grand paquebot du monde à sa livraison en 2003, et le Wonder of the Seas." },
+        { nom: "La Baule", txt: "Une immense plage : une baie de sable de 9 km, du Pouliguen à Pornichet. Balade sur le remblai, le long de la mer, puis perds-toi dans les allées ombragées du Bois d'Amour, avec ses villas Belle Époque. En été, il y a beaucoup de monde : viens plutôt en fin de journée.", pos: [47.2836, -2.3920] }
       ],
       pepite: "Le Petit Maroc : le vieux quartier des pêcheurs, au pied de la base, avec son phare et ses cafés. Le soir, file sur le front de mer de La Baule pour sa baie de 9 km, « la plus belle d'Europe » selon les Baulois (ils sont un peu chauvins).",
       route: "⚠️ Par grand vent, le pont de Saint-Nazaire peut être difficile, voire restreint, pour les véhicules hauts : consulte la météo et l'info trafic avant de traverser. Les deux mains sur le volant !",
@@ -129,9 +130,9 @@ window.ROADBOOK = {
       leon: "3,3 km de pont avec du vent de travers : c'est le moment idéal pour chanter à tue-tête. Ça rassure et personne ne t'entend."
     },
     {
-      j: 5, ville: "Guérande", theme: "L'or blanc des marais salants", km: 30,
+      j: 5, ville: "Guérande", theme: "L'or blanc des marais salants", km: 45,
       pos: [47.3283, -2.4294],
-      trace: [[47.2836, -2.3920], [47.3283, -2.4294], [47.3050, -2.4730], [47.2780, -2.4800], [47.2930, -2.5110]],
+      trace: [[47.2836, -2.3920], [47.3283, -2.4294], [47.3050, -2.4730], [47.2780, -2.4800], [47.2930, -2.5110], [47.3472, -2.5136]],
       photos: [
         { src: "photos/84-le-croisic-place.jpg", legende: "Une place du centre du Croisic" },
         { src: "photos/85-le-croisic-snsm.jpg", legende: "L'abri du canot de la SNSM, au Croisic" },
@@ -149,7 +150,8 @@ window.ROADBOOK = {
         { nom: "La cité médiévale de Guérande", txt: "1,4 km de remparts complets, quatre portes fortifiées et la collégiale Saint-Aubin. On en fait le tour à pied par les douves. C'est ici, le 12 avril 1365, qu'a été signé le traité de Guérande, qui a mis fin à la guerre de Succession de Bretagne entre Jean de Montfort et Charles de Blois. À la fin du XVᵉ siècle, Anne de Bretagne et sa cour s'y sont réfugiées près d'un mois pour fuir la peste qui frappait Nantes.", pos: [47.3283, -2.4294] },
         { nom: "Les marais salants", txt: "Visite avec un paludier ou à Terre de Sel : tu comprendras pourquoi la fleur de sel se récolte à la main, l'été, en fin de journée. Un paludier exploite en moyenne 50 à 60 œillets, soit 3 ou 4 hectares, et circule pieds nus sur les levées d'argile qui les séparent. Il en tire chaque année 60 à 90 tonnes de gros sel et seulement 2 à 3 tonnes de fleur de sel. Approche ton nez : la fleur de sel a une odeur de violette.", pos: [47.3050, -2.4730] },
         { nom: "La côte sauvage de Batz-sur-Mer", txt: "Des rochers, des criques et le sentier côtier jusqu'au Croisic. Monte au clocher de Batz pour la vue (payant).", pos: [47.2780, -2.4800] },
-        { nom: "Le Croisic", txt: "Le port, ses maisons d'armateurs et les mont-Esprit et mont-Lénigo, deux buttes faites du lest des navires. Les navires se délestaient ici des pierres qui les stabilisaient : à force, ce lest a formé des collines et même les petits îlots du port, les jonchères.", pos: [47.2930, -2.5110] }
+        { nom: "Le Croisic", txt: "Le port, ses maisons d'armateurs et les mont-Esprit et mont-Lénigo, deux buttes faites du lest des navires. Les navires se délestaient ici des pierres qui les stabilisaient : à force, ce lest a formé des collines et même les petits îlots du port, les jonchères.", pos: [47.2930, -2.5110] },
+        { nom: "La Turballe", txt: "Un vrai port de pêche, toujours bien vivant, réputé pour ses sardines et ses anchois : va voir les bateaux à quai et flâne le long du port. De part et d'autre, de belles plages de sable.", pos: [47.3472, -2.5136] }
       ],
       pepite: "Achète ton sel directement au bord du marais, dans les petites cabanes des paludiers : c'est moins cher qu'en boutique et c'est le producteur qui te le vend.",
       route: "On n'entre pas dans la cité intra-muros en camping-car : gare-toi sur les parkings à l'extérieur des remparts. Les petites routes entre les œillets sont étroites et sans accotement : prudence aux croisements.",
@@ -167,7 +169,7 @@ window.ROADBOOK = {
     {
       j: 6, ville: "La Brière", theme: "Chaumières et marais secret", km: 30,
       pos: [47.3700, -2.3280],
-      trace: [[47.2930, -2.5110], [47.3283, -2.4294], [47.3700, -2.3280], [47.3980, -2.3080]],
+      trace: [[47.3472, -2.5136], [47.3283, -2.4294], [47.3700, -2.3280], [47.3980, -2.3080]],
       photos: [
         { src: "photos/82-fedrun-parasol-chalands.jpg", legende: "Face aux chalands, sur l'île de Fédrun (juillet 2019)" },
         { src: "photos/83-fedrun-canal.jpg", legende: "Un canal de l'île de Fédrun, vu du chaland" },

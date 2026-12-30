@@ -6,7 +6,7 @@ window.ROADBOOK = {
  "titre": "La Loire-Atlantique en 7 jours",
  "sousTitre": "De Nantes à la Brière, par l'océan",
  "gabarit": "Pensé pour les camping-cars jusqu'à 7,50 m",
- "totalKm": 300,
+ "totalKm": 315,
  "langues": [
   "fr",
   "en",
@@ -321,7 +321,7 @@ window.ROADBOOK = {
    "j": 5,
    "ville": "Guérande",
    "theme": "L'or blanc des marais salants",
-   "km": 30,
+   "km": 45,
    "pos": [
     47.3283,
     -2.4294
@@ -346,6 +346,10 @@ window.ROADBOOK = {
     [
      47.293,
      -2.511
+    ],
+    [
+     47.3472,
+     -2.5136
     ]
    ],
    "photos": [
@@ -367,8 +371,8 @@ window.ROADBOOK = {
    ],
    "trace": [
     [
-     47.293,
-     -2.511
+     47.3472,
+     -2.5136
     ],
     [
      47.3283,
