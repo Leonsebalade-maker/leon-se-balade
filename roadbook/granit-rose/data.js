@@ -92,6 +92,9 @@ window.ROADBOOK = {
       voir: [],
       pepite: "À compléter avec notre vécu.",
       route: "De Trégastel à Lannion, on a pris le chemin des écoliers : la route qui longe la côte par l'Île-Grande et Trébeurden, avant de redescendre vers Lannion. On ne s'y est pas arrêtés cette fois.",
+      adresses: [
+        { type: "Crêperie", nom: "Crêperie de la Place", txt: "Sur la place du Général-Leclerc, au cœur du vieux Lannion. Notre dîner du soir : une galette aux Saint-Jacques, fondue de poireaux, crème et salade, puis une gourmande aux pommes caramel en dessert. Franchement très bon et le cadre est chouette : super ! Réservation : 02 96 45 88 20 (d'après OpenStreetMap).", pos: [48.7321, -3.4583] }
+      ],
       leon: "Première tentative pour rejoindre la vieille ville de Lannion : à mi-chemin, il s'est mis à tomber des cordes. Demi-tour ! En Bretagne, garde toujours un ciré à portée de main… et un plan B au chaud dans le camping-car.",
       nuits: [
         { type: "Aire (en saison)", nom: "Aire Onlypark de Lannion (Roud ar Roc'h)", txt: "Pour dormir en saison : au bord du Léguer, juste à côté du camping Les Deux Rives. Ouverte du printemps à l'automne : fin décembre, son site annonçait une réouverture le 5 mai 2027 (dates à vérifier chaque année). D'après le site officiel : 9 € les 24 h (de midi à midi), 13 € en juillet-août, hors électricité et taxe de séjour (0,66 € par personne et par nuit). Vidange et remplissage par jeton à 2,50 € les 20 minutes, réservés aux campeurs de l'aire. Bornes électriques 10 A, jeton à 2,50 € les 4 h. Pas de sanitaires. Animaux admis, tenus en laisse. Infos : www.onlypark.fr/aire-camping-car-lannion/", pos: [48.7239, -3.4493], verif: true },
