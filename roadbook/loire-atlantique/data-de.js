@@ -214,7 +214,7 @@ window.ROADBOOK_I18N.de = {
       ville: "Die Ufer der Loire, bis Champtoceaux", theme: "Der Deich der Divatte und die Hänge der Loire",
       voir: [
         { nom: "Der Deich der Divatte", txt: "Nimm beim Verlassen von Nantes den Deich der Divatte (Levée de la Divatte) am Südufer: Hier verläuft die Straße wirklich direkt an der Loire, hoch oben auf ihrem Damm. Fahr so weiter bis zur Brücke von Mauves. Entlang der Divatte sind mehrere Restaurants für ihre Froschschenkel und ihren Beurre blanc (eine Buttersoße aus der Gegend um Nantes) bekannt, etwa Le Clémence: eine bekannte Adresse, wo die Nanteser früher gern zum Sonntagsessen hinfuhren." },
-        { nom: "Mauves-sur-Loire", txt: "Überquere die Loire an der Brücke von Mauves: Das Dorf thront auf seinem Felssporn über dem Fluss. Fahr dann am Nordufer weiter bis Oudon." },
+        { nom: "Mauves-sur-Loire", txt: "Überquere die Loire an der Brücke von Mauves: Das Dorf thront auf seinem Felssporn über dem Fluss. Im Sommer gibt es gleich hinter der Brücke, unten am Ufer, eine sehr nette Guinguette, ein Freiluftlokal am Fluss (Öffnungszeiten bitte prüfen). Fahr dann am Nordufer weiter bis Oudon." },
         { nom: "Das Schloss von Oudon", txt: "Das Schloss und sein großer mittelalterlicher Turm thronen über dem Dorf (Besuchszeiten bitte prüfen)." },
         { nom: "Champtoceaux und Le Champalud", txt: "Überquere in Oudon wieder die Loire und fahr hinauf nach Champtoceaux, bis Le Champalud: ein herrliches Panorama über die Loire. Am nächsten Tag ist Clisson nur rund vierzig Kilometer entfernt, über die Weinbergstraßen: Du bist wieder bei Tag 2." }
       ],
