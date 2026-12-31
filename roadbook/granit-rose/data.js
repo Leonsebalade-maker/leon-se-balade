@@ -89,7 +89,7 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/41-lannion-place-leclerc.jpg", legende: "Façades d'ardoise et pans de bois, place du Général-Leclerc" },
         { src: "photos/42-lannion-rue-pans-de-bois.jpg", legende: "Les maisons à pans de bois du vieux Lannion, avec le pub Le Barn's au pied" },
-        { src: "photos/48-lannion-maison-pans-de-bois.jpg", legende: "Une maison à pans de bois rouges, dans une ruelle du vieux Lannion" },
+        { src: "photos/48-lannion-maison-pans-de-bois.jpg", legende: "Une maison à pans de bois rouges, dans une ruelle du vieux Lannion, avec sa grande photo de fête bretonne en vitrine" },
         { src: "photos/43-lannion-rue-pluie.jpg", legende: "Les pavés luisants sous la pluie et les décorations de fin d'année" },
         { src: "photos/40-lannion-leguer.jpg", legende: "Le Léguer à marée basse, au cœur de Lannion" },
         { src: "photos/45-lannion-monastere-sainte-anne.jpg", legende: "Au bord du Léguer, l'ancien monastère Sainte-Anne, aujourd'hui la médiathèque" },
