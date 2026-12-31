@@ -83,13 +83,24 @@ window.ROADBOOK = {
       ]
     },
     {
-      j: 3, ville: "Lannion", theme: "À compléter", km: 22,
+      j: 3, ville: "Lannion", theme: "La vieille ville, le marché et le Léguer", km: 22,
       pos: [48.7322, -3.4588],
       trace: [[48.8329, -3.5139], [48.8134, -3.5397], [48.8011, -3.5755], [48.7695, -3.5627], [48.7314, -3.4663]],
       photos: [
-        { src: "photos/40-lannion-leguer.jpg", legende: "Le Léguer à marée basse, au cœur de Lannion" }
+        { src: "photos/41-lannion-place-leclerc.jpg", legende: "Façades d'ardoise et pans de bois, place du Général-Leclerc" },
+        { src: "photos/42-lannion-rue-pans-de-bois.jpg", legende: "Une rue de maisons à pans de bois, dans le vieux Lannion" },
+        { src: "photos/43-lannion-rue-pluie.jpg", legende: "Les pavés luisants sous la pluie et les décorations de fin d'année" },
+        { src: "photos/40-lannion-leguer.jpg", legende: "Le Léguer à marée basse, au cœur de Lannion" },
+        { src: "photos/45-lannion-monastere-sainte-anne.jpg", legende: "Au bord du Léguer, l'ancien monastère Sainte-Anne (à vérifier)" },
+        { src: "photos/46-lannion-leguer-soleil.jpg", legende: "Balade le long du Léguer, quand le soleil revient" },
+        { src: "photos/47-lannion-vallee-leguer.jpg", legende: "La vallée boisée du Léguer, à marée basse" },
+        { src: "photos/44-lannion-lettres.jpg", legende: "Lannion, sous un ciel bien breton" }
       ],
-      voir: [],
+      voir: [
+        { nom: "La vieille ville et la place du Général-Leclerc", txt: "À 10 minutes à pied du parking, le cœur historique de Lannion : rues pavées, maisons à pans de bois et façades couvertes d'ardoise. Sur la place du Général-Leclerc, plusieurs maisons anciennes sont inscrites aux monuments historiques depuis les années 1920.", pos: [48.7321, -3.4585] },
+        { nom: "Le marché et les halles", txt: "On est tombés sur le jour de marché, un 31 décembre : des étals dans les rues et, à l'abri de la pluie, les halles avec leurs primeurs et un comptoir de thés et cafés. (Jour et horaires du marché à vérifier.)" },
+        { nom: "La balade le long du Léguer", txt: "Après le marché, on a suivi le Léguer à pied, au fil des quais puis dans sa vallée boisée. À marée basse, la rivière laisse voir ses bancs de vase et ses petites cascades. (À compléter avec notre vécu.)", pos: [48.7280, -3.4560] }
+      ],
       pepite: "À compléter avec notre vécu.",
       route: "De Trégastel à Lannion, on a pris le chemin des écoliers : la route qui longe la côte par l'Île-Grande et Trébeurden, avant de redescendre vers Lannion. On ne s'y est pas arrêtés cette fois.",
       adresses: [
