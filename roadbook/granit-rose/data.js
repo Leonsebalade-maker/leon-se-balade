@@ -99,7 +99,7 @@ window.ROADBOOK = {
       voir: [
         { nom: "La vieille ville et la place du Général-Leclerc", txt: "À 10 minutes à pied du parking, le cœur historique de Lannion : rues pavées, maisons à pans de bois et façades couvertes d'ardoise. Sur la place du Général-Leclerc, plusieurs maisons anciennes sont inscrites aux monuments historiques depuis les années 1920.", pos: [48.7321, -3.4585] },
         { nom: "Le marché et les halles", txt: "Le grand marché de Lannion a lieu tous les jeudis. À la belle saison, on y compte entre 400 et 700 exposants. Le 31 décembre, jour de notre passage, il y en avait encore au moins 150 ! Des étals dans les rues et, à l'abri de la pluie, les halles avec leurs primeurs et un comptoir de thés et cafés. (Horaires à vérifier.)" },
-        { nom: "La balade le long du Léguer", txt: "Après le marché, on a suivi le Léguer à pied, au fil des quais puis dans sa vallée boisée. À marée basse, la rivière laisse voir ses bancs de vase et ses petites cascades. (À compléter avec notre vécu.)", pos: [48.7280, -3.4560] }
+        { nom: "La balade le long du Léguer", txt: "Après le marché, on a suivi le Léguer à pied, au fil des quais puis dans sa vallée boisée. À marée basse, la rivière laisse voir ses bancs de vase et ses petites cascades. Notre balade a duré une heure.", pos: [48.7280, -3.4560] }
       ],
       pepite: "À compléter avec notre vécu.",
       route: "De Trégastel à Lannion, on a pris le chemin des écoliers : la route qui longe la côte par l'Île-Grande et Trébeurden, avant de redescendre vers Lannion. On ne s'y est pas arrêtés cette fois.",
