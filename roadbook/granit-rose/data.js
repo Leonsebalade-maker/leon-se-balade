@@ -105,7 +105,7 @@ window.ROADBOOK = {
       route: "De Trégastel à Lannion, on a pris le chemin des écoliers : la route qui longe la côte par l'Île-Grande et Trébeurden, avant de redescendre vers Lannion. On ne s'y est pas arrêtés cette fois.",
       adresses: [
         { type: "Crêperie", nom: "Crêperie de la Place", txt: "Sur la place du Général-Leclerc, au cœur du vieux Lannion. Notre dîner du soir : une galette aux Saint-Jacques, fondue de poireaux, crème et salade, puis une gourmande aux pommes caramel en dessert. Franchement très bon. Le cadre est très agréable, avec ses murs en vieilles pierres, et le personnel très accueillant et drôle : super ! Réservation : 02 96 45 88 20 (d'après OpenStreetMap).", pos: [48.7321, -3.4583] },
-        { type: "Bar", nom: "Le Barn's", txt: "Un pub installé dans les maisons à pans de bois, entre la place du Général-Leclerc et la rue des Chapeliers, avec sa terrasse. Notre pause pendant le marché : un très bon vin chaud, dans une ambiance sympa et chaleureuse. Tél. : 02 96 38 37 68 (à vérifier).", pos: [48.7320, -3.4581] }
+        { type: "Bar", nom: "Le Barn's", txt: "Un pub installé dans les maisons à pans de bois, entre la place du Général-Leclerc et la rue des Chapeliers, avec sa terrasse. Notre pause pendant le marché : un très bon vin chaud, dans une ambiance sympa et chaleureuse. Tél. : 02 96 38 37 68.", pos: [48.7320, -3.4581] }
       ],
       leon: "Première tentative pour rejoindre la vieille ville de Lannion : à mi-chemin, il s'est mis à tomber des cordes. Demi-tour ! En Bretagne, garde toujours un ciré à portée de main… et un plan B au chaud dans le camping-car.",
       nuits: [
