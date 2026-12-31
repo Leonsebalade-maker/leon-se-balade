@@ -88,7 +88,7 @@ window.ROADBOOK = {
       trace: [[48.8329, -3.5139], [48.8134, -3.5397], [48.8011, -3.5755], [48.7695, -3.5627], [48.7314, -3.4663]],
       photos: [
         { src: "photos/41-lannion-place-leclerc.jpg", legende: "Façades d'ardoise et pans de bois, place du Général-Leclerc" },
-        { src: "photos/42-lannion-rue-pans-de-bois.jpg", legende: "Une rue de maisons à pans de bois, dans le vieux Lannion" },
+        { src: "photos/42-lannion-rue-pans-de-bois.jpg", legende: "Les maisons à pans de bois du vieux Lannion, avec le pub Le Barn's au pied" },
         { src: "photos/43-lannion-rue-pluie.jpg", legende: "Les pavés luisants sous la pluie et les décorations de fin d'année" },
         { src: "photos/40-lannion-leguer.jpg", legende: "Le Léguer à marée basse, au cœur de Lannion" },
         { src: "photos/45-lannion-monastere-sainte-anne.jpg", legende: "Au bord du Léguer, l'ancien monastère Sainte-Anne, aujourd'hui la médiathèque" },
@@ -104,7 +104,8 @@ window.ROADBOOK = {
       pepite: "Notre coup de cœur du jour : le grand marché du jeudi. Même un 31 décembre, sous la pluie, plus de 150 exposants dans les rues et les halles. Organise ton étape pour être à Lannion un jeudi matin !",
       route: "De Trégastel à Lannion, on a pris le chemin des écoliers : la route qui longe la côte par l'Île-Grande et Trébeurden, avant de redescendre vers Lannion. On ne s'y est pas arrêtés cette fois.",
       adresses: [
-        { type: "Crêperie", nom: "Crêperie de la Place", txt: "Sur la place du Général-Leclerc, au cœur du vieux Lannion. Notre dîner du soir : une galette aux Saint-Jacques, fondue de poireaux, crème et salade, puis une gourmande aux pommes caramel en dessert. Franchement très bon. Le cadre est très agréable, avec ses murs en vieilles pierres, et le personnel très accueillant et drôle : super ! Réservation : 02 96 45 88 20 (d'après OpenStreetMap).", pos: [48.7321, -3.4583] }
+        { type: "Crêperie", nom: "Crêperie de la Place", txt: "Sur la place du Général-Leclerc, au cœur du vieux Lannion. Notre dîner du soir : une galette aux Saint-Jacques, fondue de poireaux, crème et salade, puis une gourmande aux pommes caramel en dessert. Franchement très bon. Le cadre est très agréable, avec ses murs en vieilles pierres, et le personnel très accueillant et drôle : super ! Réservation : 02 96 45 88 20 (d'après OpenStreetMap).", pos: [48.7321, -3.4583] },
+        { type: "Bar", nom: "Le Barn's", txt: "Un pub installé dans les maisons à pans de bois, entre la place du Général-Leclerc et la rue des Chapeliers, avec sa terrasse. Notre pause vin chaud pendant le marché, pour se réchauffer entre deux averses. Tél. : 02 96 38 37 68 (à vérifier).", pos: [48.7320, -3.4581] }
       ],
       leon: "Première tentative pour rejoindre la vieille ville de Lannion : à mi-chemin, il s'est mis à tomber des cordes. Demi-tour ! En Bretagne, garde toujours un ciré à portée de main… et un plan B au chaud dans le camping-car.",
       nuits: [
