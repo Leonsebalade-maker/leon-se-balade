@@ -91,14 +91,14 @@ window.ROADBOOK = {
         { src: "photos/42-lannion-rue-pans-de-bois.jpg", legende: "Une rue de maisons à pans de bois, dans le vieux Lannion" },
         { src: "photos/43-lannion-rue-pluie.jpg", legende: "Les pavés luisants sous la pluie et les décorations de fin d'année" },
         { src: "photos/40-lannion-leguer.jpg", legende: "Le Léguer à marée basse, au cœur de Lannion" },
-        { src: "photos/45-lannion-monastere-sainte-anne.jpg", legende: "Au bord du Léguer, l'ancien monastère Sainte-Anne (à vérifier)" },
+        { src: "photos/45-lannion-monastere-sainte-anne.jpg", legende: "Au bord du Léguer, l'ancien monastère Sainte-Anne, aujourd'hui la médiathèque" },
         { src: "photos/46-lannion-leguer-soleil.jpg", legende: "Balade le long du Léguer, quand le soleil revient" },
         { src: "photos/47-lannion-vallee-leguer.jpg", legende: "La vallée boisée du Léguer, à marée basse" },
         { src: "photos/44-lannion-lettres.jpg", legende: "Lannion, sous un ciel bien breton" }
       ],
       voir: [
         { nom: "La vieille ville et la place du Général-Leclerc", txt: "À 10 minutes à pied du parking, le cœur historique de Lannion : rues pavées, maisons à pans de bois et façades couvertes d'ardoise. Sur la place du Général-Leclerc, plusieurs maisons anciennes sont inscrites aux monuments historiques depuis les années 1920.", pos: [48.7321, -3.4585] },
-        { nom: "Le marché et les halles", txt: "On est tombés sur le jour de marché, un 31 décembre : des étals dans les rues et, à l'abri de la pluie, les halles avec leurs primeurs et un comptoir de thés et cafés. (Jour et horaires du marché à vérifier.)" },
+        { nom: "Le marché et les halles", txt: "Le grand marché de Lannion a lieu tous les jeudis. À la belle saison, on y compte entre 400 et 700 exposants. Le 31 décembre, jour de notre passage, il y en avait encore au moins 150 ! Des étals dans les rues et, à l'abri de la pluie, les halles avec leurs primeurs et un comptoir de thés et cafés. (Horaires à vérifier.)" },
         { nom: "La balade le long du Léguer", txt: "Après le marché, on a suivi le Léguer à pied, au fil des quais puis dans sa vallée boisée. À marée basse, la rivière laisse voir ses bancs de vase et ses petites cascades. (À compléter avec notre vécu.)", pos: [48.7280, -3.4560] }
       ],
       pepite: "À compléter avec notre vécu.",
