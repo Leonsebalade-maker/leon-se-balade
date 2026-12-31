@@ -12,3 +12,9 @@ Départ du voyage réel depuis Nantes, parcours exact encore à définir : on co
 - 10 photos retenues, en deux versions (`photos/` et `photos-reseaux/`), sans position GPS (métadonnées absentes).
 - Écartées : gros plans des sculptures du parc (œuvres récentes protégées, roadbook payant), une photo avec deux personnes reconnaissables,
   la façade du Castel Beau Site (plaque d'immatriculation visible), la petite chapelle aux gargouilles dans la lande (à identifier avec Pat).
+
+## Pistes à vérifier (livret d'accueil vu par Pat à Lannion, 31 décembre ; ne pas recopier son texte)
+- Lannion : escaliers et église de Brélévenez (panorama) ; distillerie Warenghem (whisky Armorik, visite) ; vallée de Goas Lagorn vers Beg Léguer par le chemin de halage ; « Les Tardives » (danse bretonne, vendredis soir d'été).
+- Perros-Guirec : plage de Trestraou ; vedettes vers les Sept-Îles (oiseaux).
+- Trégastel : plages Sainte-Anne, Grève Blanche, Grève Rose ; Forum (piscine d'eau de mer) ; moulin à marée ; vallée des Traouïero ; presqu'île Renote.
+- Pleumeur-Bodou : parc du Radôme (Cité des Télécoms, Planétarium, village gaulois en reconstruction, accrobranche) ; tour de l'Île-Grande et ses anciennes carrières (GR, environ 2 h 30).
