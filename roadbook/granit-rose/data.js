@@ -126,7 +126,9 @@ window.ROADBOOK = {
       j: 4, ville: "Trévou-Tréguignec", theme: "À compléter", km: 21,
       pos: [48.8187, -3.3553],
       trace: [[48.7314, -3.4663], [48.8187, -3.3553]],
-      voir: [],
+      voir: [
+        { nom: "La plage de Trestel", txt: "La grande plage de sable au bord de laquelle se trouve l'aire de camping-cars. L'anecdote : c'est une ancienne forêt engloutie par la mer ! Au XIXe siècle, des habitants fouillaient la plage à la pioche pour en sortir des troncs d'aulnes et de chênes enfouis à 60 ou 80 cm sous le sable, puis les revendaient. Les prairies voisines portent d'ailleurs le nom breton de Pen-ar-Guern, « le commencement de l'aulnaie ». (À compléter avec notre vécu.)", pos: [48.8180, -3.3560] }
+      ],
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
       nuits: [
