@@ -13,6 +13,7 @@ window.ROADBOOK_I18N.de = {
       photos: [
         { legende: "Die Grand'Porte am Abend" },
         { legende: "Das Schloss von Saint-Malo am Eingang von intra-muros" },
+        { legende: "Das Schloss von Saint-Malo, beleuchtet für die Route du Rhum" },
         { legende: "Das Rathaus, im Schloss untergebracht" },
         { legende: "Der Grand Bé bei Ebbe, links das Fort du Petit Bé und vorne das Meerwasserbecken von Bon-Secours" },
         { legende: "Das Fort National bei Ebbe, vom Schloss aus gesehen" }

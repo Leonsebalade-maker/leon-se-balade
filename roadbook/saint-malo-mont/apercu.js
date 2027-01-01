@@ -45,6 +45,10 @@ window.ROADBOOK = {
      "legende": "Le château de Saint-Malo, à l'entrée d'intra-muros"
     },
     {
+     "src": "photos/73-chateau-illumine-route-du-rhum.jpg",
+     "legende": "Le château de Saint-Malo illuminé pour la Route du Rhum"
+    },
+    {
      "src": "photos/42-hotel-de-ville-chateau.jpg",
      "legende": "L'hôtel de ville, installé dans le château"
     },

@@ -19,6 +19,9 @@ window.ROADBOOK_I18N["en"] = {
      "legende": "Saint-Malo castle, at the entrance to intra-muros"
     },
     {
+     "legende": "Saint-Malo castle lit up for the Route du Rhum"
+    },
+    {
      "legende": "The town hall, housed in the castle"
     },
     {

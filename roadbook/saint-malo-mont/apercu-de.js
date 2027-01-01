@@ -19,6 +19,9 @@ window.ROADBOOK_I18N["de"] = {
      "legende": "Das Schloss von Saint-Malo am Eingang von intra-muros"
     },
     {
+     "legende": "Das Schloss von Saint-Malo, beleuchtet für die Route du Rhum"
+    },
+    {
      "legende": "Das Rathaus, im Schloss untergebracht"
     },
     {

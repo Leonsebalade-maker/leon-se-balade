@@ -19,6 +19,9 @@ window.ROADBOOK_I18N["nl"] = {
      "legende": "Het kasteel van Saint-Malo, bij de ingang van intra-muros"
     },
     {
+     "legende": "Het kasteel van Saint-Malo verlicht voor de Route du Rhum"
+    },
+    {
      "legende": "Het stadhuis, gevestigd in het kasteel"
     },
     {
