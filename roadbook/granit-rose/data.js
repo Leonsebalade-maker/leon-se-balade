@@ -8,7 +8,7 @@ window.ROADBOOK = {
   titre: "La Côte de Granit rose",
   sousTitre: "De Perros-Guirec à Locquirec",
   gabarit: "Pensé pour les vans et les camping-cars jusqu'à 7,50 m",
-  totalKm: 25,
+  totalKm: 46,
   intro: "Les rochers roses de Ploumanac'h et de Trégastel, le sentier des douaniers, Lannion et le Trégor, jusqu'à la presqu'île de Locquirec. (Texte provisoire, à reprendre une fois le circuit bouclé.)",
   jours: [
     {
@@ -120,6 +120,17 @@ window.ROADBOOK = {
       nuits: [
         { type: "Aire (en saison)", nom: "Aire Onlypark de Lannion (Roud ar Roc'h)", txt: "Pour dormir en saison : au bord du Léguer, juste à côté du camping Les Deux Rives. Ouverte du printemps à l'automne : fin décembre, son site annonçait une réouverture le 5 mai 2027 (dates à vérifier chaque année). D'après le site officiel : 9 € les 24 h (de midi à midi), 13 € en juillet-août, hors électricité et taxe de séjour (0,66 € par personne et par nuit). Vidange et remplissage par jeton à 2,50 € les 20 minutes, réservés aux campeurs de l'aire. Bornes électriques 10 A, jeton à 2,50 € les 4 h. Pas de sanitaires. Animaux admis, tenus en laisse. Infos : www.onlypark.fr/aire-camping-car-lannion/", pos: [48.7239, -3.4493], verif: true },
         { type: "Parking (en hiver)", nom: "Parking camping-cars le long du Léguer", txt: "Notre nuit fin décembre, quand l'aire est fermée. Sur la rive gauche du Léguer, à Lannion. Franchement, pas super : s'il n'y avait pas eu d'autres camping-cars, on n'y serait pas restés. Mais il a le mérite d'exister ! Adresse d'après OpenStreetMap : 11 rue des Acacias, au niveau du magasin France Pare-Brise. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité. Fais le plein d'eau et les vidanges avant d'arriver.", pos: [48.7314, -3.4663], verif: true }
+      ]
+    },
+    {
+      j: 4, ville: "Trévou-Tréguignec", theme: "À compléter", km: 21,
+      pos: [48.8187, -3.3553],
+      trace: [[48.7314, -3.4663], [48.8187, -3.3553]],
+      voir: [],
+      pepite: "À compléter avec notre vécu.",
+      route: "À compléter avec notre vécu.",
+      nuits: [
+        { type: "Aire", nom: "Aire Camping-Car Park de Trévou-Tréguignec", txt: "Notre refuge un soir de grosse tempête, au bord de la plage de Trestel. D'après OpenStreetMap : aire du réseau Camping-Car Park, ouverte toute l'année, 24 places, eau, vidange, électricité, toilettes et wifi, camping-cars jusqu'à 9 m, environ 12,70 € la nuit d'octobre à avril et 14,30 € le reste de l'année. Infos et réservation : www.campingcarpark.com. (À compléter avec notre vécu.)", pos: [48.8187, -3.3553], verif: true }
       ]
     }
   ],
