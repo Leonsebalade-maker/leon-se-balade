@@ -133,7 +133,7 @@ window.ROADBOOK = {
         { src: "photos/53-trestel-vers-le-bourg.jpg", legende: "La plage de Trestel, côté village" }
       ],
       voir: [
-        { nom: "La plage de Trestel", txt: "La grande plage de sable au bord de laquelle se trouve l'aire de camping-cars. L'anecdote : c'est une ancienne forêt engloutie par la mer ! Au XIXe siècle, des habitants fouillaient la plage à la pioche pour en sortir des troncs d'aulnes et de chênes enfouis à 60 ou 80 cm sous le sable, puis les revendaient. Les prairies voisines portent d'ailleurs le nom breton de Pen-ar-Guern, « le commencement de l'aulnaie ». (À compléter avec notre vécu.)", pos: [48.8180, -3.3560] }
+        { nom: "La plage de Trestel", txt: "La grande plage de sable au bord de laquelle se trouve l'aire de camping-cars. L'anecdote : c'est une ancienne forêt engloutie par la mer ! Au XIXe siècle, des habitants fouillaient la plage à la pioche pour en sortir des troncs d'aulnes et de chênes enfouis à 60 ou 80 cm sous le sable, puis les revendaient. Les prairies voisines portent d'ailleurs le nom breton de Pen-ar-Guern, « le commencement de l'aulnaie ». Notre balade ? Un vent de folie avec la tempête, on tenait à peine debout ! Mais quelle plage : très grande, magnifique, encadrée de rochers et de falaises de chaque côté. On l'imagine sublime en été.", pos: [48.8180, -3.3560] }
       ],
       pepite: "À compléter avec notre vécu.",
       route: "À compléter avec notre vécu.",
