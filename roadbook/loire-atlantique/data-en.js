@@ -70,7 +70,7 @@ window.ROADBOOK_I18N.en = {
       ville: "Pornic", theme: "The Jade Coast",
       photos: [
         { legende: "Pornic's old harbour and its castle" },
-        { legende: "Pointe Saint-Gildas, in Préfailles" }
+        { legende: "Heavy seas at Pointe Saint-Gildas, in Préfailles" }
       ],
       voir: [
         { nom: "Pornic's old harbour", txt: "The castle, the fishermen's houses and the Curé Nantais to taste: a washed-rind cheese created in 1880 in Saint-Julien-de-Concelles, from a recipe handed down, so they say, by a passing priest, and made in Pornic since 1987. The castle, built in wood in the 10th century by Duke Alain Barbetorte, then in stone by the lords of Rais, belonged in the 15th century to Gilles de Rais, our “Bluebeard” from day 1: it was confiscated from him at the time of his trial. In the 19th century, Flaubert and Renoir came to Pornic in search of inspiration." },

@@ -70,7 +70,7 @@ window.ROADBOOK_I18N.de = {
       ville: "Pornic", theme: "Die Jadeküste",
       photos: [
         { legende: "Der alte Hafen von Pornic und sein Schloss" },
-        { legende: "Die Pointe Saint-Gildas in Préfailles" }
+        { legende: "Schwere See an der Pointe Saint-Gildas in Préfailles" }
       ],
       voir: [
         { nom: "Der alte Hafen von Pornic", txt: "Das Schloss, die Fischerhäuser und der Curé nantais zum Probieren: ein Rotschmierkäse, entstanden 1880 in Saint-Julien-de-Concelles nach einem Rezept, das angeblich ein durchreisender Pfarrer weitergab, und seit 1987 in Pornic hergestellt. Das Schloss, im 10. Jahrhundert von Herzog Alain Barbetorte aus Holz und dann von den Herren von Rais aus Stein erbaut, gehörte im 15. Jahrhundert Gilles de Rais, unserem „Blaubart“ von Tag 1: Es wurde ihm zur Zeit seines Prozesses entzogen. Im 19. Jahrhundert suchten Flaubert und Renoir in Pornic Inspiration." },

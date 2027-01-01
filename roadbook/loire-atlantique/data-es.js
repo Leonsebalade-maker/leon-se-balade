@@ -70,7 +70,7 @@ window.ROADBOOK_I18N.es = {
       ville: "Pornic", theme: "La Costa de Jade",
       photos: [
         { legende: "El puerto viejo de Pornic y su castillo" },
-        { legende: "La punta Saint-Gildas, en Préfailles" }
+        { legende: "Mar gruesa en la punta Saint-Gildas, en Préfailles" }
       ],
       voir: [
         { nom: "El puerto viejo de Pornic", txt: "El castillo, las casas de pescadores y el Curé nantais para probar: un queso de corteza lavada nacido en 1880 en Saint-Julien-de-Concelles, de una receta transmitida, según dicen, por un cura de paso, y elaborado en Pornic desde 1987. El castillo, construido en madera en el siglo X por el duque Alain Barbetorte y luego en piedra por los señores de Rais, perteneció en el siglo XV a Gilles de Rais, nuestro «Barba Azul» del día 1: se le confiscó en el momento de su juicio. En el siglo XIX, Flaubert y Renoir vinieron a Pornic en busca de inspiración." },

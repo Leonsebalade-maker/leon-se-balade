@@ -70,7 +70,7 @@ window.ROADBOOK_I18N.nl = {
       ville: "Pornic", theme: "De Jadekust",
       photos: [
         { legende: "De oude haven van Pornic en zijn kasteel" },
-        { legende: "De Pointe Saint-Gildas, in Préfailles" }
+        { legende: "Woeste zee bij de Pointe Saint-Gildas, in Préfailles" }
       ],
       voir: [
         { nom: "De oude haven van Pornic", txt: "Het kasteel, de vissershuizen en de Curé nantais om te proeven: een kaas met gewassen korst, ontstaan in 1880 in Saint-Julien-de-Concelles, naar een recept dat naar verluidt door een passerende pastoor werd doorgegeven, en sinds 1987 in Pornic gemaakt. Het kasteel, in de 10e eeuw in hout gebouwd door hertog Alain Barbetorte en daarna in steen door de heren van Rais, was in de 15e eeuw van Gilles de Rais, onze ‘Blauwbaard’ van dag 1: het werd hem afgenomen ten tijde van zijn proces. In de 19e eeuw kwamen Flaubert en Renoir in Pornic inspiratie opdoen." },

@@ -78,7 +78,7 @@ window.ROADBOOK = {
       trace: [[47.0868, -1.2817], [47.10, -1.65], [47.1155, -2.1030], [47.1330, -2.2440]],
       photos: [
         { src: "photos/74-pornic-port-chateau.jpg", legende: "Le vieux port de Pornic et son château", credit: { auteur: "Chin844", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Vue_Pornic.jpg" } },
-        { src: "photos/75-prefailles-pointe-saint-gildas.jpg", legende: "La pointe Saint-Gildas, à Préfailles", credit: { auteur: "Kev22", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Pr%C3%A9failles_-_Pointe_Saint-Gildas_01.jpg" } }
+        { src: "photos/104-prefailles-vagues.jpg", legende: "Grosse mer à la pointe Saint-Gildas, à Préfailles" }
       ],
       voir: [
         { nom: "Le vieux port de Pornic", txt: "Le château, les maisons de pêcheurs et le Curé nantais à goûter : un fromage à croûte lavée né en 1880 à Saint-Julien-de-Concelles, d'une recette transmise, dit-on, par un curé de passage, et fabriqué à Pornic depuis 1987. Le château, bâti en bois au Xᵉ siècle par le duc Alain Barbetorte puis en pierre par les seigneurs de Rais, a appartenu au XVᵉ siècle à Gilles de Rais, notre « Barbe-Bleue » du jour 1 : il lui a été confisqué au moment de son procès. Au XIXᵉ siècle, Flaubert et Renoir sont venus chercher l'inspiration à Pornic.", pos: [47.1155, -2.1030] },
