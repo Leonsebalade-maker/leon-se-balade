@@ -42,6 +42,8 @@ input[type=checkbox]{width:24px;height:24px;flex:none;accent-color:var(--olive)}
 details{font-size:15px}summary{min-height:44px;padding:10px 0;cursor:pointer;color:var(--terra);font-weight:600}details p{margin:0}
 .doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:0 18px 16px}
 .rescue{display:block;padding:14px 18px;border-radius:16px;background:var(--terra);color:#fff;text-decoration:none}.rescue strong,.rescue small{display:block}.rescue strong{font-size:18px}.rescue small{font-size:15px}
+.sync{display:block;width:calc(100% - 36px);margin:0 18px 16px}#err{margin:0 18px;color:#8a2f12;font-weight:600}
+.buy{margin-top:12px}
 .road{background:var(--olive)}
 .recs.in{padding:0}.recs.in li:last-child{border:0}.yes{color:#2f6b3c}.shop .keep:has(:checked){color:inherit;text-decoration:none}
 .own{display:flex;align-items:center;gap:10px;border-bottom:1px solid #d9d3c3}.shop .own label{flex:1;border:0}.own button{padding:6px 12px;border-color:transparent;color:var(--terra)}
