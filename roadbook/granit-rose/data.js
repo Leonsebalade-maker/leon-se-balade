@@ -170,7 +170,7 @@ window.ROADBOOK = {
       pepite: "À compléter avec notre vécu.",
       route: "On s'est arrêtés à Tréguier pour faire le plein de gasoil, puis on s'est posés sur le port, sur le parking réservé aux camping-cars. De là, on monte à pied jusqu'à la grande place de la cathédrale.",
       adresses: [
-        { type: "Parking", nom: "Parking camping-cars du port", txt: "Sur le port de Tréguier, un parking réservé aux camping-cars, pratique pour visiter la ville à pied. (Tarif et services à préciser.)", pos: [48.7886, -3.2250] },
+        { type: "Parking", nom: "Parking camping-cars du port", txt: "Sur le port de Tréguier, un parking réservé aux camping-cars, pratique pour visiter la ville à pied. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité.", pos: [48.7886, -3.2250] },
         { type: "Boulangerie", nom: "Sur la place de la cathédrale", txt: "Pain, kouign-amann et crêpes trouvés sur la grande place. (Nom et avis à compléter.)" }
       ],
       nuits: []
