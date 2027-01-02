@@ -172,7 +172,7 @@ window.ROADBOOK = {
       adresses: [
         { type: "Parking", nom: "Parking camping-cars du port", txt: "Sur le port de Tréguier, un parking réservé aux camping-cars, pratique pour visiter la ville à pied. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité.", pos: [48.7886, -3.2250] },
         { type: "Boulangerie", nom: "Boulangerie Patrick Dussurgey", txt: "13 place du Martray, la grande place au pied de la cathédrale : c'est là qu'on a trouvé notre pain et des kouign-amann. (Avis à compléter.) Ouverte du mardi au samedi de 7 h à 19 h et le dimanche de 7 h à 13 h, fermée le lundi (horaires à vérifier). Tél. : 02 96 92 20 67.", pos: [48.7871, -3.2306] },
-        { type: "Crêperie", nom: "Ker Lipous", txt: "10 place du Martray, sur la grande place au pied de la cathédrale : c'est là qu'on a acheté nos crêpes. (Avis à compléter.) Tél. : 07 81 79 30 06. Horaires à vérifier.", pos: [48.7871, -3.2303] }
+        { type: "Crêperie", nom: "Ker Lipous", txt: "10 place du Martray, sur la grande place au pied de la cathédrale : c'est là qu'on a acheté nos crêpes. Bon à savoir : c'était bien ouvert un samedi de janvier, alors que les horaires affichés en ligne l'annonçaient fermé. (Avis à compléter.) Tél. : 07 81 79 30 06.", pos: [48.7871, -3.2303] }
       ],
       nuits: []
     }
