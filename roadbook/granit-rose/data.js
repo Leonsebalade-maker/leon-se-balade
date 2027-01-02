@@ -123,7 +123,7 @@ window.ROADBOOK = {
       ]
     },
     {
-      j: 4, ville: "Trévou-Tréguignec", theme: "À compléter", km: 21,
+      j: 4, ville: "Trévou-Tréguignec", theme: "La plage de Trestel, sous la tempête", km: 21,
       pos: [48.8187, -3.3553],
       trace: [[48.7314, -3.4663], [48.8187, -3.3553]],
       photos: [
