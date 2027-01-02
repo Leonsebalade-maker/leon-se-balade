@@ -75,7 +75,8 @@ window.ROADBOOK_I18N.de = {
         { legende: "Der große Strand Le Sillon und seine Wellenbrecher im Jahr 1927, hinten intra-muros" },
         { legende: "Die gemeißelten Felsen, vom Abbé Fouré in die Klippe gehauen" },
         { legende: "Eine der Figuren des Abbé Fouré, dem Meer zugewandt" },
-        { legende: "Ein bärtiges Gesicht, direkt in den Granit gemeißelt" }
+        { legende: "Ein bärtiges Gesicht, direkt in den Granit gemeißelt" },
+        { legende: "Ein Krake, von Abbé Fouré in den Granit gemeißelt" }
       ],
       voir: [
         { nom: "Der Strand Le Sillon", txt: "Der große Strand von Saint-Malo mit seinen hölzernen Wellenbrechern, Tausenden Baumstämmen, die in den Sand gerammt wurden, um die Wellen zu brechen. Sie sind fast zwei Jahrhunderte alt: 2021 wurden bei großen Bauarbeiten rund tausend davon herausgezogen. Die Hälfte wurde wieder eingesetzt, die andere durch identische, 7 m lange Eichenstämme ersetzt, die tief in den Sand getrieben wurden." },

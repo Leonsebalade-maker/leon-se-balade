@@ -75,7 +75,8 @@ window.ROADBOOK_I18N.nl = {
         { legende: "Het grote strand van de Sillon en zijn golfbrekers in 1927, met intra-muros op de achtergrond" },
         { legende: "De gebeeldhouwde rotsen, door abbé Fouré in de klif uitgehouwen" },
         { legende: "Een van de figuren van abbé Fouré, met uitzicht op zee" },
-        { legende: "Een gebaard gezicht, rechtstreeks in het graniet gehouwen" }
+        { legende: "Een gebaard gezicht, rechtstreeks in het graniet gehouwen" },
+        { legende: "Een octopus, door abbé Fouré in het graniet gebeiteld" }
       ],
       voir: [
         { nom: "Het strand van de Sillon", txt: "Het grote strand van Saint-Malo met zijn houten golfbrekers, duizenden boomstammen die in het zand zijn geslagen om de golven te breken. Ze zijn bijna twee eeuwen oud: in 2021 werden er bij grote werken zo'n duizend weggehaald. De helft werd teruggeplaatst, de andere helft vervangen door identieke eikenstammen van 7 m, diep in het zand geslagen." },

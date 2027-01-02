@@ -75,7 +75,8 @@ window.ROADBOOK_I18N.en = {
         { legende: "Sillon beach and its breakwaters in 1927, intra-muros in the distance" },
         { legende: "The carved rocks, cut into the cliff by Father Fouré" },
         { legende: "One of Father Fouré's figures, facing the sea" },
-        { legende: "A bearded face, carved straight into the granite" }
+        { legende: "A bearded face, carved straight into the granite" },
+        { legende: "An octopus carved into the granite by Abbé Fouré" }
       ],
       voir: [
         { nom: "Sillon beach", txt: "Saint-Malo's big beach and its wooden breakwaters, thousands of tree trunks planted in the sand to break the waves. They're almost two centuries old: in 2021, major works removed about a thousand of them. Half were replanted, the other half replaced with identical 7 m oak trunks, driven deep into the sand." },

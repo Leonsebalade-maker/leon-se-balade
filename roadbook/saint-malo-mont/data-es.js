@@ -75,7 +75,8 @@ window.ROADBOOK_I18N.es = {
         { legende: "La gran playa del Sillon y sus rompeolas en 1927, con intra-muros al fondo" },
         { legende: "Las rocas esculpidas, talladas en el acantilado por el abad Fouré" },
         { legende: "Uno de los personajes del abad Fouré, frente al mar" },
-        { legende: "Un rostro barbudo, esculpido directamente en el granito" }
+        { legende: "Un rostro barbudo, esculpido directamente en el granito" },
+        { legende: "Un pulpo esculpido en el granito por el abate Fouré" }
       ],
       voir: [
         { nom: "La playa del Sillon", txt: "La gran playa de Saint-Malo y sus rompeolas de madera, miles de troncos clavados en la arena para romper las olas. Tienen casi dos siglos: en 2021, unas grandes obras retiraron un millar. La mitad se volvió a plantar y la otra se sustituyó por troncos de roble idénticos de 7 m, hundidos profundamente en la arena." },
