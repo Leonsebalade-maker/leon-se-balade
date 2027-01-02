@@ -22,16 +22,23 @@
   // Matériel : à la maison tout est là ; dans Léon, le feu plus ce qu'on a embarqué
   const inLeon = () => st.place === "leon";
   const has = k => [...k].every(x => !inLeon() || (x !== "t" && st.gear[x]));
-  const how = r => { if (!inLeon()) return r.h; const l = ["ca", "c", "a", ""].filter(k => r.w[k] && has(k)); return l.length ? l[0] : null; };
+  const how = r => { if (!inLeon()) return r.h; const l = ["ca", "c", "a", ""].filter(k => r.w[k] && has(k)); return l.length ? l.sort((x, y) => r.w[x][0] - r.w[y][0])[0] : null; };
+  // Dans Léon, on va au simple : peu de temps, peu d'ingrédients à acheter
+  const effort = r => r.w[how(r)][0] + 1.5 * Object.values(r.i).filter(q => q).length;
   const LABEL = { "": "Casserole et poêle", c: "Cookéo", a: "Airfryer", ca: "Cookéo et airfryer", t: "Thermomix", ta: "Thermomix et airfryer" };
-  const pool = d => R.filter(r => (!r.s || r.s === season(d)) && !st.ban.includes(r.id) && how(r) !== null);
+  const pool = d => {
+    const all = R.filter(r => (!r.s || r.s === season(d)) && !st.ban.includes(r.id) && how(r) !== null);
+    if (!inLeon()) return all;
+    const quick = all.filter(r => r.w[how(r)][0] <= 30);
+    return quick.length >= 10 ? quick : all.sort((a, b) => effort(a) - effort(b)).slice(0, 10);
+  };
   const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
   // Variété : au plus deux plats d'une même famille, au moins un poisson, et on évite la semaine en cours
   function compose(start) {
     const p = pool(plus(start, 0)); let best = null, top = -99;
     for (let k = 0; k < 300; k++) {
       const w = shuffle(p).slice(0, 7), n = {}; w.forEach(r => n[r.c] = (n[r.c] || 0) + 1);
-      let s = -3 * w.filter(r => st.week.includes(r.id)).length - 4 * Object.values(n).reduce((a, x) => a + Math.max(0, x - 2), 0) + (n.poisson ? 5 : 0) + (n.vege ? 3 : 0) + (inLeon() ? w.filter(r => how(r) !== "").length : 0);
+      let s = -3 * w.filter(r => st.week.includes(r.id)).length - 4 * Object.values(n).reduce((a, x) => a + Math.max(0, x - 2), 0) + (n.poisson ? 5 : 0) + (n.vege ? 3 : 0) + (inLeon() ? -w.reduce((a, r) => a + effort(r), 0) / 20 : 0);
       if (s > top) { top = s; best = w; }
     }
     const ids = best.map(r => r.id); while (ids.length < 7) ids.push(null); return ids;
@@ -45,7 +52,7 @@
   const range = () => { const a = plus(st.start, 0), b = plus(st.start, 6), f = (d, o) => d.toLocaleDateString("fr-FR", o); return `Du ${f(a, { day: "numeric", month: a.getMonth() === b.getMonth() ? undefined : "long" })} au ${f(b, { day: "numeric", month: "long" })}`; };
 
   const place = () => `<section class="place" aria-label="Où cuisines-tu ?"><div class="seg"><button data-a="place" data-p="maison" aria-pressed="${!inLeon()}">À la maison</button><button data-a="place" data-p="leon" aria-pressed="${inLeon()}">Dans Léon</button></div>
-    ${inLeon() ? `<div class="gear"><label><input type="checkbox" data-g="c"${st.gear.c ? " checked" : ""}>J’ai le Cookéo</label><label><input type="checkbox" data-g="a"${st.gear.a ? " checked" : ""}>J’ai l’airfryer</label></div>
+    ${inLeon() ? `<div class="gear"><label><input type="checkbox" data-g="c"${st.gear.c ? " checked" : ""}>J’ai le Cookéo</label><label><input type="checkbox" data-g="a"${st.gear.a ? " checked" : ""}>J’ai l’airfryer</label></div><p class="tip">Simple et rapide d’abord : « Nouvelle semaine » et « Surprends-moi » visent 30 min maximum.</p>
     ${st.gear.c || st.gear.a ? `<details><summary>Éviter de faire sauter la borne</summary><p>Une borne de 6 A fournit environ 1 380 W, une de 10 A environ 2 300 W. L’airfryer et beaucoup de Cookéo demandent 1 200 à 1 700 W : vérifie l’étiquette sous l’appareil. Utilise-les l’un après l’autre, sans chauffage électrique ni bouilloire en même temps.</p></details>` : ""}` : ""}</section>`;
   function vMenu() {
     const today = iso(new Date());
@@ -81,7 +88,7 @@
   const hits = (r, ws) => { const h = norm(r.n + " " + Object.keys(r.i).map(k => ING[k][0]).join(" ") + " " + Object.keys(r.w).filter(has).map(k => LABEL[k]).join(" ")); return ws.filter(w => h.includes(w)).length; };
   function cards(pick) {
     const ws = words(); let l = R.filter(r => how(r) !== null).map(r => [r, hits(r, ws)]).filter(x => !ws.length || x[1]);
-    l.sort((a, b) => b[1] - a[1]);
+    l.sort((a, b) => b[1] - a[1] || (inLeon() ? effort(a[0]) - effort(b[0]) : 0));
     const now = season(new Date());
     return l.length ? l.map(([r, h]) => `<li><${pick === undefined ? `a href="#r-${r.id}"` : `button data-a="pick" data-i="${pick}" data-id="${r.id}"`} class="rec"><strong>${r.n}</strong><small>${r.w[how(r)][0]} min, ${LABEL[how(r)].toLowerCase()}${r.s && r.s !== now ? ", hors saison" : ""}${st.ban.includes(r.id) ? ", écartée" : ""}${ws.length > 1 ? `, ${h} ingrédient${h > 1 ? "s" : ""} sur ${ws.length}` : ""}</small></${pick === undefined ? "a" : "button"}></li>`).join("") : "<li><p class='none'>Rien avec ces ingrédients. Essaie-en un seul, par exemple « œufs ».</p></li>";
   }

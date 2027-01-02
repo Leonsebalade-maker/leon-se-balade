@@ -40,6 +40,7 @@ input[type=checkbox]{width:24px;height:24px;flex:none;accent-color:var(--olive)}
 .seg [aria-pressed=true],.vers [aria-pressed=true]{background:var(--olive);border-color:var(--olive);color:#fff}
 .gear{display:flex;flex-wrap:wrap;gap:0 24px;padding-top:8px}.gear label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
 details{font-size:15px}summary{min-height:44px;padding:10px 0;cursor:pointer;color:var(--terra);font-weight:600}details p{margin:0}
+.tip{margin:4px 0;font-size:15px;color:var(--olive)}
 .vers{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px 0}.warn{background:#f6d9c8}
 .recs{padding:8px 18px}.recs li{border-bottom:1px solid #d9d3c3}
 .rec{display:block;width:100%;text-align:left;padding:14px 0;color:inherit;text-decoration:none;border:0;border-radius:0;font-weight:400}.rec strong,.rec small{display:block}
