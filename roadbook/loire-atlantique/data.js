@@ -17,7 +17,7 @@ window.ROADBOOK = {
       photos: [
         { src: "photos/100-nantes-chateau-ducs.jpg", legende: "Le château des ducs de Bretagne, à Nantes" },
         { src: "photos/101-nantes-passage-pommeraye.jpg", legende: "Le passage Pommeraye et ses escaliers sculptés", credit: { auteur: "Velvet", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Nantes_passage_pommeraye.JPG" } },
-        { src: "photos/102-nantes-grand-elephant.jpg", legende: "Le Grand Éléphant des Machines de l'île", credit: { auteur: "Guilhem Vellut", licence: "CC BY 2.0", licenceUrl: "https://creativecommons.org/licenses/by/2.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Les_Machines_de_l%27Ile_@_Nantes_(7936101566).jpg" } },
+        { src: "photos/105-nantes-grand-elephant.jpg", legende: "Le Grand Éléphant des Machines de l'île" },
         { src: "photos/103-nantes-carrousel-mondes-marins.jpg", legende: "Le Carrousel des Mondes Marins, sur l'île de Nantes", credit: { auteur: "Fab5669", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Nantes_-_carrousel_des_mondes_marins_(03).JPG" } },
         { src: "photos/71-trentemoult-maisons.jpg", legende: "Les maisons colorées de Trentemoult", credit: { auteur: "Eagertourist", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr", source: "https://commons.wikimedia.org/wiki/File:Trentemoult_(Rez%C3%A9).jpg" } }
       ],

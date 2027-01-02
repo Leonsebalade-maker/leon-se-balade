@@ -14,6 +14,7 @@ window.ROADBOOK_I18N.nl = {
         { legende: "De Grand'Porte in de avond" },
         { legende: "Het kasteel van Saint-Malo, bij de ingang van intra-muros" },
         { legende: "Het kasteel van Saint-Malo verlicht voor de Route du Rhum" },
+        { legende: "Intra-muros bij nacht, weerspiegeld in het havenbekken" },
         { legende: "Het stadhuis, gevestigd in het kasteel" },
         { legende: "De Grand Bé bij eb, links het fort van de Petit Bé en vooraan het zeebad van Bon-Secours" },
         { legende: "Het Fort National bij eb, gezien vanaf het kasteel" }

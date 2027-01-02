@@ -22,6 +22,9 @@ window.ROADBOOK_I18N["es"] = {
      "legende": "El castillo de Saint-Malo iluminado para la Route du Rhum"
     },
     {
+     "legende": "Intra-muros de noche, con sus reflejos en la dársena"
+    },
+    {
      "legende": "El ayuntamiento, instalado en el castillo"
     },
     {

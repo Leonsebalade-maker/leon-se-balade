@@ -14,6 +14,7 @@ window.ROADBOOK_I18N.es = {
         { legende: "La Grand'Porte al atardecer" },
         { legende: "El castillo de Saint-Malo, a la entrada de intra-muros" },
         { legende: "El castillo de Saint-Malo iluminado para la Route du Rhum" },
+        { legende: "Intra-muros de noche, con sus reflejos en la dársena" },
         { legende: "El ayuntamiento, instalado en el castillo" },
         { legende: "El Grand Bé con la marea baja, el fuerte del Petit Bé a la izquierda y la piscina de Bon-Secours en primer plano" },
         { legende: "El Fort National con la marea baja, visto desde el castillo" }

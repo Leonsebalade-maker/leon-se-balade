@@ -14,6 +14,7 @@ window.ROADBOOK_I18N.en = {
         { legende: "The Grand'Porte in the evening" },
         { legende: "Saint-Malo castle, at the entrance to intra-muros" },
         { legende: "Saint-Malo castle lit up for the Route du Rhum" },
+        { legende: "Intra-muros at night, reflected in the harbour basin" },
         { legende: "The town hall, housed in the castle" },
         { legende: "The Grand Bé at low tide, the Petit Bé fort on the left and the Bon-Secours pool in the foreground" },
         { legende: "Fort National at low tide, seen from the castle" }

@@ -55,14 +55,8 @@ window.ROADBOOK = {
      }
     },
     {
-     "src": "photos/102-nantes-grand-elephant.jpg",
-     "legende": "Le Grand Éléphant des Machines de l'île",
-     "credit": {
-      "auteur": "Guilhem Vellut",
-      "licence": "CC BY 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/deed.fr",
-      "source": "https://commons.wikimedia.org/wiki/File:Les_Machines_de_l%27Ile_@_Nantes_(7936101566).jpg"
-     }
+     "src": "photos/105-nantes-grand-elephant.jpg",
+     "legende": "Le Grand Éléphant des Machines de l'île"
     },
     {
      "src": "photos/103-nantes-carrousel-mondes-marins.jpg",

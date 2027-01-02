@@ -22,6 +22,9 @@ window.ROADBOOK_I18N["de"] = {
      "legende": "Das Schloss von Saint-Malo, beleuchtet für die Route du Rhum"
     },
     {
+     "legende": "Intra-muros bei Nacht, mit seinen Spiegelungen im Hafenbecken"
+    },
+    {
      "legende": "Das Rathaus, im Schloss untergebracht"
     },
     {
