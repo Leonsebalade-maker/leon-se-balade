@@ -93,7 +93,7 @@
     const dish = (r, t) => `<li><a class="rec" href="#r-${r.id}"><strong>${r.n}</strong><small>${r.w[how(r)][0]} min. ${t}</small></a></li>`;
     const ok = R.filter(r => how(r) !== null), full = ok.filter(r => Object.keys(r.i).every(k => k in STOCK)).sort((a, b) => need(a).length - need(b).length || effort(a) - effort(b));
     const near = ok.filter(r => !full.includes(r)).map(r => [r, Object.keys(r.i).filter(k => !(k in STOCK))]).filter(x => x[1].length <= 2 && x[0].w[how(x[0])][0] <= 30).sort((a, b) => a[1].length - b[1].length || effort(a[0]) - effort(b[0])).slice(0, 8);
-    return `<header class="bar"><h1>Placard de secours</h1><p>De quoi dîner quand tout est fermé : ${done} sur ${total} à bord</p><div class="meter"><i style="width:${done / total * 100}%"></i></div></header>
+    return `<header class="bar"><a class="home" href="#menu">Retour à l’accueil</a><h1>Placard de secours</h1><p>De quoi dîner quand tout est fermé : ${done} sur ${total} à bord</p><div class="meter"><i style="width:${done / total * 100}%"></i></div></header>
       <div class="acts"><button class="main" data-a="trip">Nouveau voyage : tout remettre à zéro</button></div><p class="since">${st.checked ? `Dernière remise à zéro : ${plus(st.checked, 0).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}` : "Avant chaque départ, remets à zéro puis coche ce que tu trouves dans le placard."}</p>
       <div class="shop"><fieldset><legend>À garder à bord</legend>${all.map(k => `<label class="keep"><input type="checkbox" data-s="${k}"${on(k) ? " checked" : ""}><span>${sName(k)}</span><b>${STOCK[k]}</b></label>`).join("")}${st.mine.map((m, i) => `<div class="own"><label class="keep"><input type="checkbox" data-m="${i}"${m.on ? " checked" : ""}><span>${esc(m.t)}</span></label><button data-a="unmine" data-i="${i}" aria-label="Retirer ${esc(m.t)}">Retirer</button></div>`).join("")}</fieldset></div>
       <form class="add" id="addmine"><input id="mine" aria-label="Ajouter un article au placard" placeholder="Ajouter : café, biscottes…" autocomplete="off" enterkeyhint="done"><button>Ajouter</button></form>
@@ -107,7 +107,7 @@
   let editing = false;
   function vDepart() {
     const t = trip(), g = tripItems(), all = g.flatMap(x => x[1]), done = all.filter(x => t.on.includes(x)).length, n = all.length - done;
-    return `<header class="bar"><h1>Départ de Léon</h1><p role="status">${!all.length ? "Liste vide" : n ? `${n} point${n > 1 ? "s" : ""} à vérifier` : "Tout est vérifié, bonne route !"}</p><div class="meter"><i style="width:${all.length ? done / all.length * 100 : 0}%"></i></div></header>
+    return `<header class="bar"><a class="home" href="#menu">Retour à l’accueil</a><h1>Départ de Léon</h1><p role="status">${!all.length ? "Liste vide" : n ? `${n} point${n > 1 ? "s" : ""} à vérifier` : "Tout est vérifié, bonne route !"}</p><div class="meter"><i style="width:${all.length ? done / all.length * 100 : 0}%"></i></div></header>
       <div class="place"><div class="seg">${Object.entries(TRIPS).map(([k, v]) => `<button data-a="dep" data-l="${k}" aria-pressed="${k === st.dep}">${v[0]}</button>`).join("")}</div></div>
       <div class="acts"><button class="main" data-a="zero">Remettre à zéro</button><button data-a="edit" aria-pressed="${editing}">${editing ? "Terminer" : "Modifier la liste"}</button></div>
       ${t.at ? `<p class="since">Dernière remise à zéro : ${new Date(t.at).toLocaleString("fr-FR", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}</p>` : ""}
