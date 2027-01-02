@@ -103,7 +103,8 @@
   }
   // Départ : par liste, articles cochés (on), masqués (off) et ajoutés (mine), plus la date de remise à zéro (at)
   const trip = () => st.trips[st.dep] ||= { on: [], off: [], mine: [], at: null };
-  const tripItems = () => { const t = trip(), g = Object.entries(TRIPS[st.dep][1]).map(([n, l]) => [n, l.filter(x => !t.off.includes(x))]); if (t.mine.length) g.push(["Nos ajouts", t.mine]); return g.filter(x => x[1].length); };
+  const tripBase = () => Object.values(TRIPS[st.dep][1]).flat();
+  const tripItems = () => { const t = trip(), g = Object.entries(TRIPS[st.dep][1]).map(([n, l]) => [n, l.filter(x => !t.off.includes(x))]); const base = tripBase().map(norm), own = t.mine.filter(x => !base.includes(norm(x))), on = g.find(x => x[0] === "À bord"); if (own.length) on ? on[1].push(...own) : g.push(["À bord", own]); return g.filter(x => x[1].length); };
   let editing = false;
   function vDepart() {
     const t = trip(), g = tripItems(), all = g.flatMap(x => x[1]), done = all.filter(x => t.on.includes(x)).length, n = all.length - done;
@@ -153,13 +154,13 @@
   const change = (msg, f) => { const b = snap(); f(); save(); draw(); toast(msg, () => { st = JSON.parse(b); save(); draw(); }); };
   const acts = {
     dep(b) { st.dep = b.dataset.l; editing = false; save(); draw(); document.querySelector(`[data-l="${st.dep}"]`)?.focus({ preventScroll: true }); },
-    zero() { change("Check-list remise à zéro.", () => { trip().on = []; trip().at = Date.now(); }); scrollTo(0, 0); },
+    zero() { change(trip().mine.length ? "Check-list remise à zéro, ajouts effacés." : "Check-list remise à zéro.", () => { trip().on = []; trip().mine = []; trip().at = Date.now(); }); scrollTo(0, 0); },
     buy(b) {
       const y = scrollY, l = tripItems().find(x => x[0] === b.dataset.g)[1].filter(x => !trip().on.includes(x) && !st.extra.some(e => e.t === x && !e.on));
       l.length ? change(`${l.length} article${l.length > 1 ? "s ajoutés" : " ajouté"} aux courses.`, () => { st.extra = st.extra.filter(e => !l.includes(e.t)).concat(l.map(t => ({ t, on: false }))); }) : toast("Tout ce qui manque est déjà dans les courses."); scrollTo(0, y);
     },
     edit() { editing = !editing; stay(["[data-a=edit]"]); },
-    drop(b) { const x = b.dataset.t, y = scrollY; change("Point retiré de la liste.", () => { const t = trip(); t.on = t.on.filter(i => i !== x); if (t.mine.includes(x)) t.mine = t.mine.filter(i => i !== x); else t.off.push(x); }); scrollTo(0, y); },
+    drop(b) { const x = b.dataset.t, y = scrollY; change("Point retiré de la liste.", () => { const t = trip(); t.on = t.on.filter(i => i !== x); t.mine = t.mine.filter(i => norm(i) !== norm(x)); if (tripBase().includes(x)) t.off.push(x); }); scrollTo(0, y); },
     restore() { change("Points remis dans la liste.", () => { trip().off = []; }); },
     restock() {
       const miss = Object.keys(STOCK).filter(k => !st.stock.includes(k)).map(sLabel).concat(st.mine.filter(m => !m.on).map(m => m.t)).filter(t => !st.extra.some(e => e.t === t && !e.on));
@@ -167,7 +168,7 @@
     },
     full() { change("Placard complet.", () => { st.stock = Object.keys(STOCK); st.mine.forEach(m => m.on = true); }); },
     // Nouveau voyage : on décoche tout, et on retire des courses les articles que le placard y avait mis
-    trip() { change("Placard remis à zéro.", () => { const mine = [...Object.keys(STOCK).map(sLabel), ...st.mine.map(m => m.t)]; st.stock = []; st.mine.forEach(m => m.on = false); st.extra = st.extra.filter(e => !mine.includes(e.t)); st.checked = iso(new Date()); }); scrollTo(0, 0); },
+    trip() { change(st.mine.length ? "Placard remis à zéro, ajouts effacés." : "Placard remis à zéro.", () => { const mine = [...Object.keys(STOCK).map(sLabel), ...st.mine.map(m => m.t)]; st.stock = []; st.mine = []; st.extra = st.extra.filter(e => !mine.includes(e.t)); st.checked = iso(new Date()); }); scrollTo(0, 0); },
     unmine(b) { change("Article retiré du placard.", () => { st.mine.splice(+b.dataset.i, 1); }); },
     place(b) { st.place = b.dataset.p; save(); draw(); document.querySelector(`[data-p="${st.place}"]`)?.focus({ preventScroll: true }); },
     ver(b) { ver = b.dataset.k; draw(); document.querySelector(".vers [aria-pressed=true]")?.focus({ preventScroll: true }); },

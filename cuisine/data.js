@@ -329,7 +329,7 @@ const TRIPS = {
     "Mécanique et sécurité": ["Pression des pneus, à froid", "Niveaux : huile, liquide de refroidissement, lave-glace", "Feux et essuie-glaces testés", "Gilets, triangle et extincteur à bord", "Roue de secours ou kit anticrevaison", "Poids total vérifié, charge bien répartie"],
     "Eau, gaz, électricité": ["Plein d’eau propre", "Bouteilles de gaz vérifiées", "Batterie cellule chargée", "Câble, rallonge et adaptateurs de prise", "Cassette vide et produit WC", "Tuyau et raccords d’eau"],
     "Indispensables du quotidien": ["Papier toilette", "Sopalin", "Serviettes de toilette", "Serviettes en papier", "Mouchoirs", "Savon, shampoing et dentifrice", "Torchons et éponges", "Liquide vaisselle", "Lessive et pinces à linge", "Sacs-poubelle", "Produit nettoyant et lingettes", "Pelle et balayette", "Boîtes, papier alu et film alimentaire", "Briquet ou allumettes", "Lampe torche et piles", "Crème solaire et anti-moustiques"],
-    "À bord": ["Placard de secours vérifié", "Cookéo ou airfryer embarqué", "Mixeur plongeant", "Draps, couette et oreillers", "Vêtements, pluie et soleil", "Chargeurs et batteries externes", "Matériel photo et vidéo pour les Reels"],
+    "À bord": ["Placard de secours vérifié", "Cookéo ou airfryer embarqué", "Mixeur plongeant", "Draps, couette et oreillers", "Vêtements, pluie et soleil", "Traitement en cours", "Ordinateur portable", "Disque dur externe", "Batterie externe", "Chargeurs et câbles", "Matériel photo et vidéo pour les Reels"],
     "À la maison": ["Frigo trié, poubelles sorties", "Eau et gaz coupés", "Appareils débranchés", "Fenêtres et volets fermés", "Courrier et plantes confiés à quelqu’un", "Alarme activée, porte fermée à clé"]
   }]
 };
