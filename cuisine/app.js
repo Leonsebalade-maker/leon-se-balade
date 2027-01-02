@@ -1,0 +1,140 @@
+/* © 2027 Léon se balade (leonsebalade.com) – tous droits réservés. */
+(() => {
+  const $ = s => document.querySelector(s), KEY = "cuisine-leon";
+  const D = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"];
+  const byId = Object.fromEntries(R.map(r => [r.id, r]));
+  const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+  const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe");
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const plus = (s, n) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d + n); };
+  const nextMonday = () => { const t = new Date(), k = (t.getDay() + 6) % 7; t.setDate(t.getDate() - k + (k > 4 ? 7 : 0)); return iso(t); };
+  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [] };
+  try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && Array.isArray(o.week) && o.week.length === 7) { st = { ...st, ...o }; st.week = st.week.map(i => byId[i] ? i : null); } } catch (_) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
+  let undo = null, timer, lock = null, leon = false, query = "";
+  const toast = (msg, back) => {
+    clearTimeout(timer); undo = back || null; const t = $("#toast"); t.hidden = false;
+    t.innerHTML = `<span>${esc(msg)}</span>${back ? '<button data-a="undo">Annuler</button>' : ""}`; timer = setTimeout(() => t.hidden = true, 6000);
+  };
+  const snap = () => JSON.stringify(st);
+
+  const season = d => { const m = d.getMonth() + 1; return m >= 5 && m <= 9 ? "e" : "h"; };
+  const pool = d => R.filter(r => (!r.s || r.s === season(d)) && !st.ban.includes(r.id));
+  const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // Variété : au plus deux plats d'une même famille, au moins un poisson, et on évite la semaine en cours
+  function compose(start) {
+    const p = pool(plus(start, 0)); let best = null, top = -99;
+    for (let k = 0; k < 300; k++) {
+      const w = shuffle(p).slice(0, 7), n = {}; w.forEach(r => n[r.c] = (n[r.c] || 0) + 1);
+      let s = -3 * w.filter(r => st.week.includes(r.id)).length - 4 * Object.values(n).reduce((a, x) => a + Math.max(0, x - 2), 0) + (n.poisson ? 5 : 0) + (n.vege ? 3 : 0);
+      if (s > top) { top = s; best = w; }
+    }
+    const ids = best.map(r => r.id); while (ids.length < 7) ids.push(null); return ids;
+  }
+
+  const fmt = (q, u) => u === null ? "" : u === "" ? `${Math.ceil(q)}` : u === "g" ? `${Math.round(q)} g` : `${Math.ceil(q)} ${u}${q > 1 && !u.includes(".") ? "s" : ""}`;
+  function shopping() {
+    const t = {}; st.week.forEach(id => id && Object.entries(byId[id].i).forEach(([k, q]) => t[k] = (t[k] || 0) + q)); return t;
+  }
+  const isGot = (k, q) => k in st.got && st.got[k] >= q;
+  const range = () => { const a = plus(st.start, 0), b = plus(st.start, 6), f = (d, o) => d.toLocaleDateString("fr-FR", o); return `Du ${f(a, { day: "numeric", month: a.getMonth() === b.getMonth() ? undefined : "long" })} au ${f(b, { day: "numeric", month: "long" })}`; };
+
+  function vMenu() {
+    const today = iso(new Date());
+    const row = (id, i) => {
+      const d = plus(st.start, i), r = byId[id], nx = byId[st.week[i + 1]];
+      return `<li class="${iso(d) === today ? "today" : ""}"><div class="when">${D[i]} ${d.getDate()}</div>
+        ${r ? `<a class="dish" href="#r-${r.id}">${r.n}</a><small>${r.t} min${r.p === 4 ? ", avec un midi d’avance" : ""}</small>` : '<span class="dish off">Pas de cuisine ce soir</span>'}
+        ${nx && nx.v ? `<p class="eve">Ce soir : ${nx.v.charAt(0).toLowerCase() + nx.v.slice(1)}.</p>` : ""}
+        <button class="swap" data-a="swap" data-i="${i}" aria-label="Changer le dîner de ${D[i].toLowerCase()}">Changer</button></li>`;
+    };
+    const prep = st.week.map((id, i) => byId[id]?.m ? `<li><b>${D[i]}</b> ${byId[id].m}</li>` : "").join("");
+    const first = byId[st.week[0]];
+    return `<header class="hero"><img src="icons/icon-512.png" alt="" width="132" height="132"><div><h1>La cuisine de Léon</h1><p>${range()}</p></div></header>
+      ${first?.v ? `<p class="card note">La veille du lundi : ${first.v.charAt(0).toLowerCase() + first.v.slice(1)}.</p>` : ""}
+      <ol class="week">${st.week.map(row).join("")}</ol>
+      <div class="acts"><button class="main" data-a="new">Nouvelle semaine</button><button data-a="share">Envoyer ce menu</button><button data-a="receive">Recevoir un menu</button></div>
+      ${prep ? `<section class="card"><h2>À préparer d’avance</h2><p>Une demi-heure en début de semaine, puis au frigo en boîtes fermées.</p><ul class="prep">${prep}</ul></section>` : ""}`;
+  }
+  function vShop() {
+    const t = shopping(), keys = Object.keys(t); let total = 0, done = 0;
+    const box = (id, on, a, b) => { total++; if (on) done++; return `<label><input type="checkbox" data-k="${esc(id)}"${on ? " checked" : ""}><span>${a}</span><b>${b}</b></label>`; };
+    const html = AISLES.map((n, x) => { const l = keys.filter(k => ING[k][2] === x).sort((a, b) => ING[a][0].localeCompare(ING[b][0], "fr"));
+      return l.length ? `<fieldset><legend>${n}</legend>${l.map(k => box(k, isGot(k, t[k]), ING[k][0], fmt(t[k], ING[k][1]))).join("")}</fieldset>` : ""; }).join("");
+    const ex = st.extra.map((e, i) => box("+" + i, e.on, esc(e.t), "")).join("");
+    return `<header class="bar"><h1>Courses</h1><p>${done} sur ${total} dans le panier</p><div class="meter"><i style="width:${total ? done / total * 100 : 0}%"></i></div></header>
+      <form id="add" class="add"><input id="extra" aria-label="Ajouter un article" placeholder="Ajouter : café, croquettes…" autocomplete="off" enterkeyhint="done"><button class="main">Ajouter</button></form>
+      <div class="shop">${ex ? `<fieldset><legend>En plus</legend>${ex}</fieldset>` : ""}${html}</div>
+      <div class="acts"><button class="main" data-a="list">Envoyer la liste</button><button data-a="uncheck">Tout décocher</button>${st.extra.some(e => e.on) ? '<button data-a="clean">Retirer les extras cochés</button>' : ""}</div>`;
+  }
+  const words = () => norm(query).split(/[,;]+/).map(w => w.trim().replace(/[sx]$/, "")).filter(w => w.length > 1);
+  const hits = (r, ws) => { const h = norm(r.n + " " + Object.keys(r.i).map(k => ING[k][0]).join(" ")); return ws.filter(w => h.includes(w)).length; };
+  function cards(pick) {
+    const ws = words(); let l = R.filter(r => !leon || r.l).map(r => [r, hits(r, ws)]).filter(x => !ws.length || x[1]);
+    l.sort((a, b) => b[1] - a[1]);
+    const now = season(new Date());
+    return l.length ? l.map(([r, h]) => `<li><${pick === undefined ? `a href="#r-${r.id}"` : `button data-a="pick" data-i="${pick}" data-id="${r.id}"`} class="rec"><strong>${r.n}</strong><small>${r.t} min${r.s && r.s !== now ? ", hors saison" : ""}${st.ban.includes(r.id) ? ", écartée" : ""}${ws.length > 1 ? `, ${h} ingrédient${h > 1 ? "s" : ""} sur ${ws.length}` : ""}</small></${pick === undefined ? "a" : "button"}></li>`).join("") : "<li><p class='none'>Rien avec ces ingrédients. Essaie-en un seul, par exemple « œufs ».</p></li>";
+  }
+  const vRec = () => `<header class="bar"><h1>Recettes</h1><p>Vide-frigo : écris ce que tu as, séparé par des virgules.</p></header>
+    <div class="add"><input id="q" type="search" aria-label="Ingrédients disponibles" placeholder="poireaux, œufs, jambon" value="${esc(query)}" autocomplete="off"></div>
+    <label class="chip"><input type="checkbox" id="leon"${leon ? " checked" : ""}><span>Faisable dans Léon, sans Thermomix ni airfryer</span></label><ul class="recs" id="recs">${cards()}</ul>`;
+  function vOne(r) {
+    const ban = st.ban.includes(r.id);
+    return `<article class="one"><a class="back" href="#menu" data-a="back">Retour</a><h1>${r.n}</h1><p>${r.t} min environ, ${r.p} portions${r.p === 4 ? " : deux pour ce soir, deux pour un midi" : ""}</p>
+      ${r.v ? `<p class="card note">La veille : ${r.v.charAt(0).toLowerCase() + r.v.slice(1)}.</p>` : ""}
+      <section class="card"><h2>Ingrédients</h2><ul class="ing">${Object.entries(r.i).map(([k, q]) => `<li><span>${ING[k][0]}</span><b>${q === 0.5 ? "½" : fmt(q, ING[k][1])}</b></li>`).join("")}</ul></section>
+      <section class="card"><h2>Préparation</h2><ol class="steps">${r.e.map(e => `<li>${e}</li>`).join("")}</ol></section>
+      <div class="acts">${"wakeLock" in navigator ? `<button class="main" data-a="lock">${lock ? "Écran maintenu allumé" : "Garder l’écran allumé"}</button>` : ""}<button data-a="ban" data-id="${r.id}">${ban ? "Proposer à nouveau" : "Ne plus proposer"}</button></div></article>`;
+  }
+  const dlg = $("#dlg");
+  const open = html => { dlg.innerHTML = `<div class="sheet"><button class="close" data-a="close">Fermer</button>${html}</div>`; if (!dlg.open) dlg.showModal(); };
+  function draw(top) {
+    const h = location.hash.slice(1), r = h.startsWith("r-") && byId[h.slice(2)], tab = r || h === "recettes" ? "recettes" : h === "courses" ? "courses" : "menu";
+    $("#view").innerHTML = r ? vOne(r) : tab === "recettes" ? vRec() : tab === "courses" ? vShop() : vMenu();
+    document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    if (top) scrollTo(0, 0);
+    if (!r && lock) { lock.release().catch(() => {}); lock = null; }
+  }
+  async function send(title, text) {
+    try { if (navigator.share) return await navigator.share({ title, text }); } catch (e) { if (e.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(text); toast("Copié : tu peux le coller dans un message."); } catch (_) { toast("Envoi impossible sur ce navigateur."); }
+  }
+  const change = (msg, f) => { const b = snap(); f(); save(); draw(); toast(msg, () => { st = JSON.parse(b); save(); draw(); }); };
+  const acts = {
+    undo() { const u = undo; $("#toast").hidden = true; u && u(); },
+    close() { dlg.close(); },
+    back(b, e) { if (history.length > 1) { e.preventDefault(); history.back(); } },
+    new() { change("Nouvelle semaine prête.", () => { const w = nextMonday(); st.start = w; st.week = compose(w); st.got = {}; }); scrollTo(0, 0); },
+    swap(b) { const i = +b.dataset.i; query = ""; leon = false; open(`<h2>${D[i]} soir</h2><div class="acts"><button class="main" data-a="random" data-i="${i}">Surprends-moi</button><button data-a="pick" data-i="${i}" data-id="">Pas de cuisine</button></div><ul class="recs">${cards(i)}</ul>`); },
+    random(b) { const l = pool(plus(st.start, +b.dataset.i)).filter(r => !st.week.includes(r.id)); if (!l.length) return; acts.pick({ dataset: { i: b.dataset.i, id: shuffle(l)[0].id } }); },
+    pick(b) { dlg.close(); change("Menu modifié, courses à jour.", () => { st.week[+b.dataset.i] = b.dataset.id || null; }); },
+    share() { send("Menu de la semaine", `Menu de la semaine\n${range()}\n\n${st.week.map((id, i) => `${D[i]} : ${byId[id]?.n || "pas de cuisine"}`).join("\n")}\n\nPour l’ouvrir dans l’appli, copie ce message entier puis touche « Recevoir un menu ».\n[menu ${st.start} ${st.week.map(i => i || "x").join(" ")}]`); },
+    receive() { open('<h2>Recevoir un menu</h2><p>Colle ici le message reçu en entier.</p><textarea id="code" rows="5" aria-label="Message reçu"></textarea><p id="err" role="alert"></p><div class="acts"><button class="main" data-a="load">Utiliser ce menu</button></div>'); },
+    load() {
+      const m = $("#code").value.match(/\[menu (\d{4}-\d\d-\d\d) ([a-z -]+)\]/), w = m && m[2].trim().split(/\s+/);
+      if (!w || w.length !== 7 || !w.every(i => i === "x" || byId[i])) { $("#err").textContent = "Je ne trouve pas de menu : vérifie que la dernière ligne entre crochets est bien là."; return; }
+      dlg.close(); change("Menu reçu.", () => { st.start = m[1]; st.week = w.map(i => i === "x" ? null : i); st.got = {}; });
+    },
+    list() {
+      const t = shopping(), out = [], ex = st.extra.filter(e => !e.on).map(e => e.t); if (ex.length) out.push("En plus", ...ex, "");
+      AISLES.forEach((n, x) => { const l = Object.keys(t).filter(k => ING[k][2] === x && !isGot(k, t[k])).map(k => [ING[k][0], fmt(t[k], ING[k][1])].filter(Boolean).join(" : ")); if (l.length) out.push(n.toUpperCase(), ...l, ""); });
+      out.length ? send("Courses", out.join("\n").trim()) : toast("Tout est déjà dans le panier.");
+    },
+    uncheck() { change("Liste décochée.", () => { st.got = {}; st.extra.forEach(e => e.on = false); }); },
+    clean() { change("Extras retirés.", () => { st.extra = st.extra.filter(e => !e.on); }); },
+    ban(b) { const id = b.dataset.id, on = st.ban.includes(id); change(on ? "Recette de nouveau proposée." : "Recette écartée des prochaines semaines.", () => { st.ban = on ? st.ban.filter(x => x !== id) : [...st.ban, id]; }); },
+    async lock(b) { try { if (lock) { await lock.release(); lock = null; } else lock = await navigator.wakeLock.request("screen"); b.textContent = lock ? "Écran maintenu allumé" : "Garder l’écran allumé"; } catch (_) { toast("Ton téléphone refuse (mode économie d’énergie ?)."); } }
+  };
+  document.addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b) acts[b.dataset.a](b, e); });
+  document.addEventListener("change", e => {
+    const k = e.target.dataset.k;
+    if (k) { if (k[0] === "+") st.extra[+k.slice(1)].on = e.target.checked; else if (e.target.checked) st.got[k] = shopping()[k]; else delete st.got[k]; save(); draw(); document.querySelector(`[data-k="${k}"]`)?.focus({ preventScroll: true }); }
+    if (e.target.id === "leon") { leon = e.target.checked; $("#recs").innerHTML = cards(); }
+  });
+  document.addEventListener("input", e => { if (e.target.id === "q") { query = e.target.value; $("#recs").innerHTML = cards(); } });
+  document.addEventListener("submit", e => { e.preventDefault(); const t = $("#extra")?.value.trim(); if (t) { st.extra.push({ t, on: false }); save(); draw(); $("#extra").focus(); } });
+  document.addEventListener("visibilitychange", async () => { if (!document.hidden && lock) try { lock = await navigator.wakeLock.request("screen"); } catch (_) { lock = null; } });
+  addEventListener("hashchange", () => { $("#toast").hidden = true; draw(true); });
+  draw();
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+})();
