@@ -18,3 +18,8 @@ Départ du voyage réel depuis Nantes, parcours exact encore à définir : on co
 - Perros-Guirec : plage de Trestraou ; vedettes vers les Sept-Îles (oiseaux).
 - Trégastel : plages Sainte-Anne, Grève Blanche, Grève Rose ; Forum (piscine d'eau de mer) ; moulin à marée ; vallée des Traouïero ; presqu'île Renote.
 - Pleumeur-Bodou : parc du Radôme (Cité des Télécoms, Planétarium, village gaulois en reconstruction, accrobranche) ; tour de l'Île-Grande et ses anciennes carrières (GR, environ 2 h 30).
+
+## État au 2 janvier 2027 : roadbook en pause
+- Voyage écourté par la tempête : 5 jours faits sur le terrain (Perros-Guirec, Trégastel, Lannion, Trévou-Tréguignec, Tréguier), environ 58 km.
+- Pat reprendra le roadbook plus tard pour l'achever. Titre « de Perros-Guirec à Locquirec » conservé en attendant.
+- Reste à faire : fin du circuit (vers Locquirec), nuit du jour 5, intro définitive, « Avant de partir » (marées, vent et hiver, aires fermées hors saison, vélos interdits sur le halage du Léguer), traductions, aperçu jour 1 offert, clé d'accès, droits de la photo noir et blanc de Lannion (photo 48).
