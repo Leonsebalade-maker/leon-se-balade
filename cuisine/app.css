@@ -45,6 +45,12 @@ details{font-size:15px}summary{min-height:44px;padding:10px 0;cursor:pointer;col
 .rescue{display:block;padding:14px 18px;border-radius:16px;background:var(--terra);color:#fff;text-decoration:none}.rescue strong,.rescue small{display:block}.rescue strong{font-size:18px}.rescue small{font-size:15px}
 #err{margin:0 18px;color:#8a2f12;font-weight:600}
 .buy{margin-top:12px}
+.fridge{grid-column:1/-1;background:var(--sand);color:var(--olive-d)}
+.chips{padding:10px 18px}.chips h2{font-size:20px;margin-bottom:10px}.chips div{display:flex;flex-wrap:wrap;gap:8px}.chips button{background:#fff;border-color:#b9b4a6;font-weight:500;padding:8px 14px}
+.chips [aria-pressed=true]{background:var(--olive);border-color:var(--olive);color:#fff}
+.float{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));padding:10px 18px;pointer-events:none;z-index:4}.float button{width:100%;min-height:52px;font-size:18px;pointer-events:auto;box-shadow:0 4px 14px #28302555}
+.idea h3{margin:0;font:700 20px/1.2 var(--serif)}.idea h3 a{color:inherit;text-decoration:none}.idea small{color:var(--olive);font-size:15px}.idea p{margin:6px 0 0}.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:22px;background:var(--olive);color:#fff;font-weight:600;text-decoration:none}button:disabled{opacity:.7}
 .road{background:var(--olive)}
 .recs.in{padding:0}.recs.in li:last-child{border:0}.yes{color:#2f6b3c}.shop .keep:has(:checked){color:inherit;text-decoration:none}
 .own{display:flex;align-items:center;gap:10px;border-bottom:1px solid #d9d3c3}.shop .own label{flex:1;border:0}.own button{padding:6px 12px;border-color:transparent;color:var(--terra)}

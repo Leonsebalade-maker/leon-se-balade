@@ -8,7 +8,7 @@
   const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const plus = (s, n) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d + n); };
   const nextMonday = () => { const t = new Date(), k = (t.getDay() + 6) % 7; t.setDate(t.getDate() - k + (k > 4 ? 7 : 0)); return iso(t); };
-  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [], mine: [], checked: null, dep: "etape", trips: {} };
+  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [], mine: [], checked: null, dep: "etape", trips: {}, fridge: { maison: [], leon: [] } };
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && Array.isArray(o.week) && o.week.length === 7) { st = { ...st, ...o }; st.week = st.week.map(i => byId[i] ? i : null); } } catch (_) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
   let undo = null, timer, lock = null, query = "", ver = null;
@@ -67,7 +67,7 @@
     const prep = st.week.map((id, i) => byId[id]?.m ? `<li><b>${D[i]}</b> ${byId[id].m}</li>` : "").join("");
     const first = byId[st.week[0]];
     return `<header class="hero"><img src="icons/icon-512.png" alt="" width="132" height="132"><div><h1>La cuisine de Léon</h1><p>${range()}</p></div></header>
-      ${place()}<div class="doors"><a class="rescue" href="#placard"><strong>Placard de secours</strong><small>Dîner sans faire les courses</small></a><a class="rescue road" href="#depart"><strong>Check-list de départ</strong><small>Ne rien oublier avant de rouler</small></a></div>
+      ${place()}<div class="doors"><a class="rescue fridge" href="#frigo"><strong>Qu’est-ce que j’ai ?</strong><small>3 recettes avec ton frigo et tes placards</small></a><a class="rescue" href="#placard"><strong>Placard de secours</strong><small>Dîner sans faire les courses</small></a><a class="rescue road" href="#depart"><strong>Check-list de départ</strong><small>Ne rien oublier avant de rouler</small></a></div>
       ${first?.v ? `<p class="card note">La veille du lundi : ${first.v.charAt(0).toLowerCase() + first.v.slice(1)}.</p>` : ""}
       <ol class="week">${st.week.map(row).join("")}</ol>
       <div class="acts"><button class="main" data-a="new">Nouvelle semaine</button><button data-a="share">Envoyer ce menu</button><button data-a="receive">Recevoir un menu</button></div>
@@ -100,6 +100,60 @@
       <div class="acts">${left.length + mineLeft ? '<button class="main" data-a="restock">Mettre ce qui manque dans les courses</button><button data-a="full">Tout est à bord</button>' : '<p class="yes">Placard complet, bon voyage !</p>'}</div>
       <section class="card"><h2>Plats possibles</h2><ul class="recs in">${full.map(r => dish(r, need(r).length ? `Il manque : ${list(need(r))}` : "<b class='yes'>Prêt à cuisiner</b>")).join("")}</ul></section>
       <section class="card"><h2>Avec un ou deux produits en plus</h2><ul class="recs in">${near.map(([r, m]) => dish(r, `À acheter : ${list(m)}`)).join("")}</ul></section>`;
+  }
+  // Frigo et placards : une liste par lieu ; dans Léon, les articles de réserve sont ceux du placard de secours.
+  // Huile, condiments et épices (dernier rayon) sont supposés présents et seulement rappelés.
+  const shelf = k => inLeon() && k in STOCK ? st.stock : st.fridge[st.place];
+  const own = k => shelf(k).includes(k), basic = k => ING[k][2] === 6, short = k => sName(k).split(",")[0];
+  const mineKeys = () => Object.keys(ING).filter(k => !basic(k) && own(k));
+  const setOwn = (k, on) => { const l = shelf(k), i = l.indexOf(k); if (on && i < 0) l.push(k); if (!on && i >= 0) l.splice(i, 1); };
+  const lack = r => Object.keys(r.i).filter(k => !basic(k) && !own(k));
+  const MINOR = ["oignon", "ail", "bouillon", "beurre", "citron"];
+  function ideas() {
+    const now = season(new Date());
+    const l = R.filter(r => how(r) !== null && !st.ban.includes(r.id)).map(r => {
+      const use = Object.keys(r.i).filter(k => !basic(k) && own(k) && !MINOR.includes(k)), no = lack(r);
+      const s = use.reduce((a, k) => a + (ING[k][2] < 3 ? 1.6 : 1), 0) - no.reduce((a, k) => a + (MINOR.includes(k) ? 1 : 1.8), 0) + (no.length ? 0 : 4) - r.w[how(r)][0] / 30 - (r.s && r.s !== now ? 1 : 0);
+      return { r, s, use, no };
+    }).filter(x => x.use.length);
+    // Variété : on pénalise un plat de la même famille que ceux déjà retenus dans le même lot de trois
+    const out = [];
+    while (l.length) { const c = out.slice(out.length - out.length % 3).map(x => x.r.c), v = x => x.s - 1.5 * c.filter(y => y === x.r.c).length; l.sort((a, b) => v(b) - v(a)); out.push(l.shift()); }
+    return out.slice(0, 12);
+  }
+  let page = 0;
+  const count = () => { const n = mineKeys().length; return n ? `${n} produit${n > 1 ? "s" : ""} sous la main` : "Touche ce que tu as, ou écris-le"; };
+  function vFridge() {
+    return `<header class="bar"><a class="home" href="#menu">Retour à l’accueil</a><h1>Qu’est-ce que j’ai ?</h1><p id="fcount" role="status">${count()}</p></header>
+      ${place()}
+      <form class="add" id="addfridge"><input id="have" aria-label="Produits que tu as" placeholder="œufs, jambon, courgettes" autocomplete="off" enterkeyhint="done"><button>Ajouter</button></form>
+      <p class="since" id="fmsg" role="status">Sépare par des virgules, ou dicte avec le micro du clavier.</p>
+      ${AISLES.slice(0, 6).map((n, x) => `<section class="chips"><h2>${n}</h2><div>${Object.keys(ING).filter(k => ING[k][2] === x).sort((a, b) => short(a).localeCompare(short(b), "fr")).map(k => `<button data-a="own" data-o="${k}" aria-pressed="${own(k)}">${short(k)}</button>`).join("")}</div></section>`).join("")}
+      <p class="since">Huile, vinaigre, moutarde et épices : je considère que tu les as. ${inLeon() ? "Les produits du placard de secours sont partagés avec cette page." : ""}</p>
+      <div class="acts"><button data-a="empty">Tout enlever</button></div>
+      <div class="float"><button class="main" data-a="ideas">Voir mes 3 recettes</button></div>`;
+  }
+  function showIdeas() {
+    const all = ideas(), l = all.slice(page * 3, page * 3 + 3), low = a => a.map(k => short(k).toLowerCase()).join(", ");
+    open(!l.length ? `<h2>Pas encore d’idée</h2><p>${mineKeys().length ? "Rien d’assez proche avec ces produits. Ajoute par exemple des œufs, des pâtes ou un légume." : "Indique d’abord deux ou trois produits que tu as."}</p>` :
+      `<h2>${page ? "D’autres idées" : l.length > 1 ? `Mes ${l.length} idées pour toi` : "Mon idée pour toi"}</h2>${l.map(({ r, use, no }) => { const sp = Object.keys(r.i).filter(k => basic(k) && k !== "huile");
+        return `<section class="card idea"><h3><a href="#r-${r.id}">${r.n}</a></h3><small>${r.w[how(r)][0]} min, ${LABEL[how(r)].toLowerCase()}</small>
+        ${no.length ? `<p><b>Il manque :</b> ${low(no)}</p>` : '<p class="yes">Tu as tout ce qu’il faut</p>'}<p><b>Ça utilise :</b> ${low(use)}</p>${sp.length ? `<p><b>À vérifier :</b> ${low(sp)}</p>` : ""}
+        <div class="row"><a class="go" href="#r-${r.id}">Voir la recette</a>${no.length ? `<button data-a="need" data-id="${r.id}">Ajouter aux courses</button>` : ""}</div></section>`; }).join("")}
+      <p class="since">Je regarde les produits, pas les quantités : jette un œil avant de commencer.</p>${all.length > 3 ? `<div class="acts"><button class="main" data-a="more">${(page + 1) * 3 < all.length ? "3 autres idées" : "Revenir aux premières"}</button></div>` : ""}`);
+    dlg.scrollTop = 0;
+  }
+  // Comprend « œufs, jambon et 2 courgettes » : nom exact ou autre nom, puis début du nom, puis mot contenu
+  function understand(text) {
+    const one = w => w.split(" ").map(x => x.length > 3 ? x.replace(/[sx]$/, "") : x).join(" "), ok = [], ask = [], no = [];
+    norm(text).replace(/’/g, "'").split(/[,;\n.]+|\s+et\s+/).forEach(raw => {
+      const w = one(raw.replace(/\b\d+\s*(g|kg|cl|l)?\b/g, " ").replace(/^\s*((du|des|de la|de l'|de|d'|un peu de|un|une|le|la|les|l'|j'ai|reste de)(\s+|(?<=')))+/, "").trim().replace(/\s+/g, " ")); if (!w) return;
+      const keys = Object.keys(ING), name = k => one(norm(short(k))).replace(/’/g, "'");
+      let f = keys.filter(k => name(k) === w); if (!f.length && Object.hasOwn(ALIAS, w)) f = [ALIAS[w]];
+      if (!f.length && w.length > 2) f = keys.filter(k => name(k).startsWith(w)); if (!f.length && w.length > 2) f = keys.filter(k => name(k).split(" ").some(x => x.startsWith(w)));
+      f.length === 1 ? ok.push(f[0]) : f.length ? ask.push([raw.trim(), f]) : no.push(raw.trim());
+    });
+    return { ok: [...new Set(ok)], ask, no };
   }
   // Départ : par liste, articles cochés (on), masqués (off) et ajoutés (mine), plus la date de remise à zéro (at)
   const trip = () => st.trips[st.dep] ||= { on: [], off: [], mine: [], at: null };
@@ -142,7 +196,7 @@
   const open = html => { dlg.innerHTML = `<div class="sheet"><button class="close" data-a="close">Fermer</button>${html}</div>`; if (!dlg.open) dlg.showModal(); };
   function draw(top) {
     const h = location.hash.slice(1), r = h.startsWith("r-") && byId[h.slice(2)], tab = r || h === "recettes" ? "recettes" : h === "courses" ? "courses" : "menu";
-    $("#view").innerHTML = r ? vOne(r) : h === "placard" ? vStock() : h === "depart" ? vDepart() : tab === "recettes" ? vRec() : tab === "courses" ? vShop() : vMenu();
+    $("#view").innerHTML = r ? vOne(r) : h === "frigo" ? vFridge() : h === "placard" ? vStock() : h === "depart" ? vDepart() : tab === "recettes" ? vRec() : tab === "courses" ? vShop() : vMenu();
     document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     if (top) scrollTo(0, 0);
     if (!r && lock) { lock.release().catch(() => {}); lock = null; }
@@ -153,6 +207,11 @@
   }
   const change = (msg, f) => { const b = snap(); f(); save(); draw(); toast(msg, () => { st = JSON.parse(b); save(); draw(); }); };
   const acts = {
+    own(b) { const on = b.getAttribute("aria-pressed") !== "true"; setOwn(b.dataset.o, on); b.setAttribute("aria-pressed", on); page = 0; save(); $("#fcount").textContent = count(); },
+    ideas() { page = 0; showIdeas(); },
+    more() { page = (page + 1) * 3 < ideas().length ? page + 1 : 0; showIdeas(); },
+    need(b) { lack(byId[b.dataset.id]).forEach(k => { const t = short(k); if (!st.extra.some(e => e.t === t && !e.on)) st.extra.push({ t, on: false }); }); save(); b.textContent = "Ajouté aux courses"; b.disabled = true; },
+    empty() { mineKeys().length && change("Liste vidée.", () => { mineKeys().forEach(k => setOwn(k, false)); }); scrollTo(0, 0); },
     dep(b) { st.dep = b.dataset.l; editing = false; save(); draw(); document.querySelector(`[data-l="${st.dep}"]`)?.focus({ preventScroll: true }); },
     zero() { change(trip().mine.length ? "Check-list remise à zéro, ajouts effacés." : "Check-list remise à zéro.", () => { trip().on = []; trip().mine = []; trip().at = Date.now(); }); scrollTo(0, 0); },
     buy(b) {
@@ -168,7 +227,7 @@
     },
     full() { change("Placard complet.", () => { st.stock = Object.keys(STOCK); st.mine.forEach(m => m.on = true); }); },
     // Nouveau voyage : on décoche tout, et on retire des courses les articles que le placard y avait mis
-    trip() { change(st.mine.length ? "Placard remis à zéro, ajouts effacés." : "Placard remis à zéro.", () => { const mine = [...Object.keys(STOCK).map(sLabel), ...st.mine.map(m => m.t)]; st.stock = []; st.mine = []; st.extra = st.extra.filter(e => !mine.includes(e.t)); st.checked = iso(new Date()); }); scrollTo(0, 0); },
+    trip() { change(st.mine.length ? "Placard remis à zéro, ajouts effacés." : "Placard remis à zéro.", () => { const mine = [...Object.keys(STOCK).map(sLabel), ...st.mine.map(m => m.t)]; st.stock = []; st.mine = []; st.fridge.leon = []; st.extra = st.extra.filter(e => !mine.includes(e.t)); st.checked = iso(new Date()); }); scrollTo(0, 0); },
     unmine(b) { change("Article retiré du placard.", () => { st.mine.splice(+b.dataset.i, 1); }); },
     place(b) { st.place = b.dataset.p; save(); draw(); document.querySelector(`[data-p="${st.place}"]`)?.focus({ preventScroll: true }); },
     ver(b) { ver = b.dataset.k; draw(); document.querySelector(".vers [aria-pressed=true]")?.focus({ preventScroll: true }); },
@@ -210,11 +269,15 @@
   });
   document.addEventListener("input", e => { if (e.target.id === "q") { query = e.target.value; $("#recs").innerHTML = cards(); } });
   document.addEventListener("submit", e => { e.preventDefault();
+    if (e.target.id === "addfridge") { const u = understand($("#have").value); if (!u.ok.length && !u.ask.length && !u.no.length) return;
+      u.ok.forEach(k => setOwn(k, true)); page = 0; save(); draw();
+      $("#fmsg").textContent = [u.ok.length && `Ajouté : ${u.ok.map(k => short(k).toLowerCase()).join(", ")}.`, ...u.ask.map(([w, f]) => `« ${w} », précise : ${f.slice(0, 4).map(k => short(k).toLowerCase()).join(", ")} ?`), u.no.length && `Pas dans mes recettes : ${u.no.join(", ")}.`].filter(Boolean).join(" ");
+      $("#have").focus({ preventScroll: true }); return; }
     if (e.target.id === "addtrip") { const n = $("#tripnew").value.trim(); if (n) { const t = trip(), all = tripItems().flatMap(x => x[1]); if (all.some(x => norm(x) === norm(n))) toast("Ce point est déjà dans la liste."); else if (t.off.includes(n)) t.off = t.off.filter(x => x !== n); else t.mine.push(n); stay(["#tripnew"]); } return; }
     if (e.target.id === "addmine") { const n = $("#mine").value.trim(); if (n) { if (!st.mine.some(m => norm(m.t) === norm(n))) st.mine.push({ t: n, on: false }); save(); const y = scrollY; draw(); scrollTo(0, y); $("#mine").focus({ preventScroll: true }); } return; }
     const t = $("#extra")?.value.trim(); if (t) { st.extra.push({ t, on: false }); save(); draw(); $("#extra").focus(); } });
   document.addEventListener("visibilitychange", async () => { if (!document.hidden && lock) try { lock = await navigator.wakeLock.request("screen"); } catch (_) { lock = null; } });
-  addEventListener("hashchange", () => { $("#toast").hidden = true; ver = null; editing = false; draw(true); });
+  addEventListener("hashchange", () => { $("#toast").hidden = true; if (dlg.open) dlg.close(); ver = null; editing = false; draw(true); });
   draw();
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();

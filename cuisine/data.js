@@ -317,6 +317,12 @@ R.forEach(r => { const h = HOME[r.id] ?? "t"; r.w = { [h]: [r.t, r.e], ...ALT[r.
 /* Réserve conseillée à bord : de quoi cuisiner au moins une fois chacun des plats de secours, pris séparément */
 const STOCK = { pates: "500 g", riz: "500 g", semoule: "250 g", corail: "250 g", concassee: "1 boîte", coulis: "1 brique", coco: "1 brique de 20 cl", pois: "1 boîte", rouges: "1 boîte",
   thon: "1 boîte", sardine: "2 boîtes", olive: "1 bocal", oignon: "2", ail: "1 tête", bouillon: "1 petite boîte", huile: "", vinaigre: "", moutarde: "", curry: "", cumin: "", paprika: "", herbes: "" };
+/* Autres noms compris quand on écrit ou dicte ses produits */
+const ALIAS = { patate: "pdt", "pomme de terre": "pdt", riz: "riz", risotto: "arborio", salade: "mache", mache: "mache", pate: "pates", spaghetti: "pates", tagliatelle: "pates", coquillette: "pates", macaroni: "pates", nouille: "nouilles",
+  tomate: "tomate", "tomate pelee": "concassee", "tomate en boite": "concassee", "sauce tomate": "coulis", poulet: "poulet", "blanc de poulet": "poulet", "escalope de poulet": "poulet", dinde: "dinde", "viande hachee": "hache", "boeuf hache": "hache", "steak hache": "steak", steak: "steak",
+  jambon: "jambon", "jambon de bayonne": "cru", "jambon de parme": "cru", saucisse: "saucisse", "chipolata": "saucisse", knacki: "knack", "saucisse de francfort": "knack", porc: "cote", gruyere: "emmental", comte: "emmental", "fromage rape": "emmental", raclette: "raclette", chevre: "chevre", "fromage de chevre": "chevre", mozza: "mozza",
+  yaourt: "yaourt", "yaourt nature": "yaourt", "creme fraiche": "creme", creme: "creme", pain: "pain", baguette: "pain", tortilla: "tortilla", wrap: "tortilla", saumon: "saumon", "saumon fume": "fume", poisson: "cabillaud", cabillaud: "cabillaud", colin: "cabillaud", crevette: "crevette", thon: "thon", sardine: "sardine",
+  "haricot vert": "hv", "haricot rouge": "rouges", "haricot blanc": "blancs", lentille: "lentille", "lentille en boite": "lentcuites", couscou: "semoule", bouillon: "bouillon", "pois chiche": "pois", noix: "noix", chou: "chou", "boursin": "fromfrais", "philadelphia": "fromfrais", "pates a tarte": "feuillete" };
 /* Check-lists de départ : { liste: [nom, { rubrique: [articles] }] } */
 const TRIPS = {
   etape: ["Quitter l’étape", {
