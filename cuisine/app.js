@@ -23,8 +23,8 @@
   const inLeon = () => st.place === "leon";
   const has = k => [...k].every(x => !inLeon() || (x !== "t" && st.gear[x]));
   const how = r => { if (!inLeon()) return r.h; const l = ["ca", "c", "a", ""].filter(k => r.w[k] && has(k)); return l.length ? l.sort((x, y) => r.w[x][0] - r.w[y][0])[0] : null; };
-  // Dans Léon, on va au simple : peu de temps, peu d'ingrédients à acheter
-  const effort = r => r.w[how(r)][0] + 1.5 * Object.values(r.i).filter(q => q).length;
+  // Dans Léon, on va au simple : peu de temps, peu d'ingrédients, et l'airfryer d'abord quand il est à bord
+  const effort = r => r.w[how(r)][0] + 1.5 * Object.values(r.i).filter(q => q).length - (how(r).includes("a") ? 5 : 0);
   const LABEL = { "": "Casserole et poêle", c: "Cookéo", a: "Airfryer", ca: "Cookéo et airfryer", t: "Thermomix", ta: "Thermomix et airfryer" };
   const pool = d => {
     const all = R.filter(r => (!r.s || r.s === season(d)) && !st.ban.includes(r.id) && how(r) !== null);
