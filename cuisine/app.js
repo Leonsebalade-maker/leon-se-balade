@@ -37,7 +37,7 @@
     const ids = best.map(r => r.id); while (ids.length < 7) ids.push(null); return ids;
   }
 
-  const fmt = (q, u) => u === null ? "" : u === "" ? `${Math.ceil(q)}` : u === "g" ? `${Math.round(q)} g` : `${Math.ceil(q)} ${u}${q > 1 && !u.includes(".") ? "s" : ""}`;
+  const fmt = (q, u) => u === null ? "" : u === "" ? `${Math.ceil(q)}` : u === "g" ? `${Math.round(q)} g` : `${Math.ceil(q)} ${u}${q > 1 && /^(tranche|gousse)$/.test(u) ? "s" : ""}`;
   function shopping() {
     const t = {}; st.week.forEach(id => id && Object.entries(byId[id].i).forEach(([k, q]) => t[k] = (t[k] || 0) + q)); return t;
   }
@@ -78,7 +78,7 @@
       <div class="acts"><button class="main" data-a="list">Envoyer la liste</button><button data-a="uncheck">Tout décocher</button>${st.extra.some(e => e.on) ? '<button data-a="clean">Retirer les extras cochés</button>' : ""}</div>`;
   }
   const words = () => norm(query).split(/[,;]+/).map(w => w.trim().replace(/[sx]$/, "")).filter(w => w.length > 1);
-  const hits = (r, ws) => { const h = norm(r.n + " " + Object.keys(r.i).map(k => ING[k][0]).join(" ")); return ws.filter(w => h.includes(w)).length; };
+  const hits = (r, ws) => { const h = norm(r.n + " " + Object.keys(r.i).map(k => ING[k][0]).join(" ") + " " + Object.keys(r.w).filter(has).map(k => LABEL[k]).join(" ")); return ws.filter(w => h.includes(w)).length; };
   function cards(pick) {
     const ws = words(); let l = R.filter(r => how(r) !== null).map(r => [r, hits(r, ws)]).filter(x => !ws.length || x[1]);
     l.sort((a, b) => b[1] - a[1]);
@@ -86,7 +86,7 @@
     return l.length ? l.map(([r, h]) => `<li><${pick === undefined ? `a href="#r-${r.id}"` : `button data-a="pick" data-i="${pick}" data-id="${r.id}"`} class="rec"><strong>${r.n}</strong><small>${r.w[how(r)][0]} min, ${LABEL[how(r)].toLowerCase()}${r.s && r.s !== now ? ", hors saison" : ""}${st.ban.includes(r.id) ? ", écartée" : ""}${ws.length > 1 ? `, ${h} ingrédient${h > 1 ? "s" : ""} sur ${ws.length}` : ""}</small></${pick === undefined ? "a" : "button"}></li>`).join("") : "<li><p class='none'>Rien avec ces ingrédients. Essaie-en un seul, par exemple « œufs ».</p></li>";
   }
   const vRec = () => `<header class="bar"><h1>Recettes</h1><p>Vide-frigo : écris ce que tu as, séparé par des virgules.</p></header>
-    <div class="add"><input id="q" type="search" aria-label="Ingrédients disponibles" placeholder="poireaux, œufs, jambon" value="${esc(query)}" autocomplete="off"></div>
+    <div class="add"><input id="q" type="search" aria-label="Ingrédients disponibles" placeholder="poireaux, œufs, Cookéo" value="${esc(query)}" autocomplete="off"></div>
     ${place()}<ul class="recs" id="recs">${cards()}</ul>`;
   function vOne(r) {
     const ban = st.ban.includes(r.id), all = ["ta", "t", "ca", "c", "a", ""].filter(k => r.w[k]), b = how(r), k = ver !== null && r.w[ver] ? ver : b ?? r.h, [t, e] = r.w[k];
