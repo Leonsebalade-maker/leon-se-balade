@@ -191,12 +191,28 @@ const R = [
   { id: "soupe-pois", n: "Velouté de petits pois, tartines au jambon", c: "soupe", t: 20, p: 2, i: { ppois: 400, oignon: 1, bouillon: 1, fromfrais: 60, pain: 4, jambon: 2, huile: 0 },
     e: ["Casserole : oignon émincé avec un filet d’huile, 3 min.", "Ajouter petits pois, 400 g d’eau et le cube, 10 min après reprise de l’ébullition.", "Ajouter la moitié du fromage frais et passer au mixeur plongeant, hors du feu.", "Tartiner le pain avec le reste du fromage et le jambon."] },
   { id: "soupe-courgette", n: "Velouté de courgettes au fromage frais", c: "soupe", t: 25, p: 2, s: "e", i: { courgette: 500, oignon: 1, bouillon: 1, fromfrais: 60, pain: 4, huile: 0 },
-    e: ["Casserole : oignon et courgettes en rondelles avec un filet d’huile, 4 min.", "Ajouter 300 g d’eau et le cube, 12 min à couvert.", "Ajouter le fromage frais et passer au mixeur plongeant, hors du feu. Servir avec le pain."] }
+    e: ["Casserole : oignon et courgettes en rondelles avec un filet d’huile, 4 min.", "Ajouter 300 g d’eau et le cube, 12 min à couvert.", "Ajouter le fromage frais et passer au mixeur plongeant, hors du feu. Servir avec le pain."] },
+  // Placard de secours (g) : rien de frais, sauf oignon et ail. Hors tirage au sort, pour garder la réserve intacte
+  { id: "pates-sardines", n: "Pâtes aux sardines et à l’ail", c: "poisson", t: 15, p: 2, g: 1, i: { pates: 200, sardine: 2, ail: 2, huile: 0, herbes: 0 },
+    e: ["Cuire les pâtes, garder un demi-verre d’eau de cuisson.", "Poêle : ail émincé dans un filet d’huile, 1 min à feu doux. Ajouter les sardines égouttées et les herbes, 2 min.", "Ajouter pâtes et un peu d’eau de cuisson, mélanger 1 min."] },
+  { id: "riz-thon", n: "Salade de riz, thon et olives", c: "poisson", t: 20, p: 2, g: 1, i: { riz: 160, thon: 1, olive: 50, oignon: 1, huile: 0, vinaigre: 0, moutarde: 0 },
+    e: ["Cuire le riz, le rincer à l’eau froide et bien l’égoutter.", "Ajouter thon égoutté, olives et un peu d’oignon très fin.", "Assaisonner avec moutarde, vinaigre et huile. À manger tout de suite, ou à garder au frigo."] },
+  { id: "pois-coco", n: "Curry de pois chiches au lait de coco, riz", c: "vege", t: 25, p: 2, g: 1, i: { pois: 1, coco: 200, coulis: 100, oignon: 1, ail: 1, riz: 120, curry: 0, huile: 0 },
+    e: ["Casserole : oignon et ail émincés, huile et 1 c. à c. de curry, 4 min.", "Ajouter pois chiches rincés, coulis et lait de coco, 12 min à petit feu.", "Cuire le riz à part."] },
+  { id: "rouges-riz", n: "Haricots rouges épicés, riz", c: "vege", t: 25, p: 2, g: 1, i: { rouges: 1, concassee: 400, oignon: 1, ail: 1, riz: 120, cumin: 0, paprika: 0, huile: 0 },
+    e: ["Casserole : oignon et ail émincés, huile, cumin et paprika, 4 min.", "Ajouter tomates et haricots rincés, 15 min à petit feu.", "Cuire le riz à part."] },
+  { id: "semoule-pois", n: "Semoule aux pois chiches et à la tomate", c: "vege", t: 15, p: 2, g: 1, i: { semoule: 120, pois: 1, coulis: 200, oignon: 1, cumin: 0, huile: 0 },
+    e: ["Poêle : oignon émincé, huile et cumin, 4 min.", "Ajouter pois chiches rincés et coulis, 7 min.", "Verser 120 g d’eau bouillante sur la semoule, couvrir 5 min, égrener."] },
+  { id: "soupe-corail", n: "Soupe de lentilles corail au lait de coco", c: "soupe", t: 25, p: 2, g: 1, i: { corail: 150, coco: 200, oignon: 1, bouillon: 1, curry: 0, huile: 0 },
+    e: ["Casserole : oignon émincé, huile et 1 c. à c. de curry, 3 min.", "Ajouter lentilles rincées, 500 g d’eau et le cube, 15 min en remuant.", "Ajouter le lait de coco, 2 min. Passer au mixeur plongeant, hors du feu."] },
+  { id: "pois-sardines", n: "Salade de pois chiches aux sardines", c: "poisson", t: 10, p: 2, g: 1, i: { pois: 1, sardine: 1, oignon: 1, olive: 30, huile: 0, vinaigre: 0 },
+    e: ["Rincer et égoutter les pois chiches.", "Ajouter sardines en morceaux, olives et un peu d’oignon très fin.", "Assaisonner. Aucune cuisson."] }
 ];
 /* Versions sans Thermomix. Clé = appareils nécessaires en plus du feu : "" feu seul, c Cookéo, a airfryer, ca les deux. Valeur : [minutes, étapes].
    HOME : matériel de la version maison (t Thermomix, a airfryer, "" feu seul). */
 const HOME = { "poulet-puree": "ta", veloute: "ta", saumon: "ta", saucisse: "ta", endives: "ta", "poireau-pdt": "ta", pane: "ta", gaspacho: "ta", farcies: "ta",
   "poisson-frites": "a", pilons: "a", camembert: "a", falafels: "a", boulettes: "a", "pdt-farcies": "a", quiche: "a", "legumes-feta": "a", "potimarron-roti": "a", "cotes-porc": "a", magret: "a", quesadillas: "a", "saumon-miel": "a", chaussons: "a",
+  "pates-sardines": "", "riz-thon": "", "pois-coco": "", "rouges-riz": "", "semoule-pois": "", "soupe-corail": "", "pois-sardines": "",
   "soupe-tomate": "", "soupe-pois": "", "soupe-courgette": "",
   bruschettas: "a", montagnardes: "a", hotdogs: "a", "thon-fondu": "a",
   croque: "a", burger: "a", naan: "a", brochettes: "a", bourguignon: "c", colombo: "c", basquaise: "c", "porc-caramel": "c", "pates-jambon": "c", tajine: "c", moules: "c", minestrone: "c", "curry-poisson": "c", potee: "c", cantonais: "c", chakchouka: "c", "roti-pommes": "c",
@@ -298,3 +314,6 @@ const ALT = {
   farcies: { a: [50, ["Évider 4 tomates. Hacher l’oignon, émietter le pain de mie, mélanger avec herbes et chair à saucisse.", "Farcir, poser dans la cuve en verre avec un filet d’huile.", "Airfryer : mode Air Fry, 25 à 30 min. Vérifier 74 °C au cœur de la farce.", "Cuire le riz, servir avec le jus."]] }
 };
 R.forEach(r => { const h = HOME[r.id] ?? "t"; r.w = { [h]: [r.t, r.e], ...ALT[r.id] }; r.h = h; });
+/* Réserve conseillée à bord : de quoi cuisiner au moins une fois chacun des plats de secours, pris séparément */
+const STOCK = { pates: "500 g", riz: "500 g", semoule: "250 g", corail: "250 g", concassee: "1 boîte", coulis: "1 brique", coco: "1 brique de 20 cl", pois: "1 boîte", rouges: "1 boîte",
+  thon: "1 boîte", sardine: "2 boîtes", olive: "1 bocal", oignon: "2", ail: "1 tête", bouillon: "1 petite boîte", huile: "", vinaigre: "", moutarde: "", curry: "", cumin: "", paprika: "", herbes: "" };

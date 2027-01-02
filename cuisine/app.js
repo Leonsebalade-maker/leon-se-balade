@@ -8,7 +8,7 @@
   const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const plus = (s, n) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d + n); };
   const nextMonday = () => { const t = new Date(), k = (t.getDay() + 6) % 7; t.setDate(t.getDate() - k + (k > 4 ? 7 : 0)); return iso(t); };
-  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false } };
+  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [] };
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && Array.isArray(o.week) && o.week.length === 7) { st = { ...st, ...o }; st.week = st.week.map(i => byId[i] ? i : null); } } catch (_) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
   let undo = null, timer, lock = null, query = "", ver = null;
@@ -27,7 +27,7 @@
   const effort = r => r.w[how(r)][0] + 1.5 * Object.values(r.i).filter(q => q).length - (how(r).includes("a") ? 5 : 0);
   const LABEL = { "": "Casserole et poêle", c: "Cookéo", a: "Airfryer", ca: "Cookéo et airfryer", t: "Thermomix", ta: "Thermomix et airfryer" };
   const pool = d => {
-    const all = R.filter(r => (!r.s || r.s === season(d)) && !st.ban.includes(r.id) && how(r) !== null);
+    const all = R.filter(r => (!r.s || r.s === season(d)) && !r.g && !st.ban.includes(r.id) && how(r) !== null);
     if (!inLeon()) return all;
     const quick = all.filter(r => r.w[how(r)][0] <= 30);
     return quick.length >= 10 ? quick : all.sort((a, b) => effort(a) - effort(b)).slice(0, 10);
@@ -67,7 +67,7 @@
     const prep = st.week.map((id, i) => byId[id]?.m ? `<li><b>${D[i]}</b> ${byId[id].m}</li>` : "").join("");
     const first = byId[st.week[0]];
     return `<header class="hero"><img src="icons/icon-512.png" alt="" width="132" height="132"><div><h1>La cuisine de Léon</h1><p>${range()}</p></div></header>
-      ${place()}
+      ${place()}<a class="rescue" href="#placard"><strong>Placard de secours</strong><small>Un dîner sans faire les courses</small></a>
       ${first?.v ? `<p class="card note">La veille du lundi : ${first.v.charAt(0).toLowerCase() + first.v.slice(1)}.</p>` : ""}
       <ol class="week">${st.week.map(row).join("")}</ol>
       <div class="acts"><button class="main" data-a="new">Nouvelle semaine</button><button data-a="share">Envoyer ce menu</button><button data-a="receive">Recevoir un menu</button></div>
@@ -83,6 +83,20 @@
       <form id="add" class="add"><input id="extra" aria-label="Ajouter un article" placeholder="Ajouter : café, croquettes…" autocomplete="off" enterkeyhint="done"><button class="main">Ajouter</button></form>
       <div class="shop">${ex ? `<fieldset><legend>En plus</legend>${ex}</fieldset>` : ""}${html}</div>
       <div class="acts"><button class="main" data-a="list">Envoyer la liste</button><button data-a="uncheck">Tout décocher</button>${st.extra.some(e => e.on) ? '<button data-a="clean">Retirer les extras cochés</button>' : ""}</div>`;
+  }
+  const sName = k => ING[k][0].replace(/ \(.*\)$/, "");
+  const sLabel = k => sName(k) + (STOCK[k] ? " : " + STOCK[k] : "");
+  function vStock() {
+    const all = Object.keys(STOCK), on = k => st.stock.includes(k), left = all.filter(k => !on(k));
+    const need = r => Object.keys(r.i).filter(k => !on(k)), list = a => a.map(k => sName(k).toLowerCase()).join(", ");
+    const dish = (r, t) => `<li><a class="rec" href="#r-${r.id}"><strong>${r.n}</strong><small>${r.w[how(r)][0]} min. ${t}</small></a></li>`;
+    const ok = R.filter(r => how(r) !== null), full = ok.filter(r => Object.keys(r.i).every(k => k in STOCK)).sort((a, b) => need(a).length - need(b).length || effort(a) - effort(b));
+    const near = ok.filter(r => !full.includes(r)).map(r => [r, Object.keys(r.i).filter(k => !(k in STOCK))]).filter(x => x[1].length <= 2 && x[0].w[how(x[0])][0] <= 30).sort((a, b) => a[1].length - b[1].length || effort(a[0]) - effort(b[0])).slice(0, 8);
+    return `<header class="bar"><h1>Placard de secours</h1><p>De quoi dîner quand tout est fermé : ${all.length - left.length} sur ${all.length} à bord</p><div class="meter"><i style="width:${(all.length - left.length) / all.length * 100}%"></i></div></header>
+      <section class="card"><h2>Plats possibles</h2><ul class="recs in">${full.map(r => dish(r, need(r).length ? `Il manque : ${list(need(r))}` : "<b class='yes'>Prêt à cuisiner</b>")).join("")}</ul></section>
+      <div class="shop"><fieldset><legend>À garder à bord</legend>${all.map(k => `<label class="keep"><input type="checkbox" data-s="${k}"${on(k) ? " checked" : ""}><span>${sName(k)}</span><b>${STOCK[k]}</b></label>`).join("")}</fieldset></div>
+      <div class="acts">${left.length ? '<button class="main" data-a="restock">Mettre ce qui manque dans les courses</button><button data-a="full">Tout est à bord</button>' : '<button data-a="empty">Tout décocher</button>'}</div>
+      <section class="card"><h2>Avec un ou deux produits en plus</h2><ul class="recs in">${near.map(([r, m]) => dish(r, `À acheter : ${list(m)}`)).join("")}</ul></section>`;
   }
   const words = () => norm(query).split(/[,;]+/).map(w => w.trim().replace(/[sx]$/, "")).filter(w => w.length > 1);
   const hits = (r, ws) => { const h = norm(r.n + " " + Object.keys(r.i).map(k => ING[k][0]).join(" ") + " " + Object.keys(r.w).filter(has).map(k => LABEL[k]).join(" ")); return ws.filter(w => h.includes(w)).length; };
@@ -109,7 +123,7 @@
   const open = html => { dlg.innerHTML = `<div class="sheet"><button class="close" data-a="close">Fermer</button>${html}</div>`; if (!dlg.open) dlg.showModal(); };
   function draw(top) {
     const h = location.hash.slice(1), r = h.startsWith("r-") && byId[h.slice(2)], tab = r || h === "recettes" ? "recettes" : h === "courses" ? "courses" : "menu";
-    $("#view").innerHTML = r ? vOne(r) : tab === "recettes" ? vRec() : tab === "courses" ? vShop() : vMenu();
+    $("#view").innerHTML = r ? vOne(r) : h === "placard" ? vStock() : tab === "recettes" ? vRec() : tab === "courses" ? vShop() : vMenu();
     document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     if (top) scrollTo(0, 0);
     if (!r && lock) { lock.release().catch(() => {}); lock = null; }
@@ -120,6 +134,12 @@
   }
   const change = (msg, f) => { const b = snap(); f(); save(); draw(); toast(msg, () => { st = JSON.parse(b); save(); draw(); }); };
   const acts = {
+    restock() {
+      const miss = Object.keys(STOCK).filter(k => !st.stock.includes(k)).map(sLabel).filter(t => !st.extra.some(e => e.t === t && !e.on));
+      miss.length ? change(`${miss.length} article${miss.length > 1 ? "s ajoutés" : " ajouté"} aux courses, rubrique « En plus ».`, () => { st.extra = st.extra.filter(e => !miss.includes(e.t)).concat(miss.map(t => ({ t, on: false }))); }) : toast("Tout ce qui manque est déjà dans les courses.");
+    },
+    full() { change("Placard complet.", () => { st.stock = Object.keys(STOCK); }); },
+    empty() { change("Placard décoché.", () => { st.stock = []; }); },
     place(b) { st.place = b.dataset.p; save(); draw(); document.querySelector(`[data-p="${st.place}"]`)?.focus({ preventScroll: true }); },
     ver(b) { ver = b.dataset.k; draw(); document.querySelector(".vers [aria-pressed=true]")?.focus({ preventScroll: true }); },
     undo() { const u = undo; $("#toast").hidden = true; u && u(); },
@@ -148,6 +168,8 @@
   };
   document.addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b) acts[b.dataset.a](b, e); });
   document.addEventListener("change", e => {
+    const sk = e.target.dataset.s;
+    if (sk) { st.stock = e.target.checked ? [...st.stock, sk] : st.stock.filter(x => x !== sk); save(); const y = scrollY; draw(); scrollTo(0, y); document.querySelector(`[data-s="${sk}"]`)?.focus({ preventScroll: true }); }
     const k = e.target.dataset.k, g = e.target.dataset.g;
     if (g) { st.gear[g] = e.target.checked; save(); draw(); document.querySelector(`[data-g="${g}"]`)?.focus({ preventScroll: true }); }
     if (k) { if (k[0] === "+") st.extra[+k.slice(1)].on = e.target.checked; else if (e.target.checked) st.got[k] = shopping()[k]; else delete st.got[k]; save(); draw(); document.querySelector(`[data-k="${k}"]`)?.focus({ preventScroll: true }); }
