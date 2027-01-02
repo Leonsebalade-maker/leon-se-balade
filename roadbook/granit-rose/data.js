@@ -8,7 +8,7 @@ window.ROADBOOK = {
   titre: "La Côte de Granit rose",
   sousTitre: "De Perros-Guirec à Locquirec",
   gabarit: "Pensé pour les vans et les camping-cars jusqu'à 7,50 m",
-  totalKm: 46,
+  totalKm: 58,
   intro: "Les rochers roses de Ploumanac'h et de Trégastel, le sentier des douaniers, Lannion et le Trégor, jusqu'à la presqu'île de Locquirec. (Texte provisoire, à reprendre une fois le circuit bouclé.)",
   jours: [
     {
@@ -148,6 +148,32 @@ window.ROADBOOK = {
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Trévou-Tréguignec", txt: "Notre refuge un soir de grosse tempête, près de la plage de Trestel. Bon à savoir : l'aire est de l'autre côté de la route, derrière les maisons, et donc relativement bien abritée du vent de mer. Sur place, on a bien eau, vidange et électricité. D'après OpenStreetMap : aire du réseau Camping-Car Park, ouverte toute l'année, 24 places, eau, vidange, électricité, toilettes et wifi, camping-cars jusqu'à 9 m, environ 12,70 € la nuit d'octobre à avril et 14,30 € le reste de l'année. Infos et réservation : www.campingcarpark.com. (À compléter avec notre vécu.)", pos: [48.8187, -3.3553], verif: true }
       ]
+    },
+    {
+      j: 5, ville: "Tréguier", theme: "La cathédrale et la vieille ville", km: 12,
+      pos: [48.7878, -3.2307],
+      trace: [[48.8187, -3.3553], [48.7886, -3.2250], [48.7878, -3.2307]],
+      photos: [
+        { src: "photos/60-treguier-cathedrale-fleche.jpg", legende: "La cathédrale Saint-Tugdual et sa haute flèche de granit" },
+        { src: "photos/61-treguier-porche-sculpte.jpg", legende: "Un porche sculpté de la cathédrale" },
+        { src: "photos/63-treguier-maisons-tours.jpg", legende: "Maisons anciennes à tourelles, au pied de la vieille ville" },
+        { src: "photos/64-treguier-pans-de-bois.jpg", legende: "Pans de bois en croisillons, dans une rue du centre" },
+        { src: "photos/66-treguier-vieilles-poutres.jpg", legende: "Façades colorées autour d'une place du centre" },
+        { src: "photos/67-treguier-maison-rouge.jpg", legende: "Une grande maison à pans de bois rouges" },
+        { src: "photos/65-treguier-ruelle-pavee.jpg", legende: "Une ruelle pavée entre les murs de pierre" },
+        { src: "photos/62-treguier-port.jpg", legende: "Le port de Tréguier, sur la rivière, un jour de grand ciel bleu" }
+      ],
+      voir: [
+        { nom: "La cathédrale Saint-Tugdual", txt: "Sur la grande place, l'ancienne cathédrale de l'évêché de Tréguier, l'un des neuf évêchés de la Bretagne historique. Elle abrite le tombeau de saint Yves, patron des avocats et de la Bretagne : chaque année, vers le 19 mai, un grand pardon y attire des pèlerins. C'est aussi l'une des sept cathédrales étapes du Tro Breiz, le grand pèlerinage autour de la Bretagne. Sa silhouette est étonnante : pas de tour sur la façade, mais trois tours au-dessus du transept, dont la tour de Hastings, un reste roman de la cathédrale précédente. On y trouve aussi le tombeau du duc Jean V de Bretagne.", pos: [48.7878, -3.2307] },
+        { nom: "La vieille ville", txt: "Autour de la cathédrale, des rues pavées, des ruelles entre les murs de pierre et de belles maisons à pans de bois, rouges, bleues ou en croisillons.", pos: [48.7870, -3.2320] }
+      ],
+      pepite: "À compléter avec notre vécu.",
+      route: "On s'est arrêtés à Tréguier pour faire le plein de gasoil, puis on s'est posés sur le port, sur le parking réservé aux camping-cars. De là, on monte à pied jusqu'à la grande place de la cathédrale.",
+      adresses: [
+        { type: "Parking", nom: "Parking camping-cars du port", txt: "Sur le port de Tréguier, un parking réservé aux camping-cars, pratique pour visiter la ville à pied. (Tarif et services à préciser.)", pos: [48.7886, -3.2250] },
+        { type: "Boulangerie", nom: "Sur la place de la cathédrale", txt: "Pain, kouign-amann et crêpes trouvés sur la grande place. (Nom et avis à compléter.)" }
+      ],
+      nuits: []
     }
   ],
   avantDepart: [
