@@ -130,10 +130,15 @@ window.ROADBOOK = {
         { src: "photos/50-trestel-plage-tempete.jpg", legende: "La plage de Trestel un jour de tempête, à marée basse" },
         { src: "photos/51-trestel-pins-falaise.jpg", legende: "Les pins sur la falaise, au bout de la plage de Trestel" },
         { src: "photos/52-trestel-maree-basse.jpg", legende: "Le sable mouillé reflète le ciel, et la mer au loin s'agite" },
-        { src: "photos/53-trestel-vers-le-bourg.jpg", legende: "La plage de Trestel, côté village" }
+        { src: "photos/53-trestel-vers-le-bourg.jpg", legende: "La plage de Trestel, côté village" },
+        { src: "photos/57-trestel-digue-soleil.jpg", legende: "Le lendemain, le soleil revient sur la plage de Trestel" },
+        { src: "photos/58-trestel-contre-jour.jpg", legende: "La plage de Trestel à contre-jour, entre deux nuages" },
+        { src: "photos/54-trevou-rochers-vagues.jpg", legende: "Sur le sentier après la plage, les vagues sur les rochers" },
+        { src: "photos/55-trevou-rochers-eclaircie.jpg", legende: "Rochers, mer agitée et belle éclaircie" },
+        { src: "photos/56-trevou-crique-galets.jpg", legende: "Une petite crique de galets, au bout du sentier" }
       ],
       voir: [
-        { nom: "La plage de Trestel", txt: "La grande plage de sable au bord de laquelle se trouve l'aire de camping-cars. L'anecdote : c'est une ancienne forêt engloutie par la mer ! Au XIXe siècle, des habitants fouillaient la plage à la pioche pour en sortir des troncs d'aulnes et de chênes enfouis à 60 ou 80 cm sous le sable, puis les revendaient. Les prairies voisines portent d'ailleurs le nom breton de Pen-ar-Guern, « le commencement de l'aulnaie ». Notre balade ? Un vent de folie avec la tempête, on tenait à peine debout ! Mais quelle plage : très grande, magnifique, encadrée de rochers et de falaises de chaque côté. On l'imagine sublime en été.", pos: [48.8180, -3.3560] }
+        { nom: "La plage de Trestel", txt: "La grande plage de sable au bord de laquelle se trouve l'aire de camping-cars. L'anecdote : c'est une ancienne forêt engloutie par la mer ! Au XIXe siècle, des habitants fouillaient la plage à la pioche pour en sortir des troncs d'aulnes et de chênes enfouis à 60 ou 80 cm sous le sable, puis les revendaient. Les prairies voisines portent d'ailleurs le nom breton de Pen-ar-Guern, « le commencement de l'aulnaie ». Notre balade ? Un vent de folie avec la tempête, on tenait à peine debout ! Mais quelle plage : très grande, magnifique, encadrée de rochers et de falaises de chaque côté. On l'imagine sublime en été. Le lendemain, toujours avec pas mal de vent, une grande balade sur le chemin qui longe la plage puis continue après les rochers, avec de belles éclaircies.", pos: [48.8180, -3.3560] }
       ],
       pepite: "À compléter avec notre vécu.",
       route: "Aucun problème pour rejoindre Trévou-Tréguignec depuis Lannion : les camping-cars passent très bien, pas de souci sur la route.",
