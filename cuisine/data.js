@@ -24,6 +24,7 @@ const ING = {
   galette: ["Galettes de sarrasin", "", 2], fume: ["Saumon fumé", "tranche", 2], gnocchi: ["Gnocchis à poêler", "g", 2], ravioli: ["Raviolis frais", "g", 2],
   pesto: ["Pesto", "g", 4], lentcuites: ["Lentilles cuites (boîte de 400 g)", "", 4], sardine: ["Sardines (boîte)", "", 4],
   raclette: ["Fromage à raclette", "tranche", 2], knack: ["Saucisses de Strasbourg", "", 1], hotdog: ["Pains à hot-dog", "", 3],
+  fromfrais: ["Fromage frais à tartiner", "g", 2],
   chou: ["Chou vert", "g", 0], bourguignon: ["Bœuf à bourguignon", "g", 1], porc: ["Échine de porc", "g", 1], roti: ["Rôti de porc", "g", 1], fumee: ["Saucisses fumées à cuire", "", 1],
   moule: ["Moules fraîches, à acheter le jour même", "g", 1], rouge: ["Vin rouge", "cl", 4], blanc: ["Vin blanc sec", "cl", 4], semoule: ["Semoule", "g", 4], blancs: ["Haricots blancs (boîte de 400 g)", "", 4],
   colombo: ["Épices à colombo", null, 6],
@@ -183,18 +184,30 @@ const R = [
   { id: "hotdogs", n: "Hot-dogs gratinés", c: "snack", t: 15, p: 2, i: { hotdog: 4, knack: 4, emmental: 60, moutarde: 0 },
     e: ["Saucisses : mode Air Fry, 5 à 6 min, piquées à la fourchette.", "Les glisser dans les pains avec moutarde et emmental.", "Mode Air Fry, 2 à 3 min, le temps de gratiner."] },
   { id: "thon-fondu", n: "Tartines gratinées thon-fromage", c: "poisson", t: 15, p: 2, i: { pain: 4, thon: 1, creme: 40, emmental: 80, tomate: 100, moutarde: 0 },
-    e: ["Mélanger thon égoutté, crème et un peu de moutarde.", "Toaster le pain : mode Air Fry, 2 à 3 min.", "Garnir de thon, tomate et emmental. Mode Air Fry, 4 à 6 min, en deux fois si besoin."] }
+    e: ["Mélanger thon égoutté, crème et un peu de moutarde.", "Toaster le pain : mode Air Fry, 2 à 3 min.", "Garnir de thon, tomate et emmental. Mode Air Fry, 4 à 6 min, en deux fois si besoin."] },
+  // Soupes express au mixeur plongeant
+  { id: "soupe-tomate", n: "Soupe de tomate express, tartines au fromage", c: "soupe", t: 20, p: 2, i: { concassee: 400, oignon: 1, ail: 1, bouillon: 1, creme: 40, pain: 4, emmental: 60, huile: 0, herbes: 0 },
+    e: ["Casserole : oignon et ail émincés avec un filet d’huile, 4 min.", "Ajouter tomates, 250 g d’eau, cube et herbes, 10 min.", "Ajouter la crème et passer au mixeur plongeant, hors du feu.", "Tartines d’emmental : à la poêle, 4 min à couvert."] },
+  { id: "soupe-pois", n: "Velouté de petits pois, tartines au jambon", c: "soupe", t: 20, p: 2, i: { ppois: 400, oignon: 1, bouillon: 1, fromfrais: 60, pain: 4, jambon: 2, huile: 0 },
+    e: ["Casserole : oignon émincé avec un filet d’huile, 3 min.", "Ajouter petits pois, 400 g d’eau et le cube, 10 min après reprise de l’ébullition.", "Ajouter la moitié du fromage frais et passer au mixeur plongeant, hors du feu.", "Tartiner le pain avec le reste du fromage et le jambon."] },
+  { id: "soupe-courgette", n: "Velouté de courgettes au fromage frais", c: "soupe", t: 25, p: 2, s: "e", i: { courgette: 500, oignon: 1, bouillon: 1, fromfrais: 60, pain: 4, huile: 0 },
+    e: ["Casserole : oignon et courgettes en rondelles avec un filet d’huile, 4 min.", "Ajouter 300 g d’eau et le cube, 12 min à couvert.", "Ajouter le fromage frais et passer au mixeur plongeant, hors du feu. Servir avec le pain."] }
 ];
 /* Versions sans Thermomix. Clé = appareils nécessaires en plus du feu : "" feu seul, c Cookéo, a airfryer, ca les deux. Valeur : [minutes, étapes].
    HOME : matériel de la version maison (t Thermomix, a airfryer, "" feu seul). */
 const HOME = { "poulet-puree": "ta", veloute: "ta", saumon: "ta", saucisse: "ta", endives: "ta", "poireau-pdt": "ta", pane: "ta", gaspacho: "ta", farcies: "ta",
   "poisson-frites": "a", pilons: "a", camembert: "a", falafels: "a", boulettes: "a", "pdt-farcies": "a", quiche: "a", "legumes-feta": "a", "potimarron-roti": "a", "cotes-porc": "a", magret: "a", quesadillas: "a", "saumon-miel": "a", chaussons: "a",
+  "soupe-tomate": "", "soupe-pois": "", "soupe-courgette": "",
   bruschettas: "a", montagnardes: "a", hotdogs: "a", "thon-fondu": "a",
   croque: "a", burger: "a", naan: "a", brochettes: "a", bourguignon: "c", colombo: "c", basquaise: "c", "porc-caramel": "c", "pates-jambon": "c", tajine: "c", moules: "c", minestrone: "c", "curry-poisson": "c", potee: "c", cantonais: "c", chakchouka: "c", "roti-pommes": "c",
   "galettes": "", "pates-thon": "", "pates-pesto": "", "gnocchis": "", "salade-lentilles": "", "taboule": "", "wraps": "", "brouillade": "", "steak-hv": "", "sardines": "", "nouilles-oeufs": "", "saucisse-blancs": "", "merguez": "", "dinde": "", "ramen": "", "raviolis": "",
   omelette: "", wok: "", carbo: "", nicoise: "", courgette: "" };
 const RIZ2 = "Cuire la moitié du riz à la casserole ce soir, l’autre au moment de manger le reste.";
 const ALT = {
+  gaspacho: {
+    a: [15, ["Couper les légumes en petits morceaux. Ajouter l’ail, 30 g d’huile, 10 g de vinaigre et sel, puis passer au mixeur plongeant 2 min dans un récipient haut.", "Laisser au moins 2 h au frigo.", "Toaster le pain : mode Air Fry, 2 à 4 min, puis ajouter le jambon cru."]],
+    "": [15, ["Couper les légumes en petits morceaux. Ajouter l’ail, 30 g d’huile, 10 g de vinaigre et sel, puis passer au mixeur plongeant 2 min dans un récipient haut.", "Laisser au moins 2 h au frigo.", "Dorer le pain à la poêle, puis ajouter le jambon cru."]] },
+  "soupe-tomate": { a: [20, ["Casserole : oignon et ail émincés avec un filet d’huile, 4 min.", "Ajouter tomates, 250 g d’eau, cube et herbes, 10 min.", "Pendant ce temps, airfryer : tartines d’emmental, mode Air Fry, 4 à 6 min.", "Ajouter la crème et passer au mixeur plongeant, hors du feu."]] },
   bruschettas: { "": [15, ["Dorer le pain à la poêle avec un filet d’huile, puis le frotter à l’ail.", "Ajouter tomates, mozzarella et herbes. Couvrir, 4 à 5 min à feu doux. Ajouter le jambon cru."]] },
   montagnardes: { "": [15, ["Dorer une face du pain à la poêle, retourner.", "Ajouter moutarde, jambon cru et fromage. Couvrir, 4 à 5 min à feu doux. Servir avec la salade."]] },
   hotdogs: { "": [15, ["Casserole : saucisses 5 min dans l’eau frémissante.", "Les glisser dans les pains avec moutarde et emmental. Poêle à couvert, 3 min à feu doux."]] },
@@ -230,8 +243,8 @@ const ALT = {
   chakchouka: { "": [35, ["Poêle : oignon, ail et poivrons avec un filet d’huile, 8 min.", "Ajouter tomates, cumin et paprika, 12 min.", "Creuser quatre puits, casser les œufs, couvrir et laisser prendre 6 à 8 min. Servir avec le pain."]] },
   "roti-pommes": { "": [85, ["Cocotte : rôti badigeonné de moutarde, avec un filet d’huile, 8 min en le tournant.", "Ajouter oignon, cube et 300 g d’eau. Mijoter 40 min à couvert.", "Ajouter pommes de terre en morceaux et pommes en quartiers, 25 min de plus. Vérifier 70 °C au cœur du rôti."]] },
   veloute: {
-    c: [35, ["Mode dorer : oignon émincé et un filet d’huile, 3 min.", "Ajouter potimarron, carottes, 600 g d’eau et le cube. Cuisson sous pression : 12 min.", "Ajouter la crème et passer au mixeur plongeant. Sans mixeur : écraser à la fourchette, façon soupe rustique.", "Tartines chèvre-miel : à la poêle, 4 min à couvert, ou à l’airfryer en mode Air Fry, 4 à 6 min."]],
-    "": [45, ["Casserole : faire revenir l’oignon émincé 3 min dans l’huile.", "Ajouter potimarron, carottes, 600 g d’eau et le cube. Couvrir, 25 min à petit feu.", "Ajouter la crème et passer au mixeur plongeant, ou écraser à la fourchette.", "Tartines chèvre-miel : à la poêle, 4 min à couvert."]] },
+    c: [35, ["Mode dorer : oignon émincé et un filet d’huile, 3 min.", "Ajouter potimarron, carottes, 600 g d’eau et le cube. Cuisson sous pression : 12 min.", "Ajouter la crème et passer au mixeur plongeant.", "Tartines chèvre-miel : à la poêle, 4 min à couvert, ou à l’airfryer en mode Air Fry, 4 à 6 min."]],
+    "": [45, ["Casserole : faire revenir l’oignon émincé 3 min dans l’huile.", "Ajouter potimarron, carottes, 600 g d’eau et le cube. Couvrir, 25 min à petit feu.", "Ajouter la crème et passer au mixeur plongeant.", "Tartines chèvre-miel : à la poêle, 4 min à couvert."]] },
   "poulet-puree": {
     c: [40, ["Mode dorer : poulet salé et poudré de paprika, un peu d’huile, 4 min en le retournant.", "Ajouter 200 g d’eau, puis les pommes de terre en gros morceaux. Cuisson sous pression : 20 min. Vérifier 74 °C au cœur du poulet.", "Sortir le poulet, égoutter et écraser les pommes de terre avec le beurre et un peu de lait, à ajouter petit à petit."]],
     a: [40, ["Airfryer : huiler le poulet, saler, ajouter le paprika. Mode Air Fry, 25 à 30 min, en retournant à mi-cuisson. Vérifier 74 °C à cœur.", "Casserole : pommes de terre 20 min à l’eau salée, puis les écraser avec le beurre et un peu de lait, à ajouter petit à petit."]] },
@@ -266,8 +279,8 @@ const ALT = {
     ca: [45, ["Cookéo : 250 g d’eau dans la cuve, endives coupées en deux dans le panier vapeur, 12 min sous pression. Bien les égoutter.", "Casserole : beurre et 25 g de farine 1 min, puis lait petit à petit en fouettant, 6 min.", "Rouler les endives dans le jambon, poser dans la cuve en verre, napper, ajouter le fromage.", "Airfryer : mode Air Fry, 8 à 12 min."]],
     a: [55, ["Casserole : endives coupées en deux, un fond d’eau, 25 min à couvert. Bien les égoutter.", "Casserole : beurre et 25 g de farine 1 min, puis lait petit à petit en fouettant, 6 min.", "Rouler les endives dans le jambon, poser dans la cuve en verre, napper, ajouter le fromage.", "Airfryer : mode Air Fry, 8 à 12 min."]] },
   "poireau-pdt": {
-    c: [30, ["Mode dorer : poireaux et beurre, 4 min.", "Ajouter pommes de terre en dés, 700 g d’eau et le cube. Cuisson sous pression : 12 min.", "Ajouter la crème et passer au mixeur plongeant, ou écraser à la fourchette.", "Tartines jambon-emmental : à la poêle, 4 min à couvert, ou à l’airfryer en mode Air Fry, 4 à 6 min."]],
-    "": [40, ["Casserole : poireaux et beurre, 4 min. Ajouter pommes de terre en dés, 700 g d’eau et le cube, 20 à 25 min.", "Ajouter la crème et passer au mixeur plongeant, ou écraser à la fourchette.", "Tartines jambon-emmental : à la poêle, 4 min à couvert."]] },
+    c: [30, ["Mode dorer : poireaux et beurre, 4 min.", "Ajouter pommes de terre en dés, 700 g d’eau et le cube. Cuisson sous pression : 12 min.", "Ajouter la crème et passer au mixeur plongeant.", "Tartines jambon-emmental : à la poêle, 4 min à couvert, ou à l’airfryer en mode Air Fry, 4 à 6 min."]],
+    "": [40, ["Casserole : poireaux et beurre, 4 min. Ajouter pommes de terre en dés, 700 g d’eau et le cube, 20 à 25 min.", "Ajouter la crème et passer au mixeur plongeant.", "Tartines jambon-emmental : à la poêle, 4 min à couvert."]] },
   "pois-chiches": {
     c: [20, ["Mode dorer : oignon et ail hachés, huile et 2 c. à c. de curry, 3 min.", "Verser 100 g d’eau et bien gratter le fond. Ajouter tomates, lait de coco, pois chiches rincés et épinards.", "Cuisson sous pression : 5 min.", RIZ2]],
     "": [30, ["Casserole : oignon et ail hachés, huile et 2 c. à c. de curry, 3 min.", "Ajouter tomates, lait de coco, pois chiches rincés et épinards. Mijoter 20 min.", RIZ2]] },
