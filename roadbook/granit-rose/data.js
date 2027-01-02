@@ -75,7 +75,7 @@ window.ROADBOOK = {
         { nom: "À voir aussi : la vallée des Traouïero", txt: "Entre Perros-Guirec et Trégastel, deux vallées encaissées pleines de chaos de granit couverts de mousse, sous les chênes et les châtaigniers. Elles aboutissent aux moulins à marée de Ploumanac'h et de Trégastel.", pos: [48.8153, -3.4908] },
         { nom: "À voir aussi : la presqu'île Renote", txt: "Juste après l'aquarium, une presqu'île de granit rose face aux Sept-Îles et ses rochers.", pos: [48.8362, -3.5043] }
       ],
-      pepite: "À compléter avec notre vécu.",
+      pepite: "Notre coup de cœur du jour : la plage de Coz-Pors. Une très belle plage encadrée de chaos de granit rose, avec le Dé et le Tas de crêpes tout près, et peu de monde en hiver.",
       route: "Accès très simple : l'aire de Trégastel est à 2 ou 3 km de celle de Ploumanac'h. En venant de Ploumanac'h, elle est sur la route principale, sur la droite, juste en face du Super U et de Jardiland, le long des tennis et au bord de la mer.",
       adresses: [
         { type: "Aire de jour", nom: "Aire de camping-car de Trégastel", txt: "Juste en face du Super U et de Jardiland, avec la mer juste derrière : le parking idéal pour la balade sur les rochers et pour faire les courses. Fin décembre, on a payé 10 € les 24 h avec la vidange et l'eau, ou 4,50 € pour une simple halte de 2 h avec vidange et eau. ⚠️ Pas d'électricité : en hiver, on n'y a pas dormi. D'après OpenStreetMap : environ 40 places, pas de toilettes.", pos: [48.8239, -3.4999] }
