@@ -317,3 +317,18 @@ R.forEach(r => { const h = HOME[r.id] ?? "t"; r.w = { [h]: [r.t, r.e], ...ALT[r.
 /* Réserve conseillée à bord : de quoi cuisiner au moins une fois chacun des plats de secours, pris séparément */
 const STOCK = { pates: "500 g", riz: "500 g", semoule: "250 g", corail: "250 g", concassee: "1 boîte", coulis: "1 brique", coco: "1 brique de 20 cl", pois: "1 boîte", rouges: "1 boîte",
   thon: "1 boîte", sardine: "2 boîtes", olive: "1 bocal", oignon: "2", ail: "1 tête", bouillon: "1 petite boîte", huile: "", vinaigre: "", moutarde: "", curry: "", cumin: "", paprika: "", herbes: "" };
+/* Check-lists de départ : { liste: [nom, { rubrique: [articles] }] } */
+const TRIPS = {
+  etape: ["Quitter l’étape", {
+    "Autour de Léon": ["Gaz fermé", "Câble électrique débranché et rangé", "Tuyau d’eau rangé, bouchon fermé", "Eaux grises vidées, vanne fermée", "Cassette vidée et remise en place", "Store rentré et verrouillé", "Cales retirées et rangées", "Soutes fermées à clé", "Porte-vélos ou coffre bien attaché", "Tour complet : pneus, feux, rien oublié au sol"],
+    "À l’intérieur": ["Lanterneaux et fenêtres fermés", "Frigo verrouillé, réglé pour la route", "Placards et tiroirs verrouillés", "Vaisselle, Cookéo et airfryer calés", "Plaque éteinte et froide", "Pompe à eau coupée, robinets fermés", "Table et objets lourds bloqués", "Portes de la douche et des toilettes bloquées", "Chauffage arrêté, sauf s’il est prévu pour rouler"],
+    "Juste avant de rouler": ["Porte fermée, marchepied rentré", "Rideaux et isolants du pare-brise retirés", "Sièges pivotants face à la route, verrouillés", "Rétroviseurs réglés", "GPS réglé avec la hauteur et le poids de Léon", "Téléphones, papiers et clés à bord", "Tout l’équipage attaché"]
+  }],
+  grand: ["Grand départ", {
+    "Papiers et santé": ["Cartes d’identité ou passeports valides", "Permis de conduire", "Carte grise, assurance et contrôle technique", "Numéro de l’assistance enregistré", "Cartes bancaires et un peu de liquide", "Carte européenne d’assurance maladie", "Médicaments et ordonnances", "Trousse de secours", "Vignettes, péages et zones à faibles émissions vérifiés"],
+    "Mécanique et sécurité": ["Pression des pneus, à froid", "Niveaux : huile, liquide de refroidissement, lave-glace", "Feux et essuie-glaces testés", "Gilets, triangle et extincteur à bord", "Roue de secours ou kit anticrevaison", "Poids total vérifié, charge bien répartie"],
+    "Eau, gaz, électricité": ["Plein d’eau propre", "Bouteilles de gaz vérifiées", "Batterie cellule chargée", "Câble, rallonge et adaptateurs de prise", "Cassette vide et produit WC", "Tuyau et raccords d’eau"],
+    "À bord": ["Placard de secours vérifié", "Cookéo ou airfryer embarqué", "Mixeur plongeant", "Draps et serviettes", "Vêtements, pluie et soleil", "Chargeurs et batteries externes", "Matériel photo et vidéo pour les Reels"],
+    "À la maison": ["Frigo trié, poubelles sorties", "Eau et gaz coupés", "Appareils débranchés", "Fenêtres et volets fermés", "Courrier et plantes confiés à quelqu’un", "Alarme activée, porte fermée à clé"]
+  }]
+};

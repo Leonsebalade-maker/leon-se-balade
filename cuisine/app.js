@@ -8,7 +8,7 @@
   const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const plus = (s, n) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d + n); };
   const nextMonday = () => { const t = new Date(), k = (t.getDay() + 6) % 7; t.setDate(t.getDate() - k + (k > 4 ? 7 : 0)); return iso(t); };
-  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [], mine: [], checked: null };
+  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [], mine: [], checked: null, dep: "etape", trips: {} };
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && Array.isArray(o.week) && o.week.length === 7) { st = { ...st, ...o }; st.week = st.week.map(i => byId[i] ? i : null); } } catch (_) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
   let undo = null, timer, lock = null, query = "", ver = null;
@@ -67,7 +67,7 @@
     const prep = st.week.map((id, i) => byId[id]?.m ? `<li><b>${D[i]}</b> ${byId[id].m}</li>` : "").join("");
     const first = byId[st.week[0]];
     return `<header class="hero"><img src="icons/icon-512.png" alt="" width="132" height="132"><div><h1>La cuisine de Léon</h1><p>${range()}</p></div></header>
-      ${place()}<a class="rescue" href="#placard"><strong>Placard de secours</strong><small>Un dîner sans faire les courses</small></a>
+      ${place()}<div class="doors"><a class="rescue" href="#placard"><strong>Placard de secours</strong><small>Dîner sans faire les courses</small></a><a class="rescue road" href="#depart"><strong>Check-list de départ</strong><small>Ne rien oublier avant de rouler</small></a></div>
       ${first?.v ? `<p class="card note">La veille du lundi : ${first.v.charAt(0).toLowerCase() + first.v.slice(1)}.</p>` : ""}
       <ol class="week">${st.week.map(row).join("")}</ol>
       <div class="acts"><button class="main" data-a="new">Nouvelle semaine</button><button data-a="share">Envoyer ce menu</button><button data-a="receive">Recevoir un menu</button></div>
@@ -101,6 +101,21 @@
       <section class="card"><h2>Plats possibles</h2><ul class="recs in">${full.map(r => dish(r, need(r).length ? `Il manque : ${list(need(r))}` : "<b class='yes'>Prêt à cuisiner</b>")).join("")}</ul></section>
       <section class="card"><h2>Avec un ou deux produits en plus</h2><ul class="recs in">${near.map(([r, m]) => dish(r, `À acheter : ${list(m)}`)).join("")}</ul></section>`;
   }
+  // Départ : par liste, articles cochés (on), masqués (off) et ajoutés (mine), plus la date de remise à zéro (at)
+  const trip = () => st.trips[st.dep] ||= { on: [], off: [], mine: [], at: null };
+  const tripItems = () => { const t = trip(), g = Object.entries(TRIPS[st.dep][1]).map(([n, l]) => [n, l.filter(x => !t.off.includes(x))]); if (t.mine.length) g.push(["Nos ajouts", t.mine]); return g.filter(x => x[1].length); };
+  let editing = false;
+  function vDepart() {
+    const t = trip(), g = tripItems(), all = g.flatMap(x => x[1]), done = all.filter(x => t.on.includes(x)).length, n = all.length - done;
+    return `<header class="bar"><h1>Départ de Léon</h1><p role="status">${!all.length ? "Liste vide" : n ? `${n} point${n > 1 ? "s" : ""} à vérifier` : "Tout est vérifié, bonne route !"}</p><div class="meter"><i style="width:${all.length ? done / all.length * 100 : 0}%"></i></div></header>
+      <div class="place"><div class="seg">${Object.entries(TRIPS).map(([k, v]) => `<button data-a="dep" data-l="${k}" aria-pressed="${k === st.dep}">${v[0]}</button>`).join("")}</div></div>
+      <div class="acts"><button class="main" data-a="zero">Remettre à zéro</button><button data-a="edit" aria-pressed="${editing}">${editing ? "Terminer" : "Modifier la liste"}</button></div>
+      ${t.at ? `<p class="since">Dernière remise à zéro : ${new Date(t.at).toLocaleString("fr-FR", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}</p>` : ""}
+      <div class="shop check">${g.map(([name, l]) => `<fieldset><legend>${name}</legend>${l.map(x => `<div class="own"><label><input type="checkbox" data-t="${esc(x)}"${t.on.includes(x) ? " checked" : ""}><span>${esc(x)}</span></label>${editing ? `<button data-a="drop" data-t="${esc(x)}" aria-label="Retirer ${esc(x)}">Retirer</button>` : ""}</div>`).join("")}</fieldset>`).join("")}</div>
+      <form class="add" id="addtrip"><input id="tripnew" aria-label="Ajouter un point à vérifier" placeholder="Ajouter : rallonge, jumelles…" autocomplete="off" enterkeyhint="done"><button>Ajouter</button></form>
+      ${editing && t.off.length ? `<div class="acts"><button data-a="restore">Remettre les ${t.off.length > 1 ? t.off.length + " points retirés" : "point retiré"}</button></div>` : ""}`;
+  }
+  const stay = sel => { save(); const y = scrollY; draw(); scrollTo(0, y); sel && [...document.querySelectorAll(sel[0])].find(e => sel[1] === undefined || e.dataset.t === sel[1])?.focus({ preventScroll: true }); };
   const words = () => norm(query).split(/[,;]+/).map(w => w.trim().replace(/[sx]$/, "")).filter(w => w.length > 1);
   const hits = (r, ws) => { const h = norm(r.n + " " + Object.keys(r.i).map(k => ING[k][0]).join(" ") + " " + Object.keys(r.w).filter(has).map(k => LABEL[k]).join(" ")); return ws.filter(w => h.includes(w)).length; };
   function cards(pick) {
@@ -126,7 +141,7 @@
   const open = html => { dlg.innerHTML = `<div class="sheet"><button class="close" data-a="close">Fermer</button>${html}</div>`; if (!dlg.open) dlg.showModal(); };
   function draw(top) {
     const h = location.hash.slice(1), r = h.startsWith("r-") && byId[h.slice(2)], tab = r || h === "recettes" ? "recettes" : h === "courses" ? "courses" : "menu";
-    $("#view").innerHTML = r ? vOne(r) : h === "placard" ? vStock() : tab === "recettes" ? vRec() : tab === "courses" ? vShop() : vMenu();
+    $("#view").innerHTML = r ? vOne(r) : h === "placard" ? vStock() : h === "depart" ? vDepart() : tab === "recettes" ? vRec() : tab === "courses" ? vShop() : vMenu();
     document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     if (top) scrollTo(0, 0);
     if (!r && lock) { lock.release().catch(() => {}); lock = null; }
@@ -137,6 +152,11 @@
   }
   const change = (msg, f) => { const b = snap(); f(); save(); draw(); toast(msg, () => { st = JSON.parse(b); save(); draw(); }); };
   const acts = {
+    dep(b) { st.dep = b.dataset.l; editing = false; save(); draw(); document.querySelector(`[data-l="${st.dep}"]`)?.focus({ preventScroll: true }); },
+    zero() { change("Check-list remise à zéro.", () => { trip().on = []; trip().at = Date.now(); }); scrollTo(0, 0); },
+    edit() { editing = !editing; stay(["[data-a=edit]"]); },
+    drop(b) { const x = b.dataset.t, y = scrollY; change("Point retiré de la liste.", () => { const t = trip(); t.on = t.on.filter(i => i !== x); if (t.mine.includes(x)) t.mine = t.mine.filter(i => i !== x); else t.off.push(x); }); scrollTo(0, y); },
+    restore() { change("Points remis dans la liste.", () => { trip().off = []; }); },
     restock() {
       const miss = Object.keys(STOCK).filter(k => !st.stock.includes(k)).map(sLabel).concat(st.mine.filter(m => !m.on).map(m => m.t)).filter(t => !st.extra.some(e => e.t === t && !e.on));
       miss.length ? change(`${miss.length} article${miss.length > 1 ? "s ajoutés" : " ajouté"} aux courses, rubrique « En plus ».`, () => { st.extra = st.extra.filter(e => !miss.includes(e.t)).concat(miss.map(t => ({ t, on: false }))); }) : toast("Tout ce qui manque est déjà dans les courses.");
@@ -173,6 +193,8 @@
   };
   document.addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b) acts[b.dataset.a](b, e); });
   document.addEventListener("change", e => {
+    const tk = e.target.dataset.t;
+    if (tk) { const t = trip(); t.on = e.target.checked ? [...t.on, tk] : t.on.filter(x => x !== tk); stay(["input[data-t]", tk]); return; }
     const sk = e.target.dataset.s;
     if (sk) { st.stock = e.target.checked ? [...st.stock, sk] : st.stock.filter(x => x !== sk); save(); const y = scrollY; draw(); scrollTo(0, y); document.querySelector(`[data-s="${sk}"]`)?.focus({ preventScroll: true }); }
     const mk = e.target.dataset.m;
@@ -183,10 +205,11 @@
   });
   document.addEventListener("input", e => { if (e.target.id === "q") { query = e.target.value; $("#recs").innerHTML = cards(); } });
   document.addEventListener("submit", e => { e.preventDefault();
+    if (e.target.id === "addtrip") { const n = $("#tripnew").value.trim(); if (n) { const t = trip(), all = tripItems().flatMap(x => x[1]); if (all.some(x => norm(x) === norm(n))) toast("Ce point est déjà dans la liste."); else if (t.off.includes(n)) t.off = t.off.filter(x => x !== n); else t.mine.push(n); stay(["#tripnew"]); } return; }
     if (e.target.id === "addmine") { const n = $("#mine").value.trim(); if (n) { if (!st.mine.some(m => norm(m.t) === norm(n))) st.mine.push({ t: n, on: false }); save(); const y = scrollY; draw(); scrollTo(0, y); $("#mine").focus({ preventScroll: true }); } return; }
     const t = $("#extra")?.value.trim(); if (t) { st.extra.push({ t, on: false }); save(); draw(); $("#extra").focus(); } });
   document.addEventListener("visibilitychange", async () => { if (!document.hidden && lock) try { lock = await navigator.wakeLock.request("screen"); } catch (_) { lock = null; } });
-  addEventListener("hashchange", () => { $("#toast").hidden = true; ver = null; draw(true); });
+  addEventListener("hashchange", () => { $("#toast").hidden = true; ver = null; editing = false; draw(true); });
   draw();
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
