@@ -10,8 +10,7 @@
   const nextMonday = () => { const t = new Date(), k = (t.getDay() + 6) % 7; t.setDate(t.getDate() - k + (k > 4 ? 7 : 0)); return iso(t); };
   let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [], mine: [], checked: null, dep: "etape", trips: {} };
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && Array.isArray(o.week) && o.week.length === 7) { st = { ...st, ...o }; st.week = st.week.map(i => byId[i] ? i : null); } } catch (_) {}
-  const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
-  const save = () => { keep(); Sync.changed(); };
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
   let undo = null, timer, lock = null, query = "", ver = null;
   const toast = (msg, back) => {
     clearTimeout(timer); undo = back || null; const t = $("#toast"); t.hidden = false;
@@ -68,7 +67,7 @@
     const prep = st.week.map((id, i) => byId[id]?.m ? `<li><b>${D[i]}</b> ${byId[id].m}</li>` : "").join("");
     const first = byId[st.week[0]];
     return `<header class="hero"><img src="icons/icon-512.png" alt="" width="132" height="132"><div><h1>La cuisine de Léon</h1><p>${range()}</p></div></header>
-      ${place()}<div class="doors"><a class="rescue" href="#placard"><strong>Placard de secours</strong><small>Dîner sans faire les courses</small></a><a class="rescue road" href="#depart"><strong>Check-list de départ</strong><small>Ne rien oublier avant de rouler</small></a></div><button class="sync" data-a="sync">${syncLine()}</button>
+      ${place()}<div class="doors"><a class="rescue" href="#placard"><strong>Placard de secours</strong><small>Dîner sans faire les courses</small></a><a class="rescue road" href="#depart"><strong>Check-list de départ</strong><small>Ne rien oublier avant de rouler</small></a></div>
       ${first?.v ? `<p class="card note">La veille du lundi : ${first.v.charAt(0).toLowerCase() + first.v.slice(1)}.</p>` : ""}
       <ol class="week">${st.week.map(row).join("")}</ol>
       <div class="acts"><button class="main" data-a="new">Nouvelle semaine</button><button data-a="share">Envoyer ce menu</button><button data-a="receive">Recevoir un menu</button></div>
@@ -117,11 +116,6 @@
       ${editing && t.off.length ? `<div class="acts"><button data-a="restore">Remettre les ${t.off.length > 1 ? t.off.length + " points retirés" : "point retiré"}</button></div>` : ""}`;
   }
   const stay = sel => { save(); const y = scrollY; draw(); scrollTo(0, y); sel && [...document.querySelectorAll(sel[0])].find(e => sel[1] === undefined || e.dataset.t === sel[1])?.focus({ preventScroll: true }); };
-  const hour = t => new Date(t).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
-  const syncLine = () => !Sync.on ? "Synchroniser nos téléphones" : { ok: `Téléphones synchronisés${Sync.last ? " à " + hour(Sync.last) : ""}`, offline: "Hors réseau : synchro en attente", off: "Synchro indisponible pour l’instant", gone: "Liste commune supprimée : touche ici" }[Sync.state] || "Synchronisation…";
-  const spaced = c => c.match(/.{4}/g).join("-");
-  const ERR = { off: "La synchro n’est pas encore activée sur le site.", absent: "Aucune liste commune avec ce code. Demande un nouveau message.", net: "Pas de réponse : vérifie le réseau et réessaie." };
-  const oops = e => ERR[e.message] || ERR.net;
   const words = () => norm(query).split(/[,;]+/).map(w => w.trim().replace(/[sx]$/, "")).filter(w => w.length > 1);
   const hits = (r, ws) => { const h = norm(r.n + " " + Object.keys(r.i).map(k => ING[k][0]).join(" ") + " " + Object.keys(r.w).filter(has).map(k => LABEL[k]).join(" ")); return ws.filter(w => h.includes(w)).length; };
   function cards(pick) {
@@ -158,15 +152,6 @@
   }
   const change = (msg, f) => { const b = snap(); f(); save(); draw(); toast(msg, () => { st = JSON.parse(b); save(); draw(); }); };
   const acts = {
-    sync() {
-      open(Sync.on ? `<h2>Téléphones synchronisés</h2><p>${esc(syncLine())}. Menu, courses, placard et départ sont partagés. Le choix « À la maison / Dans Léon » reste propre à chaque téléphone.</p><div class="acts"><button class="main" data-a="invite">Envoyer le code à l’autre téléphone</button><button data-a="quit">Arrêter sur ce téléphone</button><button data-a="erase">Supprimer la liste commune</button></div><p id="err" role="alert"></p>`
-        : `<h2>Synchroniser nos téléphones</h2><p>Premier téléphone : crée la liste commune avec ce que tu as ici, puis envoie le code à l’autre.</p><div class="acts"><button class="main" data-a="mk">Créer notre liste commune</button></div><p>Deuxième téléphone : colle le message reçu. Les listes de ce téléphone seront remplacées par la liste commune.</p><textarea id="sc" rows="4" aria-label="Message ou code reçu"></textarea><div class="acts"><button data-a="jn">Rejoindre la liste</button></div><p id="err" role="alert"></p>`);
-    },
-    async mk(b) { b.disabled = true; $("#err").textContent = "Création…"; try { await Sync.create(); draw(); acts.sync(); } catch (e) { b.disabled = false; $("#err").textContent = oops(e); } },
-    async jn(b) { const c = Sync.clean($("#sc").value); if (!c) { $("#err").textContent = "Code non reconnu : colle le message en entier."; return; } b.disabled = true; $("#err").textContent = "Connexion…"; try { await Sync.join(c); dlg.close(); draw(); toast("Téléphones synchronisés."); } catch (e) { b.disabled = false; $("#err").textContent = oops(e); } },
-    invite() { send("Synchro cuisine", `Pour partager nos listes dans « La cuisine de Léon » :\n1. Ouvre l’appli et touche « Synchroniser nos téléphones ».\n2. Colle ce message en entier et touche « Rejoindre la liste ».\n[synchro ${spaced(Sync.code)}]\nCe code ouvre nos listes : ne le transfère à personne d’autre.`); },
-    async quit() { await Sync.leave(false); dlg.close(); draw(); toast("Synchro arrêtée ici. Tes listes restent sur ce téléphone."); },
-    async erase(b) { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = "Confirmer la suppression"; $("#err").textContent = "La synchro s’arrêtera sur les deux téléphones. Chacun garde sa copie."; return; } try { await Sync.leave(true); dlg.close(); draw(); toast("Liste commune supprimée."); } catch (e) { $("#err").textContent = oops(e); } },
     dep(b) { st.dep = b.dataset.l; editing = false; save(); draw(); document.querySelector(`[data-l="${st.dep}"]`)?.focus({ preventScroll: true }); },
     zero() { change("Check-list remise à zéro.", () => { trip().on = []; trip().at = Date.now(); }); scrollTo(0, 0); },
     buy(b) {
@@ -230,11 +215,5 @@
   document.addEventListener("visibilitychange", async () => { if (!document.hidden && lock) try { lock = await navigator.wakeLock.request("screen"); } catch (_) { lock = null; } });
   addEventListener("hashchange", () => { $("#toast").hidden = true; ver = null; editing = false; draw(true); });
   draw();
-  // Nouveautés de l'autre téléphone : on redessine sans faire perdre la place ni le texte en cours de frappe
-  let late = false;
-  const typing = () => { const a = document.activeElement; return a && a.matches("#view input:not([type=checkbox])") && a.value; };
-  const redraw = () => { if (typing()) { late = true; return; } late = false; const a = document.activeElement, id = a && a.id, tags = a && ["k", "s", "m", "t"].find(x => a.dataset?.[x]), val = tags && a.dataset[tags], y = scrollY; draw(); scrollTo(0, y); (tags ? [...document.querySelectorAll("#view input")].find(e => e.dataset[tags] === val) : id ? document.getElementById(id) : null)?.focus({ preventScroll: true }); };
-  document.addEventListener("focusout", () => setTimeout(() => late && redraw(), 200));
-  Sync.start({ get: () => st, remote() { st.week = st.week.map(i => byId[i] ? i : null); keep(); if (undo) { undo = null; $("#toast").hidden = true; } redraw(); }, status() { const b = $("button.sync"); if (b) b.textContent = syncLine(); } });
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
