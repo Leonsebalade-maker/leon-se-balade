@@ -8,7 +8,7 @@
   const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const plus = (s, n) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d + n); };
   const nextMonday = () => { const t = new Date(), k = (t.getDay() + 6) % 7; t.setDate(t.getDate() - k + (k > 4 ? 7 : 0)); return iso(t); };
-  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [] };
+  let st = { start: nextMonday(), week: ["veloute", "poulet-puree", "risotto", "saumon", "chili", "croque", "omelette"], got: {}, extra: [], ban: [], place: "maison", gear: { c: true, a: false }, stock: [], mine: [], checked: null };
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && Array.isArray(o.week) && o.week.length === 7) { st = { ...st, ...o }; st.week = st.week.map(i => byId[i] ? i : null); } } catch (_) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
   let undo = null, timer, lock = null, query = "", ver = null;
@@ -87,15 +87,18 @@
   const sName = k => ING[k][0].replace(/ \(.*\)$/, "");
   const sLabel = k => sName(k) + (STOCK[k] ? " : " + STOCK[k] : "");
   function vStock() {
-    const all = Object.keys(STOCK), on = k => st.stock.includes(k), left = all.filter(k => !on(k));
+    const all = Object.keys(STOCK), on = k => st.stock.includes(k), left = all.filter(k => !on(k)), mineLeft = st.mine.filter(m => !m.on).length;
+    const total = all.length + st.mine.length, done = total - left.length - mineLeft;
     const need = r => Object.keys(r.i).filter(k => !on(k)), list = a => a.map(k => sName(k).toLowerCase()).join(", ");
     const dish = (r, t) => `<li><a class="rec" href="#r-${r.id}"><strong>${r.n}</strong><small>${r.w[how(r)][0]} min. ${t}</small></a></li>`;
     const ok = R.filter(r => how(r) !== null), full = ok.filter(r => Object.keys(r.i).every(k => k in STOCK)).sort((a, b) => need(a).length - need(b).length || effort(a) - effort(b));
     const near = ok.filter(r => !full.includes(r)).map(r => [r, Object.keys(r.i).filter(k => !(k in STOCK))]).filter(x => x[1].length <= 2 && x[0].w[how(x[0])][0] <= 30).sort((a, b) => a[1].length - b[1].length || effort(a[0]) - effort(b[0])).slice(0, 8);
-    return `<header class="bar"><h1>Placard de secours</h1><p>De quoi dîner quand tout est fermé : ${all.length - left.length} sur ${all.length} à bord</p><div class="meter"><i style="width:${(all.length - left.length) / all.length * 100}%"></i></div></header>
+    return `<header class="bar"><h1>Placard de secours</h1><p>De quoi dîner quand tout est fermé : ${done} sur ${total} à bord</p><div class="meter"><i style="width:${done / total * 100}%"></i></div></header>
+      <div class="acts"><button class="main" data-a="trip">Nouveau voyage : tout remettre à zéro</button></div><p class="since">${st.checked ? `Dernière remise à zéro : ${plus(st.checked, 0).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}` : "Avant chaque départ, remets à zéro puis coche ce que tu trouves dans le placard."}</p>
+      <div class="shop"><fieldset><legend>À garder à bord</legend>${all.map(k => `<label class="keep"><input type="checkbox" data-s="${k}"${on(k) ? " checked" : ""}><span>${sName(k)}</span><b>${STOCK[k]}</b></label>`).join("")}${st.mine.map((m, i) => `<div class="own"><label class="keep"><input type="checkbox" data-m="${i}"${m.on ? " checked" : ""}><span>${esc(m.t)}</span></label><button data-a="unmine" data-i="${i}" aria-label="Retirer ${esc(m.t)}">Retirer</button></div>`).join("")}</fieldset></div>
+      <form class="add" id="addmine"><input id="mine" aria-label="Ajouter un article au placard" placeholder="Ajouter : café, biscottes…" autocomplete="off" enterkeyhint="done"><button>Ajouter</button></form>
+      <div class="acts">${left.length + mineLeft ? '<button class="main" data-a="restock">Mettre ce qui manque dans les courses</button><button data-a="full">Tout est à bord</button>' : '<p class="yes">Placard complet, bon voyage !</p>'}</div>
       <section class="card"><h2>Plats possibles</h2><ul class="recs in">${full.map(r => dish(r, need(r).length ? `Il manque : ${list(need(r))}` : "<b class='yes'>Prêt à cuisiner</b>")).join("")}</ul></section>
-      <div class="shop"><fieldset><legend>À garder à bord</legend>${all.map(k => `<label class="keep"><input type="checkbox" data-s="${k}"${on(k) ? " checked" : ""}><span>${sName(k)}</span><b>${STOCK[k]}</b></label>`).join("")}</fieldset></div>
-      <div class="acts">${left.length ? '<button class="main" data-a="restock">Mettre ce qui manque dans les courses</button><button data-a="full">Tout est à bord</button>' : '<button data-a="empty">Tout décocher</button>'}</div>
       <section class="card"><h2>Avec un ou deux produits en plus</h2><ul class="recs in">${near.map(([r, m]) => dish(r, `À acheter : ${list(m)}`)).join("")}</ul></section>`;
   }
   const words = () => norm(query).split(/[,;]+/).map(w => w.trim().replace(/[sx]$/, "")).filter(w => w.length > 1);
@@ -135,11 +138,13 @@
   const change = (msg, f) => { const b = snap(); f(); save(); draw(); toast(msg, () => { st = JSON.parse(b); save(); draw(); }); };
   const acts = {
     restock() {
-      const miss = Object.keys(STOCK).filter(k => !st.stock.includes(k)).map(sLabel).filter(t => !st.extra.some(e => e.t === t && !e.on));
+      const miss = Object.keys(STOCK).filter(k => !st.stock.includes(k)).map(sLabel).concat(st.mine.filter(m => !m.on).map(m => m.t)).filter(t => !st.extra.some(e => e.t === t && !e.on));
       miss.length ? change(`${miss.length} article${miss.length > 1 ? "s ajoutés" : " ajouté"} aux courses, rubrique « En plus ».`, () => { st.extra = st.extra.filter(e => !miss.includes(e.t)).concat(miss.map(t => ({ t, on: false }))); }) : toast("Tout ce qui manque est déjà dans les courses.");
     },
-    full() { change("Placard complet.", () => { st.stock = Object.keys(STOCK); }); },
-    empty() { change("Placard décoché.", () => { st.stock = []; }); },
+    full() { change("Placard complet.", () => { st.stock = Object.keys(STOCK); st.mine.forEach(m => m.on = true); }); },
+    // Nouveau voyage : on décoche tout, et on retire des courses les articles que le placard y avait mis
+    trip() { change("Placard remis à zéro.", () => { const mine = [...Object.keys(STOCK).map(sLabel), ...st.mine.map(m => m.t)]; st.stock = []; st.mine.forEach(m => m.on = false); st.extra = st.extra.filter(e => !mine.includes(e.t)); st.checked = iso(new Date()); }); scrollTo(0, 0); },
+    unmine(b) { change("Article retiré du placard.", () => { st.mine.splice(+b.dataset.i, 1); }); },
     place(b) { st.place = b.dataset.p; save(); draw(); document.querySelector(`[data-p="${st.place}"]`)?.focus({ preventScroll: true }); },
     ver(b) { ver = b.dataset.k; draw(); document.querySelector(".vers [aria-pressed=true]")?.focus({ preventScroll: true }); },
     undo() { const u = undo; $("#toast").hidden = true; u && u(); },
@@ -170,12 +175,16 @@
   document.addEventListener("change", e => {
     const sk = e.target.dataset.s;
     if (sk) { st.stock = e.target.checked ? [...st.stock, sk] : st.stock.filter(x => x !== sk); save(); const y = scrollY; draw(); scrollTo(0, y); document.querySelector(`[data-s="${sk}"]`)?.focus({ preventScroll: true }); }
+    const mk = e.target.dataset.m;
+    if (mk) { st.mine[+mk].on = e.target.checked; save(); const y = scrollY; draw(); scrollTo(0, y); document.querySelector(`[data-m="${mk}"]`)?.focus({ preventScroll: true }); }
     const k = e.target.dataset.k, g = e.target.dataset.g;
     if (g) { st.gear[g] = e.target.checked; save(); draw(); document.querySelector(`[data-g="${g}"]`)?.focus({ preventScroll: true }); }
     if (k) { if (k[0] === "+") st.extra[+k.slice(1)].on = e.target.checked; else if (e.target.checked) st.got[k] = shopping()[k]; else delete st.got[k]; save(); draw(); document.querySelector(`[data-k="${k}"]`)?.focus({ preventScroll: true }); }
   });
   document.addEventListener("input", e => { if (e.target.id === "q") { query = e.target.value; $("#recs").innerHTML = cards(); } });
-  document.addEventListener("submit", e => { e.preventDefault(); const t = $("#extra")?.value.trim(); if (t) { st.extra.push({ t, on: false }); save(); draw(); $("#extra").focus(); } });
+  document.addEventListener("submit", e => { e.preventDefault();
+    if (e.target.id === "addmine") { const n = $("#mine").value.trim(); if (n) { if (!st.mine.some(m => norm(m.t) === norm(n))) st.mine.push({ t: n, on: false }); save(); const y = scrollY; draw(); scrollTo(0, y); $("#mine").focus({ preventScroll: true }); } return; }
+    const t = $("#extra")?.value.trim(); if (t) { st.extra.push({ t, on: false }); save(); draw(); $("#extra").focus(); } });
   document.addEventListener("visibilitychange", async () => { if (!document.hidden && lock) try { lock = await navigator.wakeLock.request("screen"); } catch (_) { lock = null; } });
   addEventListener("hashchange", () => { $("#toast").hidden = true; ver = null; draw(true); });
   draw();
