@@ -171,7 +171,7 @@ window.ROADBOOK = {
       route: "On s'est arrêtés à Tréguier pour faire le plein de gasoil, puis on s'est posés sur le port, sur le parking réservé aux camping-cars. De là, on monte à pied jusqu'à la grande place de la cathédrale.",
       adresses: [
         { type: "Parking", nom: "Parking camping-cars du port", txt: "Sur le port de Tréguier, un parking réservé aux camping-cars, pratique pour visiter la ville à pied. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité.", pos: [48.7886, -3.2250] },
-        { type: "Boulangerie", nom: "Sur la place de la cathédrale", txt: "Pain, kouign-amann et crêpes trouvés sur la grande place. (Nom et avis à compléter.)" }
+        { type: "Boulangerie", nom: "Boulangerie Patrick Dussurgey", txt: "13 place du Martray, la grande place au pied de la cathédrale : c'est là qu'on a trouvé notre pain, des kouign-amann et des crêpes. (Avis à compléter.) Ouverte du mardi au samedi de 7 h à 19 h et le dimanche de 7 h à 13 h, fermée le lundi (horaires à vérifier). Tél. : 02 96 92 20 67.", pos: [48.7871, -3.2306] }
       ],
       nuits: []
     }
