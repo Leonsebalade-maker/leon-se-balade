@@ -167,7 +167,7 @@ window.ROADBOOK = {
         { nom: "La cathédrale Saint-Tugdual", txt: "Sur la grande place, l'ancienne cathédrale de l'évêché de Tréguier, l'un des neuf évêchés de la Bretagne historique. Elle abrite le tombeau de saint Yves, patron des avocats et de la Bretagne : chaque année, vers le 19 mai, un grand pardon y attire des pèlerins. C'est aussi l'une des sept cathédrales étapes du Tro Breiz, le grand pèlerinage autour de la Bretagne. Sa silhouette est étonnante : pas de tour sur la façade, mais trois tours au-dessus du transept, dont la tour de Hastings, un reste roman de la cathédrale précédente. On y trouve aussi le tombeau du duc Jean V de Bretagne.", pos: [48.7878, -3.2307] },
         { nom: "La vieille ville", txt: "Autour de la cathédrale, des rues pavées, des ruelles entre les murs de pierre et de belles maisons à pans de bois, rouges, bleues ou en croisillons.", pos: [48.7870, -3.2320] }
       ],
-      pepite: "À compléter avec notre vécu.",
+      pepite: "Notre coup de cœur du jour : la cathédrale Saint-Tugdual, qui domine la grande place avec sa haute flèche de granit et ses porches sculptés.",
       route: "On s'est arrêtés à Tréguier pour faire le plein de gasoil, puis on s'est posés sur le port, sur le parking réservé aux camping-cars. De là, on monte à pied jusqu'à la grande place de la cathédrale.",
       adresses: [
         { type: "Parking", nom: "Parking camping-cars du port", txt: "Sur le port de Tréguier, un parking réservé aux camping-cars, pratique pour visiter la ville à pied. Gratuit, mais aucun service : ni eau, ni vidange, ni électricité.", pos: [48.7886, -3.2250] },
