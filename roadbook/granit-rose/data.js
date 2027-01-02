@@ -137,6 +137,9 @@ window.ROADBOOK = {
       ],
       pepite: "À compléter avec notre vécu.",
       route: "Aucun problème pour rejoindre Trévou-Tréguignec depuis Lannion : les camping-cars passent très bien, pas de souci sur la route.",
+      adresses: [
+        { type: "Restaurant", nom: "Maison Mouette", txt: "Rue de Trestel, à une centaine de mètres de l'aire de camping-cars : restaurant, café et bar. Recommandé par nos voisins d'aire, qui y ont dîné et l'ont trouvé très bon.", pos: [48.8194, -3.3551] }
+      ],
       nuits: [
         { type: "Aire", nom: "Aire Camping-Car Park de Trévou-Tréguignec", txt: "Notre refuge un soir de grosse tempête, près de la plage de Trestel. Bon à savoir : l'aire est de l'autre côté de la route, derrière les maisons, et donc relativement bien abritée du vent de mer. Sur place, on a bien eau, vidange et électricité. D'après OpenStreetMap : aire du réseau Camping-Car Park, ouverte toute l'année, 24 places, eau, vidange, électricité, toilettes et wifi, camping-cars jusqu'à 9 m, environ 12,70 € la nuit d'octobre à avril et 14,30 € le reste de l'année. Infos et réservation : www.campingcarpark.com. (À compléter avec notre vécu.)", pos: [48.8187, -3.3553], verif: true }
       ]
